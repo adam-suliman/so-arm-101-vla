@@ -1,0 +1,13 @@
+group,tag,id,mode,condition,first,full,attempts,margin_mm
+grid-wrist-02,b02-grid-wrist-02-000-agent,grid-0097,system2,agent,False,False,3,-27.26586485140737
+grid-wrist-02,b02-grid-wrist-02-000-agent,grid-0097,observer,agent,False,False,3,-3.3985644606103276
+grid-wrist-02,b02-grid-wrist-02-000-nv,grid-0097,system2,nv,False,False,3,-26.890176241320404
+grid-wrist-02,b02-grid-wrist-02-000-nv,grid-0097,observer,nv,False,False,3,-2.4206523062588263
+grid-dual-02,b02-grid-dual-02-000-agent,grid-0097,system2,agent,False,False,3,-24.743166629997212
+grid-dual-02,b02-grid-dual-02-000-agent,grid-0097,observer,agent,False,False,3,-4.9179684787948945
+grid-dual-02,b02-grid-dual-02-001-agent,grid-0195,system2,agent,False,True,2,1.9359740305821758
+grid-dual-02,b02-grid-dual-02-001-agent,grid-0195,observer,agent,False,True,2,1.7511369178484713
+grid-dual-02,b02-grid-dual-02-000-nv,grid-0097,system2,nv,False,False,3,-38.046504038975755
+grid-dual-02,b02-grid-dual-02-000-nv,grid-0097,observer,nv,False,False,3,-3.2178094960851404
+grid-dual-02,b02-grid-dual-02-001-nv,grid-0195,system2,nv,False,False,3,-199.82459931145814
+grid-dual-02,b02-grid-dual-02-001-nv,grid-0195,observer,nv,False,True,3,4.857527158692442

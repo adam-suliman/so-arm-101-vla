@@ -1,0 +1,14 @@
+episode,model,status,center,overlap,view
+episode-20261220T200639.787859Z,gpt-6.3-astra,stopped,,,
+episode-20261220T201040.953337Z,gpt-6.3-astra,released,inside,partial,True
+episode-20261220T201427.459938Z,gpt-6.3-astra,stopped,,,
+episode-20261220T210634.627087Z,gpt-6.3-astra,stopped,,,
+episode-20261220T211332.997603Z,gpt-6.3-astra,stopped,,,
+episode-20261220T211438.903588Z,gpt-6.3-astra,stopped,,,
+episode-20261220T213614.668748Z,gpt-6.2-sol,stopped,,,
+episode-20261220T213849.729893Z,gpt-6.2-sol,stopped,,,
+episode-20261220T215726.173720Z,gpt-6.2-sol,operator_stop,,,
+episode-20261220T220526.517886Z,gpt-6.2-sol,stopped,,,
+episode-20261220T220930.424404Z,gpt-6.2-sol,operator_stop,,,
+episode-20261220T222014.849151Z,gpt-6.2-sol,stopped,,,
+episode-20261220T222941.382395Z,gpt-6.2-sol,operator_stop,,,

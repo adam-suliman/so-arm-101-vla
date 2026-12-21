@@ -1,0 +1,11 @@
+# Python 3.12. Use the upstream package, without the YAM assets or submodules.
+cap-harness @ https://github.com/NVlabs/ASPIRE/archive/fa00f0ef2bc1d91d594b9aa502c22133c9f538f7.zip
+numpy==2.2.6
+scipy==1.15.3
+Pillow>=11,<13
+opencv-python-headless==4.13.0.92
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+mcp==1.30.0
+jsonschema>=4.23,<5
+pywin32>=308; sys_platform == "win32"

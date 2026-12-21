@@ -1,0 +1,7 @@
+-r requirements.txt
+# Physical workcell. The GPU detector runs in its own interpreter.
+usd-core==25.11
+lerobot @ https://github.com/huggingface/lerobot/archive/dc0cee9c75e3cc684e4756013e214888176f2c15.tar.gz
+feetech-servo-sdk==1.0.0
+pyserial==3.5
+cv2_enumerate_cameras==1.4.0

@@ -1,0 +1,9 @@
+# All sensor observations, model transcripts, IPC sockets and experiment state stay local.
+/runs/
+/.cache/
+*.local.json
+*.lock
+*.req
+*.reply
+*.pending
+*.jsonl

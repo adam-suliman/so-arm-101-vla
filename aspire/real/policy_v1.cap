@@ -1,0 +1,46 @@
+s = sense()
+if not s["safe"]:
+    choose("stop")
+elif s["phase"] == "transit":
+    if s["slip"] and s["lower"]:
+        choose("inspect")
+    elif s["slip"]:
+        choose("stop")
+    else:
+        choose("continue")
+elif not s["free"]:
+    choose("stop")
+elif s["phase"] == "start":
+    if s["view"]:
+        choose("observe")
+    else:
+        choose("return_view")
+elif s["phase"] == "search":
+    if s["target"]:
+        choose("already")
+    elif s["pose"] and s["ik"]:
+        choose("pick")
+    elif s["pose"]:
+        choose("stop")
+    elif s["hint"]:
+        choose("reframe")
+    elif s["more"]:
+        choose("scan")
+    else:
+        choose("stop")
+elif s["phase"] == "empty":
+    if s["retries"] == 0:
+        choose("retry")
+    else:
+        choose("stop")
+elif s["phase"] == "released":
+    choose("verify")
+elif s["phase"] == "home":
+    if not s["view"]:
+        choose("return_view")
+    elif s["target"]:
+        choose("done")
+    else:
+        choose("stop")
+else:
+    choose("stop")

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="402" viewBox="0 0 1200 402" role="img" aria-labelledby="title desc">
+<title id="title">Время ожидания модели и стоимость эпизода</title><desc id="desc">Isaac Sim · NVlabs CAP со сводкой навыка · 4 раскладки × 2 режима обратной связи на профиль</desc>
+<style>text{font-family:Arial,"DejaVu Sans",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="1200" height="402" rx="24" fill="#f2f6f9"/>
+<text x="48" y="57" font-size="30" font-weight="700" text-anchor="start" fill="#122c40">Время ожидания модели и стоимость эпизода</text>
+<text x="48" y="89" font-size="19" font-weight="400" text-anchor="start" fill="#415e73">Isaac Sim · NVlabs CAP со сводкой навыка · 4 раскладки × 2 режима обратной связи на профиль</text>
+<text x="48" y="144" font-size="20" font-weight="700" text-anchor="start" fill="#122c40">Профиль</text>
+<text x="310" y="144" font-size="20" font-weight="700" text-anchor="start" fill="#087c74">Медиана ожидания, с</text>
+<text x="739" y="144" font-size="20" font-weight="700" text-anchor="start" fill="#305fad">Средняя стоимость по API, $</text>
+<text x="48" y="198" font-size="22" font-weight="700" text-anchor="start" fill="#122c40">Astra · Max</text>
+<rect x="310" y="182" width="276.00" height="20" rx="10" fill="#dbe5ed"/>
+<rect x="310" y="182" width="244.42" height="20" rx="10" fill="#087c74"/>
+<text x="604" y="199" font-size="21" font-weight="700" text-anchor="start" fill="#122c40">26,57</text>
+<rect x="739" y="182" width="276.00" height="20" rx="10" fill="#dbe5ed"/>
+<rect x="739" y="182" width="223.85" height="20" rx="10" fill="#305fad"/>
+<text x="1033" y="199" font-size="21" font-weight="700" text-anchor="start" fill="#122c40">0,324</text>
+<text x="48" y="256" font-size="22" font-weight="700" text-anchor="start" fill="#122c40">Astra · Low</text>
+<rect x="310" y="240" width="276.00" height="20" rx="10" fill="#dbe5ed"/>
+<rect x="310" y="240" width="217.50" height="20" rx="10" fill="#087c74"/>
+<text x="604" y="257" font-size="21" font-weight="700" text-anchor="start" fill="#122c40">23,64</text>
+<rect x="739" y="240" width="276.00" height="20" rx="10" fill="#dbe5ed"/>
+<rect x="739" y="240" width="232.08" height="20" rx="10" fill="#305fad"/>
+<text x="1033" y="257" font-size="21" font-weight="700" text-anchor="start" fill="#122c40">0,336</text>
+<text x="48" y="314" font-size="22" font-weight="700" text-anchor="start" fill="#122c40">Sol · Low</text>
+<rect x="310" y="298" width="276.00" height="20" rx="10" fill="#dbe5ed"/>
+<rect x="310" y="298" width="152.19" height="20" rx="10" fill="#087c74"/>
+<text x="604" y="315" font-size="21" font-weight="700" text-anchor="start" fill="#122c40">16,54</text>
+<rect x="739" y="298" width="276.00" height="20" rx="10" fill="#dbe5ed"/>
+<rect x="739" y="298" width="87.27" height="20" rx="10" fill="#305fad"/>
+<text x="1033" y="315" font-size="21" font-weight="700" text-anchor="start" fill="#122c40">0,126</text>
+<path d="M48 345H1150" fill="none" stroke="#c9d8e2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="378" font-size="20" font-weight="400" text-anchor="start" fill="#415e73">У всех трёх профилей 7 из 8 полных попаданий с первой попытки и 8 из 8 к концу эпизода.</text>
+</svg>

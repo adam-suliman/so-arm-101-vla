@@ -1,0 +1,1593 @@
+{
+  "episode": "episode-20261220T201040.953337Z",
+  "task": "Pick up the rabbit figure and place it on the white square.",
+  "model": "gpt-6.3-astra",
+  "effort": "max",
+  "service_tier": "priority",
+  "ik_hz": 30,
+  "motor_hz": 60,
+  "video": {
+    "sha256": "b1d5fcc026a83e67753b7943e81b16c6dfacceb1664939d549aab7edd5d7056a",
+    "duration": 48.0,
+    "bytes": 23021905,
+    "segments": [
+      {
+        "name": "scan_5",
+        "start_s": 0.0,
+        "end_s": 4.4,
+        "count": 132
+      },
+      {
+        "name": "scan_0",
+        "start_s": 4.4,
+        "end_s": 8.4,
+        "count": 120
+      },
+      {
+        "name": "pick",
+        "start_s": 8.4,
+        "end_s": 41.633,
+        "count": 997
+      },
+      {
+        "name": "return_view",
+        "start_s": 41.633,
+        "end_s": 48.0,
+        "count": 191
+      }
+    ]
+  },
+  "outcome": {
+    "result": "released",
+    "view": true,
+    "wall_s": 104.44501660001697,
+    "placement": {
+      "center": "inside",
+      "overlap": "partial",
+      "stable": true,
+      "spread_mm": 0.24,
+      "estimated_xy_mm": [
+        249.33,
+        -111.38
+      ],
+      "reference": "observed_square",
+      "margin_mm": 24.67,
+      "boxes": [
+        [
+          213.5,
+          83.5,
+          514.0,
+          268.5,
+          0.88
+        ],
+        [
+          212.5,
+          84.5,
+          514.0,
+          268.0,
+          0.87
+        ],
+        [
+          213.0,
+          85.25,
+          513.5,
+          268.25,
+          0.88
+        ],
+        [
+          213.38,
+          85.0,
+          513.5,
+          268.0,
+          0.88
+        ]
+      ]
+    }
+  },
+  "steps": [
+    {
+      "state": {
+        "phase": "start",
+        "area": "visible",
+        "allowed": [
+          "observe"
+        ],
+        "plan": null,
+        "pose": [
+          -18.33,
+          -37.41,
+          8.7,
+          96.7,
+          2.51,
+          31.17
+        ],
+        "telemetry": {
+          "order": [
+            "shoulder_pan",
+            "shoulder_lift",
+            "elbow_flex",
+            "wrist_flex",
+            "wrist_roll",
+            "gripper"
+          ],
+          "goal": [
+            -18.5055,
+            -37.2308,
+            8.7033,
+            96.3516,
+            2.6813,
+            31.5115
+          ],
+          "measured": [
+            -18.3297,
+            -37.4066,
+            8.7033,
+            96.7033,
+            2.5055,
+            31.1741
+          ],
+          "measured_minus_goal": [
+            0.1758,
+            -0.1758,
+            0.0,
+            0.3516,
+            -0.1758,
+            -0.3374
+          ],
+          "load_raw": [
+            20.0,
+            20.0,
+            0.0,
+            28.0,
+            20.0,
+            32.0
+          ],
+          "temperature_c": [
+            34.0,
+            43.0,
+            35.0,
+            36.0,
+            39.0,
+            37.0
+          ],
+          "voltage": [
+            11.9,
+            12.0,
+            11.8,
+            11.8,
+            12.0,
+            11.9
+          ]
+        },
+        "mode": "one physical episode",
+        "trial": 0,
+        "observation": "demo-01"
+      },
+      "frames": [
+        "8828c108eb1d1c3529b0026eae34a90aeb8643baac1e1dd5beecea687c55a7dc"
+      ],
+      "program": "observe",
+      "requested": {
+        "observation": "demo-01",
+        "action": "observe",
+        "view": -1,
+        "reason": "На коврике видна фигурка в цветочном платье, справа внизу — край белой области. Уточню оба объекта без движения.",
+        "overlap": "unknown"
+      },
+      "executed": {
+        "action": "observe",
+        "view": -1
+      },
+      "wait_s": 9.971
+    },
+    {
+      "state": {
+        "phase": "search",
+        "area": "visible",
+        "allowed": [
+          "scan",
+          "skill",
+          "reobserve"
+        ],
+        "views": [
+          {
+            "id": 0,
+            "pan": -14,
+            "tilt": -12,
+            "x": 250,
+            "y": 97,
+            "elbow": 2.703,
+            "travel": 25.2
+          },
+          {
+            "id": 1,
+            "pan": -32,
+            "tilt": -7,
+            "x": 247,
+            "y": 179,
+            "elbow": -5.297,
+            "travel": 30.2
+          },
+          {
+            "id": 2,
+            "pan": -27,
+            "tilt": -12,
+            "x": 227,
+            "y": 146,
+            "elbow": 2.703,
+            "travel": 25.2
+          },
+          {
+            "id": 3,
+            "pan": -4,
+            "tilt": -12,
+            "x": 260,
+            "y": 57,
+            "elbow": 2.703,
+            "travel": 25.2
+          },
+          {
+            "id": 4,
+            "pan": 10,
+            "tilt": -12,
+            "x": 261,
+            "y": -2,
+            "elbow": 2.703,
+            "travel": 28.5
+          },
+          {
+            "id": 5,
+            "pan": 24,
+            "tilt": -12,
+            "x": 249,
+            "y": -59,
+            "elbow": 2.703,
+            "travel": 42.5
+          },
+          {
+            "id": 6,
+            "pan": 37,
+            "tilt": -42,
+            "x": 173,
+            "y": -60,
+            "elbow": 36.703,
+            "travel": 55.5
+          },
+          {
+            "id": 7,
+            "pan": 29,
+            "tilt": -36,
+            "x": 189,
+            "y": -43,
+            "elbow": 30.703,
+            "travel": 47.5
+          },
+          {
+            "id": 8,
+            "pan": 10,
+            "tilt": -36,
+            "x": 200,
+            "y": 15,
+            "elbow": 30.703,
+            "travel": 28.5
+          },
+          {
+            "id": 9,
+            "pan": -9,
+            "tilt": -36,
+            "x": 193,
+            "y": 73,
+            "elbow": 30.703,
+            "travel": 22.0
+          },
+          {
+            "id": 10,
+            "pan": -28,
+            "tilt": -36,
+            "x": 166,
+            "y": 125,
+            "elbow": 30.703,
+            "travel": 22.0
+          },
+          {
+            "id": 11,
+            "pan": -43,
+            "tilt": -36,
+            "x": 135,
+            "y": 159,
+            "elbow": 30.703,
+            "travel": 24.5
+          },
+          {
+            "id": 12,
+            "pan": -41,
+            "tilt": -47,
+            "x": 92,
+            "y": 122,
+            "elbow": 46.703,
+            "travel": 38.0
+          },
+          {
+            "id": 13,
+            "pan": 9,
+            "tilt": 2,
+            "x": 394,
+            "y": -36,
+            "elbow": -22.297,
+            "travel": 39.2
+          },
+          {
+            "id": 14,
+            "pan": 20,
+            "tilt": 2,
+            "x": 376,
+            "y": -106,
+            "elbow": -22.297,
+            "travel": 39.2
+          },
+          {
+            "id": 15,
+            "pan": 0,
+            "tilt": 2,
+            "x": 398,
+            "y": 22,
+            "elbow": -22.297,
+            "travel": 39.2
+          },
+          {
+            "id": 16,
+            "pan": -11,
+            "tilt": 2,
+            "x": 391,
+            "y": 94,
+            "elbow": -22.297,
+            "travel": 39.2
+          },
+          {
+            "id": 17,
+            "pan": -21,
+            "tilt": 2,
+            "x": 373,
+            "y": 157,
+            "elbow": -22.297,
+            "travel": 39.2
+          }
+        ],
+        "search": {
+          "pose": true,
+          "ik": false,
+          "target": false,
+          "hint": false,
+          "more": true,
+          "elbow": 8.703,
+          "elbow_error": 0.0,
+          "elbow_load": 0.0,
+          "x": 225,
+          "y": 97,
+          "turn": 1,
+          "reframes": 0,
+          "pan": -18.5,
+          "tilt": -37.2,
+          "visible": true,
+          "rejected": false
+        },
+        "sightings": {
+          "rabbit": {
+            "folder": "trial-1-view-01",
+            "confirmed": true,
+            "xy_mm": [
+              224.7,
+              96.8
+            ]
+          },
+          "square": null,
+          "drop_confirmed": false,
+          "suggested_square_views": [
+            5,
+            8,
+            4
+          ]
+        },
+        "skill": {
+          "name": "reference",
+          "sha256": "f0f625dbee9961cbea33f49c85f578ba3744e41d11c8d1e19e92f6ff8e3b8129",
+          "action": "scan",
+          "view": 0,
+          "lesson": ""
+        },
+        "pose": [
+          -18.33,
+          -37.41,
+          8.7,
+          96.7,
+          2.51,
+          31.17
+        ],
+        "telemetry": {
+          "order": [
+            "shoulder_pan",
+            "shoulder_lift",
+            "elbow_flex",
+            "wrist_flex",
+            "wrist_roll",
+            "gripper"
+          ],
+          "goal": [
+            -18.5055,
+            -37.2308,
+            8.7033,
+            96.3516,
+            2.6813,
+            31.5115
+          ],
+          "measured": [
+            -18.3297,
+            -37.4066,
+            8.7033,
+            96.7033,
+            2.5055,
+            31.1741
+          ],
+          "measured_minus_goal": [
+            0.1758,
+            -0.1758,
+            0.0,
+            0.3516,
+            -0.1758,
+            -0.3374
+          ],
+          "load_raw": [
+            20.0,
+            20.0,
+            0.0,
+            28.0,
+            20.0,
+            32.0
+          ],
+          "temperature_c": [
+            34.0,
+            43.0,
+            34.0,
+            36.0,
+            39.0,
+            37.0
+          ],
+          "voltage": [
+            11.9,
+            12.0,
+            11.8,
+            11.8,
+            12.0,
+            11.9
+          ]
+        },
+        "detector": {
+          "reason": "",
+          "samples": 3,
+          "max_ms": 54.194,
+          "boxes": [
+            [
+              81.8125,
+              277.0,
+              293.25,
+              435.0,
+              0.82177734375,
+              0.0
+            ]
+          ],
+          "reject": null
+        },
+        "mode": "one physical episode",
+        "trial": 1,
+        "observation": "demo-02"
+      },
+      "frames": [
+        "afcd999dbc23898d30336ce02dda02fbe96974a5bc664dc224638867c2076461"
+      ],
+      "program": "scan_5",
+      "requested": {
+        "observation": "demo-02",
+        "action": "scan",
+        "view": 5,
+        "reason": "Кролик виден слева внизу, границы белого квадрата скрыты справа за захватом. Проверю рекомендованный ракурс 5.",
+        "overlap": "unknown"
+      },
+      "executed": {
+        "action": "scan",
+        "view": 5
+      },
+      "wait_s": 5.798
+    },
+    {
+      "state": {
+        "phase": "search",
+        "area": "visible",
+        "allowed": [
+          "scan",
+          "skill",
+          "revisit",
+          "reobserve"
+        ],
+        "views": [
+          {
+            "id": 0,
+            "pan": -14,
+            "tilt": -12,
+            "x": 250,
+            "y": 97,
+            "elbow": 2.703,
+            "travel": 38.0
+          },
+          {
+            "id": 1,
+            "pan": -32,
+            "tilt": -7,
+            "x": 247,
+            "y": 179,
+            "elbow": -5.297,
+            "travel": 56.0
+          },
+          {
+            "id": 2,
+            "pan": -27,
+            "tilt": -12,
+            "x": 227,
+            "y": 146,
+            "elbow": 2.703,
+            "travel": 51.0
+          },
+          {
+            "id": 3,
+            "pan": -4,
+            "tilt": -12,
+            "x": 260,
+            "y": 57,
+            "elbow": 2.703,
+            "travel": 28.0
+          },
+          {
+            "id": 4,
+            "pan": 10,
+            "tilt": -12,
+            "x": 261,
+            "y": -2,
+            "elbow": 2.703,
+            "travel": 14.0
+          },
+          {
+            "id": 6,
+            "pan": 37,
+            "tilt": -42,
+            "x": 173,
+            "y": -60,
+            "elbow": 36.703,
+            "travel": 34.1
+          },
+          {
+            "id": 7,
+            "pan": 29,
+            "tilt": -36,
+            "x": 189,
+            "y": -43,
+            "elbow": 30.703,
+            "travel": 28.1
+          },
+          {
+            "id": 8,
+            "pan": 10,
+            "tilt": -36,
+            "x": 200,
+            "y": 15,
+            "elbow": 30.703,
+            "travel": 28.1
+          },
+          {
+            "id": 9,
+            "pan": -9,
+            "tilt": -36,
+            "x": 193,
+            "y": 73,
+            "elbow": 30.703,
+            "travel": 33.0
+          },
+          {
+            "id": 10,
+            "pan": -28,
+            "tilt": -36,
+            "x": 166,
+            "y": 125,
+            "elbow": 30.703,
+            "travel": 52.0
+          },
+          {
+            "id": 11,
+            "pan": -43,
+            "tilt": -36,
+            "x": 135,
+            "y": 159,
+            "elbow": 30.703,
+            "travel": 67.0
+          },
+          {
+            "id": 12,
+            "pan": -41,
+            "tilt": -47,
+            "x": 92,
+            "y": 122,
+            "elbow": 46.703,
+            "travel": 65.0
+          },
+          {
+            "id": 13,
+            "pan": 9,
+            "tilt": 2,
+            "x": 394,
+            "y": -36,
+            "elbow": -22.297,
+            "travel": 24.9
+          },
+          {
+            "id": 14,
+            "pan": 20,
+            "tilt": 2,
+            "x": 376,
+            "y": -106,
+            "elbow": -22.297,
+            "travel": 24.9
+          },
+          {
+            "id": 15,
+            "pan": 0,
+            "tilt": 2,
+            "x": 398,
+            "y": 22,
+            "elbow": -22.297,
+            "travel": 24.9
+          },
+          {
+            "id": 16,
+            "pan": -11,
+            "tilt": 2,
+            "x": 391,
+            "y": 94,
+            "elbow": -22.297,
+            "travel": 35.0
+          },
+          {
+            "id": 17,
+            "pan": -21,
+            "tilt": 2,
+            "x": 373,
+            "y": 157,
+            "elbow": -22.297,
+            "travel": 45.0
+          }
+        ],
+        "search": {
+          "pose": false,
+          "ik": false,
+          "target": false,
+          "hint": false,
+          "more": true,
+          "elbow": 2.637,
+          "elbow_error": 2.8132,
+          "elbow_load": 140.0,
+          "x": 0,
+          "y": 0,
+          "turn": 2,
+          "reframes": 0,
+          "pan": 24.0,
+          "tilt": -12.0,
+          "visible": true,
+          "rejected": false
+        },
+        "sightings": {
+          "rabbit": {
+            "folder": "trial-1-view-01",
+            "confirmed": true,
+            "xy_mm": [
+              224.7,
+              96.8
+            ]
+          },
+          "square": {
+            "center_mm": [
+              233.91,
+              -109.34
+            ],
+            "size_mm": [
+              87.76,
+              81.39
+            ],
+            "polygon": [
+              [
+                330,
+                92
+              ],
+              [
+                397,
+                238
+              ],
+              [
+                267,
+                324
+              ],
+              [
+                180,
+                152
+              ]
+            ],
+            "covers_drop": true,
+            "folder": "trial-1-view-02"
+          },
+          "drop_confirmed": true,
+          "suggested_square_views": []
+        },
+        "skill": {
+          "name": "reference",
+          "sha256": "f0f625dbee9961cbea33f49c85f578ba3744e41d11c8d1e19e92f6ff8e3b8129",
+          "action": "scan",
+          "view": 0,
+          "lesson": ""
+        },
+        "pose": [
+          23.69,
+          -12.0,
+          5.45,
+          94.68,
+          0.4,
+          30.5
+        ],
+        "telemetry": {
+          "order": [
+            "shoulder_pan",
+            "shoulder_lift",
+            "elbow_flex",
+            "wrist_flex",
+            "wrist_roll",
+            "gripper"
+          ],
+          "goal": [
+            23.956,
+            -12.0,
+            2.6374,
+            94.1538,
+            -0.044,
+            30.1619
+          ],
+          "measured": [
+            23.6923,
+            -12.0,
+            5.4505,
+            94.6813,
+            0.3956,
+            30.4993
+          ],
+          "measured_minus_goal": [
+            -0.2637,
+            0.0,
+            2.8132,
+            0.5275,
+            0.4396,
+            0.3374
+          ],
+          "load_raw": [
+            24.0,
+            0.0,
+            140.0,
+            36.0,
+            32.0,
+            32.0
+          ],
+          "temperature_c": [
+            34.0,
+            43.0,
+            35.0,
+            36.0,
+            39.0,
+            37.0
+          ],
+          "voltage": [
+            11.9,
+            11.9,
+            11.8,
+            11.8,
+            11.9,
+            11.9
+          ]
+        },
+        "detector": {
+          "reason": "not_found",
+          "samples": 8,
+          "max_ms": 23.083,
+          "boxes": [],
+          "reject": null
+        },
+        "mode": "one physical episode",
+        "trial": 1,
+        "observation": "demo-03"
+      },
+      "frames": [
+        "93595fe896747c04e76ca7dfc01c14b3579617f52b7d7eb0059585d71b8bf514"
+      ],
+      "program": "revisit",
+      "requested": {
+        "observation": "demo-03",
+        "action": "revisit",
+        "view": -1,
+        "reason": "Видны все четыре угла белого квадрата, он пуст. Вернусь к месту, где был виден кролик, для повторного распознавания.",
+        "overlap": "unknown"
+      },
+      "executed": {
+        "action": "revisit",
+        "view": -1
+      },
+      "wait_s": 4.314
+    },
+    {
+      "state": {
+        "phase": "search",
+        "area": "visible",
+        "allowed": [
+          "scan",
+          "skill",
+          "reobserve"
+        ],
+        "views": [
+          {
+            "id": 0,
+            "pan": -14,
+            "tilt": -12,
+            "x": 250,
+            "y": 97,
+            "elbow": 2.703,
+            "travel": 38.0
+          },
+          {
+            "id": 1,
+            "pan": -32,
+            "tilt": -7,
+            "x": 247,
+            "y": 179,
+            "elbow": -5.297,
+            "travel": 56.0
+          },
+          {
+            "id": 2,
+            "pan": -27,
+            "tilt": -12,
+            "x": 227,
+            "y": 146,
+            "elbow": 2.703,
+            "travel": 51.0
+          },
+          {
+            "id": 3,
+            "pan": -4,
+            "tilt": -12,
+            "x": 260,
+            "y": 57,
+            "elbow": 2.703,
+            "travel": 28.0
+          },
+          {
+            "id": 4,
+            "pan": 10,
+            "tilt": -12,
+            "x": 261,
+            "y": -2,
+            "elbow": 2.703,
+            "travel": 14.0
+          },
+          {
+            "id": 6,
+            "pan": 37,
+            "tilt": -42,
+            "x": 173,
+            "y": -60,
+            "elbow": 36.703,
+            "travel": 34.1
+          },
+          {
+            "id": 7,
+            "pan": 29,
+            "tilt": -36,
+            "x": 189,
+            "y": -43,
+            "elbow": 30.703,
+            "travel": 28.1
+          },
+          {
+            "id": 8,
+            "pan": 10,
+            "tilt": -36,
+            "x": 200,
+            "y": 15,
+            "elbow": 30.703,
+            "travel": 28.1
+          },
+          {
+            "id": 9,
+            "pan": -9,
+            "tilt": -36,
+            "x": 193,
+            "y": 73,
+            "elbow": 30.703,
+            "travel": 33.0
+          },
+          {
+            "id": 10,
+            "pan": -28,
+            "tilt": -36,
+            "x": 166,
+            "y": 125,
+            "elbow": 30.703,
+            "travel": 52.0
+          },
+          {
+            "id": 11,
+            "pan": -43,
+            "tilt": -36,
+            "x": 135,
+            "y": 159,
+            "elbow": 30.703,
+            "travel": 67.0
+          },
+          {
+            "id": 12,
+            "pan": -41,
+            "tilt": -47,
+            "x": 92,
+            "y": 122,
+            "elbow": 46.703,
+            "travel": 65.0
+          },
+          {
+            "id": 13,
+            "pan": 9,
+            "tilt": 2,
+            "x": 394,
+            "y": -36,
+            "elbow": -22.297,
+            "travel": 24.9
+          },
+          {
+            "id": 14,
+            "pan": 20,
+            "tilt": 2,
+            "x": 376,
+            "y": -106,
+            "elbow": -22.297,
+            "travel": 24.9
+          },
+          {
+            "id": 15,
+            "pan": 0,
+            "tilt": 2,
+            "x": 398,
+            "y": 22,
+            "elbow": -22.297,
+            "travel": 24.9
+          },
+          {
+            "id": 16,
+            "pan": -11,
+            "tilt": 2,
+            "x": 391,
+            "y": 94,
+            "elbow": -22.297,
+            "travel": 35.0
+          },
+          {
+            "id": 17,
+            "pan": -21,
+            "tilt": 2,
+            "x": 373,
+            "y": 157,
+            "elbow": -22.297,
+            "travel": 45.0
+          }
+        ],
+        "search": {
+          "pose": false,
+          "ik": false,
+          "target": false,
+          "hint": false,
+          "more": true,
+          "elbow": 2.637,
+          "elbow_error": 2.8132,
+          "elbow_load": 140.0,
+          "x": 0,
+          "y": 0,
+          "turn": 3,
+          "reframes": 0,
+          "pan": 24.0,
+          "tilt": -12.0,
+          "visible": true,
+          "rejected": true
+        },
+        "sightings": {
+          "rabbit": {
+            "folder": "trial-1-view-01",
+            "confirmed": true,
+            "xy_mm": [
+              224.7,
+              96.8
+            ]
+          },
+          "square": {
+            "center_mm": [
+              234.0,
+              -109.72
+            ],
+            "size_mm": [
+              87.91,
+              81.04
+            ],
+            "polygon": [
+              [
+                331,
+                92
+              ],
+              [
+                398,
+                237
+              ],
+              [
+                267,
+                323
+              ],
+              [
+                180,
+                152
+              ]
+            ],
+            "covers_drop": true,
+            "folder": "trial-1-view-03"
+          },
+          "drop_confirmed": true,
+          "suggested_square_views": []
+        },
+        "skill": {
+          "name": "reference",
+          "sha256": "f0f625dbee9961cbea33f49c85f578ba3744e41d11c8d1e19e92f6ff8e3b8129",
+          "action": "scan",
+          "view": 0,
+          "lesson": ""
+        },
+        "pose": [
+          23.69,
+          -12.0,
+          5.45,
+          94.68,
+          0.4,
+          30.5
+        ],
+        "telemetry": {
+          "order": [
+            "shoulder_pan",
+            "shoulder_lift",
+            "elbow_flex",
+            "wrist_flex",
+            "wrist_roll",
+            "gripper"
+          ],
+          "goal": [
+            23.956,
+            -12.0,
+            2.6374,
+            94.1538,
+            -0.044,
+            30.1619
+          ],
+          "measured": [
+            23.6923,
+            -12.0,
+            5.4505,
+            94.6813,
+            0.3956,
+            30.4993
+          ],
+          "measured_minus_goal": [
+            -0.2637,
+            0.0,
+            2.8132,
+            0.5275,
+            0.4396,
+            0.3374
+          ],
+          "load_raw": [
+            24.0,
+            0.0,
+            140.0,
+            36.0,
+            32.0,
+            32.0
+          ],
+          "temperature_c": [
+            34.0,
+            43.0,
+            35.0,
+            36.0,
+            39.0,
+            38.0
+          ],
+          "voltage": [
+            11.9,
+            11.9,
+            11.8,
+            11.8,
+            11.9,
+            11.9
+          ]
+        },
+        "detector": {
+          "reason": "not_found",
+          "samples": 8,
+          "max_ms": 19.039,
+          "boxes": [],
+          "reject": null
+        },
+        "mode": "one physical episode",
+        "trial": 1,
+        "previous_refusal": "Вне области обзора",
+        "observation": "demo-04"
+      },
+      "frames": [
+        "c6e1ccd170c07dcd8c9dcc268939869564f1930a0e2985b1ae49ae1fafa292e6"
+      ],
+      "program": "skill",
+      "requested": {
+        "observation": "demo-04",
+        "action": "skill",
+        "view": -1,
+        "reason": "В кадре по-прежнему только пустой квадрат. Ракурс 0 охватывает место прежнего наблюдения кролика и позволит проверить его заново.",
+        "overlap": "unknown"
+      },
+      "executed": {
+        "action": "scan",
+        "view": 0
+      },
+      "wait_s": 5.792
+    },
+    {
+      "state": {
+        "phase": "search",
+        "area": "visible",
+        "allowed": [
+          "pick",
+          "skill",
+          "reobserve"
+        ],
+        "views": [
+          {
+            "id": 1,
+            "pan": -32,
+            "tilt": -7,
+            "x": 247,
+            "y": 179,
+            "elbow": -5.297,
+            "travel": 18.0
+          },
+          {
+            "id": 2,
+            "pan": -27,
+            "tilt": -12,
+            "x": 227,
+            "y": 146,
+            "elbow": 2.703,
+            "travel": 13.0
+          },
+          {
+            "id": 3,
+            "pan": -4,
+            "tilt": -12,
+            "x": 260,
+            "y": 57,
+            "elbow": 2.703,
+            "travel": 10.0
+          },
+          {
+            "id": 4,
+            "pan": 10,
+            "tilt": -12,
+            "x": 261,
+            "y": -2,
+            "elbow": 2.703,
+            "travel": 24.0
+          },
+          {
+            "id": 6,
+            "pan": 37,
+            "tilt": -42,
+            "x": 173,
+            "y": -60,
+            "elbow": 36.703,
+            "travel": 51.0
+          },
+          {
+            "id": 7,
+            "pan": 29,
+            "tilt": -36,
+            "x": 189,
+            "y": -43,
+            "elbow": 30.703,
+            "travel": 43.0
+          },
+          {
+            "id": 8,
+            "pan": 10,
+            "tilt": -36,
+            "x": 200,
+            "y": 15,
+            "elbow": 30.703,
+            "travel": 28.1
+          },
+          {
+            "id": 9,
+            "pan": -9,
+            "tilt": -36,
+            "x": 193,
+            "y": 73,
+            "elbow": 30.703,
+            "travel": 28.1
+          },
+          {
+            "id": 10,
+            "pan": -28,
+            "tilt": -36,
+            "x": 166,
+            "y": 125,
+            "elbow": 30.703,
+            "travel": 28.1
+          },
+          {
+            "id": 11,
+            "pan": -43,
+            "tilt": -36,
+            "x": 135,
+            "y": 159,
+            "elbow": 30.703,
+            "travel": 29.0
+          },
+          {
+            "id": 12,
+            "pan": -41,
+            "tilt": -47,
+            "x": 92,
+            "y": 122,
+            "elbow": 46.703,
+            "travel": 44.1
+          },
+          {
+            "id": 13,
+            "pan": 9,
+            "tilt": 2,
+            "x": 394,
+            "y": -36,
+            "elbow": -22.297,
+            "travel": 24.9
+          },
+          {
+            "id": 14,
+            "pan": 20,
+            "tilt": 2,
+            "x": 376,
+            "y": -106,
+            "elbow": -22.297,
+            "travel": 34.0
+          },
+          {
+            "id": 15,
+            "pan": 0,
+            "tilt": 2,
+            "x": 398,
+            "y": 22,
+            "elbow": -22.297,
+            "travel": 24.9
+          },
+          {
+            "id": 16,
+            "pan": -11,
+            "tilt": 2,
+            "x": 391,
+            "y": 94,
+            "elbow": -22.297,
+            "travel": 24.9
+          },
+          {
+            "id": 17,
+            "pan": -21,
+            "tilt": 2,
+            "x": 373,
+            "y": 157,
+            "elbow": -22.297,
+            "travel": 24.9
+          }
+        ],
+        "plan": {
+          "ticks": 980,
+          "approach": "vertical"
+        },
+        "search": {
+          "pose": true,
+          "ik": true,
+          "target": false,
+          "hint": false,
+          "more": true,
+          "elbow": 2.637,
+          "elbow_error": 2.8132,
+          "elbow_load": 140.0,
+          "x": 220,
+          "y": 94,
+          "turn": 4,
+          "reframes": 0,
+          "pan": -14.0,
+          "tilt": -12.0,
+          "visible": true,
+          "rejected": false
+        },
+        "sightings": {
+          "rabbit": {
+            "folder": "trial-1-view-04",
+            "confirmed": true,
+            "xy_mm": [
+              219.9,
+              94.3
+            ]
+          },
+          "square": {
+            "center_mm": [
+              234.0,
+              -109.72
+            ],
+            "size_mm": [
+              87.91,
+              81.04
+            ],
+            "polygon": [
+              [
+                331,
+                92
+              ],
+              [
+                398,
+                237
+              ],
+              [
+                267,
+                323
+              ],
+              [
+                180,
+                152
+              ]
+            ],
+            "covers_drop": true,
+            "folder": "trial-1-view-03"
+          },
+          "drop_confirmed": true,
+          "suggested_square_views": []
+        },
+        "skill": {
+          "name": "reference",
+          "sha256": "f0f625dbee9961cbea33f49c85f578ba3744e41d11c8d1e19e92f6ff8e3b8129",
+          "action": "pick",
+          "view": -1,
+          "lesson": ""
+        },
+        "pose": [
+          -13.49,
+          -12.0,
+          5.45,
+          94.68,
+          0.4,
+          30.5
+        ],
+        "telemetry": {
+          "order": [
+            "shoulder_pan",
+            "shoulder_lift",
+            "elbow_flex",
+            "wrist_flex",
+            "wrist_roll",
+            "gripper"
+          ],
+          "goal": [
+            -14.022,
+            -12.0,
+            2.6374,
+            94.1538,
+            -0.044,
+            30.1619
+          ],
+          "measured": [
+            -13.4945,
+            -12.0,
+            5.4505,
+            94.6813,
+            0.3956,
+            30.4993
+          ],
+          "measured_minus_goal": [
+            0.5275,
+            0.0,
+            2.8132,
+            0.5275,
+            0.4396,
+            0.3374
+          ],
+          "load_raw": [
+            36.0,
+            0.0,
+            140.0,
+            36.0,
+            32.0,
+            32.0
+          ],
+          "temperature_c": [
+            34.0,
+            43.0,
+            35.0,
+            36.0,
+            39.0,
+            37.0
+          ],
+          "voltage": [
+            11.9,
+            11.9,
+            11.8,
+            11.8,
+            11.9,
+            11.9
+          ]
+        },
+        "detector": {
+          "reason": "",
+          "samples": 3,
+          "max_ms": 24.665,
+          "boxes": [
+            [
+              44.5,
+              176.5,
+              311.75,
+              382.5,
+              0.865234375,
+              0.0
+            ]
+          ],
+          "reject": null
+        },
+        "mode": "one physical episode",
+        "trial": 1,
+        "observation": "demo-05"
+      },
+      "frames": [
+        "84ba17bbb62c0e92dbdea2108a3d132c8805853be0e16edbb6d68205dd952c44"
+      ],
+      "program": "pick",
+      "requested": {
+        "observation": "demo-05",
+        "action": "pick",
+        "view": -1,
+        "reason": "Кролик целиком виден на чёрном коврике слева от квадрата. Оба объекта подтверждены, план вертикального захвата проверен.",
+        "overlap": "unknown"
+      },
+      "executed": {
+        "action": "pick",
+        "view": -1
+      },
+      "wait_s": 4.816
+    },
+    {
+      "state": {
+        "phase": "verify",
+        "area": "visible",
+        "allowed": [
+          "return_view"
+        ],
+        "pose": [
+          31.43,
+          31.08,
+          -25.67,
+          97.58,
+          37.41,
+          41.77
+        ],
+        "telemetry": {
+          "order": [
+            "shoulder_pan",
+            "shoulder_lift",
+            "elbow_flex",
+            "wrist_flex",
+            "wrist_roll",
+            "gripper"
+          ],
+          "goal": [
+            31.6923,
+            27.2967,
+            -28.2198,
+            98.1099,
+            37.6703,
+            42.1727
+          ],
+          "measured": [
+            31.4286,
+            31.0769,
+            -25.6703,
+            97.5824,
+            37.4066,
+            41.7679
+          ],
+          "measured_minus_goal": [
+            -0.2637,
+            3.7802,
+            2.5495,
+            -0.5275,
+            -0.2637,
+            -0.4049
+          ],
+          "load_raw": [
+            24.0,
+            184.0,
+            128.0,
+            36.0,
+            24.0,
+            36.0
+          ],
+          "temperature_c": [
+            34.0,
+            43.0,
+            35.0,
+            36.0,
+            39.0,
+            37.0
+          ],
+          "voltage": [
+            11.8,
+            11.9,
+            11.8,
+            11.8,
+            11.9,
+            11.8
+          ]
+        },
+        "mode": "one physical episode",
+        "trial": 1,
+        "result": "released",
+        "free": true,
+        "observation": "demo-06"
+      },
+      "frames": [
+        "d1cbd2dfd82d52a6b7134d73324a43cc9e9d67fe374283852ae5a222810ab0b1",
+        "c291d7b483a27751b26933b80bac7eb9845e829ba2cd01546f96acd006394f25",
+        "7f035a070027934c485aa7b950c6fdbde4c6cb83fe347db0f56c80cbd6745b95",
+        "c09bbc8435bf303fd829ebe9300f88e09ea87f630170990a875d792bc2195933"
+      ],
+      "program": "return_view",
+      "requested": {
+        "observation": "demo-06",
+        "action": "return_view",
+        "view": -1,
+        "reason": "На обоих кадрах кролик неподвижен. Голова и часть туловища на квадрате, задние лапы и край платья за правой границей. Захват свободен.",
+        "overlap": "partial"
+      },
+      "executed": {
+        "action": "return_view",
+        "view": -1
+      },
+      "wait_s": 4.895
+    }
+  ],
+  "pickup": {
+    "xy": [
+      0.2199367117041123,
+      0.09425290978291471
+    ],
+    "angle": 0.6913380217324838,
+    "size_mm": [
+      51.71065439605987,
+      84.34000033358589
+    ]
+  }
+}
