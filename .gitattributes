@@ -1,0 +1,10 @@
+# Keep source and experiment manifests byte-stable across operating systems.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.png binary
+*.jpg binary
+*.webp binary
+*.gif binary
+*.npz binary
+*.gz binary
