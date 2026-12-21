@@ -1,0 +1,384 @@
+{
+  "schema": "so101-split-audit-1",
+  "program": "87731425779316ab03cb1a7b9ba6dd9a4bf8c271875052a40a77d0ba491c39e7",
+  "sources": {
+    "eye-data/index.json": "7f13f38593df2aa7ef031026f33358e133b14708d35a6d526da28d384da2fef6",
+    "latent-basis/readout.npz": "2a8183aefbf6f4e9984cae997fb5c84064300d573b9cab74ceac17277508a1ad",
+    "marks1/train-scenes.json": "c0fa949bee0cc497c7a238ebdb4ff3930c770a94e7ee0561e38794efa669ff52",
+    "horizon-mixed-ready/train.jsonl": "a90f15db62f7223300a9cfb172ed0a977c004b3133344bc94db160e454b36281",
+    "horizon-1024/train.jsonl": "414861431f4eafe27b024ea9779e07e3e4125c309e8dd41401ad09756dcb4cce",
+    "horizon-1024/edges.jsonl": "5d892cc31b1240f231f37645f3389168dc020ac16ba0a0147767e1cb1100ef94",
+    "horizon-extreme/train.jsonl": "8e50ad6d49af5174453a2fe97ace1afdead381037143ae205135d48d8aab0db1",
+    "horizon-extreme/edges.jsonl": "c097fab6e5f0311a3e566d8e8439580ada4141af6d9e026f45f0ae6507dc526d",
+    "marks1/val-scenes.json": "f18fe94c46afb817a14721b2de339e58f6a43008c18e1b9fe54daf4860b75e83",
+    "horizon-mixed-ready/val.jsonl": "2db08bd087476b42ae9e32d00291a7f1c937be80b4b7997170afe4035ace7c53",
+    "horizon-1024/val.jsonl": "4bcfced0dcf73997a44276308548f0e5c0c5663e0a0f16b26ea26f2dcd7b6338",
+    "horizon-extreme/val.jsonl": "f45efd0af29a752858e07f46b3373752aaef02676abb7ea5b2f4bca8daf8f02c",
+    "tempo-slots-4-extended-dev/run.json": "b15ea1fcb6c0f1cdf16d7ea0702de3a7677995f0348a0300a25c5d3ef944a50b",
+    "eye-dev2/run.json": "795aeef75554da894eabe19b12e0aa75ae744df5b322ae72a0831bb4a1c0ad48",
+    "tempo-latent-dev-eye1/run.json": "a970926c64774f68f0c4c52f1d78d2a81a10ef2da1af172da3c0d8cd6b8dd8ae",
+    "tempo-slots-1-extended-dev/run.json": "0e9b84c8e5a5213e3336d33afe566353f13c2e3220bc23d1b90aef940d163c48",
+    "eye-dev1/run.json": "16c0a2de2a47be890f88781ef30f6b663a46865415e61e1921a6dfe00cc72155",
+    "tempo-latent-dev-eye2/run.json": "552e5b47eb6c17706d6b4d4f37d28fdf419a73146f9b97609a9a24d2a1c93b31",
+    "tempo-slots-4-extended-test/run.json": "aa9449dd4037c6ec7f65e470fbd1d11e53b8d0e3e9570089ff9098be6b109891",
+    "tempo-latent-test/run.json": "15e00c12fda630832eee6401fbfcb21ee061dcefa0e9f32d4b3ecc6f2bc2578f",
+    "eye-final-field/run.json": "90c89fedf37ec9bd79e58b76c9ca632774360132a29d1ba4a79ee6007428a64f",
+    "eye-final-edge/run.json": "413fec096b1b2fbf7d65818079d072c6c4e3f9eada4a8e6b90902e0ea4aa9601",
+    "tempo-slots-1-extended-test/run.json": "ea28b4bcfd6e0400897a69f9986c75d089c0350ae7470ffd4e77354e9b0ae5c3"
+  },
+  "training_and_development": {
+    "eye_train": 8192,
+    "slots_train": 2609,
+    "decoder_train": 2683,
+    "eye_val": 512,
+    "slots_val": 192,
+    "decoder_val": 192,
+    "slots_dev": 96,
+    "eye_dev": 64,
+    "latent_dev": 96
+  },
+  "test": {
+    "slots": 768,
+    "latent": 768,
+    "eye": 352
+  },
+  "comparisons": {
+    "slots": {
+      "eye_train": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 13,
+        "closest_max_axis_mm": 2.895274,
+        "closest": [
+          "test_flush-861025",
+          "train_flush-200989"
+        ]
+      },
+      "slots_train": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 4,
+        "all_four_within_5_mm": 33,
+        "closest_max_axis_mm": 0.583433,
+        "closest": [
+          "extended-edge-test-000122",
+          "extreme_train-000626"
+        ]
+      },
+      "decoder_train": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 4,
+        "all_four_within_5_mm": 33,
+        "closest_max_axis_mm": 0.583433,
+        "closest": [
+          "extended-edge-test-000122",
+          "extreme_train-000626"
+        ]
+      },
+      "eye_val": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 1,
+        "closest_max_axis_mm": 4.415933,
+        "closest": [
+          "test_anywhere-861073",
+          "train_anywhere-300158"
+        ]
+      },
+      "slots_val": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 2,
+        "closest_max_axis_mm": 3.579484,
+        "closest": [
+          "extended-near-test-000012",
+          "extreme_val-000036"
+        ]
+      },
+      "decoder_val": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 2,
+        "closest_max_axis_mm": 3.579484,
+        "closest": [
+          "extended-near-test-000012",
+          "extreme_val-000036"
+        ]
+      },
+      "slots_dev": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 4,
+        "closest_max_axis_mm": 2.527964,
+        "closest": [
+          "extended-near-test-000012",
+          "extended-near-dev-000012"
+        ]
+      },
+      "eye_dev": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 0,
+        "closest_max_axis_mm": 8.269477,
+        "closest": [
+          "extended-right-185000040",
+          "dev_anywhere-595037"
+        ]
+      },
+      "latent_dev": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 3,
+        "closest_max_axis_mm": 2.630991,
+        "closest": [
+          "extended-near-test-000004",
+          "latent_dev_near-000004"
+        ]
+      }
+    },
+    "latent": {
+      "eye_train": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 16,
+        "closest_max_axis_mm": 1.126768,
+        "closest": [
+          "test_anywhere-930086",
+          "train_anywhere-205787"
+        ]
+      },
+      "slots_train": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 1,
+        "all_four_within_5_mm": 10,
+        "closest_max_axis_mm": 0.593134,
+        "closest": [
+          "latent_test_near-000007",
+          "extreme_train-000648"
+        ]
+      },
+      "decoder_train": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 1,
+        "all_four_within_5_mm": 10,
+        "closest_max_axis_mm": 0.593134,
+        "closest": [
+          "latent_test_near-000007",
+          "extreme_train-000648"
+        ]
+      },
+      "eye_val": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 1,
+        "closest_max_axis_mm": 3.7745,
+        "closest": [
+          "test_flush-930120",
+          "train_flush-300000"
+        ]
+      },
+      "slots_val": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 2,
+        "closest_max_axis_mm": 3.37633,
+        "closest": [
+          "latent_test_near-000047",
+          "extreme_val-000094"
+        ]
+      },
+      "decoder_val": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 2,
+        "closest_max_axis_mm": 3.37633,
+        "closest": [
+          "latent_test_near-000047",
+          "extreme_val-000094"
+        ]
+      },
+      "slots_dev": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 1,
+        "closest_max_axis_mm": 2.053682,
+        "closest": [
+          "latent_test_near-000004",
+          "extended-near-dev-000004"
+        ]
+      },
+      "eye_dev": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 0,
+        "closest_max_axis_mm": 11.240105,
+        "closest": [
+          "test_anywhere-930071",
+          "dev_anywhere-595036"
+        ]
+      },
+      "latent_dev": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 5,
+        "closest_max_axis_mm": 2.678793,
+        "closest": [
+          "latent_test_near-000012",
+          "latent_dev_near-000012"
+        ]
+      },
+      "test_slots": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 1,
+        "all_four_within_5_mm": 6,
+        "closest_max_axis_mm": 0.778565,
+        "closest": [
+          "latent_test_near-000013",
+          "extended-near-test-000013"
+        ]
+      }
+    },
+    "eye": {
+      "eye_train": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 6,
+        "closest_max_axis_mm": 1.518226,
+        "closest": [
+          "test_flush-595094",
+          "train_flush-200822"
+        ]
+      },
+      "slots_train": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 0,
+        "closest_max_axis_mm": 5.643224,
+        "closest": [
+          "test_anywhere-595252",
+          "train_anywhere-410840"
+        ]
+      },
+      "decoder_train": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 0,
+        "closest_max_axis_mm": 5.643224,
+        "closest": [
+          "test_anywhere-595252",
+          "train_anywhere-410840"
+        ]
+      },
+      "eye_val": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 1,
+        "closest_max_axis_mm": 3.942393,
+        "closest": [
+          "test_flush-595034",
+          "train_flush-300050"
+        ]
+      },
+      "slots_val": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 0,
+        "closest_max_axis_mm": 11.132591,
+        "closest": [
+          "test_flush-595023",
+          "extreme_val-000080"
+        ]
+      },
+      "decoder_val": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 0,
+        "closest_max_axis_mm": 11.132591,
+        "closest": [
+          "test_flush-595023",
+          "extreme_val-000080"
+        ]
+      },
+      "slots_dev": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 0,
+        "closest_max_axis_mm": 8.342849,
+        "closest": [
+          "test_flush-595069",
+          "extended-right-184000008"
+        ]
+      },
+      "eye_dev": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 0,
+        "closest_max_axis_mm": 14.325254,
+        "closest": [
+          "test_anywhere-595184",
+          "dev_anywhere-595024"
+        ]
+      },
+      "latent_dev": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 0,
+        "closest_max_axis_mm": 10.569228,
+        "closest": [
+          "test_flush-595080",
+          "dev_flush-929004"
+        ]
+      },
+      "test_slots": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 3,
+        "closest_max_axis_mm": 2.276249,
+        "closest": [
+          "test_flush-595048",
+          "test_flush-861016"
+        ]
+      },
+      "test_latent": {
+        "seeds": 0,
+        "exact_xy": 0,
+        "all_four_within_1_mm": 0,
+        "all_four_within_5_mm": 0,
+        "closest_max_axis_mm": 6.853363,
+        "closest": [
+          "test_flush-595001",
+          "test_flush-930029"
+        ]
+      }
+    }
+  },
+  "scope": "Post hoc. Counts are target scenes with at least one matching reference. Metric is max of four absolute deviations in requested start and goal XY, in mm. Orientation and support side are ignored. Not a comparison of images or pretrained corpora."
+}

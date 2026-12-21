@@ -1,0 +1,356 @@
+"""Обучение 50-командной SmolVLA с памятью обзора и новыми кадрами каждые 10 тактов."""
+
+import argparse
+import json
+import sys
+import time
+import math
+from pathlib import Path
+
+from simv4_budget import ROOT, OUT, free, check
+
+sys.path.insert(0, str(ROOT))
+from src.simv4_manifest import digest
+from src.benchmark_sources import matches_source
+from src.simv4_cases import save
+from src.simv4_horizon import HORIZON, STRIDE, XT, POSE_OFFSET, POSE_SCALE, state
+
+
+def read(p):
+    return json.loads(p.read_bytes())
+
+
+def examples(folder, name, part):
+    import torch
+    import numpy as np
+    from safetensors.numpy import load_file
+
+    lab = folder / (name + ".safetensors")
+    rgb = folder / (name + ".bf16")
+    assert digest(lab) == part["numeric"] and digest(rgb) == part["visual"]
+    dims = tuple(part["shape"])
+    assert XT.tolist() == part["times"] and part["n"] == dims[0]
+    numbers = load_file(str(lab))
+    x = state(numbers["q"], numbers["feat"][:, None], XT[None])
+    y = (numbers["target"] - POSE_OFFSET) / POSE_SCALE
+    assert x.shape == (part["n"], len(XT), 32) and y.shape == (*x.shape[:2], HORIZON, 6)
+    assert np.isfinite(x).all() and np.isfinite(y).all()
+    views = np.memmap(rgb, dtype="uint16", mode="r", shape=dims).reshape(-1, *dims[-2:])
+    return dict(
+        x=torch.from_numpy(x.reshape(-1, 32)).cuda(),
+        y=torch.from_numpy(y.reshape(-1, HORIZON, 6).astype("f")).cuda(),
+        vis=views,
+        seeds=numbers["seed"].tolist(),
+    )
+
+
+def run(a):
+    t0 = time.perf_counter()
+    initial = check(6810, a.budget + 1290, 1800, commit=6460)
+    import simv4_horizon_model as h
+    from simv4_horizon_cache import samples
+    import torch
+    import numpy as np
+    import psutil
+    from safetensors.torch import load_file, save_file
+
+    h.s.resource_setup(a.budget)
+    torch.set_num_threads(2)
+    s = OUT / a.cache
+    meta = read(s / "index.json")
+    assert meta["source"] == h.s.BASE_SPEC["sha256"] and meta["schema"] == "horizon-vision-1"
+    a.width = meta["width"]
+    for file, sha in meta["files"].items():
+        assert matches_source(file, digest(ROOT / file), sha), file
+    d = OUT / a.run
+    d.mkdir(exist_ok=False)
+    train, val = [examples(s, k, meta["sets"][k]) for k in ("train", "val")]
+    assert not set(train["seeds"]) & set(val["seeds"])
+    net = h.Model(h.s.base_policy().cuda(), a)
+    if a.adapter:
+        p = OUT / a.adapter
+        assert digest(p / "best.safetensors") == read(p / "result.json")["weights_sha256"]
+        net.restore(load_file(str(p / "best.safetensors")))
+    files = dict(meta["files"])
+    sources = [
+        Path(__file__).resolve(),
+        Path(h.__file__).resolve(),
+        s / "index.json",
+        ROOT / "scripts/simv4_chunk_model.py",
+        ROOT / "scripts/simv4_flow.py",
+        ROOT / "scripts/simv4_native.py",
+    ]
+    if a.adapter:
+        sources.append(OUT / a.adapter / "best.safetensors")
+    for path in sources:
+        files[path.relative_to(ROOT).as_posix()] = digest(path)
+    b = a.batch
+    num_train = len(train["x"])
+    num_val = len(val["x"])
+    # Для каждой контрольной фазы представлены разные исходные положения. Тесты не участвуют.
+    rng = np.random.default_rng(a.seed)
+    per = min(num_val, (a.validation // b) * b)
+    vi = rng.choice(num_val, per, replace=False)
+    weights = [dict(params=[], mult=m) for m in (1.0, 0.25, 0.5)]
+    params = []
+    for name, p in net.learned:
+        sub = 1 if ".lm_expert.layers." in name else 2 if ".lm_expert.norm" in name else 0
+        weights[sub]["params"].append(p)
+        params.append(p)
+    assert all(g["params"] for g in weights)
+    info = dict(
+        schema="horizon-50x6",
+        args=vars(a),
+        cmd=sys.argv[1:],
+        source=meta["source"],
+        sources=files,
+        cache_sha=digest(s / "index.json"),
+        initial=initial,
+        train=num_train,
+        validation=num_val,
+        validation_rows=vi.tolist(),
+        trainable=sum(p.numel() for p in params),
+        layers=[k for k, _ in net.learned],
+        task="Measured wrist at 3 Hz, 6 joints, 16 calibrated visual memory features, 10 clock features. "
+        "Predictions are 50 absolute actions. First 10 passed to MotionPlan.",
+        objective="0.75*executed MAE + 0.10*p95 + 0.15*all MAE",
+        seed=h.s.SEED,
+        device=torch.cuda.get_device_name(0),
+    )
+    save(d / "info.json", info)
+    order = rng.integers(0, num_train, (a.steps, b))
+    times = rng.beta(1.5, 1.0, (a.steps, b)).astype("f")
+    times[rng.random(times.shape) < 0.25] = 1.0
+    moment_table = torch.from_numpy(times).cuda()
+    table = torch.from_numpy(order).cuda()
+    lr = [torch.zeros((), device="cuda") for _ in weights]
+    for g, r in zip(weights, lr):
+        g["lr"] = r
+    schedule = torch.tensor(
+        [
+            [
+                a.lr
+                * g["mult"]
+                * min((i + 1) / a.warmup, 1.0)
+                * (
+                    0.02
+                    + 0.98
+                    * (
+                        1
+                        + math.cos(math.pi * max(0, i + 1 - a.warmup) / max(a.steps - a.warmup, 1))
+                    )
+                    / 2
+                )
+                for g in weights
+            ]
+            for i in range(a.steps)
+        ],
+        device="cuda",
+        dtype=torch.float32,
+    )
+    opt = torch.optim.AdamW(
+        weights, betas=(0.9, 0.95), eps=1e-8, weight_decay=0.0007, fused=True, capturable=True
+    )
+    ids = table[0].clone()
+    t = moment_table[0].clone()
+    jitter = torch.zeros((b, 32), device="cuda")
+    gain = np.r_[
+        np.deg2rad([0.5, 0.5, 0.5, 0.5, 0.7, 1.0]) / POSE_SCALE,
+        np.array([0.003, 0.003, 0.006, 0.002, 0.003, 0.0, 0.0, 0.0] * 2),
+        np.zeros(10),
+    ].astype("f")
+    aug = a.augment * torch.as_tensor(gain, device="cuda")
+    z = torch.zeros((b, 50, 32), device="cuda")
+    generator = torch.Generator(device="cuda").manual_seed(a.seed + 1)
+    buf = {}
+    records = torch.empty(a.steps, 2, device="cuda")
+
+    def visible(part, rows):
+        return torch.from_numpy(part["vis"][rows]).view(torch.bfloat16).cuda(non_blocking=True)
+
+    visual = visible(train, order[0])
+
+    def body():
+        opt.zero_grad(set_to_none=True)
+        with torch.autocast("cuda", dtype=torch.bfloat16):
+            loss = net.loss(visual, train["x"][ids] + jitter * aug, train["y"][ids], z, t)
+        loss.backward()
+        clip = torch.nn.utils.clip_grad_norm_(params, 1.0, foreach=True)
+        opt.step()
+        buf["loss"] = torch.stack([loss.detach().float(), clip.detach().float()])
+
+    @torch.no_grad()
+    def quality(shuffle="normal"):
+        predictions = []
+        for i in range(0, per, b):
+            index = vi[i : i + b]
+            x = val["x"][index].clone()
+            v = visible(val, index)
+            if shuffle == "visual":
+                v = v.roll(1, 0)
+            if shuffle == "memory":
+                x[:, 6:22] = x[:, 6:22].roll(1, 0)
+            if shuffle == "clock":
+                x[:, 22:] = x[:, 22:].roll(1, 0)
+            if shuffle == "q":
+                x[:, :6] = x[:, :6].roll(1, 0)
+            predictions.append(net.sample(v, x))
+        predicted = torch.cat(predictions)
+        degrees = torch.rad2deg(((predicted - val["y"][vi]) * net.gain).abs())
+        error = degrees[:, :STRIDE]
+        return dict(
+            mae=float(error.mean()),
+            p95=float(error.quantile(0.95)),
+            all=float(degrees.mean()),
+            by_axis=error.mean((0, 1)).tolist(),
+        )
+
+    stream = torch.cuda.Stream()
+    stream.wait_stream(torch.cuda.current_stream())
+    anchor = net.policy.model.action_out_proj.weight.detach().clone()
+    with torch.cuda.stream(stream):
+        for _ in range(4):
+            body()
+    torch.cuda.current_stream().wait_stream(stream)
+    torch.cuda.synchronize()
+    opt.zero_grad(set_to_none=True)
+    graph = torch.cuda.CUDAGraph()
+    with torch.cuda.graph(graph, stream=stream):
+        body()
+    for item in opt.state.values():
+        for value in item.values():
+            if torch.is_tensor(value):
+                value.zero_()
+    assert torch.equal(anchor, net.policy.model.action_out_proj.weight)
+    process = psutil.Process()
+    print(
+        "WARM",
+        info["trainable"],
+        buf["loss"].tolist(),
+        int(torch.cuda.max_memory_reserved() / 2**20),
+        free(),
+        flush=True,
+    )
+    t1 = tick = time.perf_counter()
+    last = 0
+    recorded = []
+    best = math.inf
+    for i in range(a.steps):
+        ids.copy_(table[i])
+        visual.copy_(visible(train, order[i]))
+        z.normal_(std=a.sigma, generator=generator)
+        jitter.normal_(generator=generator)
+        t.copy_(moment_table[i])
+        for j, var in enumerate(lr):
+            var.copy_(schedule[i, j])
+        graph.replay()
+        records[i].copy_(buf["loss"])
+        step = i + 1
+        if step not in (1, a.steps) and step % a.interval:
+            continue
+        torch.cuda.synchronize()
+        now = time.perf_counter()
+        assert int(opt.state[params[0]]["step"].item()) == step
+        sample = records[last:step].cpu().numpy()
+        assert np.isfinite(sample).all()
+        if i > 3:
+            assert not torch.equal(anchor, net.policy.model.action_out_proj.weight)
+        result = quality()
+        metric = 0.75 * result["mae"] + 0.1 * result["p95"] + 0.15 * result["all"]
+        assert math.isfinite(metric)
+        if metric < best:
+            tmp = d / "best.partial"
+            save_file(
+                net.fitted(), str(tmp), metadata={"source": meta["source"], "step": str(step)}
+            )
+            tmp.replace(d / "best.safetensors")
+            best = metric
+            beststep = step
+        headroom = free()
+        row = dict(
+            step=step,
+            loss=float(sample[:, 0].mean()),
+            grad=float(sample[:, 1].mean()),
+            lr=float(lr[0]),
+            best=beststep,
+            ms=round(1000 * (now - tick) / (step - last), 3),
+            wall=round(now - t1, 2),
+            reserved=int(torch.cuda.max_memory_reserved() // 2**20),
+            alloc=int(torch.cuda.max_memory_allocated() // 2**20),
+            private=process.memory_info().peak_pagefile // 2**20,
+            available=headroom,
+            **result,
+        )
+        print("STEP", row, flush=True)
+        recorded.append(row)
+        save(d / "progress.json", recorded)
+        if headroom["vram"] < 1200 or headroom["ram"] < 1900 or headroom.get("commit", 9999) < 1430:
+            raise MemoryError(headroom)
+        last = step
+        tick = time.perf_counter()
+    t2 = time.perf_counter()
+    net.restore(load_file(str(d / "best.safetensors")))
+    metric = quality()
+    np.testing.assert_allclose(
+        metric["mae"], next(r["mae"] for r in recorded if r["step"] == beststep), atol=0.0001
+    )
+    stress = {k: quality(k) for k in ("visual", "memory", "clock", "q")}
+    # На тех же сырых RGB сопоставляем путь обучения и исходный вызов LeRobot.
+    rows = samples(OUT / meta["args"]["data"], True, meta["args"]["pilot"])
+    assert [r["case"]["seed"] for r in rows] == val["seeds"]
+    from simv4_horizon_cache import load
+
+    pixels, *_ = load(OUT / meta["args"]["data"], rows[0])
+    num = min(6, len(pixels))
+    tensor = val["x"][:num]
+    with torch.no_grad(), torch.autocast("cuda", dtype=torch.bfloat16):
+        batch = net.inputs(pixels[:num], tensor)
+        first = net.policy.prepare_images(batch)[0][0]
+        features = net.policy.model.vlm_with_expert.embed_image(first)
+        py = net.policy.predict_action_chunk(batch, noise=torch.zeros((num, 50, 32), device="cuda"))
+        fast = net.sample(features, tensor)
+    diff = float(((py - fast) * net.gain).abs().max().rad2deg())
+    assert diff < 1.0, diff
+    final = dict(
+        step=beststep,
+        validation=metric,
+        shuffled=stress,
+        official_max_diff_deg=diff,
+        weights_sha256=digest(d / "best.safetensors"),
+        train_s=t2 - t1,
+        total_s=time.perf_counter() - t0,
+        reload=True,
+    )
+    save(d / "result.json", final)
+    print("FITTED", a.run, beststep, metric, "native_max_deg", diff, flush=True)
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--run", required=True)
+    p.add_argument("--cache", default="horizon-tokens")
+    p.add_argument("--adapter")
+    p.add_argument("--batch", type=int, choices=[4, 8, 12, 16, 20, 24, 32], default=16)
+    p.add_argument("--steps", type=int, default=12400)
+    p.add_argument("--lr", type=float, default=0.00036)
+    p.add_argument("--denoise", type=int, default=4, choices=[1, 2, 4, 5, 10])
+    p.add_argument("--warmup", type=int, default=250)
+    p.add_argument("--validation", type=int, default=256)
+    p.add_argument("--interval", type=int, default=620)
+    p.add_argument("--depth", type=int, default=2, choices=[1, 2, 3])
+    p.add_argument("--sigma", type=float, default=0.035)
+    p.add_argument("--first", type=float, default=3.0)
+    p.add_argument("--augment", type=float, default=1.0)
+    p.add_argument("--budget", type=int, default=3120, choices=range(2100, 4210))
+    p.add_argument("--seed", type=int, default=63410)
+    a = p.parse_args()
+    if (
+        not __debug__
+        or not a.run.startswith("horizon-")
+        or Path(a.run).name != a.run
+        or min(a.warmup, a.steps, a.interval) < 1
+        or a.validation < a.batch
+        or (OUT / a.run).exists()
+    ):
+        p.error("Имя серии должно быть свободным, а параметры положительными")
+    run(a)

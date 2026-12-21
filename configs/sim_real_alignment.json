@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "physical_alignment_validated": false,
+  "status": "prepared_offline_pending_reference_poses",
+  "value_mapping": "upstream_leisaac_affine_limits",
+  "joint_names": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll",
+    "gripper"
+  ],
+  "sim_joint_limits_deg": [
+    [
+      -110.0,
+      110.0
+    ],
+    [
+      -100.0,
+      100.0
+    ],
+    [
+      -100.0,
+      90.0
+    ],
+    [
+      -95.0,
+      95.0
+    ],
+    [
+      -160.0,
+      160.0
+    ],
+    [
+      -10.0,
+      100.0
+    ]
+  ],
+  "lerobot_normalized_limits": [
+    [
+      -100.0,
+      100.0
+    ],
+    [
+      -100.0,
+      100.0
+    ],
+    [
+      -100.0,
+      100.0
+    ],
+    [
+      -100.0,
+      100.0
+    ],
+    [
+      -100.0,
+      100.0
+    ],
+    [
+      0.0,
+      100.0
+    ]
+  ],
+  "joint_signs": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "joint_zero_offsets_rad": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "homing_offset_note": "Already applied by Feetech calibration; do not subtract twice from homed positions.",
+  "real_calibrations": {
+    "leader": {
+      "calibration_file": "outputs\\calibration\\leader\\sylvanian_leader_arm.json",
+      "calibration_sha256": "5d5f0bcb05d8d7bf57fffe2103496c2d8b721228a63b9e436822933be8ad0206",
+      "motors": {
+        "shoulder_pan": {
+          "id": 1,
+          "drive_mode": 0,
+          "homing_offset": -22,
+          "range_min": 775,
+          "range_max": 3497
+        },
+        "shoulder_lift": {
+          "id": 2,
+          "drive_mode": 0,
+          "homing_offset": -908,
+          "range_min": 840,
+          "range_max": 3229
+        },
+        "elbow_flex": {
+          "id": 3,
+          "drive_mode": 0,
+          "homing_offset": -1878,
+          "range_min": 858,
+          "range_max": 3070
+        },
+        "wrist_flex": {
+          "id": 4,
+          "drive_mode": 0,
+          "homing_offset": -1968,
+          "range_min": 870,
+          "range_max": 3203
+        },
+        "wrist_roll": {
+          "id": 5,
+          "drive_mode": 0,
+          "homing_offset": 982,
+          "range_min": 0,
+          "range_max": 4095
+        },
+        "gripper": {
+          "id": 6,
+          "drive_mode": 0,
+          "homing_offset": 1422,
+          "range_min": 2036,
+          "range_max": 3263
+        }
+      }
+    },
+    "follower": {
+      "calibration_file": "outputs\\calibration\\follower\\sylvanian_follower_arm.json",
+      "calibration_sha256": "8af7eedf9434cee284e471de490c690540e91dcffc4e68bd70982bbb65ec269a",
+      "motors": {
+        "shoulder_pan": {
+          "id": 1,
+          "drive_mode": 0,
+          "homing_offset": -1457,
+          "range_min": 763,
+          "range_max": 3506
+        },
+        "shoulder_lift": {
+          "id": 2,
+          "drive_mode": 0,
+          "homing_offset": -712,
+          "range_min": 777,
+          "range_max": 3196
+        },
+        "elbow_flex": {
+          "id": 3,
+          "drive_mode": 0,
+          "homing_offset": 689,
+          "range_min": 908,
+          "range_max": 3126
+        },
+        "wrist_flex": {
+          "id": 4,
+          "drive_mode": 0,
+          "homing_offset": -1566,
+          "range_min": 868,
+          "range_max": 3218
+        },
+        "wrist_roll": {
+          "id": 5,
+          "drive_mode": 0,
+          "homing_offset": 1373,
+          "range_min": 0,
+          "range_max": 4095
+        },
+        "gripper": {
+          "id": 6,
+          "drive_mode": 0,
+          "homing_offset": 1560,
+          "range_min": 2035,
+          "range_max": 3517
+        }
+      }
+    }
+  },
+  "camera": {
+    "sim": "configs/sim_workcell.json",
+    "real": "configs/hardware.local.json",
+    "extrinsics_measured": false,
+    "intrinsics_measured": false,
+    "sim_rgb": [
+      256,
+      256,
+      3
+    ],
+    "sim_fps": 10,
+    "configured_real_rgb": [
+      480,
+      640,
+      3
+    ],
+    "configured_real_fps": 30,
+    "image_preprocessing_alignment_validated": false
+  },
+  "sources": [
+    "LeIsaac 0.4.0 leisaac/assets/robots/lerobot.py and utils/robot_utils.py",
+    "LeRobot 0.4.3 lerobot/motors/motors_bus.py::_normalize"
+  ]
+}

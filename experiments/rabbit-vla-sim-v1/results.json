@@ -1,0 +1,104 @@
+[
+  {
+    "episode": "episode-01",
+    "handoff_frame": 138,
+    "t_handoff_s": 4.6,
+    "confidence": 0.89306640625,
+    "station": 6,
+    "checked_observations": 60,
+    "steps": 600,
+    "max_prop_bottom_mm": 0.275,
+    "success": false,
+    "outcome": "timeout",
+    "object_displacement_mm": 0.85,
+    "closing": {
+      "frame": 162,
+      "t_seconds": 5.4,
+      "delay_s": 0.8,
+      "gap_mm": 6.74,
+      "tip_height_over_mat_mm": 50.87,
+      "tcp_minus_center_mm": [
+        -12.69,
+        -10.15,
+        32.52
+      ],
+      "nearest_during_approach_mm": 17.92
+    },
+    "out_of_limits_by_joint": [
+      0,
+      0,
+      0,
+      54,
+      0,
+      200
+    ]
+  },
+  {
+    "episode": "episode-02",
+    "handoff_frame": 164,
+    "t_handoff_s": 5.467,
+    "confidence": 0.890625,
+    "station": 7,
+    "checked_observations": 60,
+    "steps": 600,
+    "max_prop_bottom_mm": 0.011,
+    "success": false,
+    "outcome": "timeout",
+    "object_displacement_mm": 11.35,
+    "closing": {
+      "frame": 188,
+      "t_seconds": 6.267,
+      "delay_s": 0.8,
+      "gap_mm": 8.48,
+      "tip_height_over_mat_mm": 49.53,
+      "tcp_minus_center_mm": [
+        -2.3,
+        -17.92,
+        31.24
+      ],
+      "nearest_during_approach_mm": 25.59
+    },
+    "out_of_limits_by_joint": [
+      0,
+      0,
+      0,
+      8,
+      0,
+      245
+    ]
+  },
+  {
+    "episode": "episode-03",
+    "handoff_frame": 257,
+    "t_handoff_s": 8.567,
+    "confidence": 0.86181640625,
+    "station": 10,
+    "checked_observations": 60,
+    "steps": 600,
+    "max_prop_bottom_mm": 0.001,
+    "success": false,
+    "outcome": "timeout",
+    "object_displacement_mm": 0.0,
+    "closing": {
+      "frame": 279,
+      "t_seconds": 9.3,
+      "delay_s": 0.733,
+      "gap_mm": 5.11,
+      "tip_height_over_mat_mm": 54.05,
+      "tcp_minus_center_mm": [
+        -48.63,
+        22.57,
+        37.27
+      ],
+      "nearest_during_approach_mm": 55.48
+    },
+    "out_of_limits_by_joint": [
+      0,
+      0,
+      0,
+      68,
+      0,
+      101
+    ]
+  }
+]

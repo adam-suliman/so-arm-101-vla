@@ -1,0 +1,1252 @@
+{
+  "schema": "feedback-slots-1",
+  "weights": "9b7ca20ebf3ffd753e610902e834a9476ea79c822d52f183ff947d98fc6a00ce",
+  "projection": {
+    "masked_axes": [
+      "shoulder_pan",
+      "shoulder_lift",
+      "elbow_flex",
+      "wrist_flex",
+      "wrist_roll",
+      "gripper"
+    ],
+    "shape": [
+      960,
+      32
+    ],
+    "nonzero_by_column": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960,
+      960
+    ],
+    "sha256": "bbea65bdd9852cd7afd639c6a07ebcc889b16b101aa531489a6331084981fe2e"
+  },
+  "files": {
+    "src/simv4_action.py": "ecc62c9c94d3d323e9f74bb22fbf7c42291696c99330c99a41aa560a737d66ae",
+    "src/simv4_cases.py": "be1a12bad84903dfdfc00aeb927bbb498ba74bfd7478ff33855e3a1bc4725c88",
+    "src/simv4_features.py": "20fced035ea4639704c3eff0dd756ae4e2639c97bceb0e1331e830e2be9d8829",
+    "src/simv4_manifest.py": "0c882ed9f9d16962a50ad3e6e2a5a1a69fcd85c59994546059bfdb0aa9709c26",
+    "src/simv4_render.py": "1c7be985e84f3765ed0e5524b7a4752c391753d7e29152a96f3e179985910a59",
+    "src/simv4_rgb.py": "836f6d461f6aefb4a25c661b16eed10504d87051143c87d0ea38d02852ccdec8",
+    "src/simv4_score.py": "da4d47a0c78aace3bb728448fda5f26c39080f42c3613cfd0d13b8b8f93371a3",
+    "src/simv4_wrist.py": "d57e4791920dc6a2384e5d74f1f29e139ba1de71a6aedbd308d03d105a85b90f",
+    "scripts/simv4_run.py": "de1b47d7de22e97615e684235d9ab442f5b7ea360bf2ed58e5387f9fd02246cb",
+    "scripts/simv4_physx.py": "b78f76677e47d2a9ddad151a2634d282dcc2f2cac473ce9ceecc7dc81009d0e7",
+    "scripts/simv4_predict.py": "8f99e554d5ecfe407a57ef675cc3e4a091cb0dbb6ec8ca5405e97eddd570c920",
+    "scripts/simv4_client.py": "989c7d6dd0f5a421d138f842ebec1653bb819df0e53f7a76a31bd32e9e021f56",
+    "scripts/simv4_smol.py": "42dd1ea8b62f058a0544335a69084ff56bc9cec706fc171c49cac44050201036",
+    "scripts/simv4_budget.py": "29782f0665c28f40cc98bac879a43c92d5941961b2beb2995927b12fb401e2dc",
+    "scripts/so101_kinematics.py": "18ba9b2a321b60acfa5fe90120559bf3222fcde3868ad2beab0311ff49e3dcda",
+    "src/rabbit_placement.py": "56666c8bf46a2e95c02aa45f93be12e58308a5a40542c7ec8aec2389b7b45236",
+    "configs/sim_workcell.json": "cfa38255b5b2e6d8c4a1008bc59a498603fd0db68f8741804f596febd17473e8",
+    "configs/sim_rabbit_vla_smooth.json": "cb830c1b08a96aaa97866d8a6d664f71df23a47a7f61d49bf1c4688efe7ec77c",
+    "src/rabbit_sim.py": "347cc9bb6e82b37210c086b965d0c9ae301272f8774ab3cfe966b6bbaaba991c",
+    "experiments/rabbit-real-v3-sim-v1/setup.json": "1de9bcccb0b0cf338e5306b838242ea761dc3171793415e8361d3247c34abb02",
+    "sim/so101_pick_place.usda": "ef596ed2d59c4e4738a10539f0d09374e39821b8f76f9b5b8b90baaa358d9cb5",
+    "sim/workcell.usda": "fd36f0583a01e1191bf64d3660968d0625ca161458ab3989d1e638e845f8bb63",
+    "sim/robot.usda": "6e270ef208d9d5f73d0135454f6ae023d8138fd9f074b6dc5375a08f7edb914c",
+    ".cache/simv4-render/raster_fast.dll": "c289948de79cb70bed87b2d9798843b5257e5cd306e5be63ea997ef72f1ca27c",
+    ".cache/simv4-render/scene.npz": "f391395a51f4d64e93eb29d25425c07c6af9361433a3db1204af4a430ceddaa5",
+    "experiments/rabbit-sim-v4/hull.json": "90b5841438c0da7f2d50b783d787fdb52ecd43d307fb387706d23bcb32332114",
+    "experiments/rabbit-sim-v4/benchmark.json": "ba93fa045c3c4d228617c1ae2682b5df967d56ab725d1d57cc16cac06bcd70be",
+    "experiments/rabbit-sim-v4/wide.json": "c80f29f0db008cc5a9fe43fcc7e5805dc7104d492b707731690a6613506307b4",
+    "experiments/rabbit-sim-v4-wrist/shape.json": "47c3d322ef8f816f87409bb686072eaba7a9b679f5c8f42e911d16a8efd575bc",
+    "experiments/rabbit-sim-v4-rgb/weights.npz": "e45abafc14a640f4c7463d3852127bff3cdab51ca73ff91d29b090033a7f481c",
+    "src/simv4_multiface.py": "38e814c79e03588e30369465905e6ef7b8374ea2966bc29057dc991ae6fd35b0",
+    "experiments/rabbit-sim-v4-multiface/weights.npz": "f35701410af0c122f473010400909ecf806fb3a7290c6ca6ceae5f097d2a8ac4",
+    "src/simv4_aim.py": "3e659d0e3b68ed4d9860ce1d1895f83a35637b8acf4338cc4ced46990017139f",
+    "experiments/rabbit-sim-v4/aim.npz": "527c71e1368bfd6049be864de1610b0f4c8b0a1d828a2b9582371bb8f3286a79",
+    "src/simv4_yolo_retry.py": "f51fc38af43e4c1b5e5dd92d3f7db9b4b7e1d77dd53b37fd366354ebbec4f346",
+    "src/simv4_yolo_torch.py": "2796cb09300102c65426b2bba898b22fc2beacdee082c1dd700886e064ce31ae",
+    "src/simv4_yolo.py": "e724b7baedf5d2fefd03bcbab476d053a0572049c7bbdf07a2631bff030437fa",
+    "models/rabbit-yolo26s-nms-v1/inference.json": "95834a1f0859e45a6dd7e2a430ce17c012fa82b70673d5fb5e0dde3f9302a7f6",
+    "experiments/rabbit-sim-v4-yolo/torchscript.json": "9113581b9073d379b255df95c92cc89f4e461962641c7e8cdb0e93561bb67b6d",
+    "experiments/rabbit-sim-v4-yolo/rabbit-yolo26s.torchscript": "f03f63183db230df348514579423eecdb456d25e2a6527ce1bd157ad52d82d74",
+    "scripts/simv4_horizon_run.py": "e00db6ac36ffe373870624b7876fff9ab5d947449eb6b4368d7adc806ecbeffb",
+    "src/simv4_feedback.py": "5ef33d781f0a1267c5e5f8fd3fcfafcce1ba59eaea98a31613a7f4959fdc14ae",
+    "src/simv4_horizon.py": "8dcdb5defd479cfc11ed86b5750b6fac7971e0ede2e68810fbcdd901fcb52182",
+    "src/simv4_intent.py": "d7dae37c496aadc2a030c5298140556afd5e9add80f425c74d1e5b92917516af",
+    "src/simv4_inner.py": "d142caf3b0a224f8c3e9c3188106c9c81c3992d2861d736ad322798f17f4e198",
+    "experiments/rabbit-sim-v4/inner_train.json": "245cbdc81bcc8a264df993ea7a5669b69a378b44891e9831d8ad4884b44e0ef8",
+    "experiments/rabbit-sim-v4/inner_aim.json": "1efb3cca3409b4b10abe8b3c563b3a7a3d3503a6e626af76535a0797b5a21e64",
+    "scripts/simv4_pool.py": "98a6edbcdadd67f12bf9b43480bb190b633123382e75fba177f28f80e2791cf5",
+    "scripts/simv4_native.py": "a15d17dc60289f1f207e3f7cc0a54b3cdae03fc7dd71bb9301a6160b706289af",
+    "scripts/simv4_chunk_model.py": "500d4d0114d7fd71e86034f4b5a2c2f2f9f90fdc8959fefafe6b644f80c0ff78",
+    "scripts/simv4_horizon_model.py": "4138bd19bdc7bbfc980d439d3ac3d805eb605e015e17bab8cb58db7197178c0a",
+    "scripts/simv4_flow.py": "60d6d4d73a6eec35263d04ebc3790e7c6550871792819f30f610d30d333527fe",
+    "outputs/rabbit-sim-v4/slots-4/best.safetensors": "9b7ca20ebf3ffd753e610902e834a9476ea79c822d52f183ff947d98fc6a00ce",
+    "outputs/rabbit-sim-v4/slots-4/info.json": "e872b5e6db21ad21c2181606608f7b36df5d804f0d5687550b67d02594442328",
+    "outputs/rabbit-sim-v4/slots-4/result.json": "fc53c74f658834e0ee5ac765a0f77422f5e76d3cd28a28472da457349eb5596b",
+    "src/simv4_rgb6.py": "f5826e47b61f4c8ca0e0ada6b19db0d4f7478a86dd801c093eef83d5bf2a3f2c",
+    "outputs/rabbit-sim-v4-rgb6/first/weights.json": "d85a6e7c064221b2fc6c720021b570490f7e39f62ee44c696821f0fdb2c2b561",
+    "outputs/rabbit-sim-v4-rgb6/first/weights.npz": "e752678eafb366aee5aa099df125800fa20062cf59e3ccaf0cb40163ef999889",
+    "scripts/simv4_temporal_run.py": "f21a31a1b82d9159025d3cc09c0438a902b9c58486f3918fa9901e4ff49b2f94",
+    "src/simv4_temporal.py": "be013c5da21459768cf17a82fb549ca9157070eea98d6df62f410be240bfdc53",
+    "scripts/simv4_temporal_audit.py": "e607de099d0f19274a7959cd7c3fda435402304eb3b156ad23490c1a45de690c",
+    "scripts/simv4_slots_run.py": "fdff3e9216b889426a8fc31a59bfbcaad1fead32e134525bdb4d1387b7b20ad0",
+    "src/simv4_slot_clock.py": "a8fc0852fab719cd6b8a28c7bafcb1280ef47823e172d7d0d3e3f64ed9b6f1df",
+    "scripts/simv4_slots_model.py": "0685e9177fb515eccb6b3aa9d57547aff173f84df3591a8d44c72263eb2766b0",
+    "scripts/simv4_slots_audit.py": "ee23a42b899999aaab4ea95ba037cbb2ea047dc2036ba16e9e097f7326f22b99",
+    "scripts/simv4_feedback_slots.py": "71abf018499340e5a2f04a89a99cbd589a574c07749bc7fd9112d8d967136eaf",
+    "scripts/simv4_feedback_slots_audit.py": "8a3a5886ef911b64b0c0dde8960734f134a52a6535ead47e04dd322c18172f98",
+    "scripts/simv4_carry.py": "6821ccf6a5cefa90f70c9e8b99ec1d646587ec68af5960bbd5ad81f9fd1937b1",
+    "scripts/simv4_slots_space_audit.py": "66ccfc3990084c25a28a72e7bb79daa7de98c2d6d5975e2bebca2d49581db264",
+    "scripts/simv4_horizon_audit.py": "ef6511e31a0e614c28ee51d83f47cd16952628bd96f8914912cd708e47219391",
+    "scripts/simv4_rephysics.py": "291aad85bb68c2e2c76015657217fa4583f51a041435ce5e057b0931606ef74c",
+    "scripts/simv4_slots_slip_physical.py": "0f2168a59560195b0e8c9490e85c90cafba8c034ce22f759b892d73ef2843d85",
+    "scripts/simv4_slots_slip_core.py": "45bbce1287047a54675c675eaa4b5d7f193cb77221da9059e36f4c068e7c2fa6",
+    "scripts/simv4_audit.py": "4f8a2586e1293fbe97d7b2867aca94468e4c263debf23b730d9391a2fc580948",
+    "scripts/simv4_protocol.py": "1855c068e205ec2083a25788238ab9a93f64fa0c188d0a1b4791609a485f61cc",
+    "tests/test_simv4_feedback_slots.py": "11d4fedac7a669bfa812bfa865ab2b1d2dbc3e0c7c056d27faa00181352f679d",
+    "experiments/rabbit-sim-v4/slots-extended-choice.json": "ed7880f2686e41a2d91d94f21fdb64940e54f66bdcb1a187e60e63da48ce5d3b"
+  },
+  "groups": [
+    {
+      "run": "tempo-feedback-slots-fresh",
+      "split": "feedback_slots",
+      "branch": "fresh",
+      "checkpoint": "slots-4",
+      "count": 64,
+      "vision": "six",
+      "attempts": 1,
+      "windows": 1,
+      "growth": 0.0,
+      "kit": true
+    },
+    {
+      "run": "tempo-feedback-slots-frozen",
+      "split": "feedback_slots",
+      "branch": "frozen",
+      "checkpoint": "slots-4",
+      "count": 64,
+      "vision": "six",
+      "attempts": 1,
+      "windows": 1,
+      "growth": 0.0,
+      "kit": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "feedback-195800000",
+      "seed": 195800000,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 0,
+      "sector": 0,
+      "start": [
+        0.123454975192,
+        -0.177722564724
+      ],
+      "goal": [
+        0.130860208969,
+        -0.011589831213
+      ],
+      "yaw": -1.909998504098
+    },
+    {
+      "id": "feedback-195800001",
+      "seed": 195800001,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 1,
+      "sector": 1,
+      "start": [
+        0.156798390516,
+        -0.151674627026
+      ],
+      "goal": [
+        0.168159430295,
+        0.133402124001
+      ],
+      "yaw": -0.554082472431
+    },
+    {
+      "id": "feedback-195800002",
+      "seed": 195800002,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 2,
+      "sector": 2,
+      "start": [
+        0.246653798821,
+        -0.171638738811
+      ],
+      "goal": [
+        0.144058028839,
+        -0.071960316687
+      ],
+      "yaw": 1.420101331772
+    },
+    {
+      "id": "feedback-195800003",
+      "seed": 195800003,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 3,
+      "sector": 3,
+      "start": [
+        0.29311161374,
+        -0.12438856552
+      ],
+      "goal": [
+        0.207495796538,
+        0.022372326324
+      ],
+      "yaw": 2.097348827122
+    },
+    {
+      "id": "feedback-195800004",
+      "seed": 195800004,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 4,
+      "sector": 0,
+      "start": [
+        0.107981235161,
+        -0.023864600891
+      ],
+      "goal": [
+        0.188880241352,
+        0.161945894158
+      ],
+      "yaw": -1.706921333921
+    },
+    {
+      "id": "feedback-195800005",
+      "seed": 195800005,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 5,
+      "sector": 1,
+      "start": [
+        0.1946725288,
+        -0.059460859706
+      ],
+      "goal": [
+        0.245039229256,
+        0.147229937784
+      ],
+      "yaw": -0.270502212897
+    },
+    {
+      "id": "feedback-195800006",
+      "seed": 195800006,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 6,
+      "sector": 2,
+      "start": [
+        0.253907963909,
+        -0.081857445082
+      ],
+      "goal": [
+        0.151128772196,
+        0.087094504199
+      ],
+      "yaw": 0.927835199888
+    },
+    {
+      "id": "feedback-195800007",
+      "seed": 195800007,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 7,
+      "sector": 3,
+      "start": [
+        0.29184134488,
+        -0.033770793031
+      ],
+      "goal": [
+        0.203463577749,
+        0.161899544341
+      ],
+      "yaw": 2.30537074596
+    },
+    {
+      "id": "feedback-195800008",
+      "seed": 195800008,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 8,
+      "sector": 0,
+      "start": [
+        0.110616127986,
+        0.087708026902
+      ],
+      "goal": [
+        0.233104527097,
+        -0.074683176554
+      ],
+      "yaw": -1.83102403197
+    },
+    {
+      "id": "feedback-195800009",
+      "seed": 195800009,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 9,
+      "sector": 1,
+      "start": [
+        0.161928681894,
+        0.037328503508
+      ],
+      "goal": [
+        0.259063940467,
+        0.150984626385
+      ],
+      "yaw": -1.387532954276
+    },
+    {
+      "id": "feedback-195800010",
+      "seed": 195800010,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 10,
+      "sector": 2,
+      "start": [
+        0.266458450955,
+        0.074956251765
+      ],
+      "goal": [
+        0.18894801957,
+        -0.080326516957
+      ],
+      "yaw": 0.015290022886
+    },
+    {
+      "id": "feedback-195800011",
+      "seed": 195800011,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 11,
+      "sector": 3,
+      "start": [
+        0.286211871088,
+        0.006745299165
+      ],
+      "goal": [
+        0.154651405576,
+        -0.144200564582
+      ],
+      "yaw": 2.187279131843
+    },
+    {
+      "id": "feedback-195800012",
+      "seed": 195800012,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 12,
+      "sector": 0,
+      "start": [
+        0.13120485291,
+        0.094924327773
+      ],
+      "goal": [
+        0.152874469447,
+        -0.120404104937
+      ],
+      "yaw": -2.397770114187
+    },
+    {
+      "id": "feedback-195800013",
+      "seed": 195800013,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 13,
+      "sector": 1,
+      "start": [
+        0.154241433739,
+        0.101612362807
+      ],
+      "goal": [
+        0.284406646348,
+        -0.158900843657
+      ],
+      "yaw": -0.650915872148
+    },
+    {
+      "id": "feedback-195800014",
+      "seed": 195800014,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 14,
+      "sector": 2,
+      "start": [
+        0.253086027584,
+        0.096678899848
+      ],
+      "goal": [
+        0.318943945238,
+        -0.125956111715
+      ],
+      "yaw": 1.527167357393
+    },
+    {
+      "id": "feedback-195800015",
+      "seed": 195800015,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 15,
+      "sector": 3,
+      "start": [
+        0.321891868082,
+        0.168750088116
+      ],
+      "goal": [
+        0.211105207043,
+        0.05663738548
+      ],
+      "yaw": 2.649567272263
+    },
+    {
+      "id": "feedback-195800016",
+      "seed": 195800016,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 0,
+      "sector": 1,
+      "start": [
+        0.129435943631,
+        -0.174600632171
+      ],
+      "goal": [
+        0.271411334651,
+        -0.051597548098
+      ],
+      "yaw": -0.443523954853
+    },
+    {
+      "id": "feedback-195800017",
+      "seed": 195800017,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 1,
+      "sector": 2,
+      "start": [
+        0.181660808474,
+        -0.129597423583
+      ],
+      "goal": [
+        0.316254536045,
+        0.024067738225
+      ],
+      "yaw": 0.44246594607
+    },
+    {
+      "id": "feedback-195800018",
+      "seed": 195800018,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 2,
+      "sector": 3,
+      "start": [
+        0.248418184599,
+        -0.168718720548
+      ],
+      "goal": [
+        0.246875671247,
+        -0.001092930871
+      ],
+      "yaw": 2.951087720057
+    },
+    {
+      "id": "feedback-195800019",
+      "seed": 195800019,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 3,
+      "sector": 0,
+      "start": [
+        0.295359536081,
+        -0.088756782023
+      ],
+      "goal": [
+        0.234972196453,
+        0.145028129784
+      ],
+      "yaw": -2.351830330226
+    },
+    {
+      "id": "feedback-195800020",
+      "seed": 195800020,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 4,
+      "sector": 1,
+      "start": [
+        0.124627050784,
+        -0.072962724772
+      ],
+      "goal": [
+        0.31474603237,
+        -0.146880608372
+      ],
+      "yaw": -1.557635287407
+    },
+    {
+      "id": "feedback-195800021",
+      "seed": 195800021,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 5,
+      "sector": 2,
+      "start": [
+        0.172667517223,
+        -0.028035257499
+      ],
+      "goal": [
+        0.305031706932,
+        0.030919265599
+      ],
+      "yaw": 0.233981102658
+    },
+    {
+      "id": "feedback-195800022",
+      "seed": 195800022,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 6,
+      "sector": 3,
+      "start": [
+        0.212981669344,
+        -0.021815985256
+      ],
+      "goal": [
+        0.150746679722,
+        0.162814910915
+      ],
+      "yaw": 2.609189396883
+    },
+    {
+      "id": "feedback-195800023",
+      "seed": 195800023,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 7,
+      "sector": 0,
+      "start": [
+        0.305744508009,
+        -0.046398578262
+      ],
+      "goal": [
+        0.120513603219,
+        0.136255768376
+      ],
+      "yaw": -1.805022413088
+    },
+    {
+      "id": "feedback-195800024",
+      "seed": 195800024,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 8,
+      "sector": 1,
+      "start": [
+        0.117660101884,
+        0.01431133285
+      ],
+      "goal": [
+        0.300226180376,
+        0.002011139984
+      ],
+      "yaw": -1.154153430479
+    },
+    {
+      "id": "feedback-195800025",
+      "seed": 195800025,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 9,
+      "sector": 2,
+      "start": [
+        0.192111407341,
+        0.062654451023
+      ],
+      "goal": [
+        0.262635076289,
+        -0.118115115421
+      ],
+      "yaw": 0.258339072762
+    },
+    {
+      "id": "feedback-195800026",
+      "seed": 195800026,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 10,
+      "sector": 3,
+      "start": [
+        0.234265527622,
+        0.069969791793
+      ],
+      "goal": [
+        0.193566317356,
+        -0.109886496603
+      ],
+      "yaw": 2.909114000317
+    },
+    {
+      "id": "feedback-195800027",
+      "seed": 195800027,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 11,
+      "sector": 0,
+      "start": [
+        0.313897204573,
+        0.02206676494
+      ],
+      "goal": [
+        0.139127144215,
+        -0.072352227132
+      ],
+      "yaw": -1.709604723785
+    },
+    {
+      "id": "feedback-195800028",
+      "seed": 195800028,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 12,
+      "sector": 1,
+      "start": [
+        0.0925258655,
+        0.169790825285
+      ],
+      "goal": [
+        0.174360548872,
+        -0.142273255556
+      ],
+      "yaw": -0.085389547224
+    },
+    {
+      "id": "feedback-195800029",
+      "seed": 195800029,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 13,
+      "sector": 2,
+      "start": [
+        0.203295001237,
+        0.133956852288
+      ],
+      "goal": [
+        0.162915904442,
+        -0.069300701221
+      ],
+      "yaw": 0.992409061892
+    },
+    {
+      "id": "feedback-195800030",
+      "seed": 195800030,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 14,
+      "sector": 3,
+      "start": [
+        0.229303412583,
+        0.163421708606
+      ],
+      "goal": [
+        0.26268009508,
+        -0.065111843389
+      ],
+      "yaw": 2.265734863665
+    },
+    {
+      "id": "feedback-195800031",
+      "seed": 195800031,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 15,
+      "sector": 0,
+      "start": [
+        0.283860771053,
+        0.175665240818
+      ],
+      "goal": [
+        0.179441726198,
+        -0.156936055112
+      ],
+      "yaw": -1.663374161323
+    },
+    {
+      "id": "feedback-195800032",
+      "seed": 195800032,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 0,
+      "sector": 2,
+      "start": [
+        0.100950376651,
+        -0.181906044331
+      ],
+      "goal": [
+        0.232236224414,
+        0.122486685509
+      ],
+      "yaw": 1.405530862963
+    },
+    {
+      "id": "feedback-195800033",
+      "seed": 195800033,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 1,
+      "sector": 3,
+      "start": [
+        0.201253941828,
+        -0.158713250283
+      ],
+      "goal": [
+        0.120739448751,
+        0.03946084885
+      ],
+      "yaw": 2.31618272944
+    },
+    {
+      "id": "feedback-195800034",
+      "seed": 195800034,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 2,
+      "sector": 0,
+      "start": [
+        0.245957050745,
+        -0.159176797493
+      ],
+      "goal": [
+        0.126583734691,
+        0.057117617006
+      ],
+      "yaw": -2.786578312139
+    },
+    {
+      "id": "feedback-195800035",
+      "seed": 195800035,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 3,
+      "sector": 1,
+      "start": [
+        0.278448599885,
+        -0.104326963795
+      ],
+      "goal": [
+        0.22182978323,
+        0.094724321989
+      ],
+      "yaw": -0.341824206354
+    },
+    {
+      "id": "feedback-195800036",
+      "seed": 195800036,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 4,
+      "sector": 2,
+      "start": [
+        0.103227806934,
+        -0.041314881694
+      ],
+      "goal": [
+        0.293056671593,
+        -0.078509637565
+      ],
+      "yaw": 0.376923114958
+    },
+    {
+      "id": "feedback-195800037",
+      "seed": 195800037,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 5,
+      "sector": 3,
+      "start": [
+        0.201858556259,
+        -0.06126754354
+      ],
+      "goal": [
+        0.219689934801,
+        0.11522950422
+      ],
+      "yaw": 2.206053707448
+    },
+    {
+      "id": "feedback-195800038",
+      "seed": 195800038,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 6,
+      "sector": 0,
+      "start": [
+        0.270882541189,
+        -0.057542694754
+      ],
+      "goal": [
+        0.122263531821,
+        0.070261592655
+      ],
+      "yaw": -2.916133303149
+    },
+    {
+      "id": "feedback-195800039",
+      "seed": 195800039,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 7,
+      "sector": 1,
+      "start": [
+        0.291402868826,
+        -0.079109512216
+      ],
+      "goal": [
+        0.240459651364,
+        0.115460428393
+      ],
+      "yaw": -1.524018196077
+    },
+    {
+      "id": "feedback-195800040",
+      "seed": 195800040,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 8,
+      "sector": 2,
+      "start": [
+        0.131609785164,
+        0.052234894597
+      ],
+      "goal": [
+        0.240815955653,
+        -0.078867767054
+      ],
+      "yaw": 0.183818651042
+    },
+    {
+      "id": "feedback-195800041",
+      "seed": 195800041,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 9,
+      "sector": 3,
+      "start": [
+        0.187010227558,
+        0.046953844835
+      ],
+      "goal": [
+        0.180897402405,
+        -0.158916660457
+      ],
+      "yaw": 2.230943660136
+    },
+    {
+      "id": "feedback-195800042",
+      "seed": 195800042,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 10,
+      "sector": 0,
+      "start": [
+        0.235728275318,
+        0.010028927903
+      ],
+      "goal": [
+        0.10148580906,
+        -0.106620953142
+      ],
+      "yaw": -1.747502379832
+    },
+    {
+      "id": "feedback-195800043",
+      "seed": 195800043,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 11,
+      "sector": 1,
+      "start": [
+        0.298232161048,
+        0.040357714026
+      ],
+      "goal": [
+        0.12030734484,
+        0.018447246601
+      ],
+      "yaw": -1.501123787067
+    },
+    {
+      "id": "feedback-195800044",
+      "seed": 195800044,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 12,
+      "sector": 2,
+      "start": [
+        0.131614548323,
+        0.159129234449
+      ],
+      "goal": [
+        0.208475535012,
+        0.02288697218
+      ],
+      "yaw": 0.439625424274
+    },
+    {
+      "id": "feedback-195800045",
+      "seed": 195800045,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 13,
+      "sector": 3,
+      "start": [
+        0.174326555562,
+        0.090399723501
+      ],
+      "goal": [
+        0.316288714452,
+        -0.063114314092
+      ],
+      "yaw": 2.55015825482
+    },
+    {
+      "id": "feedback-195800046",
+      "seed": 195800046,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 14,
+      "sector": 0,
+      "start": [
+        0.243621823774,
+        0.152734644162
+      ],
+      "goal": [
+        0.178340650219,
+        -0.003790967404
+      ],
+      "yaw": -2.441152012134
+    },
+    {
+      "id": "feedback-195800047",
+      "seed": 195800047,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 15,
+      "sector": 1,
+      "start": [
+        0.300484925044,
+        0.15528670575
+      ],
+      "goal": [
+        0.127791498951,
+        -0.016115997058
+      ],
+      "yaw": -0.271258967348
+    },
+    {
+      "id": "feedback-195800048",
+      "seed": 195800048,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 0,
+      "sector": 3,
+      "start": [
+        0.086797271195,
+        -0.111462843383
+      ],
+      "goal": [
+        0.254057417977,
+        0.096272130517
+      ],
+      "yaw": 2.988093581617
+    },
+    {
+      "id": "feedback-195800049",
+      "seed": 195800049,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 1,
+      "sector": 0,
+      "start": [
+        0.175803130815,
+        -0.113807632443
+      ],
+      "goal": [
+        0.294239124511,
+        -0.03717530877
+      ],
+      "yaw": -1.789404556676
+    },
+    {
+      "id": "feedback-195800050",
+      "seed": 195800050,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 2,
+      "sector": 1,
+      "start": [
+        0.243301784195,
+        -0.115642480766
+      ],
+      "goal": [
+        0.276172251002,
+        0.083948191503
+      ],
+      "yaw": -0.302128816503
+    },
+    {
+      "id": "feedback-195800051",
+      "seed": 195800051,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 3,
+      "sector": 2,
+      "start": [
+        0.308705051347,
+        -0.162561116116
+      ],
+      "goal": [
+        0.106708398657,
+        -0.157538122684
+      ],
+      "yaw": 0.705778644633
+    },
+    {
+      "id": "feedback-195800052",
+      "seed": 195800052,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 4,
+      "sector": 3,
+      "start": [
+        0.125358492694,
+        -0.060070412345
+      ],
+      "goal": [
+        0.319998458974,
+        -0.147073289782
+      ],
+      "yaw": 1.829760081532
+    },
+    {
+      "id": "feedback-195800053",
+      "seed": 195800053,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 5,
+      "sector": 0,
+      "start": [
+        0.155555523016,
+        -0.028550848782
+      ],
+      "goal": [
+        0.220331767806,
+        -0.155883462718
+      ],
+      "yaw": -1.854553293222
+    },
+    {
+      "id": "feedback-195800054",
+      "seed": 195800054,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 6,
+      "sector": 1,
+      "start": [
+        0.238470838453,
+        -0.079217490337
+      ],
+      "goal": [
+        0.307012456393,
+        0.134725852
+      ],
+      "yaw": -1.471042538116
+    },
+    {
+      "id": "feedback-195800055",
+      "seed": 195800055,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 7,
+      "sector": 2,
+      "start": [
+        0.270925378728,
+        -0.014166810311
+      ],
+      "goal": [
+        0.235608206881,
+        0.131430607321
+      ],
+      "yaw": 0.874384166189
+    },
+    {
+      "id": "feedback-195800056",
+      "seed": 195800056,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 8,
+      "sector": 3,
+      "start": [
+        0.112660264418,
+        0.078537675443
+      ],
+      "goal": [
+        0.274581959538,
+        -0.071388908405
+      ],
+      "yaw": 1.572185670467
+    },
+    {
+      "id": "feedback-195800057",
+      "seed": 195800057,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 9,
+      "sector": 0,
+      "start": [
+        0.207584565833,
+        0.065992439338
+      ],
+      "goal": [
+        0.244176392004,
+        -0.157437261917
+      ],
+      "yaw": -2.09795418776
+    },
+    {
+      "id": "feedback-195800058",
+      "seed": 195800058,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 10,
+      "sector": 1,
+      "start": [
+        0.249236243516,
+        0.034981703918
+      ],
+      "goal": [
+        0.144962214078,
+        -0.16774173535
+      ],
+      "yaw": -0.634871072169
+    },
+    {
+      "id": "feedback-195800059",
+      "seed": 195800059,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 11,
+      "sector": 2,
+      "start": [
+        0.331109985859,
+        0.037340343698
+      ],
+      "goal": [
+        0.300676586555,
+        -0.140116191643
+      ],
+      "yaw": 0.264401602278
+    },
+    {
+      "id": "feedback-195800060",
+      "seed": 195800060,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 12,
+      "sector": 3,
+      "start": [
+        0.086079900333,
+        0.09423228303
+      ],
+      "goal": [
+        0.227006698811,
+        0.109098900602
+      ],
+      "yaw": 2.856895540957
+    },
+    {
+      "id": "feedback-195800061",
+      "seed": 195800061,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 13,
+      "sector": 0,
+      "start": [
+        0.18299375,
+        0.164485667627
+      ],
+      "goal": [
+        0.257228567331,
+        -0.072444679397
+      ],
+      "yaw": -2.248657972669
+    },
+    {
+      "id": "feedback-195800062",
+      "seed": 195800062,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 14,
+      "sector": 1,
+      "start": [
+        0.259097905182,
+        0.148002060942
+      ],
+      "goal": [
+        0.184865818961,
+        -0.035868438915
+      ],
+      "yaw": -0.277310482539
+    },
+    {
+      "id": "feedback-195800063",
+      "seed": 195800063,
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "source": "sim",
+      "cell": 15,
+      "sector": 2,
+      "start": [
+        0.319612986966,
+        0.096009931113
+      ],
+      "goal": [
+        0.209819420515,
+        -0.150878305684
+      ],
+      "yaw": 0.063354205907
+    }
+  ],
+  "design": "64 одинаковых старта в том же порядке, отдельный Kit на ветку, один загруженный slots-4. Лежащая фигурка, вся площадь, расстояние до случайной цели от 140 мм.",
+  "intervention": "Один полный обзор из девяти кадров. В обеих ветках свежий кадр при t=0. При t=10..440 в frozen подаём снимок t=0 вместо новых RGB. q6 каждый раз измерены. Их шесть столбцов проекции обнулены в весах.",
+  "endpoint": "После одного подхода сравниваем пересечение, полное попадание и возврат, удержание и фактические команды. Никаких исключений по результату.",
+  "integrity": "Отдельно сверяем исходное состояние, весь обзор, первый прогноз 50×6, первые десять уставок, трек до следующего запроса, память и код времени. Несовпадение префикса лишает пару причинной интерпретации."
+}

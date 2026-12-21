@@ -1,0 +1,749 @@
+{
+  "split": "ba4cbf55c1befdb17e8f8e5381c9de6dfd6d4c5b9b5308ce315e6628010cadc1",
+  "frames": [
+    {
+      "uid": "flora-rabbit-real-20261123-172046:0",
+      "episode": 85,
+      "frame": 44,
+      "seed": 2000092
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-172046:0",
+      "episode": 85,
+      "frame": 133,
+      "seed": 2000181
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-172046:0",
+      "episode": 85,
+      "frame": 222,
+      "seed": 2000270
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-172046:0",
+      "episode": 85,
+      "frame": 311,
+      "seed": 2000359
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-172046:0",
+      "episode": 85,
+      "frame": 400,
+      "seed": 2000448
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-172046:0",
+      "episode": 85,
+      "frame": 489,
+      "seed": 2000537
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-172046:1",
+      "episode": 86,
+      "frame": 34,
+      "seed": 3000085
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-172046:1",
+      "episode": 86,
+      "frame": 104,
+      "seed": 3000155
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-172046:1",
+      "episode": 86,
+      "frame": 174,
+      "seed": 3000225
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-172046:1",
+      "episode": 86,
+      "frame": 243,
+      "seed": 3000294
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-172046:1",
+      "episode": 86,
+      "frame": 313,
+      "seed": 3000364
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-172046:1",
+      "episode": 86,
+      "frame": 383,
+      "seed": 3000434
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173752:1",
+      "episode": 87,
+      "frame": 44,
+      "seed": 7000107
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173752:1",
+      "episode": 87,
+      "frame": 132,
+      "seed": 7000195
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173752:1",
+      "episode": 87,
+      "frame": 220,
+      "seed": 7000283
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173752:1",
+      "episode": 87,
+      "frame": 309,
+      "seed": 7000372
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173752:1",
+      "episode": 87,
+      "frame": 397,
+      "seed": 7000460
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173752:1",
+      "episode": 87,
+      "frame": 485,
+      "seed": 7000548
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173752:2",
+      "episode": 88,
+      "frame": 43,
+      "seed": 8000109
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173752:2",
+      "episode": 88,
+      "frame": 129,
+      "seed": 8000195
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173752:2",
+      "episode": 88,
+      "frame": 215,
+      "seed": 8000281
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173752:2",
+      "episode": 88,
+      "frame": 301,
+      "seed": 8000367
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173752:2",
+      "episode": 88,
+      "frame": 387,
+      "seed": 8000453
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173752:2",
+      "episode": 88,
+      "frame": 473,
+      "seed": 8000539
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:0",
+      "episode": 89,
+      "frame": 56,
+      "seed": 9000125
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:0",
+      "episode": 89,
+      "frame": 168,
+      "seed": 9000237
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:0",
+      "episode": 89,
+      "frame": 280,
+      "seed": 9000349
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:0",
+      "episode": 89,
+      "frame": 392,
+      "seed": 9000461
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:0",
+      "episode": 89,
+      "frame": 504,
+      "seed": 9000573
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:0",
+      "episode": 89,
+      "frame": 616,
+      "seed": 9000685
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:1",
+      "episode": 90,
+      "frame": 43,
+      "seed": 10000115
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:1",
+      "episode": 90,
+      "frame": 129,
+      "seed": 10000201
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:1",
+      "episode": 90,
+      "frame": 215,
+      "seed": 10000287
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:1",
+      "episode": 90,
+      "frame": 301,
+      "seed": 10000373
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:1",
+      "episode": 90,
+      "frame": 387,
+      "seed": 10000459
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:1",
+      "episode": 90,
+      "frame": 473,
+      "seed": 10000545
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:2",
+      "episode": 91,
+      "frame": 32,
+      "seed": 11000107
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:2",
+      "episode": 91,
+      "frame": 98,
+      "seed": 11000173
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:2",
+      "episode": 91,
+      "frame": 163,
+      "seed": 11000238
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:2",
+      "episode": 91,
+      "frame": 229,
+      "seed": 11000304
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:2",
+      "episode": 91,
+      "frame": 294,
+      "seed": 11000369
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-173937:2",
+      "episode": 91,
+      "frame": 360,
+      "seed": 11000435
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:0",
+      "episode": 92,
+      "frame": 47,
+      "seed": 12000125
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:0",
+      "episode": 92,
+      "frame": 142,
+      "seed": 12000220
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:0",
+      "episode": 92,
+      "frame": 236,
+      "seed": 12000314
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:0",
+      "episode": 92,
+      "frame": 331,
+      "seed": 12000409
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:0",
+      "episode": 92,
+      "frame": 426,
+      "seed": 12000504
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:0",
+      "episode": 92,
+      "frame": 520,
+      "seed": 12000598
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:1",
+      "episode": 93,
+      "frame": 26,
+      "seed": 13000107
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:1",
+      "episode": 93,
+      "frame": 78,
+      "seed": 13000159
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:1",
+      "episode": 93,
+      "frame": 130,
+      "seed": 13000211
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:1",
+      "episode": 93,
+      "frame": 182,
+      "seed": 13000263
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:1",
+      "episode": 93,
+      "frame": 234,
+      "seed": 13000315
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:1",
+      "episode": 93,
+      "frame": 286,
+      "seed": 13000367
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:2",
+      "episode": 94,
+      "frame": 32,
+      "seed": 14000116
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:2",
+      "episode": 94,
+      "frame": 98,
+      "seed": 14000182
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:2",
+      "episode": 94,
+      "frame": 163,
+      "seed": 14000247
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:2",
+      "episode": 94,
+      "frame": 229,
+      "seed": 14000313
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:2",
+      "episode": 94,
+      "frame": 294,
+      "seed": 14000378
+    },
+    {
+      "uid": "flora-rabbit-real-20261123-174212:2",
+      "episode": 94,
+      "frame": 360,
+      "seed": 14000444
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:0",
+      "episode": 95,
+      "frame": 43,
+      "seed": 295000970
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:0",
+      "episode": 95,
+      "frame": 129,
+      "seed": 295001056
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:0",
+      "episode": 95,
+      "frame": 215,
+      "seed": 295001142
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:0",
+      "episode": 95,
+      "frame": 302,
+      "seed": 295001229
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:0",
+      "episode": 95,
+      "frame": 388,
+      "seed": 295001315
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:0",
+      "episode": 95,
+      "frame": 474,
+      "seed": 295001401
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:1",
+      "episode": 96,
+      "frame": 35,
+      "seed": 296000965
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:1",
+      "episode": 96,
+      "frame": 107,
+      "seed": 296001037
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:1",
+      "episode": 96,
+      "frame": 178,
+      "seed": 296001108
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:1",
+      "episode": 96,
+      "frame": 249,
+      "seed": 296001179
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:1",
+      "episode": 96,
+      "frame": 321,
+      "seed": 296001251
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:1",
+      "episode": 96,
+      "frame": 392,
+      "seed": 296001322
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:2",
+      "episode": 97,
+      "frame": 37,
+      "seed": 297000970
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:2",
+      "episode": 97,
+      "frame": 113,
+      "seed": 297001046
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:2",
+      "episode": 97,
+      "frame": 188,
+      "seed": 297001121
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:2",
+      "episode": 97,
+      "frame": 263,
+      "seed": 297001196
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:2",
+      "episode": 97,
+      "frame": 339,
+      "seed": 297001272
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:2",
+      "episode": 97,
+      "frame": 414,
+      "seed": 297001347
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:3",
+      "episode": 98,
+      "frame": 30,
+      "seed": 298000966
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:3",
+      "episode": 98,
+      "frame": 91,
+      "seed": 298001027
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:3",
+      "episode": 98,
+      "frame": 151,
+      "seed": 298001087
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:3",
+      "episode": 98,
+      "frame": 212,
+      "seed": 298001148
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:3",
+      "episode": 98,
+      "frame": 273,
+      "seed": 298001209
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:3",
+      "episode": 98,
+      "frame": 333,
+      "seed": 298001269
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:4",
+      "episode": 99,
+      "frame": 22,
+      "seed": 299000961
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:4",
+      "episode": 99,
+      "frame": 68,
+      "seed": 299001007
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:4",
+      "episode": 99,
+      "frame": 113,
+      "seed": 299001052
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:4",
+      "episode": 99,
+      "frame": 158,
+      "seed": 299001097
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:4",
+      "episode": 99,
+      "frame": 204,
+      "seed": 299001143
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:4",
+      "episode": 99,
+      "frame": 249,
+      "seed": 299001188
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:5",
+      "episode": 100,
+      "frame": 22,
+      "seed": 300000964
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:5",
+      "episode": 100,
+      "frame": 66,
+      "seed": 300001008
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:5",
+      "episode": 100,
+      "frame": 110,
+      "seed": 300001052
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:5",
+      "episode": 100,
+      "frame": 155,
+      "seed": 300001097
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:5",
+      "episode": 100,
+      "frame": 199,
+      "seed": 300001141
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:5",
+      "episode": 100,
+      "frame": 243,
+      "seed": 300001185
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:6",
+      "episode": 101,
+      "frame": 26,
+      "seed": 301000971
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:6",
+      "episode": 101,
+      "frame": 79,
+      "seed": 301001024
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:6",
+      "episode": 101,
+      "frame": 132,
+      "seed": 301001077
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:6",
+      "episode": 101,
+      "frame": 186,
+      "seed": 301001131
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:6",
+      "episode": 101,
+      "frame": 239,
+      "seed": 301001184
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:6",
+      "episode": 101,
+      "frame": 292,
+      "seed": 301001237
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:7",
+      "episode": 102,
+      "frame": 19,
+      "seed": 302000967
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:7",
+      "episode": 102,
+      "frame": 59,
+      "seed": 302001007
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:7",
+      "episode": 102,
+      "frame": 98,
+      "seed": 302001046
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:7",
+      "episode": 102,
+      "frame": 138,
+      "seed": 302001086
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:7",
+      "episode": 102,
+      "frame": 177,
+      "seed": 302001125
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:7",
+      "episode": 102,
+      "frame": 217,
+      "seed": 302001165
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:8",
+      "episode": 103,
+      "frame": 11,
+      "seed": 303000962
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:8",
+      "episode": 103,
+      "frame": 35,
+      "seed": 303000986
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:8",
+      "episode": 103,
+      "frame": 58,
+      "seed": 303001009
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:8",
+      "episode": 103,
+      "frame": 81,
+      "seed": 303001032
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:8",
+      "episode": 103,
+      "frame": 105,
+      "seed": 303001056
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:8",
+      "episode": 103,
+      "frame": 128,
+      "seed": 303001079
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:9",
+      "episode": 104,
+      "frame": 19,
+      "seed": 304000973
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:9",
+      "episode": 104,
+      "frame": 57,
+      "seed": 304001011
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:9",
+      "episode": 104,
+      "frame": 96,
+      "seed": 304001050
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:9",
+      "episode": 104,
+      "frame": 134,
+      "seed": 304001088
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:9",
+      "episode": 104,
+      "frame": 173,
+      "seed": 304001127
+    },
+    {
+      "uid": "flora-rabbit-real-20261210-172646:9",
+      "episode": 104,
+      "frame": 211,
+      "seed": 304001165
+    }
+  ],
+  "scale": [
+    25.365467071533203,
+    27.393646240234375,
+    31.050601959228516,
+    16.634450912475586,
+    36.21369934082031,
+    14.203556060791016
+  ],
+  "axes": [
+    "shoulder_pan.pos",
+    "shoulder_lift.pos",
+    "elbow_flex.pos",
+    "wrist_flex.pos",
+    "wrist_roll.pos",
+    "gripper.pos"
+  ],
+  "horizons": [
+    1,
+    10,
+    30
+  ],
+  "denoise": 10,
+  "seed": 42,
+  "batch": 40
+}

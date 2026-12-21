@@ -1,0 +1,37 @@
+{
+  "version": "cross-v1",
+  "n": 256,
+  "split": "test_anywhere",
+  "first": 70000,
+  "cases": "773fc066a65a1ff0a1c38adafad0826112c29f13bfde0922e64c6faf145f23aa",
+  "models": {
+    "cross-key4-yolo": {
+      "checkpoint": "key4",
+      "vision": "yolo-gpu-retry-aim",
+      "sha": "14e1d7f4b21e7c2a616115e965eb183faf9ba70ea47e8662b85846a2cb43d46c",
+      "code": "6e74fbdda1520c9957dd01b3cf646f17cef85bc3e4c2c7b1564e980b0aef66ce"
+    },
+    "cross-key4-marks": {
+      "checkpoint": "key4",
+      "vision": "landmarks-aim",
+      "sha": "14e1d7f4b21e7c2a616115e965eb183faf9ba70ea47e8662b85846a2cb43d46c",
+      "code": "925402be12cdcba5e1d303c05f5e201cb158493dd959ea1d099c48f32e9564c9"
+    },
+    "cross-flow2-yolo": {
+      "checkpoint": "flow2",
+      "vision": "yolo-gpu-retry-aim",
+      "sha": "6191e1002225df07da32440d06775ca4f981201ebe370b8873fc7a7546c301e5",
+      "code": "13eca711ec52c8b53884db68116bff4e074c3adb3671e634cbc44d3aaf20aad5"
+    },
+    "cross-flow2-marks": {
+      "checkpoint": "flow2",
+      "vision": "landmarks-aim",
+      "sha": "6191e1002225df07da32440d06775ca4f981201ebe370b8873fc7a7546c301e5",
+      "code": "445d99b49e8ce68c2db4d1be16e055d4d3cba50dd2fb4ef83556a3f2efec0700"
+    }
+  },
+  "objective": "One attempt per identical prescribed scene. Every reset counts, no intervention, no retries. Outcomes evaluated from full physics. Test success and full containment.",
+  "comparison": "These are complete policies trained on different data. Compare the two observation pipelines within each policy and separately report matched scene differences.",
+  "motivation": "flow2 selected on dev64, key4 inherited from primary, marksnet2 selected on 512 val scenes. Do not refit. Report nonidentical observations and all failures.",
+  "audit": "4f8a2586e1293fbe97d7b2867aca94468e4c263debf23b730d9391a2fc580948"
+}

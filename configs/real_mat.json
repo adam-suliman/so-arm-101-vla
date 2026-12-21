@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "model": "observed wrist plane, not metrology",
+  "lines": "experiments/real-ik-area-20261213/mat-lines.json",
+  "center_mm": [
+    267.949,
+    40.101
+  ],
+  "size_mm": [
+    310.181,
+    432.93
+  ],
+  "yaw_deg": 5.0339,
+  "points": 18,
+  "median_abs_error_mm": 4.318,
+  "max_abs_error_mm": 18.626
+}

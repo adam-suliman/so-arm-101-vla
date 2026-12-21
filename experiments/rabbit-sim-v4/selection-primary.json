@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "protocol_sha256": "80d18ba091d3b5ccfc47ed280a6aa27f3b20ba14e6ba29d47a5e8714df0ac01b",
+  "vision": "yolo-gpu-retry-aim",
+  "checkpoint": "key4",
+  "policy_sha256": "14e1d7f4b21e7c2a616115e965eb183faf9ba70ea47e8662b85846a2cb43d46c",
+  "files": {
+    "src/simv4_action.py": "ecc62c9c94d3d323e9f74bb22fbf7c42291696c99330c99a41aa560a737d66ae",
+    "src/simv4_cases.py": "be1a12bad84903dfdfc00aeb927bbb498ba74bfd7478ff33855e3a1bc4725c88",
+    "src/simv4_features.py": "20fced035ea4639704c3eff0dd756ae4e2639c97bceb0e1331e830e2be9d8829",
+    "src/simv4_manifest.py": "0c882ed9f9d16962a50ad3e6e2a5a1a69fcd85c59994546059bfdb0aa9709c26",
+    "src/simv4_render.py": "1c7be985e84f3765ed0e5524b7a4752c391753d7e29152a96f3e179985910a59",
+    "src/simv4_rgb.py": "836f6d461f6aefb4a25c661b16eed10504d87051143c87d0ea38d02852ccdec8",
+    "src/simv4_score.py": "da4d47a0c78aace3bb728448fda5f26c39080f42c3613cfd0d13b8b8f93371a3",
+    "src/simv4_wrist.py": "d57e4791920dc6a2384e5d74f1f29e139ba1de71a6aedbd308d03d105a85b90f",
+    "scripts/simv4_run.py": "de1b47d7de22e97615e684235d9ab442f5b7ea360bf2ed58e5387f9fd02246cb",
+    "scripts/simv4_physx.py": "b78f76677e47d2a9ddad151a2634d282dcc2f2cac473ce9ceecc7dc81009d0e7",
+    "scripts/simv4_predict.py": "8f99e554d5ecfe407a57ef675cc3e4a091cb0dbb6ec8ca5405e97eddd570c920",
+    "scripts/simv4_client.py": "989c7d6dd0f5a421d138f842ebec1653bb819df0e53f7a76a31bd32e9e021f56",
+    "scripts/simv4_smol.py": "42dd1ea8b62f058a0544335a69084ff56bc9cec706fc171c49cac44050201036",
+    "scripts/simv4_budget.py": "29782f0665c28f40cc98bac879a43c92d5941961b2beb2995927b12fb401e2dc",
+    "scripts/so101_kinematics.py": "18ba9b2a321b60acfa5fe90120559bf3222fcde3868ad2beab0311ff49e3dcda",
+    "src/rabbit_placement.py": "56666c8bf46a2e95c02aa45f93be12e58308a5a40542c7ec8aec2389b7b45236",
+    "configs/sim_workcell.json": "cfa38255b5b2e6d8c4a1008bc59a498603fd0db68f8741804f596febd17473e8",
+    "configs/sim_rabbit_vla_smooth.json": "cb830c1b08a96aaa97866d8a6d664f71df23a47a7f61d49bf1c4688efe7ec77c",
+    "src/rabbit_sim.py": "347cc9bb6e82b37210c086b965d0c9ae301272f8774ab3cfe966b6bbaaba991c",
+    "experiments/rabbit-real-v3-sim-v1/setup.json": "1de9bcccb0b0cf338e5306b838242ea761dc3171793415e8361d3247c34abb02",
+    "sim/so101_pick_place.usda": "ef596ed2d59c4e4738a10539f0d09374e39821b8f76f9b5b8b90baaa358d9cb5",
+    "sim/workcell.usda": "fd36f0583a01e1191bf64d3660968d0625ca161458ab3989d1e638e845f8bb63",
+    "sim/robot.usda": "6e270ef208d9d5f73d0135454f6ae023d8138fd9f074b6dc5375a08f7edb914c",
+    ".cache/simv4-render/raster_fast.dll": "c289948de79cb70bed87b2d9798843b5257e5cd306e5be63ea997ef72f1ca27c",
+    ".cache/simv4-render/scene.npz": "f391395a51f4d64e93eb29d25425c07c6af9361433a3db1204af4a430ceddaa5",
+    "experiments/rabbit-sim-v4/hull.json": "90b5841438c0da7f2d50b783d787fdb52ecd43d307fb387706d23bcb32332114",
+    "experiments/rabbit-sim-v4/benchmark.json": "ba93fa045c3c4d228617c1ae2682b5df967d56ab725d1d57cc16cac06bcd70be",
+    "experiments/rabbit-sim-v4/wide.json": "c80f29f0db008cc5a9fe43fcc7e5805dc7104d492b707731690a6613506307b4",
+    "experiments/rabbit-sim-v4-wrist/shape.json": "47c3d322ef8f816f87409bb686072eaba7a9b679f5c8f42e911d16a8efd575bc",
+    "src/simv4_yolo_retry.py": "f51fc38af43e4c1b5e5dd92d3f7db9b4b7e1d77dd53b37fd366354ebbec4f346",
+    "experiments/rabbit-sim-v4-rgb/weights.npz": "e45abafc14a640f4c7463d3852127bff3cdab51ca73ff91d29b090033a7f481c",
+    "src/simv4_multiface.py": "38e814c79e03588e30369465905e6ef7b8374ea2966bc29057dc991ae6fd35b0",
+    "experiments/rabbit-sim-v4-multiface/weights.npz": "f35701410af0c122f473010400909ecf806fb3a7290c6ca6ceae5f097d2a8ac4",
+    "src/simv4_yolo_torch.py": "2796cb09300102c65426b2bba898b22fc2beacdee082c1dd700886e064ce31ae",
+    "src/simv4_yolo.py": "e724b7baedf5d2fefd03bcbab476d053a0572049c7bbdf07a2631bff030437fa",
+    "models/rabbit-yolo26s-nms-v1/inference.json": "95834a1f0859e45a6dd7e2a430ce17c012fa82b70673d5fb5e0dde3f9302a7f6",
+    "experiments/rabbit-sim-v4-yolo/torchscript.json": "9113581b9073d379b255df95c92cc89f4e461962641c7e8cdb0e93561bb67b6d",
+    "experiments/rabbit-sim-v4-yolo/rabbit-yolo26s.torchscript": "f03f63183db230df348514579423eecdb456d25e2a6527ce1bd157ad52d82d74",
+    "src/simv4_aim.py": "3e659d0e3b68ed4d9860ce1d1895f83a35637b8acf4338cc4ced46990017139f",
+    "experiments/rabbit-sim-v4/aim.npz": "527c71e1368bfd6049be864de1610b0f4c8b0a1d828a2b9582371bb8f3286a79",
+    "outputs/rabbit-sim-v4/key4/info.json": "438b3c76da355550e7271711329b09b7d58dc0efa675847fb4a704b964441520",
+    "src/simv4_intent.py": "d7dae37c496aadc2a030c5298140556afd5e9add80f425c74d1e5b92917516af",
+    "scripts/simv4_pool.py": "98a6edbcdadd67f12bf9b43480bb190b633123382e75fba177f28f80e2791cf5",
+    "src/simv4_inner.py": "d142caf3b0a224f8c3e9c3188106c9c81c3992d2861d736ad322798f17f4e198",
+    "experiments/rabbit-sim-v4/inner_train.json": "245cbdc81bcc8a264df993ea7a5669b69a378b44891e9831d8ad4884b44e0ef8",
+    "experiments/rabbit-sim-v4/inner_aim.json": "1efb3cca3409b4b10abe8b3c563b3a7a3d3503a6e626af76535a0797b5a21e64",
+    "src/simv4_feedback.py": "5ef33d781f0a1267c5e5f8fd3fcfafcce1ba59eaea98a31613a7f4959fdc14ae",
+    "scripts/simv4_feedback_run.py": "f347c60da693be603814c17d127ed0700a4933dcda91fb823eb4ff51d66015de",
+    "src/simv4_support.py": "e13ecbb7a55646930b4832960a2c8ab3f47a99a9c066df3168d5770ae439f0e0",
+    "experiments/rabbit-sim-v4/supports.json": "cbcf50753903f43932dd981c150152a5131076b47a188d15f2cb3847ec6c2054",
+    "experiments/rabbit-sim-v4/supports-protocol.json": "2553fe0dd9df789c679ccf136288011843299e7550456772ab25b0aa0ceb0086",
+    "outputs/rabbit-sim-v4/keyset4/train-scenes.json": "08f9fba5998666fe35dac5956eda37893ec4ba4d23ec542db1344fca5c87047f",
+    "outputs/rabbit-sim-v4/keyset4/val-scenes.json": "ff52977369be5e0e0b2d865817dd088112fe7bc25138af849a9bef0ea89c66f1"
+  },
+  "evidence": {
+    "ry4dev": {
+      "audit_sha256": "8952ab2da92ab9e1e1c014744af19b8dedd40b4443be504498f4c91514f56581",
+      "n": 128,
+      "full": 128,
+      "success": 128
+    },
+    "ry4base": {
+      "audit_sha256": "ae30ff8cf6d9b64b31ab85350f6d0873f9c646ab43c81600fb5b1ce422ac2819",
+      "n": 96,
+      "full": 96,
+      "success": 96
+    },
+    "ry4far": {
+      "audit_sha256": "2819d11bf0eec514dba291df3a39cc905c1b06a308fe171c62d00467947c6e6b",
+      "n": 64,
+      "full": 64,
+      "success": 64
+    },
+    "ry4wide": {
+      "audit_sha256": "596343aaa8e6dc51923eb1847bdc333536e73de127e565371156103c6cb3094b",
+      "n": 96,
+      "full": 96,
+      "success": 96
+    },
+    "ry4flush": {
+      "audit_sha256": "165e16d904b836cb0766e36e4666c6b513b1cd34667edd4579551b8a323bb407",
+      "n": 96,
+      "full": 92,
+      "success": 94
+    },
+    "ry4near": {
+      "audit_sha256": "b158f9d5dd086609fc8de835d33eba9bf2c8beba46a2e987f6bb76003ebe81dc",
+      "n": 64,
+      "full": 64,
+      "success": 64
+    },
+    "ry4goal": {
+      "audit_sha256": "7ac9fa19f61777281f8626d9b98922d5c6882537f4b0c9d52080f9af731b33a6",
+      "n": 64,
+      "full": 63,
+      "success": 64
+    },
+    "rf4flush": {
+      "audit_sha256": "d48fa75bdb358e4c7ed0c6e8cfa7c11247c179264f57dc8e500a1c9a0fe591e8",
+      "n": 96,
+      "full": 92,
+      "success": 95
+    },
+    "rf4edge": {
+      "audit_sha256": "4b937cabd2ffa51584e20bb9db85912510e752f57ee6e034fc594d8514945f12",
+      "n": 96,
+      "full": 95,
+      "success": 95
+    },
+    "rf4hide": {
+      "audit_sha256": "7ec8aba70b3bd96cb404df80b6e572b741c1da2bc63beac35962a357275e357c",
+      "n": 32,
+      "full": 32,
+      "success": 32
+    },
+    "rf4loss": {
+      "audit_sha256": "ab7f6c6ff862b65a675a516ab065f818236b68132eeb7245ae55f297ee12b57a",
+      "n": 24,
+      "full": 24,
+      "success": 24
+    },
+    "rf4lost": {
+      "audit_sha256": "bc964bd7ed143cbe18eff89f789bf4bdfc52ca5c8c94b1563313504eff07f1c3",
+      "n": 48,
+      "full": 48,
+      "success": 48
+    },
+    "rf4any": {
+      "audit_sha256": "f24778002ac47651b2e07792886a8afaedda0c71dc92e0e6ab570aaf1a64d311",
+      "n": 48,
+      "full": 47,
+      "success": 48
+    }
+  },
+  "candidate": "primary"
+}

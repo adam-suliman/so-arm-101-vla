@@ -8,3 +8,9 @@
 *.gif binary
 *.npz binary
 *.gz binary
+# Experiment manifests refer to exact bytes, including line endings.
+*.json -text whitespace=cr-at-eol
+*.csv -text whitespace=cr-at-eol
+*.txt -text whitespace=cr-at-eol
+*.usda -text whitespace=cr-at-eol,-blank-at-eof
+configs/flora_rabbit_asset.json -text whitespace=cr-at-eol,-blank-at-eof

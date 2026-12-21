@@ -1,0 +1,137 @@
+{
+  "schema": "camera-pairs-1",
+  "split": "test_anywhere",
+  "start": 145000,
+  "n": 128,
+  "cases": "37f4b46923d29b1fb29243d8aa7c6abe931900a4cccd3490c9636ef9b56686a9",
+  "profile": "simv4-appearance-1",
+  "limits": {
+    "mild": {
+      "mm": [
+        0.25,
+        0.8
+      ],
+      "deg": [
+        0.1,
+        0.3
+      ],
+      "ev": [
+        0.1,
+        0.2
+      ],
+      "wb": [
+        0.015,
+        0.035
+      ],
+      "gradient": [
+        0.02,
+        0.04
+      ],
+      "read": [
+        0.00035,
+        0.0007
+      ],
+      "shot": [
+        4e-05,
+        0.0001
+      ]
+    },
+    "strong": {
+      "mm": [
+        1.5,
+        3.0
+      ],
+      "deg": [
+        0.6,
+        1.2
+      ],
+      "ev": [
+        0.45,
+        0.75
+      ],
+      "wb": [
+        0.06,
+        0.12
+      ],
+      "gradient": [
+        0.08,
+        0.16
+      ],
+      "read": [
+        0.001,
+        0.002
+      ],
+      "shot": [
+        0.00035,
+        0.00085
+      ]
+    }
+  },
+  "variants": {
+    "camera-six-clean": {
+      "engine": "six",
+      "effect": "clean",
+      "level": "mild",
+      "conditions": "90ae79f01f44545316aab6bfceea321a2fe26fa3638166465a9a79486b73042e"
+    },
+    "camera-six-combined": {
+      "engine": "six",
+      "effect": "combined",
+      "level": "mild",
+      "conditions": "f37c14e026ff1d15940059451eb28d6891d2693706247ef934f0aec818c8c33e"
+    },
+    "camera-six-combined2": {
+      "engine": "six",
+      "effect": "combined",
+      "level": "strong",
+      "conditions": "d6566cfb47188c8c095fa8f31b2e4aaf5602629cc3fc6d9b3f850af6777ec383"
+    },
+    "camera-balance-combined": {
+      "engine": "balance",
+      "effect": "combined",
+      "level": "mild",
+      "conditions": "f37c14e026ff1d15940059451eb28d6891d2693706247ef934f0aec818c8c33e"
+    },
+    "camera-balance-combined2": {
+      "engine": "balance",
+      "effect": "combined",
+      "level": "strong",
+      "conditions": "d6566cfb47188c8c095fa8f31b2e4aaf5602629cc3fc6d9b3f850af6777ec383"
+    },
+    "camera-cal-clean": {
+      "engine": "cal",
+      "effect": "clean",
+      "level": "mild",
+      "conditions": "90ae79f01f44545316aab6bfceea321a2fe26fa3638166465a9a79486b73042e"
+    },
+    "camera-cal-combined": {
+      "engine": "cal",
+      "effect": "combined",
+      "level": "mild",
+      "conditions": "f37c14e026ff1d15940059451eb28d6891d2693706247ef934f0aec818c8c33e"
+    },
+    "camera-cal-combined2": {
+      "engine": "cal",
+      "effect": "combined",
+      "level": "strong",
+      "conditions": "d6566cfb47188c8c095fa8f31b2e4aaf5602629cc3fc6d9b3f850af6777ec383"
+    },
+    "camera-base-combined2": {
+      "engine": "base",
+      "effect": "combined",
+      "level": "strong",
+      "conditions": "d6566cfb47188c8c095fa8f31b2e4aaf5602629cc3fc6d9b3f850af6777ec383"
+    },
+    "camera-marks-combined2": {
+      "engine": "marks",
+      "effect": "combined",
+      "level": "strong",
+      "conditions": "d6566cfb47188c8c095fa8f31b2e4aaf5602629cc3fc6d9b3f850af6777ec383"
+    }
+  },
+  "evaluation": "All starts, same key4 and full 9-view scan, original feedback with at most one retry. Primary endpoint is physical lift, release, settled overlap and measured return on strong combined shift with the calibrated visual front end. Secondary full plus return.",
+  "question": "How large is the paired change from illumination balancing, then camera refitting? Check clean-scene regression and compare to independent learned landmark vision on strong. Different outcomes can change subsequent solver state. Measure exact first RGB equality.",
+  "unknowns": "Synthetic nuisance distribution only. Does not quantify real robot performance or RTX.",
+  "primary": "camera-cal-combined2",
+  "selection": "Freeze weights and algorithms before first evaluation. Reference six uses the extended rest-state regressor. Base uses original key4 front end."
+}

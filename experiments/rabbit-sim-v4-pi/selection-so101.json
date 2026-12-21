@@ -1,0 +1,258 @@
+{
+  "selected": "readout",
+  "scores": {
+    "base": {
+      "n": 5,
+      "success": 0,
+      "full": 0,
+      "contact": 2,
+      "lift": 0,
+      "release": 0,
+      "settled": 0,
+      "success_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        0.43448246478316127
+      ],
+      "counts": {
+        "no_contact": 3,
+        "no_lift": 2
+      },
+      "initial_max_diff_deg": [
+        0.05600413609951955,
+        1.3152246416722404,
+        0.01710748943676631,
+        0.05100785272165522,
+        0.002086955567226552,
+        0.00022881133719542717
+      ],
+      "outcomes": [
+        "no_contact",
+        "no_lift",
+        "no_lift",
+        "no_contact",
+        "no_contact"
+      ],
+      "source": "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/fixed-val-base.npz",
+      "source_sha256": "fa29779630f5f03909ae7510423c7821e167e481aca2f63d68f3b17f4517cf47",
+      "engine": "outputs/rabbit-sim-v4/so101_val_base",
+      "rows_sha256": "3af67ed7c7d96701399474d6b0607b60de46a9784af4bd13f8a7108a4cbc9b45",
+      "descend_median_mm": 23.501919616925004
+    },
+    "adapted": {
+      "n": 5,
+      "success": 1,
+      "full": 0,
+      "contact": 1,
+      "lift": 1,
+      "release": 1,
+      "settled": 4,
+      "success_rate": 0.2,
+      "wilson_95": [
+        0.036224108632431626,
+        0.6244653702374652
+      ],
+      "counts": {
+        "no_contact": 4,
+        "partial": 1
+      },
+      "initial_max_diff_deg": [
+        0.05600413609951955,
+        1.3152246416722404,
+        0.01710748943676631,
+        0.05100785272165522,
+        0.002086955567226552,
+        0.00022881133719542717
+      ],
+      "outcomes": [
+        "no_contact",
+        "no_contact",
+        "partial",
+        "no_contact",
+        "no_contact"
+      ],
+      "source": "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/fixed-val-adapted.npz",
+      "source_sha256": "a3d6699b1509e595594f75ad186191a12067530cc585aea0d420d0b21e87f518",
+      "engine": "outputs/rabbit-sim-v4/so101_val_adapted",
+      "rows_sha256": "81209b19a7726937a92c2f82e594745189e5eff7ed3ada8e94a20a40f1b2e09c",
+      "descend_median_mm": 64.00312112173356
+    },
+    "readout": {
+      "n": 5,
+      "success": 3,
+      "full": 2,
+      "contact": 5,
+      "lift": 3,
+      "release": 3,
+      "settled": 5,
+      "success_rate": 0.6,
+      "wilson_95": [
+        0.23072428127601946,
+        0.8823792257673483
+      ],
+      "counts": {
+        "partial": 1,
+        "full": 2,
+        "no_lift": 2
+      },
+      "initial_max_diff_deg": [
+        0.05600413609951955,
+        1.3152246416722404,
+        0.01710748943676631,
+        0.05100785272165522,
+        0.002086955567226552,
+        0.00022881133719542717
+      ],
+      "outcomes": [
+        "partial",
+        "full",
+        "full",
+        "no_lift",
+        "no_lift"
+      ],
+      "source": "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/fixed-val-readout.npz",
+      "source_sha256": "a70c2fd4f977f56f7034bbeae4951b6ee3e70b18b058c61addb179e35e76f98a",
+      "engine": "outputs/rabbit-sim-v4/so101_val_readout",
+      "rows_sha256": "95eb9333e706f84b6d16d78001cb15de15a2783f26d65a1ffbb0350a8f348ca0",
+      "descend_median_mm": 14.5328956669831
+    },
+    "hybrid": {
+      "n": 5,
+      "success": 5,
+      "full": 5,
+      "contact": 5,
+      "lift": 5,
+      "release": 5,
+      "settled": 5,
+      "success_rate": 1.0,
+      "wilson_95": [
+        0.5655175352168388,
+        1.0
+      ],
+      "counts": {
+        "full": 5
+      },
+      "initial_max_diff_deg": [
+        0.05600413609951955,
+        1.3152246416722404,
+        0.01710748943676631,
+        0.05100785272165522,
+        0.002086955567226552,
+        0.00022881133719542717
+      ],
+      "outcomes": [
+        "full",
+        "full",
+        "full",
+        "full",
+        "full"
+      ],
+      "source": "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/spatial/fixed-val-hybrid.npz",
+      "source_sha256": "c1ab5b829ecb3124a9b2b2c66aadc447dc724c2addfbda780fa1f2fff631bf7e",
+      "engine": "outputs/rabbit-sim-v4/so101_val_hybrid",
+      "rows_sha256": "86353d081f85a2de78fd84298122781d3b214f481a91133ba66605dc05c1ba62"
+    },
+    "geometry": {
+      "n": 5,
+      "success": 5,
+      "full": 5,
+      "contact": 5,
+      "lift": 5,
+      "release": 5,
+      "settled": 5,
+      "success_rate": 1.0,
+      "wilson_95": [
+        0.5655175352168388,
+        1.0
+      ],
+      "counts": {
+        "full": 5
+      },
+      "initial_max_diff_deg": [
+        0.05600413609951955,
+        1.3152246416722404,
+        0.01710748943676631,
+        0.05100785272165522,
+        0.002086955567226552,
+        0.00022881133719542717
+      ],
+      "outcomes": [
+        "full",
+        "full",
+        "full",
+        "full",
+        "full"
+      ],
+      "source": "outputs/rabbit-sim-v4-pi/spatial/fixed-val-geometry.npz",
+      "source_sha256": "eadac7fbb9116ee921f00af0d2af14db640594c8c44f4746078cfcf6cdd361aa",
+      "engine": "outputs/rabbit-sim-v4/pi_spatial_val1",
+      "rows_sha256": "c29d366bb0c3a137f2cd8ef33532ac7c70615aa07fda398c5c0c9521eaab598f"
+    },
+    "pan_mean": {
+      "n": 5,
+      "success": 1,
+      "full": 0,
+      "contact": 4,
+      "lift": 2,
+      "release": 2,
+      "settled": 5,
+      "success_rate": 0.2,
+      "wilson_95": [
+        0.036224108632431626,
+        0.6244653702374652
+      ],
+      "counts": {
+        "no_lift": 2,
+        "miss": 1,
+        "partial": 1,
+        "no_contact": 1
+      },
+      "initial_max_diff_deg": [
+        0.05600413609951955,
+        1.3152246416722404,
+        0.01710748943676631,
+        0.05100785272165522,
+        0.002086955567226552,
+        0.00022881133719542717
+      ],
+      "outcomes": [
+        "no_lift",
+        "miss",
+        "partial",
+        "no_contact",
+        "no_lift"
+      ],
+      "source": "outputs/rabbit-sim-v4-pi/controls/fixed-val-pan_mean.npz",
+      "source_sha256": "8b6f8e8f63c45e02e48cb5013f3d1c66fbf1ab44f16093bbc6900f2c4911649a",
+      "engine": "outputs/rabbit-sim-v4/pi_pan_val1",
+      "rows_sha256": "2ad9a8d7b119103bf079215230845c625a39b1486775bbc77dde386db97af758"
+    }
+  },
+  "frozen_sha256": {
+    "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/deploy.json": "293685d9e6a51eb624f53925c1c9eea52158a25fdf02b224bcae0ce97351fe41",
+    "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/keys.npz": "3596fb097bfd064c6dcda7f0873f2ccf92bbeda3fbec4aa6e821976f18110df0",
+    "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/flow-delta.npz": "a49de5e9b75651ddbdbbe299f7c6cca55f621a2e635bec3e7f17c7b210ab848c",
+    "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/spatial/weights.npz": "9dedfe58feefb86588bf2788956c07414f87a68177937981381afd3d4d8642f2",
+    "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/spatial/weights.json": "7a1b074626a4fe198316ce27939a132788c5a69eda41322229b1902964e49e9f",
+    "outputs/rabbit-sim-v4-pi/spatial/weights.npz": "f28f1f09f7d48b2f264a58a22c49729cf5910004d800b43ac694e06a3af78bbc",
+    "outputs/rabbit-sim-v4-pi/spatial/weights.json": "ec4ee949ceddd6ccf3d6f6adb9d74e0c5a0a89a36607c6ae8e2fa5d6afde1194",
+    "scripts/simv4_pi_predict.py": "668888da7950ee5c29049314916292098189ffb356e67899788b4da7753207ee",
+    "scripts/simv4_pi_flow.py": "e88f73b38163fef754905927c423f33b919a3980601e63da2bbd58b29c391750",
+    "scripts/simv4_pi_spatial.py": "11b1323bbad45b784b43126d28162e3034d2c1c21573a6090cefaeb1af0e7a9a",
+    "scripts/simv4_pi_geometry.py": "9aadf717b1bbf721e545d0e8b930c4cb4ac6246e39ee53d7b21e50a03ae54002",
+    "scripts/simv4_pi_stream.py": "6165c8051379e9cf1cca4bd448d67a9a2c1e8056fecacfb6386ffe5559062cfa",
+    "scripts/simv4_pi_so101.py": "d91524e26283ab95a24359cdc3fc18fcebeec7223605aaaa76aea7e4112d18d5",
+    "scripts/simv4_pi_controls.py": "b943bddf8afdd6bb67e7ee85013ea7766b650a605fc09416264f07c93209af64",
+    "outputs/rabbit-sim-v4-pi/controls/pan-mean.npz": "8c08818bf7f8d8e8d351e49c808e42bde6931787c1b575954f53ec0e778c058f"
+  },
+  "model": "so101",
+  "validation_condition": "five_historical_wrist_views_reconstructed_object_and_home",
+  "rank": [
+    "max_success",
+    "max_lift",
+    "min_descend_fk_median_mm"
+  ],
+  "model_sha256": "16c1bbbb9ea55315dafb5d793e08818844bd9ebb8b14bd05bb6eb693da6439e5",
+  "seed": 1219047,
+  "eval_batch": 2
+}

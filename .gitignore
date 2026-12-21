@@ -1,0 +1,52 @@
+# Local Python environments and caches
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Local credentials; a documented example may be tracked
+.env
+.env.*
+!.env.example
+
+# Large local datasets and experiment artifacts
+/data/
+/datasets/
+/checkpoints/
+/models/*
+!/models/rabbit-yolo26s-nms-v1/
+/models/rabbit-yolo26s-nms-v1/*
+!/models/rabbit-yolo26s-nms-v1/inference.json
+/outputs/
+/runs/
+/videos/
+/wandb/
+/cache/
+/.cache/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.torchscript
+*.onnx
+*.mp4
+*.mkv
+*.avi
+*.log
+*.npz
+!tests/fixtures/*.npz
+
+# Machine-specific files
+Thumbs.db
+.DS_Store
+
+# USB port assignments on this computer
+/configs/hardware.local.json
+
+# Pinned upstream simulation assets (scripts/fetch_leisaac_assets.py)
+/sim/vendor/

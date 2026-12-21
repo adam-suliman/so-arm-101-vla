@@ -1,0 +1,498 @@
+{
+  "schema": "clearance-reference-1",
+  "files": {
+    "experiments/rabbit-sim-v4-clearance/links.json": "8ff8ba5233ed1e50222e2b37ee942fec87d0d2293fd763c9d96dec4359698e86",
+    "scripts/simv4_clearance_reference.py": "5f0ea882d3a790276318692ac379640fe41c117f53f31119b3773e03fa672e7c",
+    "scripts/simv4_clearance_rgb_check.py": "906de4dadda7851559b3ca48bb4e0ef87f8ec123617e21668b1ac7869782162f",
+    "experiments/rabbit-sim-v4/teacher_reference.py": "3fc41d20f6d510e92757943cf48b6bba2f27a7d382c49cfa42f4e1a55723d5ca",
+    "experiments/rabbit-sim-v4/inner_train.json": "245cbdc81bcc8a264df993ea7a5669b69a378b44891e9831d8ad4884b44e0ef8",
+    "experiments/rabbit-sim-v4/local7.json": "4db35d4af13821104fcaf7d19faf91a28a3ef473b7c6782e48f098bdd4f9ae7a",
+    "src/rabbit_sim.py": "347cc9bb6e82b37210c086b965d0c9ae301272f8774ab3cfe966b6bbaaba991c",
+    "scripts/simv4_teacher.py": "2b386dcd1bd1c67befe389cce7985677040fdd28456ccf0dc9b646076c362601",
+    "scripts/simv4_inner_train.py": "3b121365ca3e5d2e7896ff8ed289146d37bb3eed356dc70835c3037c52232d53",
+    "scripts/simv4_horizon_collect.py": "e4916b996d4edfd7ec61f1ba001309b11d3ea4a127be0d70c7fdeadb4b5563a5",
+    "scripts/simv4_direct_profile.py": "d5b8466537d9abadaba5c9a5044fcd4e1bd7077059e23add7bd2cdd31f0d12b5",
+    "src/simv4_action.py": "ecc62c9c94d3d323e9f74bb22fbf7c42291696c99330c99a41aa560a737d66ae",
+    "src/simv4_cases.py": "be1a12bad84903dfdfc00aeb927bbb498ba74bfd7478ff33855e3a1bc4725c88",
+    "src/simv4_inner.py": "d142caf3b0a224f8c3e9c3188106c9c81c3992d2861d736ad322798f17f4e198",
+    "src/simv4_horizon.py": "8dcdb5defd479cfc11ed86b5750b6fac7971e0ede2e68810fbcdd901fcb52182",
+    "src/simv4_wrist.py": "d57e4791920dc6a2384e5d74f1f29e139ba1de71a6aedbd308d03d105a85b90f"
+  },
+  "training": "6801f44d8c5ef029d51eb11365757acc59033c37aedffb76ba4cee51124c2b63",
+  "neutral_rad": 0.43,
+  "verified": [
+    {
+      "id": "extreme_train-000000",
+      "mode": 0,
+      "sha": "0ef1b1b94e7a5461f74a3ac372af56eb7a6cecb82b5950ce1322104f335c3a7c",
+      "geometry_valid": true,
+      "max_rad": 2.220446049250313e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000032",
+      "mode": 0,
+      "sha": "fd19ae41645f4e5999d1564c8895a766dab98fef4d5831b5f11e15ba02902373",
+      "geometry_valid": true,
+      "max_rad": 5.551115123125783e-17,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000064",
+      "mode": 0,
+      "sha": "effb37644029eff7ca347b2d9d37978008fd8724f8b212809ab59150cfe564fb",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000096",
+      "mode": 0,
+      "sha": "1554fa0296f22a381cd940ff6387077840ec157d1ea8fb1cd2e2e1c8c72db419",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000128",
+      "mode": 0,
+      "sha": "1cadff712d9cbd79b06921feb9e995b403127c2dcafd6703e19753efd1606d8d",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000160",
+      "mode": 0,
+      "sha": "6af3007f769021bf5bce077c93b25b21bcd27840824239c1f7b3b44b8c9c7d0b",
+      "geometry_valid": true,
+      "max_rad": 5.551115123125783e-17,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000192",
+      "mode": 0,
+      "sha": "86f972515ecf15d0de99b1b42b96e583ca5317d48d9e57f8954512774f10e322",
+      "geometry_valid": true,
+      "max_rad": 5.551115123125783e-17,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000224",
+      "mode": 0,
+      "sha": "457691f3cdfb513b1babb89026642a31109816c75a2f51fcb39358d792df4d52",
+      "geometry_valid": true,
+      "max_rad": 5.551115123125783e-17,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000256",
+      "mode": 0,
+      "sha": "bfbd29950666e8062a6fb9f7215c408c8f16b78e4c72e55955553fbfbe1ddc24",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000288",
+      "mode": 0,
+      "sha": "281b69231573c8cc460e6833371749f8cb546fcbb546cf670449aa9bd3d914f9",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000320",
+      "mode": 0,
+      "sha": "7bfe5f3e1d60a34d384498b51cf5ddb19e1babb8e5d191fba11a3dbc72f0b749",
+      "geometry_valid": true,
+      "max_rad": 2.220446049250313e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000352",
+      "mode": 0,
+      "sha": "c50856016d90f3d417b297f12425b52299d7b18e4facbd94a466704a48087895",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000384",
+      "mode": 0,
+      "sha": "3554982e7bddc76075904d871b85535533b6a41b8b3ebaed1928b9b6a09ebd66",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000416",
+      "mode": 0,
+      "sha": "247d43ad82597a76db733395a42bbd0f19d5f991e4d3a128bfdb5eac53c19838",
+      "geometry_valid": true,
+      "max_rad": 2.220446049250313e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000448",
+      "mode": 0,
+      "sha": "d153a4617f8d3a6103a917cdf7e07b99affa4f825e3db69e76621f685bb458d3",
+      "geometry_valid": true,
+      "max_rad": 5.551115123125783e-17,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000480",
+      "mode": 0,
+      "sha": "408b4bc0091d676cb321bfc8373d725303f9e55caf97c7df7ff617bb2acbd150",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000512",
+      "mode": 0,
+      "sha": "78ed9f1b8b76ff1cd0870e3e970356b70efaf429956293c72afe84df7789b842",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000544",
+      "mode": 0,
+      "sha": "fca9f2fb74f2048d904e95910392d5a8ff74b9ff27a987a9d296c837d5a60a5c",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000576",
+      "mode": 0,
+      "sha": "b3b6aa705cd94fe074859370d862a6ec35332d59dcaf72d78f93517c7770cc4a",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000608",
+      "mode": 0,
+      "sha": "78b4af66c793628c67e60207eb650671e0c3c0c97dcd76c35d884a42e1b68a89",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000640",
+      "mode": 0,
+      "sha": "74a3785a3d42d9822bea6f9d4e51ff02900069d261694e01d81a758d69ca0f56",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000669",
+      "mode": 1,
+      "sha": "d076721b8384ec5b1214d6fd14ba8f31c1e55579a53947baa0a0e62e147fc10a",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000672",
+      "mode": 0,
+      "sha": "f312dd11e01e341405821c0fdc0dd9b4705aa2d38b15c829ee291cc60f63c043",
+      "geometry_valid": true,
+      "max_rad": 5.551115123125783e-17,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000704",
+      "mode": 0,
+      "sha": "0055a7368694fe1ef80e15d45cab36b460d6d497365ce33b13447b77d9640cfb",
+      "geometry_valid": true,
+      "max_rad": 2.220446049250313e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000736",
+      "mode": 0,
+      "sha": "c83086faf4dd780172dcf6f971ee827cdda5f0b5dc36f6e42bb9de867c7101f9",
+      "geometry_valid": true,
+      "max_rad": 2.220446049250313e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000768",
+      "mode": 0,
+      "sha": "a722325d1f94d882c3d441c4c40228a0a6e244b2b7e6cc5d6c6d23bc40b409fd",
+      "geometry_valid": true,
+      "max_rad": 5.551115123125783e-17,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000796",
+      "mode": 1,
+      "sha": "a7889793b57f3db44018ab65e61b534d202b8fcdc6465bfc6143ccc0365a52e1",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000800",
+      "mode": 0,
+      "sha": "f002a287bd567cabeb8865ada32fce6e4acda8fd2e3f5bdc5f5f8c49e514f7e8",
+      "geometry_valid": true,
+      "max_rad": 5.551115123125783e-17,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000832",
+      "mode": 0,
+      "sha": "09b31506748299a7f914e7ac3f11102958799321b0be0b5ec8795134e28a785f",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000864",
+      "mode": 0,
+      "sha": "71667b17e5faaabe3255ceea2b20e14be16f5282906318de516a9c89e31cc0c4",
+      "geometry_valid": true,
+      "max_rad": 2.220446049250313e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000896",
+      "mode": 0,
+      "sha": "187926c9236412ae17c17fc2769dbe3aaa8f8b68fb1cbdcebcc5fcf16ba35e32",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000928",
+      "mode": 0,
+      "sha": "eb06df5f3c8ef9cea613daac5698aded51079dd2a11e4695830d86e9ff4f6240",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000960",
+      "mode": 0,
+      "sha": "be1f656f3c4b5d323a51c69bd55e0ddd86512bb1b66fb0b0d007c83580139246",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-000992",
+      "mode": 0,
+      "sha": "df13526372e33599a63131f582db9d1a7fb3170746a9ec99947ce7f98da1da59",
+      "geometry_valid": true,
+      "max_rad": 2.220446049250313e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-001024",
+      "mode": 0,
+      "sha": "d578d7a57f177664931060b2e72915042793625be4723113d943aa0eac7a70b2",
+      "geometry_valid": true,
+      "max_rad": 5.551115123125783e-17,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-001033",
+      "mode": 1,
+      "sha": "4275bcc0ea26897e44eba7416fb47a9e0481f1039ab03bdba92d2818f97829b5",
+      "geometry_valid": true,
+      "max_rad": 2.220446049250313e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-001056",
+      "mode": 0,
+      "sha": "10518567b57a7d13b58522dcfa9b17ae7f40514cbfb96f3f957258d6c4d31d9d",
+      "geometry_valid": true,
+      "max_rad": 2.220446049250313e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-001088",
+      "mode": 0,
+      "sha": "91464a858f99d687c408102cda5f7bcf99f578de12774999620f42df64b2d0c7",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_train-001120",
+      "mode": 0,
+      "sha": "d5d26181dab2e1c9f56da2011e542902c180c38275f2c06e8d3d540b28ca4695",
+      "geometry_valid": true,
+      "max_rad": 5.551115123125783e-17,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_edges-000000",
+      "mode": 0,
+      "sha": "241e3d67940d66dfc8deca13a0b7ef41128b18791df14bd67a46948494f915f8",
+      "geometry_valid": true,
+      "max_rad": 5.551115123125783e-17,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_edges-000015",
+      "mode": 1,
+      "sha": "b1f323562f66501d53c81ee4ee81f50fb1eb61df14264706cfadad86782dc62a",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_edges-000032",
+      "mode": 0,
+      "sha": "1aacc2938c53dac6da2524cdb9e2a0e99eb1c56616ae5fd16b102386e0b6f1fe",
+      "geometry_valid": true,
+      "max_rad": 2.220446049250313e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_edges-000064",
+      "mode": 0,
+      "sha": "98b1000ac1043e7ba58c8fab87e6c5aae3d88bf11cfdc8ec96070eda9d48ccc2",
+      "geometry_valid": true,
+      "max_rad": 5.551115123125783e-17,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_edges-000096",
+      "mode": 0,
+      "sha": "5ce88293efa1d69f3066eb7327f887740c75cc80f8e265368c75403d5ba6fea6",
+      "geometry_valid": true,
+      "max_rad": 2.220446049250313e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_edges-000128",
+      "mode": 0,
+      "sha": "b9b34dbc8cfea8dc763c51302c65199a1be1fafdf7f869b7c90237a957bacea8",
+      "geometry_valid": true,
+      "max_rad": 2.220446049250313e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_edges-000160",
+      "mode": 0,
+      "sha": "369fd76c002204ef325aac078c365172cd2eafc8fce5248b5844e9b91648b1aa",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_edges-000192",
+      "mode": 0,
+      "sha": "01075cec412fccee4d6e95d686567b9cb9e649d1ef1948f5f6ed8a5b3e3ee02c",
+      "geometry_valid": true,
+      "max_rad": 5.551115123125783e-17,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_edges-000224",
+      "mode": 0,
+      "sha": "24e741080b73d551776a22ee3a7e66557272a610afc41397984679f9cd5a51c5",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_edges-000256",
+      "mode": 0,
+      "sha": "61722265fb5f60a705a189852c59272074dd770ba1dbbb1dc21f46246e3c6f22",
+      "geometry_valid": true,
+      "max_rad": 5.551115123125783e-17,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_edges-000288",
+      "mode": 0,
+      "sha": "21e48054d96cf322c77e5340e5b1a58d2345b235fb0eceeccc94a3d85cbb7b80",
+      "geometry_valid": true,
+      "max_rad": 2.7755575615628914e-17,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_edges-000320",
+      "mode": 0,
+      "sha": "554aa3fad92c3a4db8ccf72de1bf73940191800ece4aeb889041151cd6c5f3ec",
+      "geometry_valid": true,
+      "max_rad": 1.1102230246251565e-16,
+      "command_rad": 0.0,
+      "exact": true
+    },
+    {
+      "id": "extreme_edges-000352",
+      "mode": 0,
+      "sha": "f55a8603587187f60f76e6eead915f1327feb6e1154af6857813fb1fd442c77f",
+      "geometry_valid": true,
+      "max_rad": 5.551115123125783e-17,
+      "command_rad": 0.0,
+      "exact": true
+    }
+  ],
+  "omitted": [],
+  "modes": {
+    "0": 48,
+    "1": 4
+  }
+}

@@ -1,0 +1,713 @@
+{
+  "schema": "clearance-timing-1",
+  "scope": "descriptive, first scan only",
+  "script": "da2f6ccd43c636a3a8140b06c1d5db7626b4027bc5dfcd077c1220cbd3df7b60",
+  "pair": "a13d66d7edaaa0e698e2bea60d0ae994cbcc2f8a5f357fe143cbbff4ad6e9b17",
+  "ends_exclusive": [
+    21,
+    42,
+    67,
+    90,
+    111,
+    133,
+    154,
+    178,
+    201
+  ],
+  "layouts": {
+    "original": {
+      "overall": {
+        "n": 256,
+        "moved": 120,
+        "shoulder": 121,
+        "links": {
+          "shoulder": 121
+        },
+        "shoulder_without_gt1": 1,
+        "gt1_without_shoulder": 0,
+        "gt1_before_shoulder": 0,
+        "silent_fingers_at_gt1": 120,
+        "by_first_station": {
+          "4": 24,
+          "1": 8,
+          "2": 48,
+          "6": 13,
+          "5": 6,
+          "3": 21,
+          "8": 1
+        },
+        "before_impact_mm": {
+          "n": 121,
+          "minimum": 0.0,
+          "median": 0.0011602517186929165,
+          "p95": 0.002318273099910803,
+          "maximum": 0.0026769560547403853
+        },
+        "lag_ticks": {
+          "n": 120,
+          "minimum": 0,
+          "median": 2.0,
+          "p95": 23.049999999999997,
+          "maximum": 34
+        },
+        "max_exposure_mm": {
+          "n": 256,
+          "minimum": 0.0,
+          "median": 0.0015723168772330603,
+          "p95": 32.40290272453195,
+          "maximum": 41.54365729590136
+        },
+        "moved_exposure_mm": {
+          "n": 120,
+          "minimum": 0.8244396263523863,
+          "median": 12.052441830138669,
+          "p95": 34.927296495712675,
+          "maximum": 41.54365729590136
+        },
+        "inconsistent": {
+          "1": 119,
+          "5": 99,
+          "10": 70,
+          "20": 30,
+          "40": 1
+        },
+        "max_axis_change_deg": {
+          "n": 256,
+          "minimum": 0.0,
+          "median": 0.0009807323009296152,
+          "p95": 35.5513587135037,
+          "maximum": 42.20246190351903
+        },
+        "axes_gt5": 102,
+        "worst_exposure": {
+          "id": "clearance_scan-000172",
+          "seed": 194000172,
+          "group": "near_edge",
+          "peak_mm": 43.41475554485091,
+          "final_mm": 41.54365729590136,
+          "max_exposure_mm": 41.54365729590136,
+          "exposure_pair": [
+            1,
+            8
+          ],
+          "max_axis_change_deg": 17.456537046708206,
+          "max_grip_N": 0.0,
+          "first_gt1_tick": 71,
+          "links": [
+            "shoulder"
+          ],
+          "moved_without_contact": false,
+          "first_shoulder_substep": 278,
+          "first_shoulder_tick": 69,
+          "approach_station": 4,
+          "before_impact_mm": 0.0017888413602267339,
+          "lag_ticks": 2,
+          "peak_contact_Ns": 0.15955578809747403,
+          "first_contact_point_mm": [
+            69.14795190095901,
+            13.366460800170898,
+            22.669105529785185
+          ]
+        }
+      },
+      "groups": {
+        "far": {
+          "n": 32,
+          "moved": 0,
+          "shoulder": 0,
+          "links": {},
+          "shoulder_without_gt1": 0,
+          "gt1_without_shoulder": 0,
+          "gt1_before_shoulder": 0,
+          "silent_fingers_at_gt1": 0,
+          "by_first_station": {},
+          "before_impact_mm": null,
+          "lag_ticks": null,
+          "max_exposure_mm": {
+            "n": 32,
+            "minimum": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0
+          },
+          "moved_exposure_mm": null,
+          "inconsistent": {
+            "1": 0,
+            "5": 0,
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "max_axis_change_deg": {
+            "n": 32,
+            "minimum": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0
+          },
+          "axes_gt5": 0,
+          "worst_exposure": {
+            "id": "clearance_scan-000007",
+            "seed": 194000007,
+            "group": "far",
+            "peak_mm": 0.0,
+            "final_mm": 0.0,
+            "max_exposure_mm": 0.0,
+            "exposure_pair": [
+              1,
+              1
+            ],
+            "max_axis_change_deg": 0.0,
+            "max_grip_N": 0.0,
+            "first_gt1_tick": null,
+            "links": [],
+            "moved_without_contact": false
+          }
+        },
+        "field": {
+          "n": 32,
+          "moved": 1,
+          "shoulder": 1,
+          "links": {
+            "shoulder": 1
+          },
+          "shoulder_without_gt1": 0,
+          "gt1_without_shoulder": 0,
+          "gt1_before_shoulder": 0,
+          "silent_fingers_at_gt1": 1,
+          "by_first_station": {
+            "6": 1
+          },
+          "before_impact_mm": {
+            "n": 1,
+            "minimum": 0.0008655975537439317,
+            "median": 0.0008655975537439317,
+            "p95": 0.0008655975537439317,
+            "maximum": 0.0008655975537439317
+          },
+          "lag_ticks": {
+            "n": 1,
+            "minimum": 1,
+            "median": 1.0,
+            "p95": 1.0,
+            "maximum": 1
+          },
+          "max_exposure_mm": {
+            "n": 32,
+            "minimum": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "maximum": 9.84039019601425
+          },
+          "moved_exposure_mm": {
+            "n": 1,
+            "minimum": 9.84039019601425,
+            "median": 9.84039019601425,
+            "p95": 9.84039019601425,
+            "maximum": 9.84039019601425
+          },
+          "inconsistent": {
+            "1": 1,
+            "5": 1,
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "max_axis_change_deg": {
+            "n": 32,
+            "minimum": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "maximum": 23.51541942825907
+          },
+          "axes_gt5": 1,
+          "worst_exposure": {
+            "id": "clearance_scan-000062",
+            "seed": 194000062,
+            "group": "field",
+            "peak_mm": 9.841123619785,
+            "final_mm": 9.84039019601425,
+            "max_exposure_mm": 9.84039019601425,
+            "exposure_pair": [
+              1,
+              8
+            ],
+            "max_axis_change_deg": 23.51541942825907,
+            "max_grip_N": 0.0,
+            "first_gt1_tick": 116,
+            "links": [
+              "shoulder"
+            ],
+            "moved_without_contact": false,
+            "first_shoulder_substep": 461,
+            "first_shoulder_tick": 115,
+            "approach_station": 6,
+            "before_impact_mm": 0.0008655975537439317,
+            "lag_ticks": 1,
+            "peak_contact_Ns": 0.006213839868270283,
+            "first_contact_point_mm": [
+              71.50747627019882,
+              32.87018463015556,
+              27.82341718673709
+            ]
+          }
+        },
+        "near_edge": {
+          "n": 64,
+          "moved": 12,
+          "shoulder": 13,
+          "links": {
+            "shoulder": 13
+          },
+          "shoulder_without_gt1": 1,
+          "gt1_without_shoulder": 0,
+          "gt1_before_shoulder": 0,
+          "silent_fingers_at_gt1": 12,
+          "by_first_station": {
+            "2": 6,
+            "6": 2,
+            "3": 1,
+            "8": 1,
+            "1": 1,
+            "4": 2
+          },
+          "before_impact_mm": {
+            "n": 13,
+            "minimum": 0.0,
+            "median": 0.0012383126737505051,
+            "p95": 0.002152972533990918,
+            "maximum": 0.0022905603190324065
+          },
+          "lag_ticks": {
+            "n": 12,
+            "minimum": 1,
+            "median": 2.0,
+            "p95": 18.049999999999994,
+            "maximum": 23
+          },
+          "max_exposure_mm": {
+            "n": 64,
+            "minimum": 0.0,
+            "median": 0.0,
+            "p95": 11.73635938221548,
+            "maximum": 41.54365729590136
+          },
+          "moved_exposure_mm": {
+            "n": 12,
+            "minimum": 3.3696425976819477,
+            "median": 9.853346193404427,
+            "p95": 26.63234732480329,
+            "maximum": 41.54365729590136
+          },
+          "inconsistent": {
+            "1": 12,
+            "5": 9,
+            "10": 6,
+            "20": 1,
+            "40": 1
+          },
+          "max_axis_change_deg": {
+            "n": 64,
+            "minimum": 0.0,
+            "median": 0.0,
+            "p95": 15.59688868873981,
+            "maximum": 17.759402795408665
+          },
+          "axes_gt5": 9,
+          "worst_exposure": {
+            "id": "clearance_scan-000172",
+            "seed": 194000172,
+            "group": "near_edge",
+            "peak_mm": 43.41475554485091,
+            "final_mm": 41.54365729590136,
+            "max_exposure_mm": 41.54365729590136,
+            "exposure_pair": [
+              1,
+              8
+            ],
+            "max_axis_change_deg": 17.456537046708206,
+            "max_grip_N": 0.0,
+            "first_gt1_tick": 71,
+            "links": [
+              "shoulder"
+            ],
+            "moved_without_contact": false,
+            "first_shoulder_substep": 278,
+            "first_shoulder_tick": 69,
+            "approach_station": 4,
+            "before_impact_mm": 0.0017888413602267339,
+            "lag_ticks": 2,
+            "peak_contact_Ns": 0.15955578809747403,
+            "first_contact_point_mm": [
+              69.14795190095901,
+              13.366460800170898,
+              22.669105529785185
+            ]
+          }
+        },
+        "shoulder": {
+          "n": 128,
+          "moved": 107,
+          "shoulder": 107,
+          "links": {
+            "shoulder": 107
+          },
+          "shoulder_without_gt1": 0,
+          "gt1_without_shoulder": 0,
+          "gt1_before_shoulder": 0,
+          "silent_fingers_at_gt1": 107,
+          "by_first_station": {
+            "4": 22,
+            "1": 7,
+            "2": 42,
+            "6": 10,
+            "5": 6,
+            "3": 20
+          },
+          "before_impact_mm": {
+            "n": 107,
+            "minimum": 0.0,
+            "median": 0.0011301775900702249,
+            "p95": 0.0023800646256327985,
+            "maximum": 0.0026769560547403853
+          },
+          "lag_ticks": {
+            "n": 107,
+            "minimum": 0,
+            "median": 2.0,
+            "p95": 23.69999999999999,
+            "maximum": 34
+          },
+          "max_exposure_mm": {
+            "n": 128,
+            "minimum": 0.0,
+            "median": 9.98542107517326,
+            "p95": 33.890466330925335,
+            "maximum": 39.618255015307795
+          },
+          "moved_exposure_mm": {
+            "n": 107,
+            "minimum": 0.8244396263523863,
+            "median": 13.654172234220434,
+            "p95": 34.650057803840475,
+            "maximum": 39.618255015307795
+          },
+          "inconsistent": {
+            "1": 106,
+            "5": 89,
+            "10": 64,
+            "20": 29,
+            "40": 0
+          },
+          "max_axis_change_deg": {
+            "n": 128,
+            "minimum": 0.0,
+            "median": 13.498982262095183,
+            "p95": 38.54026992377074,
+            "maximum": 42.20246190351903
+          },
+          "axes_gt5": 92,
+          "worst_exposure": {
+            "id": "clearance_scan-000192",
+            "seed": 194000192,
+            "group": "shoulder",
+            "peak_mm": 41.893069813806335,
+            "final_mm": 39.594002189464426,
+            "max_exposure_mm": 39.618255015307795,
+            "exposure_pair": [
+              1,
+              6
+            ],
+            "max_axis_change_deg": 17.928620493744415,
+            "max_grip_N": 0.0,
+            "first_gt1_tick": 33,
+            "links": [
+              "shoulder"
+            ],
+            "moved_without_contact": false,
+            "first_shoulder_substep": 123,
+            "first_shoulder_tick": 30,
+            "approach_station": 2,
+            "before_impact_mm": 0.0002911873011225363,
+            "lag_ticks": 3,
+            "peak_contact_Ns": 0.14529216923357688,
+            "first_contact_point_mm": [
+              66.1679059267044,
+              2.53942608833313,
+              22.843389511108427
+            ]
+          }
+        }
+      }
+    },
+    "shifted": {
+      "overall": {
+        "n": 256,
+        "moved": 0,
+        "shoulder": 0,
+        "links": {},
+        "shoulder_without_gt1": 0,
+        "gt1_without_shoulder": 0,
+        "gt1_before_shoulder": 0,
+        "silent_fingers_at_gt1": 0,
+        "by_first_station": {},
+        "before_impact_mm": null,
+        "lag_ticks": null,
+        "max_exposure_mm": {
+          "n": 256,
+          "minimum": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "moved_exposure_mm": null,
+        "inconsistent": {
+          "1": 0,
+          "5": 0,
+          "10": 0,
+          "20": 0,
+          "40": 0
+        },
+        "max_axis_change_deg": {
+          "n": 256,
+          "minimum": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "maximum": 0.0
+        },
+        "axes_gt5": 0,
+        "worst_exposure": {
+          "id": "clearance_scan-000000",
+          "seed": 194000000,
+          "group": "shoulder",
+          "peak_mm": 0.0,
+          "final_mm": 0.0,
+          "max_exposure_mm": 0.0,
+          "exposure_pair": [
+            1,
+            1
+          ],
+          "max_axis_change_deg": 0.0,
+          "max_grip_N": 0.0,
+          "first_gt1_tick": null,
+          "links": [],
+          "moved_without_contact": false
+        }
+      },
+      "groups": {
+        "far": {
+          "n": 32,
+          "moved": 0,
+          "shoulder": 0,
+          "links": {},
+          "shoulder_without_gt1": 0,
+          "gt1_without_shoulder": 0,
+          "gt1_before_shoulder": 0,
+          "silent_fingers_at_gt1": 0,
+          "by_first_station": {},
+          "before_impact_mm": null,
+          "lag_ticks": null,
+          "max_exposure_mm": {
+            "n": 32,
+            "minimum": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0
+          },
+          "moved_exposure_mm": null,
+          "inconsistent": {
+            "1": 0,
+            "5": 0,
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "max_axis_change_deg": {
+            "n": 32,
+            "minimum": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0
+          },
+          "axes_gt5": 0,
+          "worst_exposure": {
+            "id": "clearance_scan-000007",
+            "seed": 194000007,
+            "group": "far",
+            "peak_mm": 0.0,
+            "final_mm": 0.0,
+            "max_exposure_mm": 0.0,
+            "exposure_pair": [
+              1,
+              1
+            ],
+            "max_axis_change_deg": 0.0,
+            "max_grip_N": 0.0,
+            "first_gt1_tick": null,
+            "links": [],
+            "moved_without_contact": false
+          }
+        },
+        "field": {
+          "n": 32,
+          "moved": 0,
+          "shoulder": 0,
+          "links": {},
+          "shoulder_without_gt1": 0,
+          "gt1_without_shoulder": 0,
+          "gt1_before_shoulder": 0,
+          "silent_fingers_at_gt1": 0,
+          "by_first_station": {},
+          "before_impact_mm": null,
+          "lag_ticks": null,
+          "max_exposure_mm": {
+            "n": 32,
+            "minimum": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0
+          },
+          "moved_exposure_mm": null,
+          "inconsistent": {
+            "1": 0,
+            "5": 0,
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "max_axis_change_deg": {
+            "n": 32,
+            "minimum": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0
+          },
+          "axes_gt5": 0,
+          "worst_exposure": {
+            "id": "clearance_scan-000006",
+            "seed": 194000006,
+            "group": "field",
+            "peak_mm": 0.0,
+            "final_mm": 0.0,
+            "max_exposure_mm": 0.0,
+            "exposure_pair": [
+              1,
+              1
+            ],
+            "max_axis_change_deg": 0.0,
+            "max_grip_N": 0.0,
+            "first_gt1_tick": null,
+            "links": [],
+            "moved_without_contact": false
+          }
+        },
+        "near_edge": {
+          "n": 64,
+          "moved": 0,
+          "shoulder": 0,
+          "links": {},
+          "shoulder_without_gt1": 0,
+          "gt1_without_shoulder": 0,
+          "gt1_before_shoulder": 0,
+          "silent_fingers_at_gt1": 0,
+          "by_first_station": {},
+          "before_impact_mm": null,
+          "lag_ticks": null,
+          "max_exposure_mm": {
+            "n": 64,
+            "minimum": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0
+          },
+          "moved_exposure_mm": null,
+          "inconsistent": {
+            "1": 0,
+            "5": 0,
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "max_axis_change_deg": {
+            "n": 64,
+            "minimum": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0
+          },
+          "axes_gt5": 0,
+          "worst_exposure": {
+            "id": "clearance_scan-000004",
+            "seed": 194000004,
+            "group": "near_edge",
+            "peak_mm": 0.0,
+            "final_mm": 0.0,
+            "max_exposure_mm": 0.0,
+            "exposure_pair": [
+              1,
+              1
+            ],
+            "max_axis_change_deg": 0.0,
+            "max_grip_N": 0.0,
+            "first_gt1_tick": null,
+            "links": [],
+            "moved_without_contact": false
+          }
+        },
+        "shoulder": {
+          "n": 128,
+          "moved": 0,
+          "shoulder": 0,
+          "links": {},
+          "shoulder_without_gt1": 0,
+          "gt1_without_shoulder": 0,
+          "gt1_before_shoulder": 0,
+          "silent_fingers_at_gt1": 0,
+          "by_first_station": {},
+          "before_impact_mm": null,
+          "lag_ticks": null,
+          "max_exposure_mm": {
+            "n": 128,
+            "minimum": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0
+          },
+          "moved_exposure_mm": null,
+          "inconsistent": {
+            "1": 0,
+            "5": 0,
+            "10": 0,
+            "20": 0,
+            "40": 0
+          },
+          "max_axis_change_deg": {
+            "n": 128,
+            "minimum": 0.0,
+            "median": 0.0,
+            "p95": 0.0,
+            "maximum": 0.0
+          },
+          "axes_gt5": 0,
+          "worst_exposure": {
+            "id": "clearance_scan-000000",
+            "seed": 194000000,
+            "group": "shoulder",
+            "peak_mm": 0.0,
+            "final_mm": 0.0,
+            "max_exposure_mm": 0.0,
+            "exposure_pair": [
+              1,
+              1
+            ],
+            "max_axis_change_deg": 0.0,
+            "max_grip_N": 0.0,
+            "first_gt1_tick": null,
+            "links": [],
+            "moved_without_contact": false
+          }
+        }
+      }
+    }
+  }
+}

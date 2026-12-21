@@ -1,0 +1,130 @@
+{
+  "groups": {
+    "field": {
+      "name": "tempo-slots-final-field",
+      "options": {
+        "checkpoint": "slots-1",
+        "vision": "six",
+        "attempts": 2,
+        "windows": 1,
+        "growth": 0.0,
+        "model": "449dbd945c80fe8c0c624be098403e07eade0f86304e867037bda48db26efdef",
+        "files": "a3f1868dd4e5f2fd7e0384a25984a102c53409e6b7efe1a3407db9752d8f6275"
+      },
+      "audit": "2b46c04e7f54f36925067ed932c6bfabea6c3278097261b43ce4914fb3d95162",
+      "scores": {
+        "n": 256,
+        "contact": 256,
+        "lift": 256,
+        "release": 256,
+        "settled": 256,
+        "success": 256,
+        "full": 255,
+        "outcomes": {
+          "full": 255,
+          "partial": 1
+        },
+        "completed": 256,
+        "full_cycle": 255,
+        "returned": 256,
+        "retry": 1,
+        "query_count": 11797,
+        "rows": "aacf91daff1b64732afa20a2b4afc8b8340c2495d5edd08a5192a0d8e040ce59",
+        "spec": "dbc952d0fbdf2dd3bae25263af8f878932f32bc565b010edacfccb897e7d27a9",
+        "images": 13853,
+        "run": "tempo-slots-final-field",
+        "script": "ef6511e31a0e614c28ee51d83f47cd16952628bd96f8914912cd708e47219391",
+        "completion_ci95": [
+          98.522,
+          100
+        ],
+        "full_ci95": [
+          97.821,
+          99.931
+        ],
+        "mixture": "512c93ee5035a961f945f6fd99c6622b7942e716987cff1f8aed90c171a9e7aa",
+        "forecasts": 11540,
+        "windows": 1,
+        "growth": 0.0,
+        "source": {
+          "scripts/simv4_temporal_run.py": "f21a31a1b82d9159025d3cc09c0438a902b9c58486f3918fa9901e4ff49b2f94",
+          "src/simv4_temporal.py": "be013c5da21459768cf17a82fb549ca9157070eea98d6df62f410be240bfdc53",
+          "scripts/simv4_temporal_audit.py": "e607de099d0f19274a7959cd7c3fda435402304eb3b156ad23490c1a45de690c"
+        },
+        "extra": "40baf23946ebdf9a0ca363577668688579103f22fb0fca9ac935f323712866a1",
+        "initial_conditions": 11540
+      },
+      "rank": [
+        256,
+        255,
+        255,
+        -24.6
+      ]
+    },
+    "edge": {
+      "name": "tempo-slots-final-edge",
+      "options": {
+        "checkpoint": "slots-1",
+        "vision": "six",
+        "attempts": 2,
+        "windows": 1,
+        "growth": 0.0,
+        "model": "449dbd945c80fe8c0c624be098403e07eade0f86304e867037bda48db26efdef",
+        "files": "a3f1868dd4e5f2fd7e0384a25984a102c53409e6b7efe1a3407db9752d8f6275"
+      },
+      "audit": "4639ff30950cdd3629764bb5291efcc519fc37b44f63cde0431500877ee01e35",
+      "scores": {
+        "n": 96,
+        "contact": 94,
+        "lift": 94,
+        "release": 94,
+        "settled": 95,
+        "success": 94,
+        "full": 80,
+        "outcomes": {
+          "partial": 14,
+          "full": 80,
+          "no_search": 1,
+          "no_contact": 1
+        },
+        "completed": 94,
+        "full_cycle": 80,
+        "returned": 96,
+        "retry": 2,
+        "query_count": 4413,
+        "rows": "a2214f0ba7592dc07ad7e4c5ad5850f2e7fe7ef5ae02f123a9f2106fc27c0ad9",
+        "spec": "bc2352e9791107728ebc62920c6ccd0f31365e06f0156071ffd7caca084fbb72",
+        "images": 5197,
+        "run": "tempo-slots-final-edge",
+        "script": "ef6511e31a0e614c28ee51d83f47cd16952628bd96f8914912cd708e47219391",
+        "completion_ci95": [
+          92.719,
+          99.427
+        ],
+        "full_ci95": [
+          74.629,
+          89.473
+        ],
+        "mixture": "84ae82ca093a00c80135390a3a19d68217ccccf6b24f9f9730854c25f9b15623",
+        "forecasts": 4315,
+        "windows": 1,
+        "growth": 0.0,
+        "source": {
+          "scripts/simv4_temporal_run.py": "f21a31a1b82d9159025d3cc09c0438a902b9c58486f3918fa9901e4ff49b2f94",
+          "src/simv4_temporal.py": "be013c5da21459768cf17a82fb549ca9157070eea98d6df62f410be240bfdc53",
+          "scripts/simv4_temporal_audit.py": "e607de099d0f19274a7959cd7c3fda435402304eb3b156ad23490c1a45de690c"
+        },
+        "extra": "15acd3ca917c2703ce2967d2607d9932ea30ef794786c4bca254c6105afa5278",
+        "initial_conditions": 4315
+      },
+      "rank": [
+        94,
+        80,
+        94,
+        -24.6
+      ]
+    }
+  },
+  "selection": "4fc0cbb0cdcc54974371076ae0b61e6981b3363f866a337379e2e2d4a1722009",
+  "table": "0ceb35027f84fd8e5b3ea68bf680ecb045841b5579ba060149ac8f5a85507562"
+}

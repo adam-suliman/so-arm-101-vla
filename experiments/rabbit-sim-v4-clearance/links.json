@@ -1,0 +1,69 @@
+{
+  "schema": "clearance-links-1",
+  "links": [
+    {
+      "link": "shoulder",
+      "mass_kg": 0.10000599920749664,
+      "center_m": [
+        -0.030760399997234344,
+        -1.6672700439812616e-05,
+        -0.025271300226449966
+      ]
+    },
+    {
+      "link": "upper_arm",
+      "mass_kg": 0.10300000011920929,
+      "center_m": [
+        -0.08984710276126862,
+        -0.008382240310311317,
+        0.018408900126814842
+      ]
+    },
+    {
+      "link": "lower_arm",
+      "mass_kg": 0.10400000214576721,
+      "center_m": [
+        -0.09807009994983673,
+        0.003243759972974658,
+        0.018283100798726082
+      ]
+    },
+    {
+      "link": "wrist",
+      "mass_kg": 0.07900000363588333,
+      "center_m": [
+        -0.00010331199882784858,
+        -0.03861429914832115,
+        0.02811560034751892
+      ]
+    },
+    {
+      "link": "gripper",
+      "mass_kg": 0.08699999749660492,
+      "center_m": [
+        0.00021362700499594212,
+        0.00024513801326975226,
+        -0.025187000632286072
+      ]
+    },
+    {
+      "link": "jaw",
+      "mass_kg": 0.012000000104308128,
+      "center_m": [
+        -0.001574949943460524,
+        -0.030024399980902672,
+        0.019275499507784843
+      ]
+    }
+  ],
+  "files": {
+    "scripts/simv4_clearance_links.py": "6931a04ada0e118be77c821a7aa0f2b620f6f9565a6f64c1e680db17e3c2400a",
+    "sim/vendor/leisaac/assets/robots/so101_follower.usd": "64a877c3b82cdc4a48ab8a1f321a2dd3ef7c55d4b10bce222b58c530d978ae58",
+    "outputs/rabbit-sim-v4-rgb/joints.json": "0dc3553976494495c88e4f489afeec7c5cd65667b4334b9f758a82bee2866475",
+    "sim/robot.usda": "6e270ef208d9d5f73d0135454f6ae023d8138fd9f074b6dc5375a08f7edb914c",
+    "sim/so101_pick_place.usda": "ef596ed2d59c4e4738a10539f0d09374e39821b8f76f9b5b8b90baaa358d9cb5",
+    "scripts/so101_kinematics.py": "18ba9b2a321b60acfa5fe90120559bf3222fcde3868ad2beab0311ff49e3dcda",
+    "scripts/simv4_teacher.py": "2b386dcd1bd1c67befe389cce7985677040fdd28456ccf0dc9b646076c362601",
+    "configs/sim_rabbit_vla_smooth.json": "cb830c1b08a96aaa97866d8a6d664f71df23a47a7f61d49bf1c4688efe7ec77c"
+  }
+}

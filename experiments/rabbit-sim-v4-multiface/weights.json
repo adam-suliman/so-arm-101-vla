@@ -1,0 +1,23 @@
+{
+  "args": {
+    "name": "modelA",
+    "data": "sideTrain",
+    "seed": 14112,
+    "width": 96,
+    "epochs": 120,
+    "gate_epochs": 80
+  },
+  "sha256": "f35701410af0c122f473010400909ecf806fb3a7290c6ca6ceae5f097d2a8ac4",
+  "base_sha256": "e45abafc14a640f4c7463d3852127bff3cdab51ca73ff91d29b090033a7f481c",
+  "sources": {
+    "trainA.npz": "e56e20079efa0c0f8a2f4cad21ad4a126f79453f3037b0932ea7ad2e63606cbe",
+    "sideTrain.npz": "4a05a8a3a8522c8d7c5773f7dd8a17cd2d7ccdcb4c4665816bd114f1d69427f7"
+  },
+  "train_views": [
+    9722,
+    7269,
+    7276
+  ],
+  "bytes": 111536,
+  "seconds": 4.916608400002588
+}

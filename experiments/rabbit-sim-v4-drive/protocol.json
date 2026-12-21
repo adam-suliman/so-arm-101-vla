@@ -1,0 +1,148 @@
+{
+  "schema": "rabbit-drive-1",
+  "control_hz": 30,
+  "solver_hz": 120,
+  "axes": [
+    "shoulder_lift",
+    "elbow_flex"
+  ],
+  "indices": [
+    1,
+    2
+  ],
+  "joint_order": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll",
+    "gripper"
+  ],
+  "nominal": {
+    "stiffness": [
+      28,
+      28,
+      12,
+      28,
+      28,
+      28
+    ],
+    "damping": [
+      2.576,
+      2.576,
+      1.404,
+      2.576,
+      2.576,
+      1.876
+    ],
+    "effort": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      0.3
+    ],
+    "velocity": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  "factors": [
+    "stiffness_multiplier",
+    "damping_multiplier",
+    "latency_ticks_at_120_Hz"
+  ],
+  "profiles": {
+    "baseline": [
+      1,
+      1,
+      0
+    ],
+    "k85": [
+      0.85,
+      1,
+      0
+    ],
+    "k115": [
+      1.15,
+      1,
+      0
+    ],
+    "d85": [
+      1,
+      0.85,
+      0
+    ],
+    "d115": [
+      1,
+      1.15,
+      0
+    ],
+    "lag1": [
+      1,
+      1,
+      1
+    ],
+    "lag2": [
+      1,
+      1,
+      2
+    ]
+  },
+  "controller": {
+    "checkpoint": "key4",
+    "engine": "cal",
+    "vision": "yolo-gpu-retry-aim",
+    "graph": true,
+    "attempts": 2,
+    "scale": 0.72,
+    "full_scan": false,
+    "pulse": "none",
+    "effect": "clean"
+  },
+  "pilot": {
+    "cases_sha256": "c5ca41cb247ba63b95d5fe837468d4a80cf6667bc34ebef7e87b1ead92d49798",
+    "split": "dev_anywhere",
+    "begin": 635000,
+    "count": 3,
+    "seeds": [
+      59635000,
+      59635002
+    ]
+  },
+  "test": {
+    "cases_sha256": "0017b61a7db5b6b6773a0b1b818fae9dab7aae656b32dcdcdef5e4e8caded213",
+    "split": "test_anywhere",
+    "begin": 635000,
+    "count": 64,
+    "seeds": [
+      63635000,
+      63635063
+    ]
+  },
+  "probe": {
+    "control_ticks_per_plateau": 24,
+    "step_deg": [
+      4,
+      -4
+    ],
+    "sequence": [
+      "shoulder",
+      "home",
+      "elbow",
+      "home"
+    ],
+    "hold_before": 30,
+    "scope": "New, isolated trial after closing the client. No feedback or labels from this trajectory."
+  },
+  "primary": "compare completed and completed_full with return to home on every paired scene, including any reset/vision failures. No training or selection on control.",
+  "secondary": "signed and absolute errors by axis and phase. Contrast post-step feedback against the issued 30 Hz target, and all 120 Hz substep positions against the target read back from PhysX. Exclude reset from tracking. Report phase coverage; preserve all attempts.",
+  "delay": "Integer transport delay only on shoulder_lift and elbow_flex, without interpolation. Previous command persists across all phases and observations. A fresh episode starts at home.",
+  "reference": "unmodified simv4_adaptive.py in a separate Kit process. Require bit-identical NPZ arrays and equal estimates, RGB hashes, requested actions on paired dev starts.",
+  "bounds": "simulated gains and latency perturbations only. No motor register changes, measured real latency or claim of hardware alignment."
+}

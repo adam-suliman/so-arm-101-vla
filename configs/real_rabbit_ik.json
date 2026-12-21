@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "station": [-14, -8, 3, 85, 0, 28],
+  "goal_station": [32, -6, -5, 88, 0, 24],
+  "measured_goal_mm": [273.5, -128],
+  "drop_mm": [245, -110],
+  "pickup_offset_mm": [5, 1],
+  "assist": {
+    "cross_mm": -19,
+    "along_mm": 0,
+    "goal_offset_mm": [0, 0],
+    "goal_roll_deg": 6,
+    "hover_mm": 78,
+    "grasp_mm": 25,
+    "lower_mm": 42,
+    "plan_rad": 0.49,
+    "open_rad": 0.76,
+    "close_rad": -0.069
+  }
+}

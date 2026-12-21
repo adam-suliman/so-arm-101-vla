@@ -1,0 +1,2387 @@
+{
+  "overall": {
+    "1": {
+      "normalized_mae": 0.09537741541862488,
+      "hold_normalized_mae": 0.08552657067775726,
+      "moving_normalized_mae": 0.17248941957950592,
+      "moving_hold_normalized_mae": 0.21916548907756805,
+      "moving_fraction": 0.13596491515636444,
+      "per_axis": {
+        "shoulder_pan.pos": {
+          "mae": 1.307396411895752,
+          "hold_mae": 0.8895314931869507,
+          "normalized_mae": 0.05154237896203995
+        },
+        "shoulder_lift.pos": {
+          "mae": 3.5481507778167725,
+          "hold_mae": 3.5504143238067627,
+          "normalized_mae": 0.1295246034860611
+        },
+        "elbow_flex.pos": {
+          "mae": 2.404127359390259,
+          "hold_mae": 2.0269906520843506,
+          "normalized_mae": 0.07742612063884735
+        },
+        "wrist_flex.pos": {
+          "mae": 1.3139715194702148,
+          "hold_mae": 0.9165219664573669,
+          "normalized_mae": 0.07899096608161926
+        },
+        "wrist_roll.pos": {
+          "mae": 1.7777645587921143,
+          "hold_mae": 0.792365550994873,
+          "normalized_mae": 0.04909094423055649
+        },
+        "gripper.pos": {
+          "mae": 2.637450933456421,
+          "hold_mae": 2.9291322231292725,
+          "normalized_mae": 0.18568949401378632
+        }
+      }
+    },
+    "10": {
+      "normalized_mae": 0.12552858889102936,
+      "hold_normalized_mae": 0.12090110778808594,
+      "moving_normalized_mae": 0.1923711746931076,
+      "moving_hold_normalized_mae": 0.23948657512664795,
+      "moving_fraction": 0.2535087764263153,
+      "per_axis": {
+        "shoulder_pan.pos": {
+          "mae": 1.7212151288986206,
+          "hold_mae": 1.676653265953064,
+          "normalized_mae": 0.06785662472248077
+        },
+        "shoulder_lift.pos": {
+          "mae": 4.157679557800293,
+          "hold_mae": 4.512357711791992,
+          "normalized_mae": 0.15177534520626068
+        },
+        "elbow_flex.pos": {
+          "mae": 3.322157621383667,
+          "hold_mae": 2.923693895339966,
+          "normalized_mae": 0.1069917231798172
+        },
+        "wrist_flex.pos": {
+          "mae": 2.1069023609161377,
+          "hold_mae": 1.725930094718933,
+          "normalized_mae": 0.12665896117687225
+        },
+        "wrist_roll.pos": {
+          "mae": 2.3929412364959717,
+          "hold_mae": 1.406554937362671,
+          "normalized_mae": 0.06607833504676819
+        },
+        "gripper.pos": {
+          "mae": 3.3209404945373535,
+          "hold_mae": 3.6620776653289795,
+          "normalized_mae": 0.23381052911281586
+        }
+      }
+    },
+    "30": {
+      "normalized_mae": 0.1781821995973587,
+      "hold_normalized_mae": 0.1938389092683792,
+      "moving_normalized_mae": 0.2337513267993927,
+      "moving_hold_normalized_mae": 0.31275278329849243,
+      "moving_fraction": 0.47850877046585083,
+      "per_axis": {
+        "shoulder_pan.pos": {
+          "mae": 2.57509183883667,
+          "hold_mae": 3.286048173904419,
+          "normalized_mae": 0.10151958465576172
+        },
+        "shoulder_lift.pos": {
+          "mae": 5.477772235870361,
+          "hold_mae": 6.8222737312316895,
+          "normalized_mae": 0.19996507465839386
+        },
+        "elbow_flex.pos": {
+          "mae": 4.777492046356201,
+          "hold_mae": 4.8162713050842285,
+          "normalized_mae": 0.15386149287223816
+        },
+        "wrist_flex.pos": {
+          "mae": 3.3447978496551514,
+          "hold_mae": 3.151108503341675,
+          "normalized_mae": 0.20107653737068176
+        },
+        "wrist_roll.pos": {
+          "mae": 3.510058879852295,
+          "hold_mae": 2.5628299713134766,
+          "normalized_mae": 0.09692627191543579
+        },
+        "gripper.pos": {
+          "mae": 4.484689235687256,
+          "hold_mae": 5.242913722991943,
+          "normalized_mae": 0.3157441020011902
+        }
+      }
+    }
+  },
+  "episodes": {
+    "flora-rabbit-real-20261210-181038:0": {
+      "1": {
+        "normalized_mae": 0.04447295889258385,
+        "hold_normalized_mae": 0.03522161766886711,
+        "moving_normalized_mae": null,
+        "moving_hold_normalized_mae": null,
+        "moving_fraction": 0.0,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 0.9201693534851074,
+            "hold_mae": 0.3223441541194916,
+            "normalized_mae": 0.03627645969390869
+          },
+          "shoulder_lift.pos": {
+            "mae": 1.297891616821289,
+            "hold_mae": 2.9743587970733643,
+            "normalized_mae": 0.04737929627299309
+          },
+          "elbow_flex.pos": {
+            "mae": 1.0077224969863892,
+            "hold_mae": 0.8424906730651855,
+            "normalized_mae": 0.03245420381426811
+          },
+          "wrist_flex.pos": {
+            "mae": 0.9368228912353516,
+            "hold_mae": 0.28571510314941406,
+            "normalized_mae": 0.05631823465228081
+          },
+          "wrist_roll.pos": {
+            "mae": 1.0616155862808228,
+            "hold_mae": 0.2710622251033783,
+            "normalized_mae": 0.02931530587375164
+          },
+          "gripper.pos": {
+            "mae": 0.9245699048042297,
+            "hold_mae": 0.5432758331298828,
+            "normalized_mae": 0.06509425491094589
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.0466591976583004,
+        "hold_normalized_mae": 0.037596769630908966,
+        "moving_normalized_mae": null,
+        "moving_hold_normalized_mae": null,
+        "moving_fraction": 0.0,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 0.8769608736038208,
+            "hold_mae": 0.43736258149147034,
+            "normalized_mae": 0.0345730222761631
+          },
+          "shoulder_lift.pos": {
+            "mae": 1.207884430885315,
+            "hold_mae": 3.003662586212158,
+            "normalized_mae": 0.04409359395503998
+          },
+          "elbow_flex.pos": {
+            "mae": 1.5237864255905151,
+            "hold_mae": 0.9384613633155823,
+            "normalized_mae": 0.04907429963350296
+          },
+          "wrist_flex.pos": {
+            "mae": 1.0535314083099365,
+            "hold_mae": 0.35457897186279297,
+            "normalized_mae": 0.06333430856466293
+          },
+          "wrist_roll.pos": {
+            "mae": 1.1138941049575806,
+            "hold_mae": 0.32234427332878113,
+            "normalized_mae": 0.030758917331695557
+          },
+          "gripper.pos": {
+            "mae": 0.8255253434181213,
+            "hold_mae": 0.5432758331298828,
+            "normalized_mae": 0.05812103673815727
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.0524042509496212,
+        "hold_normalized_mae": 0.042589299380779266,
+        "moving_normalized_mae": null,
+        "moving_hold_normalized_mae": null,
+        "moving_fraction": 0.0,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.0345814228057861,
+            "hold_mae": 0.6920633316040039,
+            "normalized_mae": 0.040787000209093094
+          },
+          "shoulder_lift.pos": {
+            "mae": 1.5560195446014404,
+            "hold_mae": 3.022221803665161,
+            "normalized_mae": 0.056802209466695786
+          },
+          "elbow_flex.pos": {
+            "mae": 1.9052952527999878,
+            "hold_mae": 1.3782658576965332,
+            "normalized_mae": 0.06136097386479378
+          },
+          "wrist_flex.pos": {
+            "mae": 1.178727626800537,
+            "hold_mae": 0.4183152914047241,
+            "normalized_mae": 0.07086063176393509
+          },
+          "wrist_roll.pos": {
+            "mae": 1.2326675653457642,
+            "hold_mae": 0.3672771453857422,
+            "normalized_mae": 0.03403870388865471
+          },
+          "gripper.pos": {
+            "mae": 0.7183589339256287,
+            "hold_mae": 0.5432758331298828,
+            "normalized_mae": 0.05057598650455475
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-181038:1": {
+      "1": {
+        "normalized_mae": 0.1111714318394661,
+        "hold_normalized_mae": 0.13855528831481934,
+        "moving_normalized_mae": 0.17883449792861938,
+        "moving_hold_normalized_mae": 0.2526954114437103,
+        "moving_fraction": 0.4166666567325592,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 0.8233590126037598,
+            "hold_mae": 1.1501835584640503,
+            "normalized_mae": 0.032459840178489685
+          },
+          "shoulder_lift.pos": {
+            "mae": 1.8670028448104858,
+            "hold_mae": 2.835165023803711,
+            "normalized_mae": 0.06815458834171295
+          },
+          "elbow_flex.pos": {
+            "mae": 1.4637049436569214,
+            "hold_mae": 0.8498172760009766,
+            "normalized_mae": 0.04713933542370796
+          },
+          "wrist_flex.pos": {
+            "mae": 1.0541623830795288,
+            "hold_mae": 1.2527471780776978,
+            "normalized_mae": 0.06337223201990128
+          },
+          "wrist_roll.pos": {
+            "mae": 1.439578652381897,
+            "hold_mae": 0.36630019545555115,
+            "normalized_mae": 0.03975232318043709
+          },
+          "gripper.pos": {
+            "mae": 5.91081428527832,
+            "hold_mae": 8.091707229614258,
+            "normalized_mae": 0.41615030169487
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.14274564385414124,
+        "hold_normalized_mae": 0.16769975423812866,
+        "moving_normalized_mae": 0.20606790482997894,
+        "moving_hold_normalized_mae": 0.3013869524002075,
+        "moving_fraction": 0.42500001192092896,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.364046335220337,
+            "hold_mae": 2.123809814453125,
+            "normalized_mae": 0.05377572402358055
+          },
+          "shoulder_lift.pos": {
+            "mae": 2.7769479751586914,
+            "hold_mae": 3.712820529937744,
+            "normalized_mae": 0.10137198120355606
+          },
+          "elbow_flex.pos": {
+            "mae": 2.2937941551208496,
+            "hold_mae": 1.404395580291748,
+            "normalized_mae": 0.07387277483940125
+          },
+          "wrist_flex.pos": {
+            "mae": 2.2048680782318115,
+            "hold_mae": 2.2739920616149902,
+            "normalized_mae": 0.1325482875108719
+          },
+          "wrist_roll.pos": {
+            "mae": 2.2290303707122803,
+            "hold_mae": 0.6930401921272278,
+            "normalized_mae": 0.06155212223529816
+          },
+          "gripper.pos": {
+            "mae": 6.155152320861816,
+            "hold_mae": 8.3213472366333,
+            "normalized_mae": 0.43335291743278503
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.19045759737491608,
+        "hold_normalized_mae": 0.25581932067871094,
+        "moving_normalized_mae": 0.22561344504356384,
+        "moving_hold_normalized_mae": 0.33915117383003235,
+        "moving_fraction": 0.675000011920929,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 2.2501306533813477,
+            "hold_mae": 4.107448101043701,
+            "normalized_mae": 0.08870842307806015
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.072775840759277,
+            "hold_mae": 6.1768012046813965,
+            "normalized_mae": 0.14867591857910156
+          },
+          "elbow_flex.pos": {
+            "mae": 3.864241600036621,
+            "hold_mae": 2.5833942890167236,
+            "normalized_mae": 0.12444980442523956
+          },
+          "wrist_flex.pos": {
+            "mae": 4.24325704574585,
+            "hold_mae": 4.518192768096924,
+            "normalized_mae": 0.2550884783267975
+          },
+          "wrist_roll.pos": {
+            "mae": 3.818168878555298,
+            "hold_mae": 1.3621490001678467,
+            "normalized_mae": 0.1054343730211258
+          },
+          "gripper.pos": {
+            "mae": 5.971012592315674,
+            "hold_mae": 10.724708557128906,
+            "normalized_mae": 0.4203885495662689
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-181038:2": {
+      "1": {
+        "normalized_mae": 0.09712019562721252,
+        "hold_normalized_mae": 0.0728670209646225,
+        "moving_normalized_mae": 0.15793250501155853,
+        "moving_hold_normalized_mae": 0.16555075347423553,
+        "moving_fraction": 0.1666666716337204,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.33859121799469,
+            "hold_mae": 0.7179489135742188,
+            "normalized_mae": 0.05277219042181969
+          },
+          "shoulder_lift.pos": {
+            "mae": 3.9633586406707764,
+            "hold_mae": 3.6996335983276367,
+            "normalized_mae": 0.1446816772222519
+          },
+          "elbow_flex.pos": {
+            "mae": 3.1661863327026367,
+            "hold_mae": 2.036630392074585,
+            "normalized_mae": 0.10196859389543533
+          },
+          "wrist_flex.pos": {
+            "mae": 1.3981434106826782,
+            "hold_mae": 0.7692311406135559,
+            "normalized_mae": 0.08405107259750366
+          },
+          "wrist_roll.pos": {
+            "mae": 0.9766938090324402,
+            "hold_mae": 0.36630043387413025,
+            "normalized_mae": 0.026970287784934044
+          },
+          "gripper.pos": {
+            "mae": 2.446951150894165,
+            "hold_mae": 2.1574432849884033,
+            "normalized_mae": 0.17227734625339508
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.12017210572957993,
+        "hold_normalized_mae": 0.11628871411085129,
+        "moving_normalized_mae": 0.17587494850158691,
+        "moving_hold_normalized_mae": 0.226937934756279,
+        "moving_fraction": 0.21666666865348816,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.4615707397460938,
+            "hold_mae": 1.3809524774551392,
+            "normalized_mae": 0.057620491832494736
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.779531478881836,
+            "hold_mae": 5.200732231140137,
+            "normalized_mae": 0.17447589337825775
+          },
+          "elbow_flex.pos": {
+            "mae": 3.6733720302581787,
+            "hold_mae": 3.2146525382995605,
+            "normalized_mae": 0.11830275505781174
+          },
+          "wrist_flex.pos": {
+            "mae": 1.5618586540222168,
+            "hold_mae": 1.397802710533142,
+            "normalized_mae": 0.09389300644397736
+          },
+          "wrist_roll.pos": {
+            "mae": 1.1961575746536255,
+            "hold_mae": 0.5333335995674133,
+            "normalized_mae": 0.03303052857518196
+          },
+          "gripper.pos": {
+            "mae": 3.461548328399658,
+            "hold_mae": 3.567234754562378,
+            "normalized_mae": 0.243709996342659
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.16816416382789612,
+        "hold_normalized_mae": 0.19299381971359253,
+        "moving_normalized_mae": 0.19692590832710266,
+        "moving_hold_normalized_mae": 0.2682000994682312,
+        "moving_fraction": 0.5666666626930237,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 2.2495803833007812,
+            "hold_mae": 2.0529916286468506,
+            "normalized_mae": 0.08868672698736191
+          },
+          "shoulder_lift.pos": {
+            "mae": 5.818228721618652,
+            "hold_mae": 8.29059886932373,
+            "normalized_mae": 0.21239334344863892
+          },
+          "elbow_flex.pos": {
+            "mae": 5.710582733154297,
+            "hold_mae": 5.34627628326416,
+            "normalized_mae": 0.18391212821006775
+          },
+          "wrist_flex.pos": {
+            "mae": 2.3431575298309326,
+            "hold_mae": 2.4442009925842285,
+            "normalized_mae": 0.14086173474788666
+          },
+          "wrist_roll.pos": {
+            "mae": 1.8540242910385132,
+            "hold_mae": 0.9421247839927673,
+            "normalized_mae": 0.05119676515460014
+          },
+          "gripper.pos": {
+            "mae": 4.714645862579346,
+            "hold_mae": 6.096854209899902,
+            "normalized_mae": 0.3319341838359833
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-181038:3": {
+      "1": {
+        "normalized_mae": 0.08242255449295044,
+        "hold_normalized_mae": 0.06545981019735336,
+        "moving_normalized_mae": null,
+        "moving_hold_normalized_mae": null,
+        "moving_fraction": 0.0,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.6876806020736694,
+            "hold_mae": 0.8278382420539856,
+            "normalized_mae": 0.06653457880020142
+          },
+          "shoulder_lift.pos": {
+            "mae": 2.9268081188201904,
+            "hold_mae": 2.6886446475982666,
+            "normalized_mae": 0.10684259980916977
+          },
+          "elbow_flex.pos": {
+            "mae": 1.5457087755203247,
+            "hold_mae": 2.461538076400757,
+            "normalized_mae": 0.04978032037615776
+          },
+          "wrist_flex.pos": {
+            "mae": 1.420888900756836,
+            "hold_mae": 0.8058611750602722,
+            "normalized_mae": 0.08541844040155411
+          },
+          "wrist_roll.pos": {
+            "mae": 2.78765606880188,
+            "hold_mae": 1.8095241785049438,
+            "normalized_mae": 0.07697793841362
+          },
+          "gripper.pos": {
+            "mae": 1.5479236841201782,
+            "hold_mae": 1.1971560716629028,
+            "normalized_mae": 0.1089814305305481
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.12022551149129868,
+        "hold_normalized_mae": 0.10717608034610748,
+        "moving_normalized_mae": 0.16471384465694427,
+        "moving_hold_normalized_mae": 0.20420405268669128,
+        "moving_fraction": 0.0833333358168602,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 2.1916439533233643,
+            "hold_mae": 2.2080583572387695,
+            "normalized_mae": 0.08640266954898834
+          },
+          "shoulder_lift.pos": {
+            "mae": 3.7139008045196533,
+            "hold_mae": 4.2842488288879395,
+            "normalized_mae": 0.13557526469230652
+          },
+          "elbow_flex.pos": {
+            "mae": 2.9386868476867676,
+            "hold_mae": 3.479120969772339,
+            "normalized_mae": 0.09464185684919357
+          },
+          "wrist_flex.pos": {
+            "mae": 2.289328098297119,
+            "hold_mae": 1.2542128562927246,
+            "normalized_mae": 0.13762569427490234
+          },
+          "wrist_roll.pos": {
+            "mae": 3.8529000282287598,
+            "hold_mae": 3.1186814308166504,
+            "normalized_mae": 0.10639343410730362
+          },
+          "gripper.pos": {
+            "mae": 2.282712459564209,
+            "hold_mae": 1.7903131246566772,
+            "normalized_mae": 0.16071416437625885
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.18722179532051086,
+        "hold_normalized_mae": 0.19803175330162048,
+        "moving_normalized_mae": 0.2403203696012497,
+        "moving_hold_normalized_mae": 0.3062032461166382,
+        "moving_fraction": 0.44999998807907104,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 3.6447832584381104,
+            "hold_mae": 3.742124319076538,
+            "normalized_mae": 0.14369076490402222
+          },
+          "shoulder_lift.pos": {
+            "mae": 6.243995666503906,
+            "hold_mae": 8.050061225891113,
+            "normalized_mae": 0.22793592512607574
+          },
+          "elbow_flex.pos": {
+            "mae": 4.488009929656982,
+            "hold_mae": 6.132356643676758,
+            "normalized_mae": 0.14453858137130737
+          },
+          "wrist_flex.pos": {
+            "mae": 3.042372226715088,
+            "hold_mae": 2.4564106464385986,
+            "normalized_mae": 0.18289586901664734
+          },
+          "wrist_roll.pos": {
+            "mae": 6.7869791984558105,
+            "hold_mae": 5.812943458557129,
+            "normalized_mae": 0.18741467595100403
+          },
+          "gripper.pos": {
+            "mae": 3.364183187484741,
+            "hold_mae": 3.424659490585327,
+            "normalized_mae": 0.23685500025749207
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-181038:4": {
+      "1": {
+        "normalized_mae": 0.1455022096633911,
+        "hold_normalized_mae": 0.1740199774503708,
+        "moving_normalized_mae": 0.1952040046453476,
+        "moving_hold_normalized_mae": 0.26098328828811646,
+        "moving_fraction": 0.5833333134651184,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.5830230712890625,
+            "hold_mae": 1.0109891891479492,
+            "normalized_mae": 0.06240859255194664
+          },
+          "shoulder_lift.pos": {
+            "mae": 6.469252109527588,
+            "hold_mae": 7.2161173820495605,
+            "normalized_mae": 0.23615886270999908
+          },
+          "elbow_flex.pos": {
+            "mae": 2.608133316040039,
+            "hold_mae": 1.4285717010498047,
+            "normalized_mae": 0.0839962363243103
+          },
+          "wrist_flex.pos": {
+            "mae": 1.3506044149398804,
+            "hold_mae": 1.3846155405044556,
+            "normalized_mae": 0.08119320869445801
+          },
+          "wrist_roll.pos": {
+            "mae": 0.9431859850883484,
+            "hold_mae": 0.5054944753646851,
+            "normalized_mae": 0.026045003905892372
+          },
+          "gripper.pos": {
+            "mae": 5.442965984344482,
+            "hold_mae": 8.488551139831543,
+            "normalized_mae": 0.38321149349212646
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.1915954202413559,
+        "hold_normalized_mae": 0.22512783110141754,
+        "moving_normalized_mae": 0.225764662027359,
+        "moving_hold_normalized_mae": 0.2781648635864258,
+        "moving_fraction": 0.75,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.6189799308776855,
+            "hold_mae": 1.922344446182251,
+            "normalized_mae": 0.06382613629102707
+          },
+          "shoulder_lift.pos": {
+            "mae": 7.377473831176758,
+            "hold_mae": 8.113553047180176,
+            "normalized_mae": 0.26931336522102356
+          },
+          "elbow_flex.pos": {
+            "mae": 3.518874406814575,
+            "hold_mae": 1.951648473739624,
+            "normalized_mae": 0.11332710832357407
+          },
+          "wrist_flex.pos": {
+            "mae": 2.7595412731170654,
+            "hold_mae": 2.2930405139923096,
+            "normalized_mae": 0.16589313745498657
+          },
+          "wrist_roll.pos": {
+            "mae": 1.2623827457427979,
+            "hold_mae": 0.8380952477455139,
+            "normalized_mae": 0.03485925868153572
+          },
+          "gripper.pos": {
+            "mae": 7.1352081298828125,
+            "hold_mae": 10.722997665405273,
+            "normalized_mae": 0.5023536682128906
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.2310384213924408,
+        "hold_normalized_mae": 0.31030917167663574,
+        "moving_normalized_mae": 0.26085323095321655,
+        "moving_hold_normalized_mae": 0.37322911620140076,
+        "moving_fraction": 0.7861111164093018,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 2.2903430461883545,
+            "hold_mae": 4.236874103546143,
+            "normalized_mae": 0.090293750166893
+          },
+          "shoulder_lift.pos": {
+            "mae": 8.615018844604492,
+            "hold_mae": 10.366300582885742,
+            "normalized_mae": 0.3144896626472473
+          },
+          "elbow_flex.pos": {
+            "mae": 5.527217864990234,
+            "hold_mae": 4.541880130767822,
+            "normalized_mae": 0.17800678312778473
+          },
+          "wrist_flex.pos": {
+            "mae": 4.068734169006348,
+            "hold_mae": 4.47912073135376,
+            "normalized_mae": 0.24459683895111084
+          },
+          "wrist_roll.pos": {
+            "mae": 2.244188070297241,
+            "hold_mae": 1.58681321144104,
+            "normalized_mae": 0.06197068840265274
+          },
+          "gripper.pos": {
+            "mae": 7.057360649108887,
+            "hold_mae": 12.173054695129395,
+            "normalized_mae": 0.49687278270721436
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-181038:5": {
+      "1": {
+        "normalized_mae": 0.09694567322731018,
+        "hold_normalized_mae": 0.08820012211799622,
+        "moving_normalized_mae": 0.19404244422912598,
+        "moving_hold_normalized_mae": 0.2065514773130417,
+        "moving_fraction": 0.0833333358168602,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.5416030883789062,
+            "hold_mae": 1.1282048225402832,
+            "normalized_mae": 0.06077566742897034
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.475500583648682,
+            "hold_mae": 4.8131866455078125,
+            "normalized_mae": 0.1633773297071457
+          },
+          "elbow_flex.pos": {
+            "mae": 2.5460050106048584,
+            "hold_mae": 2.065934181213379,
+            "normalized_mae": 0.08199536055326462
+          },
+          "wrist_flex.pos": {
+            "mae": 1.117723822593689,
+            "hold_mae": 0.8864450454711914,
+            "normalized_mae": 0.06719330698251724
+          },
+          "wrist_roll.pos": {
+            "mae": 1.841131567955017,
+            "hold_mae": 1.648351788520813,
+            "normalized_mae": 0.050840746611356735
+          },
+          "gripper.pos": {
+            "mae": 2.236940622329712,
+            "hold_mae": 2.0407207012176514,
+            "normalized_mae": 0.15749157965183258
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.13426105678081512,
+        "hold_normalized_mae": 0.12569230794906616,
+        "moving_normalized_mae": 0.24100685119628906,
+        "moving_hold_normalized_mae": 0.25957465171813965,
+        "moving_fraction": 0.19166666269302368,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.6694706678390503,
+            "hold_mae": 2.3523805141448975,
+            "normalized_mae": 0.06581667810678482
+          },
+          "shoulder_lift.pos": {
+            "mae": 5.145098686218262,
+            "hold_mae": 5.905494213104248,
+            "normalized_mae": 0.18782088160514832
+          },
+          "elbow_flex.pos": {
+            "mae": 3.9913339614868164,
+            "hold_mae": 2.8505494594573975,
+            "normalized_mae": 0.12854290008544922
+          },
+          "wrist_flex.pos": {
+            "mae": 2.0651073455810547,
+            "hold_mae": 1.8175814151763916,
+            "normalized_mae": 0.12414641678333282
+          },
+          "wrist_roll.pos": {
+            "mae": 3.2376749515533447,
+            "hold_mae": 2.670330047607422,
+            "normalized_mae": 0.08940469473600388
+          },
+          "gripper.pos": {
+            "mae": 2.9803996086120605,
+            "hold_mae": 2.429202079772949,
+            "normalized_mae": 0.2098347395658493
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.1852508783340454,
+        "hold_normalized_mae": 0.1925349235534668,
+        "moving_normalized_mae": 0.2640329897403717,
+        "moving_hold_normalized_mae": 0.3167226016521454,
+        "moving_fraction": 0.4194444417953491,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 2.6957075595855713,
+            "hold_mae": 4.876434326171875,
+            "normalized_mae": 0.10627470165491104
+          },
+          "shoulder_lift.pos": {
+            "mae": 6.76855993270874,
+            "hold_mae": 8.2627592086792,
+            "normalized_mae": 0.2470850646495819
+          },
+          "elbow_flex.pos": {
+            "mae": 6.273841857910156,
+            "hold_mae": 4.260561943054199,
+            "normalized_mae": 0.20205217599868774
+          },
+          "wrist_flex.pos": {
+            "mae": 3.038339614868164,
+            "hold_mae": 3.1128194332122803,
+            "normalized_mae": 0.18265342712402344
+          },
+          "wrist_roll.pos": {
+            "mae": 3.78853178024292,
+            "hold_mae": 3.7372405529022217,
+            "normalized_mae": 0.10461598634719849
+          },
+          "gripper.pos": {
+            "mae": 3.8182575702667236,
+            "hold_mae": 3.32062029838562,
+            "normalized_mae": 0.26882404088974
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-181038:6": {
+      "1": {
+        "normalized_mae": 0.12119534611701965,
+        "hold_normalized_mae": 0.08176126331090927,
+        "moving_normalized_mae": 0.29486504197120667,
+        "moving_hold_normalized_mae": 0.30162638425827026,
+        "moving_fraction": 0.0833333358168602,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.3596829175949097,
+            "hold_mae": 0.6959707736968994,
+            "normalized_mae": 0.05360369756817818
+          },
+          "shoulder_lift.pos": {
+            "mae": 2.744431257247925,
+            "hold_mae": 0.6739926338195801,
+            "normalized_mae": 0.10018495470285416
+          },
+          "elbow_flex.pos": {
+            "mae": 2.390641450881958,
+            "hold_mae": 1.5824174880981445,
+            "normalized_mae": 0.07699179649353027
+          },
+          "wrist_flex.pos": {
+            "mae": 1.34512197971344,
+            "hold_mae": 0.9890117645263672,
+            "normalized_mae": 0.08086362481117249
+          },
+          "wrist_roll.pos": {
+            "mae": 2.2686915397644043,
+            "hold_mae": 0.7472526431083679,
+            "normalized_mae": 0.06264733523130417
+          },
+          "gripper.pos": {
+            "mae": 5.012159824371338,
+            "hold_mae": 4.367212772369385,
+            "normalized_mae": 0.3528806269168854
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.15078473091125488,
+        "hold_normalized_mae": 0.1121569499373436,
+        "moving_normalized_mae": 0.24981477856636047,
+        "moving_hold_normalized_mae": 0.25317615270614624,
+        "moving_fraction": 0.22499999403953552,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 2.633979558944702,
+            "hold_mae": 1.0439561605453491,
+            "normalized_mae": 0.10384116321802139
+          },
+          "shoulder_lift.pos": {
+            "mae": 3.3417446613311768,
+            "hold_mae": 1.2336997985839844,
+            "normalized_mae": 0.12198979407548904
+          },
+          "elbow_flex.pos": {
+            "mae": 2.9801177978515625,
+            "hold_mae": 2.6857142448425293,
+            "normalized_mae": 0.09597615897655487
+          },
+          "wrist_flex.pos": {
+            "mae": 2.2192599773406982,
+            "hold_mae": 1.9553121328353882,
+            "normalized_mae": 0.13341347873210907
+          },
+          "wrist_roll.pos": {
+            "mae": 4.4376397132873535,
+            "hold_mae": 1.4293040037155151,
+            "normalized_mae": 0.12254036217927933
+          },
+          "gripper.pos": {
+            "mae": 4.643816947937012,
+            "hold_mae": 4.875226974487305,
+            "normalized_mae": 0.32694748044013977
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.21134987473487854,
+        "hold_normalized_mae": 0.187996044754982,
+        "moving_normalized_mae": 0.27931487560272217,
+        "moving_hold_normalized_mae": 0.29142019152641296,
+        "moving_fraction": 0.4722222089767456,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 4.518519401550293,
+            "hold_mae": 2.3487181663513184,
+            "normalized_mae": 0.1781366616487503
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.681556701660156,
+            "hold_mae": 2.4383394718170166,
+            "normalized_mae": 0.17089934647083282
+          },
+          "elbow_flex.pos": {
+            "mae": 4.1208648681640625,
+            "hold_mae": 4.933577537536621,
+            "normalized_mae": 0.13271449506282806
+          },
+          "wrist_flex.pos": {
+            "mae": 3.2915964126586914,
+            "hold_mae": 3.3841278553009033,
+            "normalized_mae": 0.19787828624248505
+          },
+          "wrist_roll.pos": {
+            "mae": 6.922483921051025,
+            "hold_mae": 3.1963372230529785,
+            "normalized_mae": 0.1911565214395523
+          },
+          "gripper.pos": {
+            "mae": 5.6432719230651855,
+            "hold_mae": 7.041807651519775,
+            "normalized_mae": 0.39731404185295105
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-181038:7": {
+      "1": {
+        "normalized_mae": 0.06761456280946732,
+        "hold_normalized_mae": 0.07547064125537872,
+        "moving_normalized_mae": 0.14769090712070465,
+        "moving_hold_normalized_mae": 0.11828196793794632,
+        "moving_fraction": 0.0833333358168602,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.0699278116226196,
+            "hold_mae": 1.1721608638763428,
+            "normalized_mae": 0.04218048229813576
+          },
+          "shoulder_lift.pos": {
+            "mae": 2.44710111618042,
+            "hold_mae": 2.8131868839263916,
+            "normalized_mae": 0.08933097869157791
+          },
+          "elbow_flex.pos": {
+            "mae": 1.7070766687393188,
+            "hold_mae": 1.5164836645126343,
+            "normalized_mae": 0.05497724190354347
+          },
+          "wrist_flex.pos": {
+            "mae": 0.5008271336555481,
+            "hold_mae": 0.813187301158905,
+            "normalized_mae": 0.030107825994491577
+          },
+          "wrist_roll.pos": {
+            "mae": 1.87238347530365,
+            "hold_mae": 0.5128204226493835,
+            "normalized_mae": 0.05170373246073723
+          },
+          "gripper.pos": {
+            "mae": 1.951385498046875,
+            "hold_mae": 2.72754168510437,
+            "normalized_mae": 0.13738709688186646
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.08941978961229324,
+        "hold_normalized_mae": 0.10782957822084427,
+        "moving_normalized_mae": 0.1658618003129959,
+        "moving_hold_normalized_mae": 0.23292852938175201,
+        "moving_fraction": 0.15000000596046448,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.5908560752868652,
+            "hold_mae": 1.952380657196045,
+            "normalized_mae": 0.06271740049123764
+          },
+          "shoulder_lift.pos": {
+            "mae": 2.622302532196045,
+            "hold_mae": 3.555311679840088,
+            "normalized_mae": 0.09572667628526688
+          },
+          "elbow_flex.pos": {
+            "mae": 1.996732234954834,
+            "hold_mae": 1.7465201616287231,
+            "normalized_mae": 0.06430574506521225
+          },
+          "wrist_flex.pos": {
+            "mae": 1.1862128973007202,
+            "hold_mae": 1.5787550210952759,
+            "normalized_mae": 0.0713106095790863
+          },
+          "wrist_roll.pos": {
+            "mae": 2.0164217948913574,
+            "hold_mae": 0.7604396939277649,
+            "normalized_mae": 0.05568118393421173
+          },
+          "gripper.pos": {
+            "mae": 2.6528992652893066,
+            "hold_mae": 3.8074965476989746,
+            "normalized_mae": 0.18677711486816406
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.11928236484527588,
+        "hold_normalized_mae": 0.18142186105251312,
+        "moving_normalized_mae": 0.15796859562397003,
+        "moving_hold_normalized_mae": 0.30450165271759033,
+        "moving_fraction": 0.4055555462837219,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.8158762454986572,
+            "hold_mae": 4.114041328430176,
+            "normalized_mae": 0.07158852368593216
+          },
+          "shoulder_lift.pos": {
+            "mae": 3.012021780014038,
+            "hold_mae": 5.655921936035156,
+            "normalized_mae": 0.10995329916477203
+          },
+          "elbow_flex.pos": {
+            "mae": 2.3380281925201416,
+            "hold_mae": 2.576312780380249,
+            "normalized_mae": 0.07529735565185547
+          },
+          "wrist_flex.pos": {
+            "mae": 1.8275905847549438,
+            "hold_mae": 3.082540512084961,
+            "normalized_mae": 0.10986779630184174
+          },
+          "wrist_roll.pos": {
+            "mae": 2.2389161586761475,
+            "hold_mae": 1.4192918539047241,
+            "normalized_mae": 0.06182512640953064
+          },
+          "gripper.pos": {
+            "mae": 4.078723430633545,
+            "hold_mae": 5.857516765594482,
+            "normalized_mae": 0.2871621549129486
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-181038:8": {
+      "1": {
+        "normalized_mae": 0.083139568567276,
+        "hold_normalized_mae": 0.07005108892917633,
+        "moving_normalized_mae": null,
+        "moving_hold_normalized_mae": null,
+        "moving_fraction": 0.0,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.2246206998825073,
+            "hold_mae": 0.7179489135742188,
+            "normalized_mae": 0.0482790507376194
+          },
+          "shoulder_lift.pos": {
+            "mae": 2.168667793273926,
+            "hold_mae": 1.8974357843399048,
+            "normalized_mae": 0.07916682213544846
+          },
+          "elbow_flex.pos": {
+            "mae": 2.741305351257324,
+            "hold_mae": 4.1978020668029785,
+            "normalized_mae": 0.08828511089086533
+          },
+          "wrist_flex.pos": {
+            "mae": 1.2244573831558228,
+            "hold_mae": 0.6446876525878906,
+            "normalized_mae": 0.07360973209142685
+          },
+          "wrist_roll.pos": {
+            "mae": 2.244335174560547,
+            "hold_mae": 0.9890109896659851,
+            "normalized_mae": 0.06197475269436836
+          },
+          "gripper.pos": {
+            "mae": 2.0953359603881836,
+            "hold_mae": 1.7254186868667603,
+            "normalized_mae": 0.14752192795276642
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.11323003470897675,
+        "hold_normalized_mae": 0.12196962535381317,
+        "moving_normalized_mae": 0.16484685242176056,
+        "moving_hold_normalized_mae": 0.210112527012825,
+        "moving_fraction": 0.15833333134651184,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.3721497058868408,
+            "hold_mae": 1.0358973741531372,
+            "normalized_mae": 0.054095182567834854
+          },
+          "shoulder_lift.pos": {
+            "mae": 3.3037800788879395,
+            "hold_mae": 3.421978235244751,
+            "normalized_mae": 0.12060388922691345
+          },
+          "elbow_flex.pos": {
+            "mae": 3.582597255706787,
+            "hold_mae": 6.01978063583374,
+            "normalized_mae": 0.11537932604551315
+          },
+          "wrist_flex.pos": {
+            "mae": 1.668027639389038,
+            "hold_mae": 1.8695969581604004,
+            "normalized_mae": 0.10027548670768738
+          },
+          "wrist_roll.pos": {
+            "mae": 2.27944278717041,
+            "hold_mae": 2.01098895072937,
+            "normalized_mae": 0.0629442110657692
+          },
+          "gripper.pos": {
+            "mae": 3.2111706733703613,
+            "hold_mae": 2.9013030529022217,
+            "normalized_mae": 0.22608214616775513
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.16240330040454865,
+        "hold_normalized_mae": 0.22846581041812897,
+        "moving_normalized_mae": 0.19474248588085175,
+        "moving_hold_normalized_mae": 0.3006320297718048,
+        "moving_fraction": 0.5944444537162781,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.7138607501983643,
+            "hold_mae": 2.3506720066070557,
+            "normalized_mae": 0.06756670027971268
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.773049354553223,
+            "hold_mae": 7.263004779815674,
+            "normalized_mae": 0.17423929274082184
+          },
+          "elbow_flex.pos": {
+            "mae": 4.967606067657471,
+            "hold_mae": 9.60854721069336,
+            "normalized_mae": 0.15998420119285583
+          },
+          "wrist_flex.pos": {
+            "mae": 3.1987545490264893,
+            "hold_mae": 3.7421247959136963,
+            "normalized_mae": 0.19229696691036224
+          },
+          "wrist_roll.pos": {
+            "mae": 4.200186729431152,
+            "hold_mae": 4.291086673736572,
+            "normalized_mae": 0.11598336696624756
+          },
+          "gripper.pos": {
+            "mae": 3.7547004222869873,
+            "hold_mae": 5.114475727081299,
+            "normalized_mae": 0.2643493413925171
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-181038:9": {
+      "1": {
+        "normalized_mae": 0.11474299430847168,
+        "hold_normalized_mae": 0.07950543612241745,
+        "moving_normalized_mae": 0.126085564494133,
+        "moving_hold_normalized_mae": 0.18503199517726898,
+        "moving_fraction": 0.25,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.6483577489852905,
+            "hold_mae": 0.8424911499023438,
+            "normalized_mae": 0.06498432159423828
+          },
+          "shoulder_lift.pos": {
+            "mae": 2.9834537506103516,
+            "hold_mae": 2.9670331478118896,
+            "normalized_mae": 0.10891041904687881
+          },
+          "elbow_flex.pos": {
+            "mae": 2.0781095027923584,
+            "hold_mae": 0.9670329093933105,
+            "normalized_mae": 0.06692653894424438
+          },
+          "wrist_flex.pos": {
+            "mae": 1.8674730062484741,
+            "hold_mae": 0.6593399047851562,
+            "normalized_mae": 0.11226538568735123
+          },
+          "wrist_roll.pos": {
+            "mae": 1.7425142526626587,
+            "hold_mae": 1.0109891891479492,
+            "normalized_mae": 0.04811754450201988
+          },
+          "gripper.pos": {
+            "mae": 4.0800251960754395,
+            "hold_mae": 3.3635358810424805,
+            "normalized_mae": 0.28725379705429077
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.15717896819114685,
+        "hold_normalized_mae": 0.1140684112906456,
+        "moving_normalized_mae": 0.19442971050739288,
+        "moving_hold_normalized_mae": 0.2243754118680954,
+        "moving_fraction": 0.2916666567325592,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 2.200042724609375,
+            "hold_mae": 1.7941393852233887,
+            "normalized_mae": 0.08673377335071564
+          },
+          "shoulder_lift.pos": {
+            "mae": 3.294933795928955,
+            "hold_mae": 3.073992967605591,
+            "normalized_mae": 0.12028095126152039
+          },
+          "elbow_flex.pos": {
+            "mae": 3.8145625591278076,
+            "hold_mae": 1.4432235956192017,
+            "normalized_mae": 0.12284986674785614
+          },
+          "wrist_flex.pos": {
+            "mae": 3.287015199661255,
+            "hold_mae": 1.364101767539978,
+            "normalized_mae": 0.19760283827781677
+          },
+          "wrist_roll.pos": {
+            "mae": 3.179921865463257,
+            "hold_mae": 2.42417573928833,
+            "normalized_mae": 0.08780991286039352
+          },
+          "gripper.pos": {
+            "mae": 4.655874729156494,
+            "hold_mae": 4.346829891204834,
+            "normalized_mae": 0.32779642939567566
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.22480709850788116,
+        "hold_normalized_mae": 0.16592290997505188,
+        "moving_normalized_mae": 0.23619313538074493,
+        "moving_hold_normalized_mae": 0.2815432548522949,
+        "moving_fraction": 0.4166666567325592,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 2.2050058841705322,
+            "hold_mae": 3.6300370693206787,
+            "normalized_mae": 0.08692944049835205
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.173522472381592,
+            "hold_mae": 3.9587297439575195,
+            "normalized_mae": 0.1523536741733551
+          },
+          "elbow_flex.pos": {
+            "mae": 6.279042720794678,
+            "hold_mae": 2.1892549991607666,
+            "normalized_mae": 0.2022196650505066
+          },
+          "wrist_flex.pos": {
+            "mae": 5.288686752319336,
+            "hold_mae": 2.4119656085968018,
+            "normalized_mae": 0.3179357647895813
+          },
+          "wrist_roll.pos": {
+            "mae": 5.384536266326904,
+            "hold_mae": 4.866422653198242,
+            "normalized_mae": 0.14868782460689545
+          },
+          "gripper.pos": {
+            "mae": 6.259738445281982,
+            "hold_mae": 5.0853047370910645,
+            "normalized_mae": 0.44071629643440247
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-181038:10": {
+      "1": {
+        "normalized_mae": 0.09623290598392487,
+        "hold_normalized_mae": 0.08900251984596252,
+        "moving_normalized_mae": 0.1405228227376938,
+        "moving_hold_normalized_mae": 0.14368613064289093,
+        "moving_fraction": 0.0833333358168602,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.3028095960617065,
+            "hold_mae": 0.9450549483299255,
+            "normalized_mae": 0.05136154592037201
+          },
+          "shoulder_lift.pos": {
+            "mae": 2.484708547592163,
+            "hold_mae": 1.728938102722168,
+            "normalized_mae": 0.0907038226723671
+          },
+          "elbow_flex.pos": {
+            "mae": 2.3184993267059326,
+            "hold_mae": 3.3040292263031006,
+            "normalized_mae": 0.07466841489076614
+          },
+          "wrist_flex.pos": {
+            "mae": 1.1474462747573853,
+            "hold_mae": 1.0549449920654297,
+            "normalized_mae": 0.06898011267185211
+          },
+          "wrist_roll.pos": {
+            "mae": 2.6037139892578125,
+            "hold_mae": 0.5934067368507385,
+            "normalized_mae": 0.07189858704805374
+          },
+          "gripper.pos": {
+            "mae": 3.121727228164673,
+            "hold_mae": 3.514380693435669,
+            "normalized_mae": 0.2197849303483963
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.12233669310808182,
+        "hold_normalized_mae": 0.14846277236938477,
+        "moving_normalized_mae": 0.14264343678951263,
+        "moving_hold_normalized_mae": 0.2047102004289627,
+        "moving_fraction": 0.3083333373069763,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.7789093255996704,
+            "hold_mae": 2.104029417037964,
+            "normalized_mae": 0.07013113796710968
+          },
+          "shoulder_lift.pos": {
+            "mae": 3.9912450313568115,
+            "hold_mae": 3.000000476837158,
+            "normalized_mae": 0.14569967985153198
+          },
+          "elbow_flex.pos": {
+            "mae": 2.9479868412017822,
+            "hold_mae": 5.711355686187744,
+            "normalized_mae": 0.09494137018918991
+          },
+          "wrist_flex.pos": {
+            "mae": 1.9737485647201538,
+            "hold_mae": 2.3391940593719482,
+            "normalized_mae": 0.11865425854921341
+          },
+          "wrist_roll.pos": {
+            "mae": 2.551292896270752,
+            "hold_mae": 1.3728938102722168,
+            "normalized_mae": 0.0704510509967804
+          },
+          "gripper.pos": {
+            "mae": 3.32565975189209,
+            "hold_mae": 4.770153999328613,
+            "normalized_mae": 0.2341427356004715
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.17458583414554596,
+        "hold_normalized_mae": 0.2493426501750946,
+        "moving_normalized_mae": 0.2027493566274643,
+        "moving_hold_normalized_mae": 0.3084419071674347,
+        "moving_fraction": 0.6722221970558167,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 3.17958402633667,
+            "hold_mae": 3.612698793411255,
+            "normalized_mae": 0.12535090744495392
+          },
+          "shoulder_lift.pos": {
+            "mae": 5.100069046020508,
+            "hold_mae": 6.172406196594238,
+            "normalized_mae": 0.1861770898103714
+          },
+          "elbow_flex.pos": {
+            "mae": 3.7903401851654053,
+            "hold_mae": 9.037607192993164,
+            "normalized_mae": 0.12206979095935822
+          },
+          "wrist_flex.pos": {
+            "mae": 3.76574969291687,
+            "hold_mae": 4.267399311065674,
+            "normalized_mae": 0.2263825684785843
+          },
+          "wrist_roll.pos": {
+            "mae": 2.9408047199249268,
+            "hold_mae": 2.8984127044677734,
+            "normalized_mae": 0.08120695501565933
+          },
+          "gripper.pos": {
+            "mae": 4.350944519042969,
+            "hold_mae": 7.111307144165039,
+            "normalized_mae": 0.30632781982421875
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-181038:11": {
+      "1": {
+        "normalized_mae": 0.12275772541761398,
+        "hold_normalized_mae": 0.11692965030670166,
+        "moving_normalized_mae": 0.16292284429073334,
+        "moving_hold_normalized_mae": 0.19851183891296387,
+        "moving_fraction": 0.25,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.5202817916870117,
+            "hold_mae": 0.9963369965553284,
+            "normalized_mae": 0.059935104101896286
+          },
+          "shoulder_lift.pos": {
+            "mae": 7.256467819213867,
+            "hold_mae": 8.54212474822998,
+            "normalized_mae": 0.2648960053920746
+          },
+          "elbow_flex.pos": {
+            "mae": 4.419395923614502,
+            "hold_mae": 2.9963371753692627,
+            "normalized_mae": 0.14232884347438812
+          },
+          "wrist_flex.pos": {
+            "mae": 0.8123283386230469,
+            "hold_mae": 0.69596928358078,
+            "normalized_mae": 0.048834096640348434
+          },
+          "wrist_roll.pos": {
+            "mae": 1.4710216522216797,
+            "hold_mae": 1.406593680381775,
+            "normalized_mae": 0.0406205840408802
+          },
+          "gripper.pos": {
+            "mae": 2.5556702613830566,
+            "hold_mae": 2.461347818374634,
+            "normalized_mae": 0.17993171513080597
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.14478710293769836,
+        "hold_normalized_mae": 0.16612125933170319,
+        "moving_normalized_mae": 0.16771258413791656,
+        "moving_hold_normalized_mae": 0.22521841526031494,
+        "moving_fraction": 0.550000011920929,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.5388485193252563,
+            "hold_mae": 1.8476191759109497,
+            "normalized_mae": 0.06066706404089928
+          },
+          "shoulder_lift.pos": {
+            "mae": 7.064188003540039,
+            "hold_mae": 10.843222618103027,
+            "normalized_mae": 0.2578768730163574
+          },
+          "elbow_flex.pos": {
+            "mae": 4.604368686676025,
+            "hold_mae": 4.0,
+            "normalized_mae": 0.14828597009181976
+          },
+          "wrist_flex.pos": {
+            "mae": 1.4240469932556152,
+            "hold_mae": 1.5018306970596313,
+            "normalized_mae": 0.08560828864574432
+          },
+          "wrist_roll.pos": {
+            "mae": 2.893157482147217,
+            "hold_mae": 2.346519947052002,
+            "normalized_mae": 0.07989123463630676
+          },
+          "gripper.pos": {
+            "mae": 3.3576245307922363,
+            "hold_mae": 3.4678680896759033,
+            "normalized_mae": 0.23639321327209473
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.19322295486927032,
+        "hold_normalized_mae": 0.26916882395744324,
+        "moving_normalized_mae": 0.21510905027389526,
+        "moving_hold_normalized_mae": 0.3252326250076294,
+        "moving_fraction": 0.7444444298744202,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.764186143875122,
+            "hold_mae": 3.5064713954925537,
+            "normalized_mae": 0.06955070793628693
+          },
+          "shoulder_lift.pos": {
+            "mae": 8.292455673217773,
+            "hold_mae": 14.95677661895752,
+            "normalized_mae": 0.3027145564556122
+          },
+          "elbow_flex.pos": {
+            "mae": 5.934351921081543,
+            "hold_mae": 7.037851333618164,
+            "normalized_mae": 0.1911187320947647
+          },
+          "wrist_flex.pos": {
+            "mae": 3.1314656734466553,
+            "hold_mae": 2.973137140274048,
+            "normalized_mae": 0.18825183808803558
+          },
+          "wrist_roll.pos": {
+            "mae": 3.678241729736328,
+            "hold_mae": 3.6783883571624756,
+            "normalized_mae": 0.10157044976949692
+          },
+          "gripper.pos": {
+            "mae": 4.348154544830322,
+            "hold_mae": 6.019678592681885,
+            "normalized_mae": 0.30613139271736145
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-181038:12": {
+      "1": {
+        "normalized_mae": 0.08813261985778809,
+        "hold_normalized_mae": 0.08454176038503647,
+        "moving_normalized_mae": null,
+        "moving_hold_normalized_mae": null,
+        "moving_fraction": 0.0,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.4852203130722046,
+            "hold_mae": 1.0476192235946655,
+            "normalized_mae": 0.05855284631252289
+          },
+          "shoulder_lift.pos": {
+            "mae": 2.8227570056915283,
+            "hold_mae": 2.4175822734832764,
+            "normalized_mae": 0.10304421186447144
+          },
+          "elbow_flex.pos": {
+            "mae": 2.934483289718628,
+            "hold_mae": 3.8315017223358154,
+            "normalized_mae": 0.09450649470090866
+          },
+          "wrist_flex.pos": {
+            "mae": 1.529976487159729,
+            "hold_mae": 0.9816862940788269,
+            "normalized_mae": 0.09197638183832169
+          },
+          "wrist_roll.pos": {
+            "mae": 2.16573429107666,
+            "hold_mae": 0.9157507419586182,
+            "normalized_mae": 0.0598042793571949
+          },
+          "gripper.pos": {
+            "mae": 1.7173728942871094,
+            "hold_mae": 2.414576768875122,
+            "normalized_mae": 0.12091147899627686
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.12303958833217621,
+        "hold_normalized_mae": 0.12612904608249664,
+        "moving_normalized_mae": 0.13762927055358887,
+        "moving_hold_normalized_mae": 0.21756479144096375,
+        "moving_fraction": 0.25833332538604736,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 2.005707263946533,
+            "hold_mae": 2.058608055114746,
+            "normalized_mae": 0.07907234877347946
+          },
+          "shoulder_lift.pos": {
+            "mae": 3.6225850582122803,
+            "hold_mae": 3.7186813354492188,
+            "normalized_mae": 0.13224180042743683
+          },
+          "elbow_flex.pos": {
+            "mae": 3.029953956604004,
+            "hold_mae": 5.164102554321289,
+            "normalized_mae": 0.0975811779499054
+          },
+          "wrist_flex.pos": {
+            "mae": 2.163562536239624,
+            "hold_mae": 1.8205125331878662,
+            "normalized_mae": 0.1300651580095291
+          },
+          "wrist_roll.pos": {
+            "mae": 3.2911722660064697,
+            "hold_mae": 1.9846155643463135,
+            "normalized_mae": 0.09088196605443954
+          },
+          "gripper.pos": {
+            "mae": 2.959951639175415,
+            "hold_mae": 2.972931385040283,
+            "normalized_mae": 0.2083950936794281
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.18268468976020813,
+        "hold_normalized_mae": 0.2317994087934494,
+        "moving_normalized_mae": 0.2023714780807495,
+        "moving_hold_normalized_mae": 0.3254052698612213,
+        "moving_fraction": 0.5722222328186035,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 3.0297720432281494,
+            "hold_mae": 4.184615612030029,
+            "normalized_mae": 0.11944475024938583
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.652117729187012,
+            "hold_mae": 6.815873146057129,
+            "normalized_mae": 0.16982470452785492
+          },
+          "elbow_flex.pos": {
+            "mae": 4.0105180740356445,
+            "hold_mae": 8.778754234313965,
+            "normalized_mae": 0.12916071712970734
+          },
+          "wrist_flex.pos": {
+            "mae": 3.1041009426116943,
+            "hold_mae": 3.18461537361145,
+            "normalized_mae": 0.18660672008991241
+          },
+          "wrist_roll.pos": {
+            "mae": 5.133614540100098,
+            "hold_mae": 3.3716721534729004,
+            "normalized_mae": 0.14175891876220703
+          },
+          "gripper.pos": {
+            "mae": 4.961477279663086,
+            "hold_mae": 5.819700241088867,
+            "normalized_mae": 0.34931236505508423
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-181038:13": {
+      "1": {
+        "normalized_mae": 0.101161427795887,
+        "hold_normalized_mae": 0.09847375750541687,
+        "moving_normalized_mae": 0.16556309163570404,
+        "moving_hold_normalized_mae": 0.2156732678413391,
+        "moving_fraction": 0.0833333358168602,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 0.7365519404411316,
+            "hold_mae": 0.7692306637763977,
+            "normalized_mae": 0.029037585482001305
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.74820613861084,
+            "hold_mae": 4.915750980377197,
+            "normalized_mae": 0.17333240807056427
+          },
+          "elbow_flex.pos": {
+            "mae": 2.452406167984009,
+            "hold_mae": 1.926740050315857,
+            "normalized_mae": 0.0789809599518776
+          },
+          "wrist_flex.pos": {
+            "mae": 1.3758602142333984,
+            "hold_mae": 0.9450553059577942,
+            "normalized_mae": 0.08271148800849915
+          },
+          "wrist_roll.pos": {
+            "mae": 1.9002571105957031,
+            "hold_mae": 0.4688645899295807,
+            "normalized_mae": 0.052473437041044235
+          },
+          "gripper.pos": {
+            "mae": 2.7048213481903076,
+            "hold_mae": 3.5403239727020264,
+            "normalized_mae": 0.19043266773223877
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.14773403108119965,
+        "hold_normalized_mae": 0.14192719757556915,
+        "moving_normalized_mae": 0.22493600845336914,
+        "moving_hold_normalized_mae": 0.21671879291534424,
+        "moving_fraction": 0.34166666865348816,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.174350619316101,
+            "hold_mae": 1.6996334791183472,
+            "normalized_mae": 0.04629722610116005
+          },
+          "shoulder_lift.pos": {
+            "mae": 5.913255214691162,
+            "hold_mae": 6.0439558029174805,
+            "normalized_mae": 0.21586230397224426
+          },
+          "elbow_flex.pos": {
+            "mae": 4.626530170440674,
+            "hold_mae": 2.6967036724090576,
+            "normalized_mae": 0.14899969100952148
+          },
+          "wrist_flex.pos": {
+            "mae": 2.5653414726257324,
+            "hold_mae": 2.3106226921081543,
+            "normalized_mae": 0.15421858429908752
+          },
+          "wrist_roll.pos": {
+            "mae": 2.247101068496704,
+            "hold_mae": 0.745055079460144,
+            "normalized_mae": 0.06205113232135773
+          },
+          "gripper.pos": {
+            "mae": 3.6783690452575684,
+            "hold_mae": 4.510985374450684,
+            "normalized_mae": 0.25897523760795593
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.24061313271522522,
+        "hold_normalized_mae": 0.22797833383083344,
+        "moving_normalized_mae": 0.32259050011634827,
+        "moving_hold_normalized_mae": 0.31168827414512634,
+        "moving_fraction": 0.5861111283302307,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 2.5507280826568604,
+            "hold_mae": 3.73870587348938,
+            "normalized_mae": 0.10055910050868988
+          },
+          "shoulder_lift.pos": {
+            "mae": 8.402119636535645,
+            "hold_mae": 8.532845497131348,
+            "normalized_mae": 0.3067178428173065
+          },
+          "elbow_flex.pos": {
+            "mae": 6.8993306159973145,
+            "hold_mae": 4.351648330688477,
+            "normalized_mae": 0.22219634056091309
+          },
+          "wrist_flex.pos": {
+            "mae": 4.29885721206665,
+            "hold_mae": 4.606348991394043,
+            "normalized_mae": 0.25843095779418945
+          },
+          "wrist_roll.pos": {
+            "mae": 2.6349380016326904,
+            "hold_mae": 1.1452993154525757,
+            "normalized_mae": 0.07276081293821335
+          },
+          "gripper.pos": {
+            "mae": 6.860513687133789,
+            "hold_mae": 6.537857532501221,
+            "normalized_mae": 0.483013778924942
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-181038:14": {
+      "1": {
+        "normalized_mae": 0.12931159138679504,
+        "hold_normalized_mae": 0.14835435152053833,
+        "moving_normalized_mae": 0.16135089099407196,
+        "moving_hold_normalized_mae": 0.21037687361240387,
+        "moving_fraction": 0.4166666567325592,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.5383723974227905,
+            "hold_mae": 1.0842493772506714,
+            "normalized_mae": 0.060648296028375626
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.842498302459717,
+            "hold_mae": 6.952381134033203,
+            "normalized_mae": 0.1767745018005371
+          },
+          "elbow_flex.pos": {
+            "mae": 4.813713550567627,
+            "hold_mae": 3.699633836746216,
+            "normalized_mae": 0.15502803027629852
+          },
+          "wrist_flex.pos": {
+            "mae": 2.1712958812713623,
+            "hold_mae": 1.4725278615951538,
+            "normalized_mae": 0.13053005933761597
+          },
+          "wrist_roll.pos": {
+            "mae": 2.5526275634765625,
+            "hold_mae": 1.347985863685608,
+            "normalized_mae": 0.07048790901899338
+          },
+          "gripper.pos": {
+            "mae": 2.590740442276001,
+            "hold_mae": 4.9526543617248535,
+            "normalized_mae": 0.18240083754062653
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.16307157278060913,
+        "hold_normalized_mae": 0.19052287936210632,
+        "moving_normalized_mae": 0.19418665766716003,
+        "moving_hold_normalized_mae": 0.23610885441303253,
+        "moving_fraction": 0.5916666388511658,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.7632887363433838,
+            "hold_mae": 1.9157508611679077,
+            "normalized_mae": 0.06951532512903214
+          },
+          "shoulder_lift.pos": {
+            "mae": 5.869132041931152,
+            "hold_mae": 8.634431838989258,
+            "normalized_mae": 0.2142515778541565
+          },
+          "elbow_flex.pos": {
+            "mae": 6.686105728149414,
+            "hold_mae": 5.413918972015381,
+            "normalized_mae": 0.2153293490409851
+          },
+          "wrist_flex.pos": {
+            "mae": 2.920128345489502,
+            "hold_mae": 2.194138765335083,
+            "normalized_mae": 0.1755470335483551
+          },
+          "wrist_roll.pos": {
+            "mae": 2.9478275775909424,
+            "hold_mae": 2.3311357498168945,
+            "normalized_mae": 0.08140088617801666
+          },
+          "gripper.pos": {
+            "mae": 3.158661365509033,
+            "hold_mae": 5.422635555267334,
+            "normalized_mae": 0.2223852425813675
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.23853692412376404,
+        "hold_normalized_mae": 0.3023049533367157,
+        "moving_normalized_mae": 0.27259302139282227,
+        "moving_hold_normalized_mae": 0.3548433780670166,
+        "moving_fraction": 0.769444465637207,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 3.1320300102233887,
+            "hold_mae": 4.1951165199279785,
+            "normalized_mae": 0.12347612529993057
+          },
+          "shoulder_lift.pos": {
+            "mae": 8.821388244628906,
+            "hold_mae": 12.861783981323242,
+            "normalized_mae": 0.3220231235027313
+          },
+          "elbow_flex.pos": {
+            "mae": 10.125184059143066,
+            "hold_mae": 9.01245403289795,
+            "normalized_mae": 0.32608655095100403
+          },
+          "wrist_flex.pos": {
+            "mae": 4.871586322784424,
+            "hold_mae": 4.853478908538818,
+            "normalized_mae": 0.2928612530231476
+          },
+          "wrist_roll.pos": {
+            "mae": 3.6240241527557373,
+            "hold_mae": 3.9323570728302,
+            "normalized_mae": 0.10007330775260925
+          },
+          "gripper.pos": {
+            "mae": 3.788104295730591,
+            "hold_mae": 6.935811519622803,
+            "normalized_mae": 0.2667011320590973
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-161842:0": {
+      "1": {
+        "normalized_mae": 0.06824227422475815,
+        "hold_normalized_mae": 0.04569117724895477,
+        "moving_normalized_mae": null,
+        "moving_hold_normalized_mae": null,
+        "moving_fraction": 0.0,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.1171120405197144,
+            "hold_mae": 0.9157507419586182,
+            "normalized_mae": 0.04404066503047943
+          },
+          "shoulder_lift.pos": {
+            "mae": 1.580775260925293,
+            "hold_mae": 0.8937729001045227,
+            "normalized_mae": 0.05770590901374817
+          },
+          "elbow_flex.pos": {
+            "mae": 1.8620296716690063,
+            "hold_mae": 1.4139195680618286,
+            "normalized_mae": 0.059967588633298874
+          },
+          "wrist_flex.pos": {
+            "mae": 1.3406330347061157,
+            "hold_mae": 0.6300366520881653,
+            "normalized_mae": 0.0805937647819519
+          },
+          "wrist_roll.pos": {
+            "mae": 1.3372310400009155,
+            "hold_mae": 0.24908454716205597,
+            "normalized_mae": 0.036926109343767166
+          },
+          "gripper.pos": {
+            "mae": 1.8495811223983765,
+            "hold_mae": 1.6352299451828003,
+            "normalized_mae": 0.13021957874298096
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.10622821748256683,
+        "hold_normalized_mae": 0.06761512905359268,
+        "moving_normalized_mae": 0.21020884811878204,
+        "moving_hold_normalized_mae": 0.2129773199558258,
+        "moving_fraction": 0.0833333358168602,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.7292131185531616,
+            "hold_mae": 1.8205127716064453,
+            "normalized_mae": 0.06817193329334259
+          },
+          "shoulder_lift.pos": {
+            "mae": 2.0023818016052246,
+            "hold_mae": 1.0864468812942505,
+            "normalized_mae": 0.07309659570455551
+          },
+          "elbow_flex.pos": {
+            "mae": 3.361990451812744,
+            "hold_mae": 2.4293038845062256,
+            "normalized_mae": 0.10827456414699554
+          },
+          "wrist_flex.pos": {
+            "mae": 2.7020745277404785,
+            "hold_mae": 1.6014654636383057,
+            "normalized_mae": 0.16243845224380493
+          },
+          "wrist_roll.pos": {
+            "mae": 1.7571184635162354,
+            "hold_mae": 0.24175840616226196,
+            "normalized_mae": 0.04852082207798958
+          },
+          "gripper.pos": {
+            "mae": 2.5121397972106934,
+            "hold_mae": 1.6060256958007812,
+            "normalized_mae": 0.17686697840690613
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.19747784733772278,
+        "hold_normalized_mae": 0.12101458758115768,
+        "moving_normalized_mae": 0.2592869997024536,
+        "moving_hold_normalized_mae": 0.3012809455394745,
+        "moving_fraction": 0.2777777910232544,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 2.5918221473693848,
+            "hold_mae": 3.2754578590393066,
+            "normalized_mae": 0.10217916965484619
+          },
+          "shoulder_lift.pos": {
+            "mae": 3.419542074203491,
+            "hold_mae": 3.107203960418701,
+            "normalized_mae": 0.1248297467827797
+          },
+          "elbow_flex.pos": {
+            "mae": 4.872066020965576,
+            "hold_mae": 3.3504269123077393,
+            "normalized_mae": 0.15690730512142181
+          },
+          "wrist_flex.pos": {
+            "mae": 4.7836480140686035,
+            "hold_mae": 3.1572649478912354,
+            "normalized_mae": 0.28757476806640625
+          },
+          "wrist_roll.pos": {
+            "mae": 3.202897548675537,
+            "hold_mae": 1.139682650566101,
+            "normalized_mae": 0.08844435960054398
+          },
+          "gripper.pos": {
+            "mae": 6.035542011260986,
+            "hold_mae": 2.192361831665039,
+            "normalized_mae": 0.42493170499801636
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-163202:0": {
+      "1": {
+        "normalized_mae": 0.06532768160104752,
+        "hold_normalized_mae": 0.05102236196398735,
+        "moving_normalized_mae": null,
+        "moving_hold_normalized_mae": null,
+        "moving_fraction": 0.0,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.0352818965911865,
+            "hold_mae": 0.8498172163963318,
+            "normalized_mae": 0.04081462323665619
+          },
+          "shoulder_lift.pos": {
+            "mae": 3.794404983520508,
+            "hold_mae": 3.003662109375,
+            "normalized_mae": 0.13851404190063477
+          },
+          "elbow_flex.pos": {
+            "mae": 1.4565987586975098,
+            "hold_mae": 1.523809790611267,
+            "normalized_mae": 0.04691048339009285
+          },
+          "wrist_flex.pos": {
+            "mae": 1.1778873205184937,
+            "hold_mae": 0.9963359832763672,
+            "normalized_mae": 0.07081011682748795
+          },
+          "wrist_roll.pos": {
+            "mae": 1.3401044607162476,
+            "hold_mae": 0.5128205418586731,
+            "normalized_mae": 0.037005458027124405
+          },
+          "gripper.pos": {
+            "mae": 0.822547435760498,
+            "hold_mae": 0.5660287737846375,
+            "normalized_mae": 0.057911377400159836
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.08548610657453537,
+        "hold_normalized_mae": 0.06864634901285172,
+        "moving_normalized_mae": null,
+        "moving_hold_normalized_mae": null,
+        "moving_fraction": 0.0,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.7577402591705322,
+            "hold_mae": 1.6153849363327026,
+            "normalized_mae": 0.06929658353328705
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.0106658935546875,
+            "hold_mae": 3.6358964443206787,
+            "normalized_mae": 0.14640861749649048
+          },
+          "elbow_flex.pos": {
+            "mae": 1.7874377965927124,
+            "hold_mae": 1.4322344064712524,
+            "normalized_mae": 0.057565316557884216
+          },
+          "wrist_flex.pos": {
+            "mae": 1.4143930673599243,
+            "hold_mae": 1.3260070085525513,
+            "normalized_mae": 0.08502794057130814
+          },
+          "wrist_roll.pos": {
+            "mae": 1.3188217878341675,
+            "hold_mae": 0.8300368189811707,
+            "normalized_mae": 0.03641776368021965
+          },
+          "gripper.pos": {
+            "mae": 1.678865909576416,
+            "hold_mae": 0.9474490880966187,
+            "normalized_mae": 0.1182003989815712
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.10373560339212418,
+        "hold_normalized_mae": 0.10307158529758453,
+        "moving_normalized_mae": 0.14126969873905182,
+        "moving_hold_normalized_mae": 0.24782104790210724,
+        "moving_fraction": 0.1944444477558136,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 2.836693048477173,
+            "hold_mae": 3.09645938873291,
+            "normalized_mae": 0.1118328720331192
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.946801662445068,
+            "hold_mae": 4.614407062530518,
+            "normalized_mae": 0.18058209121227264
+          },
+          "elbow_flex.pos": {
+            "mae": 2.02554988861084,
+            "hold_mae": 1.7267398834228516,
+            "normalized_mae": 0.06523384153842926
+          },
+          "wrist_flex.pos": {
+            "mae": 1.8082178831100464,
+            "hold_mae": 1.5731372833251953,
+            "normalized_mae": 0.10870320349931717
+          },
+          "wrist_roll.pos": {
+            "mae": 1.7726949453353882,
+            "hold_mae": 1.393162488937378,
+            "normalized_mae": 0.04895094782114029
+          },
+          "gripper.pos": {
+            "mae": 1.521351933479309,
+            "hold_mae": 1.9779233932495117,
+            "normalized_mae": 0.1071106344461441
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-163202:1": {
+      "1": {
+        "normalized_mae": 0.09001101553440094,
+        "hold_normalized_mae": 0.06097342446446419,
+        "moving_normalized_mae": null,
+        "moving_hold_normalized_mae": null,
+        "moving_fraction": 0.0,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.169586420059204,
+            "hold_mae": 0.9743589758872986,
+            "normalized_mae": 0.0461093969643116
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.147299289703369,
+            "hold_mae": 3.736262559890747,
+            "normalized_mae": 0.15139639377593994
+          },
+          "elbow_flex.pos": {
+            "mae": 2.06003737449646,
+            "hold_mae": 1.0989010334014893,
+            "normalized_mae": 0.06634452193975449
+          },
+          "wrist_flex.pos": {
+            "mae": 2.108818769454956,
+            "hold_mae": 1.6410239934921265,
+            "normalized_mae": 0.1267741471529007
+          },
+          "wrist_roll.pos": {
+            "mae": 2.0120670795440674,
+            "hold_mae": 0.8791208267211914,
+            "normalized_mae": 0.055560942739248276
+          },
+          "gripper.pos": {
+            "mae": 1.3334394693374634,
+            "hold_mae": 0.46470412611961365,
+            "normalized_mae": 0.09388067573308945
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.1172427386045456,
+        "hold_normalized_mae": 0.07615602016448975,
+        "moving_normalized_mae": null,
+        "moving_hold_normalized_mae": null,
+        "moving_fraction": 0.0,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.711780309677124,
+            "hold_mae": 1.5010989904403687,
+            "normalized_mae": 0.06748466938734055
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.363864421844482,
+            "hold_mae": 4.170694828033447,
+            "normalized_mae": 0.15930207073688507
+          },
+          "elbow_flex.pos": {
+            "mae": 2.830418825149536,
+            "hold_mae": 1.1135531663894653,
+            "normalized_mae": 0.0911550521850586
+          },
+          "wrist_flex.pos": {
+            "mae": 2.580810070037842,
+            "hold_mae": 2.2981669902801514,
+            "normalized_mae": 0.15514850616455078
+          },
+          "wrist_roll.pos": {
+            "mae": 2.0566229820251465,
+            "hold_mae": 1.3970695734024048,
+            "normalized_mae": 0.05679130181670189
+          },
+          "gripper.pos": {
+            "mae": 2.465379238128662,
+            "hold_mae": 0.46742090582847595,
+            "normalized_mae": 0.1735747903585434
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.16158528625965118,
+        "hold_normalized_mae": 0.1124512106180191,
+        "moving_normalized_mae": 0.2394009828567505,
+        "moving_hold_normalized_mae": 0.2439652383327484,
+        "moving_fraction": 0.15000000596046448,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 2.626952648162842,
+            "hold_mae": 2.939194440841675,
+            "normalized_mae": 0.10356413573026657
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.7433295249938965,
+            "hold_mae": 4.94871711730957,
+            "normalized_mae": 0.17315436899662018
+          },
+          "elbow_flex.pos": {
+            "mae": 3.593496322631836,
+            "hold_mae": 1.8210011720657349,
+            "normalized_mae": 0.11573031544685364
+          },
+          "wrist_flex.pos": {
+            "mae": 2.93491268157959,
+            "hold_mae": 3.0275933742523193,
+            "normalized_mae": 0.17643578350543976
+          },
+          "wrist_roll.pos": {
+            "mae": 2.8021206855773926,
+            "hold_mae": 2.0529913902282715,
+            "normalized_mae": 0.07737736403942108
+          },
+          "gripper.pos": {
+            "mae": 4.59129524230957,
+            "hold_mae": 1.148169755935669,
+            "normalized_mae": 0.3232496976852417
+          }
+        }
+      }
+    },
+    "flora-rabbit-real-20261210-163202:3": {
+      "1": {
+        "normalized_mae": 0.08666614443063736,
+        "hold_normalized_mae": 0.048903584480285645,
+        "moving_normalized_mae": 0.1542428880929947,
+        "moving_hold_normalized_mae": 0.18433375656604767,
+        "moving_fraction": 0.0833333358168602,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 1.738301157951355,
+            "hold_mae": 0.73260098695755,
+            "normalized_mae": 0.06853022426366806
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.394282341003418,
+            "hold_mae": 2.688645601272583,
+            "normalized_mae": 0.16041246056556702
+          },
+          "elbow_flex.pos": {
+            "mae": 2.1066644191741943,
+            "hold_mae": 0.7692306041717529,
+            "normalized_mae": 0.06784617900848389
+          },
+          "wrist_flex.pos": {
+            "mae": 1.0849872827529907,
+            "hold_mae": 0.5054960250854492,
+            "normalized_mae": 0.06522531062364578
+          },
+          "wrist_roll.pos": {
+            "mae": 1.2169841527938843,
+            "hold_mae": 0.45421162247657776,
+            "normalized_mae": 0.033605627715587616
+          },
+          "gripper.pos": {
+            "mae": 1.7665961980819702,
+            "hold_mae": 1.4017022848129272,
+            "normalized_mae": 0.12437704205513
+          }
+        }
+      },
+      "10": {
+        "normalized_mae": 0.1088445857167244,
+        "hold_normalized_mae": 0.07593429833650589,
+        "moving_normalized_mae": 0.1394134759902954,
+        "moving_hold_normalized_mae": 0.18561305105686188,
+        "moving_fraction": 0.19166666269302368,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 2.2635498046875,
+            "hold_mae": 1.0424911975860596,
+            "normalized_mae": 0.08923745155334473
+          },
+          "shoulder_lift.pos": {
+            "mae": 4.595006465911865,
+            "hold_mae": 3.0959713459014893,
+            "normalized_mae": 0.1677398383617401
+          },
+          "elbow_flex.pos": {
+            "mae": 2.932342052459717,
+            "hold_mae": 1.8549450635910034,
+            "normalized_mae": 0.09443753212690353
+          },
+          "wrist_flex.pos": {
+            "mae": 1.992287039756775,
+            "hold_mae": 1.2417594194412231,
+            "normalized_mae": 0.11976873129606247
+          },
+          "wrist_roll.pos": {
+            "mae": 1.5972996950149536,
+            "hold_mae": 0.6747246384620667,
+            "normalized_mae": 0.04410761222243309
+          },
+          "gripper.pos": {
+            "mae": 1.9569134712219238,
+            "hold_mae": 2.108774423599243,
+            "normalized_mae": 0.13777630031108856
+          }
+        }
+      },
+      "30": {
+        "normalized_mae": 0.1606394350528717,
+        "hold_normalized_mae": 0.10972294211387634,
+        "moving_normalized_mae": 0.23831772804260254,
+        "moving_hold_normalized_mae": 0.24055372178554535,
+        "moving_fraction": 0.33888888359069824,
+        "per_axis": {
+          "shoulder_pan.pos": {
+            "mae": 2.7965896129608154,
+            "hold_mae": 1.7347986698150635,
+            "normalized_mae": 0.11025185883045197
+          },
+          "shoulder_lift.pos": {
+            "mae": 5.985097408294678,
+            "hold_mae": 4.128450393676758,
+            "normalized_mae": 0.21848487854003906
+          },
+          "elbow_flex.pos": {
+            "mae": 4.046785354614258,
+            "hold_mae": 2.8422462940216064,
+            "normalized_mae": 0.1303287297487259
+          },
+          "wrist_flex.pos": {
+            "mae": 3.331406593322754,
+            "hold_mae": 2.178267002105713,
+            "normalized_mae": 0.20027151703834534
+          },
+          "wrist_roll.pos": {
+            "mae": 2.4310991764068604,
+            "hold_mae": 1.5001212358474731,
+            "normalized_mae": 0.06713202595710754
+          },
+          "gripper.pos": {
+            "mae": 3.3714630603790283,
+            "hold_mae": 2.4902799129486084,
+            "normalized_mae": 0.23736754059791565
+          }
+        }
+      }
+    }
+  },
+  "model": "baseline",
+  "path": "outputs/rabbit-real-v3/baseline/best-008500/pretrained_model",
+  "sha256": "2208d445f92f0e6d1cafe5c0d41f0fe53fb92d360dc47585357728867cb18429"
+}

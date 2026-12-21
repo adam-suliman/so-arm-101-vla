@@ -1,0 +1,18 @@
+{
+  "schema": "slots-space-selection-1",
+  "plan": "add2d0d65b198f534c459f0e427e1147ccc74cf380b47e3b6297a43d11bfff98",
+  "selection": "4fc0cbb0cdcc54974371076ae0b61e6981b3363f866a337379e2e2d4a1722009",
+  "options": {
+    "checkpoint": "slots-1",
+    "windows": 1,
+    "growth": 0.0
+  },
+  "runtime": {
+    "sides": "5d4fce437794d0caee55bb24ca42584f9f5d217b0f5d49661deaf439050d1c5a",
+    "field": "a3f1868dd4e5f2fd7e0384a25984a102c53409e6b7efe1a3407db9752d8f6275",
+    "flush": "a3f1868dd4e5f2fd7e0384a25984a102c53409e6b7efe1a3407db9752d8f6275",
+    "drop": "a3f1868dd4e5f2fd7e0384a25984a102c53409e6b7efe1a3407db9752d8f6275",
+    "edge": "a3f1868dd4e5f2fd7e0384a25984a102c53409e6b7efe1a3407db9752d8f6275",
+    "near": "a3f1868dd4e5f2fd7e0384a25984a102c53409e6b7efe1a3407db9752d8f6275"
+  }
+}

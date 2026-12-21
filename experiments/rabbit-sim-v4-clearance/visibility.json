@@ -1,0 +1,348 @@
+{
+  "schema": "clearance-fov-1",
+  "no_policy": true,
+  "reference": "test_flush-535001",
+  "yaw_step_deg": 0.5,
+  "samples_per_corner": 720,
+  "camera_centers_mm": [
+    [
+      125.51922040300268,
+      -20.77768128159757,
+      212.4554417746668
+    ],
+    [
+      114.10812008746406,
+      27.187205844698276,
+      180.67766665824158
+    ],
+    [
+      144.12357699658384,
+      19.92299141080974,
+      245.3917621225773
+    ],
+    [
+      144.73133094911267,
+      55.461411810304256,
+      180.54564436861364
+    ],
+    [
+      148.4309012071066,
+      60.369490312969674,
+      231.21499086025088
+    ],
+    [
+      113.38340704312145,
+      101.77159844062818,
+      179.51570640448588
+    ],
+    [
+      108.69156820675913,
+      103.1655199029505,
+      233.4120819700376
+    ],
+    [
+      60.28957637821675,
+      128.30048724703957,
+      233.94907801011755
+    ],
+    [
+      38.619694408379246,
+      133.66485401625653,
+      191.4245466119957
+    ]
+  ],
+  "files": {
+    "scripts/simv4_clearance_visibility.py": "956be43e0c8ccc1590b0c077dd622c670d5429afdc20aa0c6674d9d02b9aa93f",
+    "experiments/rabbit-sim-v4-clearance/pilot/summary.json": "8bebb7c55a376fff5144907242aa58877ee0b5c8ac7f88aea290a6c197836e6c",
+    "experiments/rabbit-sim-v4-clearance/pilot/test_flush-535001.npz": "4b5614b96ca27fec900f7d11c8a50fcbbf88d70900ed574cb0d8c8af3a472d6d",
+    "experiments/rabbit-sim-v4-rgb/weights.npz": "e45abafc14a640f4c7463d3852127bff3cdab51ca73ff91d29b090033a7f481c",
+    "configs/sim_rabbit_vla_smooth.json": "cb830c1b08a96aaa97866d8a6d664f71df23a47a7f61d49bf1c4688efe7ec77c",
+    "configs/sim_workcell.json": "cfa38255b5b2e6d8c4a1008bc59a498603fd0db68f8741804f596febd17473e8",
+    "experiments/rabbit-sim-v4/hull.json": "90b5841438c0da7f2d50b783d787fdb52ecd43d307fb387706d23bcb32332114",
+    "src/simv4_cases.py": "be1a12bad84903dfdfc00aeb927bbb498ba74bfd7478ff33855e3a1bc4725c88",
+    "src/simv4_wrist.py": "d57e4791920dc6a2384e5d74f1f29e139ba1de71a6aedbd308d03d105a85b90f",
+    "src/simv4_rgb.py": "836f6d461f6aefb4a25c661b16eed10504d87051143c87d0ea38d02852ccdec8",
+    "scripts/simv4_clearance_physics.py": "822257c7721593b639966b689adf18bf7464dc73d9650d854f47af4981742906",
+    "scripts/simv4_clearance_plan.py": "4b5cee3d4e19c57ca400d3bea8b8b40b55882fb1808dc87898c4396d8c47ed71"
+  },
+  "layouts": {
+    "original": {
+      "shift_mm": [
+        0.0,
+        0.0
+      ],
+      "planes": {
+        "0.6": {
+          "samples": 126721,
+          "by_visible_views": [
+            333,
+            15879,
+            24972,
+            50055,
+            18472,
+            9750,
+            4953,
+            2276,
+            31,
+            0
+          ],
+          "fraction_not_seen": 0.0026278201718736437,
+          "min_white_samples": 5963,
+          "worst_white_center_mm": [
+            100.0,
+            170.0
+          ]
+        },
+        "15.0": {
+          "samples": 126721,
+          "by_visible_views": [
+            786,
+            17404,
+            28460,
+            49851,
+            16660,
+            8280,
+            3830,
+            1450,
+            0,
+            0
+          ],
+          "fraction_not_seen": 0.006202602567845898
+        },
+        "30.0": {
+          "samples": 126721,
+          "by_visible_views": [
+            2161,
+            19704,
+            32913,
+            46928,
+            14875,
+            6856,
+            2403,
+            881,
+            0,
+            0
+          ],
+          "fraction_not_seen": 0.017053211385642475
+        }
+      },
+      "corners": {
+        "x-y-": {
+          "min_fraction": 1.0,
+          "p10_fraction": 1.0,
+          "median_fraction": 1.0,
+          "max_fraction": 1.0,
+          "below_half": 0,
+          "min_best_pixels": 9028,
+          "worst_yaw_deg": 0.0,
+          "best_station_at_worst_yaw": 1,
+          "ideal_goal": {
+            "center_mm": [
+              100.00000000000001,
+              -169.99999999999997
+            ],
+            "error_mm": 0.03317448414992965,
+            "best_camera": 1,
+            "mask_score": 6062.0
+          }
+        },
+        "x-y+": {
+          "min_fraction": 0.8395765472312704,
+          "p10_fraction": 0.8960613051828397,
+          "median_fraction": 0.9467652037348786,
+          "max_fraction": 1.0,
+          "below_half": 0,
+          "min_best_pixels": 21637,
+          "worst_yaw_deg": 274.5,
+          "best_station_at_worst_yaw": 9,
+          "ideal_goal": {
+            "center_mm": [
+              100.00000000000001,
+              169.99999999999997
+            ],
+            "error_mm": 0.01693088797905532,
+            "best_camera": 9,
+            "mask_score": 5880.0
+          }
+        },
+        "x+y-": {
+          "min_fraction": 0.9915815622412365,
+          "p10_fraction": 1.0,
+          "median_fraction": 1.0,
+          "max_fraction": 1.0,
+          "below_half": 0,
+          "min_best_pixels": 5876,
+          "worst_yaw_deg": 184.0,
+          "best_station_at_worst_yaw": 3,
+          "ideal_goal": {
+            "center_mm": [
+              320.0,
+              -169.99999999999997
+            ],
+            "error_mm": 0.08653988706283515,
+            "best_camera": 5,
+            "mask_score": 6054.0
+          }
+        },
+        "x+y+": {
+          "min_fraction": 0.9045993824150821,
+          "p10_fraction": 0.936782234979574,
+          "median_fraction": 0.9659858113466361,
+          "max_fraction": 1.0,
+          "below_half": 0,
+          "min_best_pixels": 5214,
+          "worst_yaw_deg": 98.5,
+          "best_station_at_worst_yaw": 8,
+          "ideal_goal": {
+            "center_mm": [
+              320.0,
+              169.99999999999997
+            ],
+            "error_mm": 0.07430970102340696,
+            "best_camera": 8,
+            "mask_score": 5983.0
+          }
+        }
+      }
+    },
+    "shifted": {
+      "shift_mm": [
+        20.0,
+        20.7909
+      ],
+      "planes": {
+        "0.6": {
+          "samples": 126721,
+          "by_visible_views": [
+            2168,
+            19005,
+            25292,
+            46506,
+            16752,
+            9754,
+            4943,
+            2272,
+            29,
+            0
+          ],
+          "fraction_not_seen": 0.017108450848714894,
+          "min_white_samples": 4983,
+          "worst_white_center_mm": [
+            143.0,
+            190.7909
+          ]
+        },
+        "15.0": {
+          "samples": 126721,
+          "by_visible_views": [
+            3700,
+            19913,
+            28490,
+            45163,
+            15901,
+            8275,
+            3822,
+            1456,
+            1,
+            0
+          ],
+          "fraction_not_seen": 0.02919800190970715
+        },
+        "30.0": {
+          "samples": 126721,
+          "by_visible_views": [
+            6781,
+            22463,
+            30703,
+            41892,
+            14747,
+            6846,
+            2410,
+            879,
+            0,
+            0
+          ],
+          "fraction_not_seen": 0.05351125701343897
+        }
+      },
+      "corners": {
+        "x-y-": {
+          "min_fraction": 1.0,
+          "p10_fraction": 1.0,
+          "median_fraction": 1.0,
+          "max_fraction": 1.0,
+          "below_half": 0,
+          "min_best_pixels": 10626,
+          "worst_yaw_deg": 0.0,
+          "best_station_at_worst_yaw": 1,
+          "ideal_goal": {
+            "center_mm": [
+              120.00000000000001,
+              -149.20909999999998
+            ],
+            "error_mm": 0.028658941802130983,
+            "best_camera": 1,
+            "mask_score": 6078.0
+          }
+        },
+        "x-y+": {
+          "min_fraction": 0.3113301308596985,
+          "p10_fraction": 0.39493947477521363,
+          "median_fraction": 0.6482117089223105,
+          "max_fraction": 0.7479595720387364,
+          "below_half": 158,
+          "min_best_pixels": 7513,
+          "worst_yaw_deg": 274.0,
+          "best_station_at_worst_yaw": 9,
+          "ideal_goal": {
+            "center_mm": [
+              120.00000000000001,
+              190.79089999999997
+            ],
+            "error_mm": 0.01177883005942244,
+            "best_camera": 9,
+            "mask_score": 4941.0
+          }
+        },
+        "x+y-": {
+          "min_fraction": 0.689051094890511,
+          "p10_fraction": 0.753611043569319,
+          "median_fraction": 0.857711682082738,
+          "max_fraction": 1.0,
+          "below_half": 0,
+          "min_best_pixels": 4502,
+          "worst_yaw_deg": 8.0,
+          "best_station_at_worst_yaw": 7,
+          "ideal_goal": {
+            "center_mm": [
+              340.0,
+              -149.20909999999998
+            ],
+            "error_mm": 0.08382360282384321,
+            "best_camera": 5,
+            "mask_score": 6034.0
+          }
+        },
+        "x+y+": {
+          "min_fraction": 0.5102509179926561,
+          "p10_fraction": 0.560443546962225,
+          "median_fraction": 0.6224099849313982,
+          "max_fraction": 0.7602794094300682,
+          "below_half": 0,
+          "min_best_pixels": 3270,
+          "worst_yaw_deg": 184.5,
+          "best_station_at_worst_yaw": 8,
+          "ideal_goal": {
+            "center_mm": [
+              340.0,
+              190.79089999999997
+            ],
+            "error_mm": 0.07479339399110409,
+            "best_camera": 8,
+            "mask_score": 5860.0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "plan": "70daa6897eca1a025c312750d3d8f8756dff924bf90b4cc14bfe582e5658d8db",
+  "model": "eye1",
+  "files": {
+    "src/simv4_action.py": "ecc62c9c94d3d323e9f74bb22fbf7c42291696c99330c99a41aa560a737d66ae",
+    "src/simv4_cases.py": "be1a12bad84903dfdfc00aeb927bbb498ba74bfd7478ff33855e3a1bc4725c88",
+    "src/simv4_features.py": "20fced035ea4639704c3eff0dd756ae4e2639c97bceb0e1331e830e2be9d8829",
+    "src/simv4_manifest.py": "0c882ed9f9d16962a50ad3e6e2a5a1a69fcd85c59994546059bfdb0aa9709c26",
+    "src/simv4_render.py": "1c7be985e84f3765ed0e5524b7a4752c391753d7e29152a96f3e179985910a59",
+    "src/simv4_rgb.py": "836f6d461f6aefb4a25c661b16eed10504d87051143c87d0ea38d02852ccdec8",
+    "src/simv4_score.py": "da4d47a0c78aace3bb728448fda5f26c39080f42c3613cfd0d13b8b8f93371a3",
+    "src/simv4_wrist.py": "d57e4791920dc6a2384e5d74f1f29e139ba1de71a6aedbd308d03d105a85b90f",
+    "scripts/simv4_run.py": "de1b47d7de22e97615e684235d9ab442f5b7ea360bf2ed58e5387f9fd02246cb",
+    "scripts/simv4_physx.py": "b78f76677e47d2a9ddad151a2634d282dcc2f2cac473ce9ceecc7dc81009d0e7",
+    "scripts/simv4_predict.py": "8f99e554d5ecfe407a57ef675cc3e4a091cb0dbb6ec8ca5405e97eddd570c920",
+    "scripts/simv4_client.py": "989c7d6dd0f5a421d138f842ebec1653bb819df0e53f7a76a31bd32e9e021f56",
+    "scripts/simv4_smol.py": "42dd1ea8b62f058a0544335a69084ff56bc9cec706fc171c49cac44050201036",
+    "scripts/simv4_budget.py": "29782f0665c28f40cc98bac879a43c92d5941961b2beb2995927b12fb401e2dc",
+    "scripts/so101_kinematics.py": "18ba9b2a321b60acfa5fe90120559bf3222fcde3868ad2beab0311ff49e3dcda",
+    "src/rabbit_placement.py": "56666c8bf46a2e95c02aa45f93be12e58308a5a40542c7ec8aec2389b7b45236",
+    "configs/sim_workcell.json": "cfa38255b5b2e6d8c4a1008bc59a498603fd0db68f8741804f596febd17473e8",
+    "configs/sim_rabbit_vla_smooth.json": "cb830c1b08a96aaa97866d8a6d664f71df23a47a7f61d49bf1c4688efe7ec77c",
+    "src/rabbit_sim.py": "347cc9bb6e82b37210c086b965d0c9ae301272f8774ab3cfe966b6bbaaba991c",
+    "experiments/rabbit-real-v3-sim-v1/setup.json": "1de9bcccb0b0cf338e5306b838242ea761dc3171793415e8361d3247c34abb02",
+    "sim/so101_pick_place.usda": "ef596ed2d59c4e4738a10539f0d09374e39821b8f76f9b5b8b90baaa358d9cb5",
+    "sim/workcell.usda": "fd36f0583a01e1191bf64d3660968d0625ca161458ab3989d1e638e845f8bb63",
+    "sim/robot.usda": "6e270ef208d9d5f73d0135454f6ae023d8138fd9f074b6dc5375a08f7edb914c",
+    ".cache/simv4-render/raster_fast.dll": "c289948de79cb70bed87b2d9798843b5257e5cd306e5be63ea997ef72f1ca27c",
+    ".cache/simv4-render/scene.npz": "f391395a51f4d64e93eb29d25425c07c6af9361433a3db1204af4a430ceddaa5",
+    "experiments/rabbit-sim-v4/hull.json": "90b5841438c0da7f2d50b783d787fdb52ecd43d307fb387706d23bcb32332114",
+    "experiments/rabbit-sim-v4/benchmark.json": "ba93fa045c3c4d228617c1ae2682b5df967d56ab725d1d57cc16cac06bcd70be",
+    "experiments/rabbit-sim-v4/wide.json": "c80f29f0db008cc5a9fe43fcc7e5805dc7104d492b707731690a6613506307b4",
+    "experiments/rabbit-sim-v4-wrist/shape.json": "47c3d322ef8f816f87409bb686072eaba7a9b679f5c8f42e911d16a8efd575bc",
+    "scripts/simv4_latent.py": "2b42039c3e6f28bd8e0a6c1164ab32785f77e0b5f374a7931f5ea0ad3d2076b7",
+    "outputs/rabbit-sim-v4/marksselect/choice.json": "f001249efd6fb36667c23724e6285d359259fb5b58da7fac052d0ea3b5752f0f",
+    "outputs/rabbit-sim-v4/marksnet2/mapping.npz": "3c432082ad177f5df44ff0ae12adf51df9eb563b80cf295722ad5155311315a2",
+    "outputs/rabbit-sim-v4/marksnet2/best.safetensors": "279ba8516319db13bd82a5d7b9ea5f26a3092ef610a1e8938f0ddd099482566e",
+    "outputs/rabbit-sim-v4/latent-basis/readout.npz": "2a8183aefbf6f4e9984cae997fb5c84064300d573b9cab74ceac17277508a1ad",
+    "outputs/rabbit-sim-v4/latent-basis/fit.json": "d78a17dd72e4fbfad30e54a73ec6eaed01f2679e084f490c40c68637dcc8bdf3",
+    "src/simv4_square.py": "b66ddd6c6f4ee1e9c6a27984b3ed2a49b25570b46e735908366c1c29620adb15",
+    "scripts/simv4_eye.py": "5f220a615d7678bb0dd5583bdd61d0eecbb3f9d8c46708a6474ef31bbd7c5758",
+    "scripts/simv4_marks_net.py": "09813987e22aa8d1b29e0b456adeec9bc92a3b267e0775882ba59582d3f19854",
+    "scripts/simv4_latent_basis.py": "f8284412ac5eca6c323ba0e159c39b6a693f0359e908077ed00c8ef072776cfd",
+    "scripts/simv4_latent_model.py": "c16b4821d3096c879f466760d2b2af5b8242de46836d06a7c997df8f87b2b045",
+    "scripts/simv4_pool.py": "98a6edbcdadd67f12bf9b43480bb190b633123382e75fba177f28f80e2791cf5",
+    "scripts/simv4_horizon_run.py": "e00db6ac36ffe373870624b7876fff9ab5d947449eb6b4368d7adc806ecbeffb",
+    "scripts/simv4_audit.py": "4f8a2586e1293fbe97d7b2867aca94468e4c263debf23b730d9391a2fc580948",
+    "scripts/simv4_rephysics.py": "291aad85bb68c2e2c76015657217fa4583f51a041435ce5e057b0931606ef74c",
+    "outputs/rabbit-sim-v4/eye1/info.json": "f7af1339f0dc1e220db1c7e03805526514fcb38ac1aa7fb58b96c7558eedc6d8",
+    "outputs/rabbit-sim-v4/eye1/result.json": "185d35b568076e4493f469b561b05bb568e3d55517717ed37a9d7749f1c672f4",
+    "outputs/rabbit-sim-v4/eye1/best.safetensors": "f840b7d839654975f9c5e46a4520818b95dbf8bcd114f6ab659cca09fef2d9ad"
+  },
+  "scores": {
+    "eye1": {
+      "rank": [
+        86,
+        83,
+        87,
+        -3.3485
+      ],
+      "log": "aa2c50d21178411f560672b1eac25588e4f86921ec81ac1a264b922b0a7bfc21"
+    },
+    "eye2": {
+      "rank": [
+        86,
+        81,
+        87,
+        -3.322
+      ],
+      "log": "ec9184b0430402da34731f847d0b48b0f05091bae0c0c623a2af4cef441f0820"
+    }
+  }
+}

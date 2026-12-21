@@ -1,0 +1,1018 @@
+{
+  "scripts/audit_rabbit_placement.py": {
+    "benchmark": "45a48f2a21119d0d513a41305eb753dbe9c8b444a5ee84eb83df800e8054502e",
+    "release": "59b4921ee1a42b256f90966bae8f47a4925608f974d6d9b0bb93377d08d40cf6"
+  },
+  "scripts/check_rabbit_localization.py": {
+    "benchmark": "f11686901c7c8f5c3535b743c4c8204d112653d20dd8a7a33c2405a99e5bb2f4",
+    "release": "82c3d1dd8f8bfd1efc2eb6f7368805fcbaa53f24a7eed686b78a6d5a823f5a09"
+  },
+  "scripts/compare_so101_motion.py": {
+    "benchmark": "8e88e239ff430a55fa3e7db264fcb791688b52702a7747fb339d148358f7d3f3",
+    "release": "640b5d6abf3cdc95fb52f0e93f32fe9a7acdb23c2258848344addd439cac36e4"
+  },
+  "scripts/evaluate_rabbit_v3.py": {
+    "benchmark": "cdb82a66a04872f1011a9237c60c7b562f06223628a6a7a6469c39be2c02b680",
+    "release": "be8201196ec9667480fa0be3f2af972d86de2c8288c04c09213f0c9e29ce3917"
+  },
+  "scripts/evaluate_rabbit_yolo.py": {
+    "benchmark": "49196a10ef4d2843e0f9e995a96d72658f54012a272e4d5e379fb8c8637b7cee",
+    "release": "46545509c83aba830dc68cf00bfef226f9aa602f9e0fc7895629d1bd8e184a4e"
+  },
+  "scripts/plot_rabbit_f1.py": {
+    "benchmark": "f6d63523ba0cb3b6821e18307d4f0536bc2267e02a9dbb4cc9b2db558357d72a",
+    "release": "e112e6d454e621f9f4150dd91fb172b69eca7c14ab8778b4aff28d179a9a4a50"
+  },
+  "scripts/predict_rabbit_image.py": {
+    "benchmark": "36c56e12bccb2870cb5fc02dab812a33dedad403c9e492dd0a09cb9aa098145b",
+    "release": "8dde70f11839ab252748de7157896d58737b8d8f441f18d519373014dd931565"
+  },
+  "scripts/prepare_rabbit_rollouts.py": {
+    "benchmark": "3b21fc4b492053af48a8ad9236e4fc9c953bc25c6dc3daa6cab99e3ef6c65ea8",
+    "release": "01efe74da1f4528aa9cc990259f3134df3c9c569cd7a98c0fa3cc863b47dc962"
+  },
+  "scripts/prepare_rabbit_v3.py": {
+    "benchmark": "4c4bbac295c5d4a1c1cdf01106dab0728a55a9c053d34642d7a7b609525d17f5",
+    "release": "24376f15c71e55096aa4b4e6789c3fe6320f585b690d6100825fe496f335f001"
+  },
+  "scripts/rabbit_v3_engine.py": {
+    "benchmark": "5ca9bf37dc680858374f3f3a3d2d862d922408d3a10069348d0a7bc836d14ce0",
+    "release": "f5957d75a26db96eaebfb861c23e868f9237eee17790e8206c6ee7a9a2a7cffd"
+  },
+  "scripts/rabbit_v3_pilot.py": {
+    "benchmark": "7e07973beb20de98dae8afefff0417226c1b13b9a3cf5d90a93f6b25c40d57a2",
+    "release": "2fa603688022639c81aa5a4abd60d66c0317874c6d36e561594ed2f319e930f2"
+  },
+  "scripts/rabbit_v3_runtime.py": {
+    "benchmark": "044140c8e2c1d1cba95967ea517b69b522745cdb0f6e1c697d2727507ad427b6",
+    "release": "c9b3e56ee756c92db76bbe69e1e485e41a007a57df16cdc8d102ac3d9481add7"
+  },
+  "scripts/rabbit_yolo_data.py": {
+    "benchmark": "607101153385d1a96aa52ae82543af9c4a4c17f765cbc1683398c308997b89e0",
+    "release": "f0504bf41ff1cdb8814ae5fc7c8e144c741566689abb32813f9a69bfde43be7b"
+  },
+  "scripts/render_rabbit_video.py": {
+    "benchmark": "78c712dbd3ab7f8344660b7610f34ee6517e81d6516a1a4a9fbbb4bea0499ddd",
+    "release": "ccf7e1aaf4503bf3b947573ce7d856912b90b6ecef6e030d56f4a3bd8a7e48f7"
+  },
+  "scripts/render_sim_vla.py": {
+    "benchmark": "7e8a30f5567fb5b082603b0cefa9fad602020f19f8806341430b6bc6519ddfa4",
+    "release": "a94d9fea9e0a5de2ee6095f6989f7423ea54b913678cc37fc4fa747a34e20e56"
+  },
+  "scripts/replay_rabbit_yolo.py": {
+    "benchmark": "9eca9c487de12b9eb4211847e0629a46cb9554dadded8f5c4183a383a6d0c919",
+    "release": "768030afbdf7ec633654fb30585cd61be0523c5abcb7b4529f6aaebd4d89da8f"
+  },
+  "scripts/sim_rabbit_worker.py": {
+    "benchmark": "3c0392718ac6fb977ac2bc32144bf470a45d6f5495d9fdf7d7ee84398970bb9c",
+    "release": "468a33bfbf35e84a0e1d459bf33c7c7de96774e33d8bb4cfb8e419ffef784134"
+  },
+  "scripts/simv4_adaptive.py": {
+    "benchmark": "b94d355a0117abdfdcffb8ecadc85f157e7692ddfaedd68e15c56d096cb2a2e8",
+    "release": "02363158db672545163a54d2d3d97a21e8a906ec5e480cf0b601efbb5aa969b1"
+  },
+  "scripts/simv4_adaptive_audit.py": {
+    "benchmark": "a7372e19cebff0a8bfb9959e3ecc6b925079ca090fb9dd0a8a3055d56f43ec96",
+    "release": "b94aa8024ff03733067a7aa2533807bf96e49ee4ea6b7ada236bd4eb49329f6d"
+  },
+  "scripts/simv4_aim_fit.py": {
+    "benchmark": "cb86675d9875cf02ac7acc36c14e89bf83af03158052ab704a99b9e88efc2252",
+    "release": "34e71d2723fb9c293f18948fcdef23c0d6194682b5943f854327c72db78d9d6b"
+  },
+  "scripts/simv4_audit.py": {
+    "benchmark": "4f8a2586e1293fbe97d7b2867aca94468e4c263debf23b730d9391a2fc580948",
+    "release": "0ddfa9c954e0ed39c4ffc3974b13e2d010c4044bc77cd6cd7e128cf882eacd75"
+  },
+  "scripts/simv4_bench.py": {
+    "benchmark": "c61340f2da741d60f7c029085ec181ebb625930e9c304d0532bc0d152b655510",
+    "release": "4abd6559eac914cb789d98b7ada2c137b749562e5a5fe048b9f51d338f790f6d"
+  },
+  "scripts/simv4_bench_audit.py": {
+    "benchmark": "4bf2e91932f85a2aff6934ff0751cefc7646511efde8198f088e542ddb912d55",
+    "release": "5ad0ed106673c9a5a65aac98d54ba3715fa505d5d6fa80a37d67aed91a695cf0"
+  },
+  "scripts/simv4_bench_service.py": {
+    "benchmark": "de02aab29f8603167164adc5a81247cf95bdda13f67287cddf02af39cc328a82",
+    "release": "e095e7c89f558ffe55a6dd6a209d37bf2997836c8fba2dc1176300f789f395e9"
+  },
+  "scripts/simv4_budget.py": {
+    "benchmark": "29782f0665c28f40cc98bac879a43c92d5941961b2beb2995927b12fb401e2dc",
+    "release": "a65d415472304719e1f854c762e0052e396843fa7d55eeb6067910b4e527cd95"
+  },
+  "scripts/simv4_cache.py": {
+    "benchmark": "6b4bb7c9c0cb76e5dce8fad636897d5240ae77aa77d921e135902b7b18a09667",
+    "release": "ec1590c3fb89d3334e1805bd474b64ba9e575f3400e09eb149df990a748be2f5"
+  },
+  "scripts/simv4_carry.py": {
+    "benchmark": "6821ccf6a5cefa90f70c9e8b99ec1d646587ec68af5960bbd5ad81f9fd1937b1",
+    "release": "6d5c142b12828f13e35f89eaac17f66c611eda9c9206e3494ba0c6c2fad3de9a"
+  },
+  "scripts/simv4_chunk_extra.py": {
+    "benchmark": "2178b6f7e633ab5f5b5cbe27d2ebd89c6295ba42251f76be29bad7a4a1765d2c",
+    "release": "cc8ab2e5421a84098519cf9fab3387973fe623159aa3c50c91a89f7b6168de0b"
+  },
+  "scripts/simv4_chunk_extra_audit.py": {
+    "benchmark": "37fbcbd108c72c16a86bfb71bb0c305d580062029e9bdf7ca3f9c30113243873",
+    "release": "62d13bdb9b3db108e9ee2e047d5b79b94d2efd9bdff1dfadb10e295b6496697b"
+  },
+  "scripts/simv4_chunk_model.py": {
+    "benchmark": "500d4d0114d7fd71e86034f4b5a2c2f2f9f90fdc8959fefafe6b644f80c0ff78",
+    "release": "f1fa616956353b0a25457265ac58973a6c8fd25480156ccd9fd2b035698ac47c"
+  },
+  "scripts/simv4_chunk_report.py": {
+    "benchmark": "b94c603890f7ce610dca5084e287d0133e04b418385ab95e256fe5ef79858dcb",
+    "release": "f7661bffe00b989bae40cf2d20215e300873a46ed9114ad8c82d297b25750970"
+  },
+  "scripts/simv4_chunk_train.py": {
+    "benchmark": "a8956c3194b23ae7ae93e08d88e7c36289abebd93a14e6a2472a34dc6987f128",
+    "release": "b3f75c4b83a87f35f58bee5ec8aee58c85d0c3ee70c24520a00ffaddd5775137"
+  },
+  "scripts/simv4_clearance_angles.py": {
+    "benchmark": "26523ee3ea91635f3dfb175cdb95ba9e550d082b7b232351fe78b403cb526537",
+    "release": "fb2e4da783c0a51712c29b6876e0cad4399fbcf5efd4310eac8e8f29992d5ac8"
+  },
+  "scripts/simv4_clearance_errors.py": {
+    "benchmark": "1c981cf69bab1132717db161aadf9596084f7c5a18a1dcaa86525f8cdc5d220c",
+    "release": "f8a3c34dc2698dbc8438c04be7e29fc0a154a78343c385937f3a65f7fe55638a"
+  },
+  "scripts/simv4_clearance_footprint.py": {
+    "benchmark": "e774e7d58f440a924349a2360e46dc7b928028a077a5f37e5635016a520a1608",
+    "release": "2286a0908f3187589fb57cd179e4466c7348e15e4463e7dfda001efef399815b"
+  },
+  "scripts/simv4_clearance_geometry.py": {
+    "benchmark": "2a4e920a68a6cbd6697b2f9f7654543fd83dfbd43be8c860ede9068998d35ffb",
+    "release": "1baacd992f93bbec284d0b6984489a19b94be8d09b3710ab87a8a7e97e8077a7"
+  },
+  "scripts/simv4_clearance_goal.py": {
+    "benchmark": "5c71752cbe3ad5da2aa8e034c3b4d65c919b77005c435edfd8fa312bdc206a8b",
+    "release": "74a4f820c83fd3da8cc360954336db27781d6613d70c7af337453e2e698b3571"
+  },
+  "scripts/simv4_clearance_hits.py": {
+    "benchmark": "2607dc33f4f02494831b86245a6646e7ef5b3f67eb264dbb2c2fc5fe58e260ed",
+    "release": "24546f51708efb5d42e1460e69d331e94e10581e5d99f08f351a945d6d1a73b4"
+  },
+  "scripts/simv4_clearance_links.py": {
+    "benchmark": "6931a04ada0e118be77c821a7aa0f2b620f6f9565a6f64c1e680db17e3c2400a",
+    "release": "d88e175b6a8b56744b4f267365835855f604caa800d42aab481c86e1cb0f5875"
+  },
+  "scripts/simv4_clearance_physics.py": {
+    "benchmark": "822257c7721593b639966b689adf18bf7464dc73d9650d854f47af4981742906",
+    "release": "fa0d4cc33b757987b409ec11d49d428d8669dcaa0d91420a76992912cb54eb64"
+  },
+  "scripts/simv4_clearance_plan.py": {
+    "benchmark": "4b5cee3d4e19c57ca400d3bea8b8b40b55882fb1808dc87898c4396d8c47ed71",
+    "release": "295d8778537bc9d967036bbfafb013697d5d0472a0ee93b09c827740f8c265da"
+  },
+  "scripts/simv4_clearance_reference.py": {
+    "benchmark": "5f0ea882d3a790276318692ac379640fe41c117f53f31119b3773e03fa672e7c",
+    "release": "3cc49ebaabfba889158aa3bdbaad36f916d8009d436ed33e833fe33b11251fee"
+  },
+  "scripts/simv4_clearance_rgb_check.py": {
+    "benchmark": "906de4dadda7851559b3ca48bb4e0ef87f8ec123617e21668b1ac7869782162f",
+    "release": "d9823c231ee7b5d68852c7f600da596b11d70c32203d54ad3685c4ec8b21f7d5"
+  },
+  "scripts/simv4_clearance_target.py": {
+    "benchmark": "8de1589b0cee6d7ba1e5205d0432e790e7a22fb5a48ce32171435ef3ca7d3dcf",
+    "release": "42e77e0f4d0e24710dc62d978316b832e78d4f1ba051b7533c7cfaf8eed59039"
+  },
+  "scripts/simv4_clearance_target_check.py": {
+    "benchmark": "ad7da4af36cbc0a3d045d7b5b2c7745f91a2d75c03abdbea7aaed254fb43b76a",
+    "release": "808d0700b07b2eccd5826a2570300c4acfaac91875da3300d74035fd6d610314"
+  },
+  "scripts/simv4_clearance_timing.py": {
+    "benchmark": "da2f6ccd43c636a3a8140b06c1d5db7626b4027bc5dfcd077c1220cbd3df7b60",
+    "release": "e2da45616cc8c2c7e96b6f0c32e433b2c142053d6a22358b1b6c0b48e844fd1e"
+  },
+  "scripts/simv4_clearance_visibility.py": {
+    "benchmark": "956be43e0c8ccc1590b0c077dd622c670d5429afdc20aa0c6674d9d02b9aa93f",
+    "release": "22cc0c990ff26cdc615ac2eb4de60ca1e04728eb4984001226e897b8d8f8556d"
+  },
+  "scripts/simv4_clearance_vision.py": {
+    "benchmark": "bf7e83fb5db7cbfdf110444e35f73635fe2d4be15484460f4491992a9566fe4f",
+    "release": "073e12e7120e3f32a8f1625f5d9f8ba2618d467db9e77f986bb456e1b214b910"
+  },
+  "scripts/simv4_clearance_wide_plan.py": {
+    "benchmark": "29bf6095520384e23237f670709469b80eb4f1d7258ca3916c18f183aef7ed6b",
+    "release": "f236539f6483a2ad573d1ef0153a7566f68aebc3083db07f74a18828c0c23d62"
+  },
+  "scripts/simv4_client.py": {
+    "benchmark": "989c7d6dd0f5a421d138f842ebec1653bb819df0e53f7a76a31bd32e9e021f56",
+    "release": "a229db8ab99d545e856333a1f8051a3f3248a2b9f82f1fdbafd60a7b9e3ce302"
+  },
+  "scripts/simv4_compare_retry.py": {
+    "benchmark": "06f6adc9d59e797e58f94f95f36122e2ae7491b9ca47b544f8a47b69a4988b9c",
+    "release": "ea92e1a5d58e0de6af8d324d1fdb642b8113dea583e912b88b0455dcb5a5bc90"
+  },
+  "scripts/simv4_contact_loss.py": {
+    "benchmark": "69f6ce6e5b5b42d2085a4cdd6fc7c903aa7e9a70476c500d2d5d5ee3d9b624f9",
+    "release": "71d584b235b2912462420f7af9ef44cbfeac4e59d2279c6c0e48518f4d17333c"
+  },
+  "scripts/simv4_direct_audit.py": {
+    "benchmark": "96a1abd44906d084c53b22c9134a5d1810d404167ac87ffbb879800de7d26172",
+    "release": "9f13980d2443a1e69e651a6372892fc1e7d0a1a65475ebc78a8d9a56d9ba36eb"
+  },
+  "scripts/simv4_direct_final.py": {
+    "benchmark": "38b104462d393f80d14bbacecb97db8d7ee5b95b112681d39d1aefcd08779fb5",
+    "release": "faa6aa6295b5d6441bc7238ebc0630a6ac8eff0d7ae58bcb17a55067245b85a5"
+  },
+  "scripts/simv4_direct_profile.py": {
+    "benchmark": "d5b8466537d9abadaba5c9a5044fcd4e1bd7077059e23add7bd2cdd31f0d12b5",
+    "release": "8bd7cd5e0bf8133a1168f031c369b3baae82e9319f6b6dfc848441eeb174db4a"
+  },
+  "scripts/simv4_direct_register.py": {
+    "benchmark": "ff3f7c76948b639950d22e818961172682bdfa87e124507807c80bf422d12193",
+    "release": "3900316d77744f87b375aee7c6c4fb2efbb95f29c83558d8f2b2996183776466"
+  },
+  "scripts/simv4_direct_select.py": {
+    "benchmark": "e8c330fe05d9b1883dbdc31740608b76586170245cee704795dd13f1e9c1dca2",
+    "release": "ef4c77e742ec83202858eb8ae2ec61130baea91d8080596b3a4531ba20747083"
+  },
+  "scripts/simv4_drive_audit.py": {
+    "benchmark": "e4faeeed90686554427fa35028751f7fb368382713247761efe7f69d204e3916",
+    "release": "f0fbdf25eec0f79b49212074b223c6344e4bb4e841604f5245b379a9971bd30c"
+  },
+  "scripts/simv4_drive_plant.py": {
+    "benchmark": "c71bc335f865cb0623f378b787232599a70488ccb8aaaa180667150cf03971b8",
+    "release": "97a80153e50d81b8f6a5486b47e4b7788f51263c889f5625d9866b8726ab9abf"
+  },
+  "scripts/simv4_drive_run.py": {
+    "benchmark": "e04869ff9c8661b5e108dbae4a77e8acc0f4867a41ad951c7c37d143af4aef27",
+    "release": "fe7315cb64240f495e7049fed84d44b94c04b34983485543025d601967e2c387"
+  },
+  "scripts/simv4_drive_test.py": {
+    "benchmark": "952264e30cc4649b7b37493c4a6e95151cd3d030d5f0e82db6b17fbc359f0396",
+    "release": "a9355953caed7eee7f3c47ce8b8bc7a1ffcb748dbb4043bd7b982bb6b3eedcb2"
+  },
+  "scripts/simv4_eye.py": {
+    "benchmark": "5f220a615d7678bb0dd5583bdd61d0eecbb3f9d8c46708a6474ef31bbd7c5758",
+    "release": "e8308481d3cf4667ad030b0a21e952902a3e1ba64688f676d00998f731c0e36e"
+  },
+  "scripts/simv4_eye_cache.py": {
+    "benchmark": "d8cdde1d635196f98c5b9c86b66750f5337d5807269f4c7f470293106629df41",
+    "release": "e1508fd6116607f6dcb07c86fd42f8821f0f1eb6328a358e4e8d080df18b6409"
+  },
+  "scripts/simv4_eye_report.py": {
+    "benchmark": "9d614980dc20a564dd65997f5c7986fb578754756c7ba747bb17171f62763dff",
+    "release": "22eca797fa4e8673afc99abd65fe9130af88a76820834886d69ab118f4b848ae"
+  },
+  "scripts/simv4_eye_train.py": {
+    "benchmark": "03e23f6d04bfa50210762e568edc214223123093a026f0ae021c42963678b857",
+    "release": "f9d6664a394ae4b36638698185c7ddbc2110dd48107fd723392230996bcdaba2"
+  },
+  "scripts/simv4_fast.py": {
+    "benchmark": "f819bbbf071ceb131c6b96d8e80746d475f9fb8d98a8437fd99ce007d1a1d867",
+    "release": "2832c5c00aa6140cd9130456b93f697f706b97a2c23de9dcaa18715c8fd728e3"
+  },
+  "scripts/simv4_feedback_run.py": {
+    "benchmark": "f347c60da693be603814c17d127ed0700a4933dcda91fb823eb4ff51d66015de",
+    "release": "561a431e329f59ae01ae596b7eec6c31e585220cd9a9157f5917ecd8f8ddb3fb"
+  },
+  "scripts/simv4_feedback_slots.py": {
+    "benchmark": "71abf018499340e5a2f04a89a99cbd589a574c07749bc7fd9112d8d967136eaf",
+    "release": "be305bdb06b4fc0928bd7b783d26a088af4e2b8c9314630dcae0ca6d0d05b66f"
+  },
+  "scripts/simv4_feedback_slots_audit.py": {
+    "benchmark": "8a3a5886ef911b64b0c0dde8960734f134a52a6535ead47e04dd322c18172f98",
+    "release": "1b1fe9ef5ed1d75fc76665b57a71b5967b9151336552d802f8c80e12737152a1"
+  },
+  "scripts/simv4_flow.py": {
+    "benchmark": "60d6d4d73a6eec35263d04ebc3790e7c6550871792819f30f610d30d333527fe",
+    "release": "dbc018eeae3fd53c8177f9eb52aa3b3fcd22e796333448b4734bcc4a7e1e9f8c"
+  },
+  "scripts/simv4_graph.py": {
+    "benchmark": "71191358c4c7cc81930d96c201eeaef3b52c8d36b4bdc5e8376367a34dfbc775",
+    "release": "435ce81c22805ef44f9d60078b1d4e3e2ff2e6612f6e08479ff8effdd2983a23"
+  },
+  "scripts/simv4_graph_service.py": {
+    "benchmark": "3646574b7465f7b7dfcda80e4c51baf081f232d91e20b768d248a6161ed819a5",
+    "release": "a732c560eecafb2831ec5cda188f4844b3a5d6978d2e14933899a601e82e4010"
+  },
+  "scripts/simv4_horizon_audit.py": {
+    "benchmark": "ef6511e31a0e614c28ee51d83f47cd16952628bd96f8914912cd708e47219391",
+    "release": "1e2fce4f9793edda5658118eee3b0feb9972d99147930ddf797185b0aef20ce2"
+  },
+  "scripts/simv4_horizon_cache.py": {
+    "benchmark": "64d4cb03512870d20502083a7fde1931ba3b87636992c3bb6ba73af63b4e1a2b",
+    "release": "c0da471b94611710701728dbb9d1c740b9bbe0d47b3fb74b112167847967d0ee"
+  },
+  "scripts/simv4_horizon_collect.py": {
+    "benchmark": "e4916b996d4edfd7ec61f1ba001309b11d3ea4a127be0d70c7fdeadb4b5563a5",
+    "release": "ea7d02f7aab1202452ed6034c884cd5661c291faffd7880a860d7dde2a58778d"
+  },
+  "scripts/simv4_horizon_join.py": {
+    "benchmark": "39aa4714354b3fb797ed6d93a72665f621465bfb42a612a37a4365d6d3af3d6f",
+    "release": "57c0ca432f378a58bf3712cd13d73333cefadf113547c2a2dcbd7a58748fe4c9"
+  },
+  "scripts/simv4_horizon_model.py": {
+    "benchmark": "4138bd19bdc7bbfc980d439d3ac3d805eb605e015e17bab8cb58db7197178c0a",
+    "release": "8c10d09d9b0421ee2afdefbd4da0d143092ebda401f6e7d8fb32ef31b474bc2c"
+  },
+  "scripts/simv4_horizon_report.py": {
+    "benchmark": "9310290c8227082bcbe22505c74fb3f1797d2ce8e2750c5872034fbc3c5cbc1d",
+    "release": "cb49825c5f27f3b85c9ef1c69a8c673e570e6111511288042c83dbbbc1029780"
+  },
+  "scripts/simv4_horizon_run.py": {
+    "benchmark": "e00db6ac36ffe373870624b7876fff9ab5d947449eb6b4368d7adc806ecbeffb",
+    "release": "ca1bafb7150fccd377cbd25485116707b27f9982f4ef5549c00631ed91636ebe"
+  },
+  "scripts/simv4_horizon_train.py": {
+    "benchmark": "b3bbfefed972b9da28b8b5bf3d4b7009bc5faf7a780d612d0dfc821a64ff1497",
+    "release": "5767028cb8b4b392d1f15b24dd77b773b23545305645cb40944fc3c5e7310c5b"
+  },
+  "scripts/simv4_inner_aim.py": {
+    "benchmark": "71e28695f6826675ef3551088534033cfd52094b753acb5d47d3cc943144bca0",
+    "release": "0fadf9e7e30e80b44327cd8a13064f3d69a57d338ab562495f6d5a2d8fc9a40d"
+  },
+  "scripts/simv4_inner_compare.py": {
+    "benchmark": "b2a1576b4c800d5e7986bbbcad9b34285f58af96d27fc64f0ce938285c63dd5e",
+    "release": "f516916b153e8de73ded5619d53c1f910e4fae38aec4e21d66ee9a2ceca3d9a3"
+  },
+  "scripts/simv4_inner_train.py": {
+    "benchmark": "3b121365ca3e5d2e7896ff8ed289146d37bb3eed356dc70835c3037c52232d53",
+    "release": "384a2ff0026b76b73f503ae7c1d2df4ce868bc7b732f72b0bc82c82341f08a50"
+  },
+  "scripts/simv4_inner_validate.py": {
+    "benchmark": "9daed3d2611835ed2c463981c633dd949b8d2b3b976b925811b565ac18f55815",
+    "release": "6516ebfe8bf21b0cad103d98278bb462efc9044531778265d06898c00ef7397a"
+  },
+  "scripts/simv4_isaac.py": {
+    "benchmark": "ce254acbf4c7b86d86abe41072c6a13d0912ce6a423a9aba4b76e8798e3cae9b",
+    "release": "a3a97145e8e0222f9e3f74e46bf65b5b3ebf4b5613ac2c9d2d9fba35f9b840d7"
+  },
+  "scripts/simv4_isaac_capped.py": {
+    "benchmark": "7c5f1ecf11bf6c06d763fda2122649e504df727318e2e44685df55c3cc767127",
+    "release": "ca035c3e868c26f15b87dab68c3ba5dc8aca857a7c5300fb045407c3ede11a1a"
+  },
+  "scripts/simv4_isaac_capped100.py": {
+    "benchmark": "69b5a5df5c086512a14762258b97917105ea5344738c94139d63f9797bdd7aac",
+    "release": "d7f04a5abac5d094723cb5d8e8d590a04007e6008890c28de082c258af9b0212"
+  },
+  "scripts/simv4_isaac_compact.py": {
+    "benchmark": "2c11632df9dc310fff9a981a6e6c98c920d45eebe9393d82c17ce3ecf050e7eb",
+    "release": "96b63e58476f115aa9fdc2692203ca87f176f6f67da48bad5f9b7667525edc62"
+  },
+  "scripts/simv4_isaac_contract.py": {
+    "benchmark": "3334396698e7672fb990387076ae7482adb0e62ba0e1d4b7114d7bf12f62e9d2",
+    "release": "b66cec247afd0707d1a748b87ec32c6a01d5fb2fa434ca73e6aa0f0bf78be96c"
+  },
+  "scripts/simv4_isaac_eval.py": {
+    "benchmark": "345d1d55ac1420910f22d4e74ab1364736b13b157dddf71be26a3ac277cde9d3",
+    "release": "bffe54e20e5de83029182f4afeef9ea4c58d805b87d06eb05d84c343e1930741"
+  },
+  "scripts/simv4_isaac_frame_probe.py": {
+    "benchmark": "e35bd16cf7dbd14096f690bec26817e2f20df2c6fa08a28ebadd05587afd8905",
+    "release": "37e9c13f21cda0e9fc1a5e865ddaecfd3d88573d9f8e702a367a29996747177a"
+  },
+  "scripts/simv4_isaac_paired.py": {
+    "benchmark": "7daef15d98f3a2782dfbfa162cc28b4400b95fad0438a813899a46461fc282db",
+    "release": "0425ee7018f3c3aa6a51494d67b5af008e5fc11bd22473943d3a7cd215963275"
+  },
+  "scripts/simv4_isaac_paired_eval.py": {
+    "benchmark": "454a5a72484713aaeff8c864991e0ed1dd5b3dabcd3b7c9b79ae8e1ab5265664",
+    "release": "ae1f3208ee9d0d4ef7f0291733039c4a2b438da7f30091885c1bed83015055d9"
+  },
+  "scripts/simv4_isaac_paired_trim.py": {
+    "benchmark": "81d3677d31cc416b0d96dd4842516384bf9c6dcc6af2f896708a10602ff408a6",
+    "release": "5d863bdc9915895653828ca6d64da8ebd2a6016bb7c39f03094431021ed23b22"
+  },
+  "scripts/simv4_latent.py": {
+    "benchmark": "2b42039c3e6f28bd8e0a6c1164ab32785f77e0b5f374a7931f5ea0ad3d2076b7",
+    "release": "6105076345725bfb2c5bff0d0bfa4e7b60fbdc759690ca935cd01c4e3af60f7c"
+  },
+  "scripts/simv4_latent_basis.py": {
+    "benchmark": "f8284412ac5eca6c323ba0e159c39b6a693f0359e908077ed00c8ef072776cfd",
+    "release": "57660573aa578929c699f477a539eb404ad09944399554778205e1f84afd0267"
+  },
+  "scripts/simv4_latent_model.py": {
+    "benchmark": "c16b4821d3096c879f466760d2b2af5b8242de46836d06a7c997df8f87b2b045",
+    "release": "430adb82b672dd3b1e64f6788de7ff2a12ae10d7a3974c653650ccb7f4a28f32"
+  },
+  "scripts/simv4_latent_report.py": {
+    "benchmark": "1a0a568e003c784a41cbb358887102135b442d3570e165d8d625169e959870fe",
+    "release": "83f7c6ddb3e4c759219cf1728a9e75b45e40880224f58b7a80aa60720f59678f"
+  },
+  "scripts/simv4_marks_data.py": {
+    "benchmark": "7a6a2422d39b80cbb6e9aa7b70094fc65689bc36bf3623c498dc927fb3bf2416",
+    "release": "4a93ebb841d712dafee6b37b0a6a5e470260ac55805a4c147a92b5d1d2bba862"
+  },
+  "scripts/simv4_marks_fit.py": {
+    "benchmark": "961fad069cdcd0466e72e1a23d358e3e8bb5ed6f5985ee4fb42fd9f895576d67",
+    "release": "22b0cea4c633762040b64a0f78637d872b034080ddb2ee1eec3fdc73f3d9b3ed"
+  },
+  "scripts/simv4_marks_net.py": {
+    "benchmark": "09813987e22aa8d1b29e0b456adeec9bc92a3b267e0775882ba59582d3f19854",
+    "release": "5ef913086df14d12228da67112e56977194ff5231e48f849de6be1e63715cb70"
+  },
+  "scripts/simv4_marks_train.py": {
+    "benchmark": "bdc808e70c06df8aa64e7092e2e942a345abef3214644d6aba901a6c740d4872",
+    "release": "69387255d2384356035fb3ad2aa4aa95bf826122194934235e88af55870903a0"
+  },
+  "scripts/simv4_material_audit.py": {
+    "benchmark": "c9dd93e47db779789e73e8fe3d54e2705386a5e86c4b102b544b9529e0a57b5f",
+    "release": "45ff092250777f16aab239819d8c3927a8fcae3b06c8ba8bd33c298a5c1b514c"
+  },
+  "scripts/simv4_material_run.py": {
+    "benchmark": "fc4ab24fe3348c267ffa63e11b2770ad13e871070002e97d4af9046395abaf8d",
+    "release": "33d9c1c611412cbba1e74e2de69b4bca4c3fd9ec11393b7ed79e88edac47b9ef"
+  },
+  "scripts/simv4_material_scene.py": {
+    "benchmark": "ec345658ff3f0eb1fbbd50e09a8b3dcd15b3acf07f1e372ed1a55bf82f8f63b3",
+    "release": "4c8c1114f20ffb3ddaf58b84d109e680d89fe2b03495197c8c78ef0fa409f958"
+  },
+  "scripts/simv4_memmarks.py": {
+    "benchmark": "a7e4fe60d0144f6bd91997ffaf8c811e9baee2c38b53903b131ee9e2bfe30333",
+    "release": "9f7875dce64dc0578dcc0ad4d92a68ed6e2840bb72cf41f1b46bc8e1029c2372"
+  },
+  "scripts/simv4_mixed_view.py": {
+    "benchmark": "a95df5ef590a5ab516486207e82367358f10c0fd799b8d6fe7512926e2794bbe",
+    "release": "8e7fae6dc19468d8fb864601e4438e080e297341d8aba0f2f9186bd6beeca3c8"
+  },
+  "scripts/simv4_motion_cost.py": {
+    "benchmark": "acdca7eb95b58d3beeff275b849bd52faea67fec351058a08e95eb72b28abc92",
+    "release": "ceb16a6ee6a6522dd24e64f6b87b96e6e297580eb37fbe33d593b52a5a8d4aa0"
+  },
+  "scripts/simv4_native.py": {
+    "benchmark": "a15d17dc60289f1f207e3f7cc0a54b3cdae03fc7dd71bb9301a6160b706289af",
+    "release": "431850686096f38aabc769eb63ca3f32680e98d7163fd6e92c21e1a64696a1e6"
+  },
+  "scripts/simv4_novelty.py": {
+    "benchmark": "2d4b9c583382f1a9ab37960f436ebc23bec4ef09c157b8bdbd5f4dbbe40fb8d2",
+    "release": "b5936936792005f94657cc98cb80bc17e5493d274d8ac2b300661b22c5436a61"
+  },
+  "scripts/simv4_online_audit.py": {
+    "benchmark": "3a20fe48ca3450ad45773182761d12fe60ce8c217bb919e9e6456051e78dd205",
+    "release": "ba98932f072a88d733ce95c72c93f8fb1536556a4065df63169f64c0756a8b5c"
+  },
+  "scripts/simv4_online_report.py": {
+    "benchmark": "e0204673e5f8d78501644d57b79475269606ecf5d3d293e78c1ba1af93ba22ad",
+    "release": "a7826cec365ec3519316016594f537b0d898d89c2923c89060ef6b2a53a35a6b"
+  },
+  "scripts/simv4_online_run.py": {
+    "benchmark": "652e71bc40eff5e343e7b19a3df27e5bef2d3fe03b90c621fa89a8b9c4633afb",
+    "release": "b0271a213d1c109332f5467680ee734d928e186b449b3f80360961d2d49babbb"
+  },
+  "scripts/simv4_online_video.py": {
+    "benchmark": "198a48f9ffa4e7be866efc008d4ccd164a105c64b7dff47783230ec5703d2980",
+    "release": "256d60e0aa516b043a36e414baabef5836328d426837c186e38931c19002fbd1"
+  },
+  "scripts/simv4_physx.py": {
+    "benchmark": "b78f76677e47d2a9ddad151a2634d282dcc2f2cac473ce9ceecc7dc81009d0e7",
+    "release": "75fd580bb87c22b0104c88f8d6b80e283d13aaa8f25f759f4e5d9eca41203163"
+  },
+  "scripts/simv4_pi_audit.py": {
+    "benchmark": "f8d28a139e2663e7b54fc2ca5e5c0b8b0fe40e225379e726a46ce2177ac3aeb6",
+    "release": "88b3a2b4ceb70416f0594eb3c8decd89a5ffe4a59c3e0e35b9ffd8753a46d9bf"
+  },
+  "scripts/simv4_pi_compare.py": {
+    "benchmark": "647c06a4a2e0a8d83a447b7e99214263d644bbccbab2db9bd3a50cc625df38f2",
+    "release": "681a0614ec6d50221a8ad2c158e16c362ea0dcd0a8442a65a5da6e0fcbfc02e7"
+  },
+  "scripts/simv4_pi_controls.py": {
+    "benchmark": "b943bddf8afdd6bb67e7ee85013ea7766b650a605fc09416264f07c93209af64",
+    "release": "0002ba9841d1ed1d5275891b156725f773aa70b98f663d96179e153c05396532"
+  },
+  "scripts/simv4_pi_data.py": {
+    "benchmark": "2296b451bc07c8aa0e962065fa10f3d1a725521286c48b8dfe81d5cde67e255f",
+    "release": "b328c98147d3c0e55b18924793acf258e42c0a4e9e147d7f5b59b154f4487823"
+  },
+  "scripts/simv4_pi_fetch.py": {
+    "benchmark": "d2ad3fa53cdcbaa5539fa7b9fd2f9d10dd230262b88e28e726e05c5f7a27fcae",
+    "release": "390cbc02d83a8c3d1ea2e296c640efaf372ed7b2bbb4d148a9ca4fd7a514d9dd"
+  },
+  "scripts/simv4_pi_fit.py": {
+    "benchmark": "6a1d526027912fd2df0d30f7963291a5c54a4d215cb26ce12312d915b1861ac3",
+    "release": "536bd6fa3d6b0d7b00270ba2d73b4a1e762c07579c4f4a1d7d50ceb934bddae3"
+  },
+  "scripts/simv4_pi_flow.py": {
+    "benchmark": "e88f73b38163fef754905927c423f33b919a3980601e63da2bbd58b29c391750",
+    "release": "0679c7b5f876835009d99f9dd96558fe25404f995ba57ddca7b288ed18e60032"
+  },
+  "scripts/simv4_pi_geometry.py": {
+    "benchmark": "9aadf717b1bbf721e545d0e8b930c4cb4ac6246e39ee53d7b21e50a03ae54002",
+    "release": "87664f7bfb94b3a8299b4d9342e48d737fd104dca984650023dc1d451e135af9"
+  },
+  "scripts/simv4_pi_predict.py": {
+    "benchmark": "668888da7950ee5c29049314916292098189ffb356e67899788b4da7753207ee",
+    "release": "53b2accdd846c059bac32c2b1cfd21a19e3189e6c00af93119ef1948d9fe845e"
+  },
+  "scripts/simv4_pi_replay.py": {
+    "benchmark": "f5c339dede0a479fdd6d014ec04c7bdf94684a5d898c32786f87d0eec6e6e286",
+    "release": "7e94c4b6185cb31f35f2f4567a413569cafeaf31f01f44c209569c85a20d2be7"
+  },
+  "scripts/simv4_pi_select.py": {
+    "benchmark": "cb170362de4dd8e7e3e55446101e69fd8312eaaabde5f8244677be677ed3fe7c",
+    "release": "4cacf2d0d6a3c1593e31f73c7ea8379fd8f114bd3186317c78ea52671db45f6e"
+  },
+  "scripts/simv4_pi_sim.py": {
+    "benchmark": "1562a9fcf37771701ccacb0922afc1cead3cddd8d44a68bcd86c4578f1063f64",
+    "release": "eb6b54fc3f2365f07a2be81f472d9718e0b6f7b91fe235165b26a72a9f83fb75"
+  },
+  "scripts/simv4_pi_so101.py": {
+    "benchmark": "d91524e26283ab95a24359cdc3fc18fcebeec7223605aaaa76aea7e4112d18d5",
+    "release": "e4723257f4f9aa081ee0c3cb167cf7c021a86cd9a83c68724cda4b06412dafb3"
+  },
+  "scripts/simv4_pi_so101_slot.py": {
+    "benchmark": "abad5fec7d03fd242d4c45fe52c727a926f0e7dfabd12af822413d05ce988635",
+    "release": "c6b92160f5bf90a7586242d632c8d9ffaa81376d1ded6e700a73cb6e880bd973"
+  },
+  "scripts/simv4_pi_spatial.py": {
+    "benchmark": "11b1323bbad45b784b43126d28162e3034d2c1c21573a6090cefaeb1af0e7a9a",
+    "release": "99316ca774f576ed41e0138366e041053dcd4d65db11746bd7943723858edd3e"
+  },
+  "scripts/simv4_pi_stream.py": {
+    "benchmark": "6165c8051379e9cf1cca4bd448d67a9a2c1e8056fecacfb6386ffe5559062cfa",
+    "release": "3a1f472377a51c739713f62eb28648b2a798564807777d8a43f4beb3ec5df6d2"
+  },
+  "scripts/simv4_piwide_audit.py": {
+    "benchmark": "520761dfc1da0bd1537b840475d90a68b5ba1ba724b5a0f515845778c89b0ff9",
+    "release": "d121e51e2f2ba33437bdce70f4665bb555da8051aeb7a14cbde00eba5124370d"
+  },
+  "scripts/simv4_piwide_base.py": {
+    "benchmark": "c10cea15b4e871b154f85ec04c69248ddace5fc10419cf11bbf2017b5b9ecbe5",
+    "release": "1ea45e1e24c1fc985fd868572c3f958acbca7b549fac3da403a7c61603487cf2"
+  },
+  "scripts/simv4_piwide_cache.py": {
+    "benchmark": "98f48d9d67e4b369abe7be1eea6a59ef68dd0ad03111378476d0169081eb1bd2",
+    "release": "b14aeccaf36b0cead2c06cf22b53d9babf08978c3513d1088aa7f9b2cdff20d7"
+  },
+  "scripts/simv4_piwide_control.py": {
+    "benchmark": "4361e90f7da313e5774b1cc7557c39e4773748bca0d87e5320b181510e03071c",
+    "release": "c66ccf80ad9269507b857f0c71da6f24d429748fe1bacb37036b5c3a19c889e6"
+  },
+  "scripts/simv4_piwide_data.py": {
+    "benchmark": "17cc4933d8787841e643f4fdd4637382b1236b731d9823815a8f91369a7fdd91",
+    "release": "cea8095f5038a1763f97180c0ca0305c1598abbc5c69a29fb075d47317e41a13"
+  },
+  "scripts/simv4_piwide_fit.py": {
+    "benchmark": "3688799ae90196404f7c825c645cfde302949d2e4ea480417aa3426d15326550",
+    "release": "046ea2599bf69324293d3dfc902c34cdf0f9e2bb5234de56e96943d68ac66d3f"
+  },
+  "scripts/simv4_piwide_model.py": {
+    "benchmark": "f40d5d5c06fc03ac474c88406eb674e0e910818cb502f7e5931aff9ec3f16c0d",
+    "release": "be6dee11e4534f26300bec180682deb179863c81a23cf8e0e803398307267ca5"
+  },
+  "scripts/simv4_piwide_parity.py": {
+    "benchmark": "a5ea5a77c164b51477978f2b11ce7e3d44d8778c4fb660268c4a92d899475b3d",
+    "release": "6e53bf9e79f043a13cc849c205fdb47751db6a41a2c0f77d99bddffbad427340"
+  },
+  "scripts/simv4_piwide_register.py": {
+    "benchmark": "95fbf34bd4d6e41b5bcac539f60da6a678f69fff58674e58a063a4c0a6e139ee",
+    "release": "020fa3552f24a870057b06a223cf5d7c6eb88fbc997bd744c1a2198a26461987"
+  },
+  "scripts/simv4_piwide_report.py": {
+    "benchmark": "6251fc8d393f0bc3a2c7fe60a4129e79ab71dd2594214e66de39a383bda18dfb",
+    "release": "4f3599c5181669b6bdb4c12f602703b9d426078c15fa04acf90a1bb1b8ea5389"
+  },
+  "scripts/simv4_piwide_sim.py": {
+    "benchmark": "bad11372775d2f7e3244d1f57f1c0a1a4bff665fd8a6ed62828370ad668f1905",
+    "release": "04a28b1f9a765fd92b48be1c29b236ea76d87828adb712d2beb3338932f9d3ca"
+  },
+  "scripts/simv4_pool.py": {
+    "benchmark": "98a6edbcdadd67f12bf9b43480bb190b633123382e75fba177f28f80e2791cf5",
+    "release": "39f35b3b82886065c5e2452ec5a831fcd89207bbcf6980eb2e93cf6f2de90e2b"
+  },
+  "scripts/simv4_precision.py": {
+    "benchmark": "40ce754196de89d7b6da2b2356422e912f189566111b0a7975b45a4c24a2ade8",
+    "release": "ac5ccb8cc075347a5bab2e313984903bda8cb63d48770aaf0889da329ac26fdb"
+  },
+  "scripts/simv4_precision_audit.py": {
+    "benchmark": "3d8a8c91d503ebc0d5196e32e83d551dca58997830e4df164b61611d4ad6f558",
+    "release": "72bfc78d3db05900eb3438654552e60072458960a15ac3d4392d833429aff389"
+  },
+  "scripts/simv4_precision_evidence.py": {
+    "benchmark": "3fc13b233f989b1fd364df09493110f823f4aa0dd46c11db941a86dbb20721d2",
+    "release": "d874745485d4dcb14ddd8614d7e14ea873684967ba424f9f933c1d4585826257"
+  },
+  "scripts/simv4_precision_local.py": {
+    "benchmark": "7839869441cfcc753f9437f29ab8579901cf45b045038ea94284db78b136bf41",
+    "release": "e95f05533673ac10d9a1dce01378ab34f645323fecbe4941e3497d11994cad18"
+  },
+  "scripts/simv4_precision_plan.py": {
+    "benchmark": "aac071542b07b9981bbe1c77ed79aa35affbd747a6f256abe884fc3dc8097b8d",
+    "release": "00a9b0fc47d937d6c4041e9218e1083f514d923a78cdf85b9937b243bf11e565"
+  },
+  "scripts/simv4_precision_prefix.py": {
+    "benchmark": "920086f2d0ad70da88c81ba9c4412508fb3b7594dfd2dfa6964d05bbd1ace0e2",
+    "release": "c3603d0e21395820be86dddf8922baa057f12ccdec17010d5b6acb412851301a"
+  },
+  "scripts/simv4_precision_probe.py": {
+    "benchmark": "c89c0955f11d91cfa6acab52d1b44310590c7dac28501449c2d83239269ecc70",
+    "release": "02401569237017bf87b1540e04369a550de4ec34af7db5f82dd772366132eab6"
+  },
+  "scripts/simv4_precision_service.py": {
+    "benchmark": "27010ba42faeac47de5e979d1e79e3424d25fbab6eb3f81a1cda058f5477be63",
+    "release": "b8e004538a0e795dcb17081c3ed259b4b891b17425e38b08b87a0faa183618b6"
+  },
+  "scripts/simv4_precision_vision.py": {
+    "benchmark": "6a4c4309e4cb915b846c904a12d4b0ebbbe41b2a6d25fcdeffe462113e872fd0",
+    "release": "4d276698ff580546605ea8db77dd59b707927b6c6bd326776225eb8382fc7889"
+  },
+  "scripts/simv4_predict.py": {
+    "benchmark": "8f99e554d5ecfe407a57ef675cc3e4a091cb0dbb6ec8ca5405e97eddd570c920",
+    "release": "57dc17a15081447f4ed05cb5a2b291b29102762428efec4f05c4c1d3ba0353d9"
+  },
+  "scripts/simv4_protocol.py": {
+    "benchmark": "1855c068e205ec2083a25788238ab9a93f64fa0c188d0a1b4791609a485f61cc",
+    "release": "6b1734c0f54f996c63362249c90f2f179813db0b5b3e4825fea56939b0202b1a"
+  },
+  "scripts/simv4_render_bench.py": {
+    "benchmark": "d0ac44142db5bf71edb8f335dca7c97622d01a7256721254c963d5abc2e4f264",
+    "release": "a149173535ff902d746a487ac897405092d58f99d3c0d5566668cd82f33a89de"
+  },
+  "scripts/simv4_render_build.py": {
+    "benchmark": "016392be632414033567b781f111d143537e57147789ef9d0f041504044d7d8a",
+    "release": "ae224feef40da77e6b641f02157e0c00959d4a2de87beb59f16b1187d9d8223e"
+  },
+  "scripts/simv4_render_export.py": {
+    "benchmark": "e29f9fb75c6f149a0ea67ea6afda1c5e040b8cce8055ff9368c3dcd7ffcf0ad5",
+    "release": "a2e7bf257f796011038b97639efd91cadd166bb524db63aec3b011bed1fd8d82"
+  },
+  "scripts/simv4_render_top.py": {
+    "benchmark": "49bc4d0631c793a5e4e4dad8c71fe57517b64408ea4da61d3b6963efe81d0fa2",
+    "release": "713cc467a7245028ec7873d5d0e74c27dc072700a7383d9cff47f71ec997f771"
+  },
+  "scripts/simv4_render_validate.py": {
+    "benchmark": "81fbb9a43855da6701c570b182773e36a63472343cb192e64ca5acaaa161585c",
+    "release": "2e28f0154a32e3561a49eafa0f6f33bbff5208f65f640b7ed67216fbbcebb8f9"
+  },
+  "scripts/simv4_rephysics.py": {
+    "benchmark": "291aad85bb68c2e2c76015657217fa4583f51a041435ce5e057b0931606ef74c",
+    "release": "7ec766bac56798755c1990caf6a876d279a8597cdb06c9d44134b8a53035ebc4"
+  },
+  "scripts/simv4_report.py": {
+    "benchmark": "8c4eb66808a36dbcfdc7dbf9926b2a6558bf2505be7df473d3b74d25786bb5e7",
+    "release": "f594a862b4c8445362412afd950c509dd0a85f3dd4d78ff839539bff5d2598fb"
+  },
+  "scripts/simv4_rgb_fit.py": {
+    "benchmark": "7d2dce10f444539f009449a52348124849021feafac37c4e055cbd9edc022960",
+    "release": "229b2c66a14ef3e922541cbe14ca04377a1adf09b37a1f3375dd14b1073e3af2"
+  },
+  "scripts/simv4_run.py": {
+    "benchmark": "de1b47d7de22e97615e684235d9ab442f5b7ea360bf2ed58e5387f9fd02246cb",
+    "release": "6bcbd45014449d71ad45cbd70814027f330d9958ead4b948544973f6b069a71e"
+  },
+  "scripts/simv4_scan_shift.py": {
+    "benchmark": "2ebc3af67a5a515132a5ff5d1db01871ceba9025e652762b7dfac556aba5ccea",
+    "release": "6d258dff7777461c82b793c3d7ea77790d7e99b1b3cf41386c758da2b4f4f27a"
+  },
+  "scripts/simv4_six.py": {
+    "benchmark": "92fb19784f6b18d640812b7f8ca5ba2b8dae89dcb695b5de843755cce53e0a31",
+    "release": "1634a57d2327f9fb49e14f5d777ddef5b63d46478213db3b57a41d462bcb5897"
+  },
+  "scripts/simv4_slots_audit.py": {
+    "benchmark": "ee23a42b899999aaab4ea95ba037cbb2ea047dc2036ba16e9e097f7326f22b99",
+    "release": "139f5a28775e047e3b23d5143e2a6b7dbdc9c30c9cc40cd9b158ca106396e360"
+  },
+  "scripts/simv4_slots_extended.py": {
+    "benchmark": "7b6be27a10b2ffd0a75cdfa89dbcb3e3ea6ebc2991539f8a1464f69b38bcc84d",
+    "release": "3f3d56cf296c9b1e5b2c1992ddc569c766a84dda34b855ab2e0bf4bfeaf6f16e"
+  },
+  "scripts/simv4_slots_extended_report.py": {
+    "benchmark": "d5540721a7c96446c8d3f32d99bded2a50016e42976eab4411f45d1eeff18726",
+    "release": "47ba875b51b25612cd1ff2fa24341e4f269efc1a03e10b4fef505156bfec3ed5"
+  },
+  "scripts/simv4_slots_live.py": {
+    "benchmark": "8f1811932f02b99e5c25a17b59a7999f48a9bf3d9e3a989c654c6eedee05b9ca",
+    "release": "8621c9a995a6477a9e50c51e127cfd35ed3a0b20381ba6e8d177937a092e8ac5"
+  },
+  "scripts/simv4_slots_live_audit.py": {
+    "benchmark": "d183a274bae93e9672da69edf8781fee521045200008e3d2184a91d8037740ae",
+    "release": "7af9de0f10f97649fe6e5c1b5adff493fb893786ef403527c19bd249658653c0"
+  },
+  "scripts/simv4_slots_live_core.py": {
+    "benchmark": "7882311a08d370f48e13be3468653ac9ac2777900c74b79c75bcbc24bd9fa403",
+    "release": "0efb842c033e2c09aaa9bf33bc87418246b32394a6bdd530a735bdb29d3abd7f"
+  },
+  "scripts/simv4_slots_live_report.py": {
+    "benchmark": "c09da9e9ee08848954158030053306d043cc7ce1609af4f2ee9c5eb991d29df5",
+    "release": "77d01ab5953e44192856618c95311d00476ae0ee779950fe6953d3062e66c927"
+  },
+  "scripts/simv4_slots_live_spec.py": {
+    "benchmark": "04c30a687480544767e5d88d2f49408ad8a63bca336e754250d43dde77268035",
+    "release": "80c1b481c60228f912e5a09b1709cb4d76103b191b582d362070dea1dc1c44e5"
+  },
+  "scripts/simv4_slots_live_tests.py": {
+    "benchmark": "b3297810e8e0eb2c155bf7f9d65da9a1a3a38a0e1a1349c2b855e425b1dbfb60",
+    "release": "5bb90366e76351137a17e09269f05bad423047a5d0c699f14296f8cc3f777337"
+  },
+  "scripts/simv4_slots_live_video.py": {
+    "benchmark": "c5c2bce43b8d4a08dc84fdead9c2b41ab97e0c19b9ffa94ed22a85ae514d9ba5",
+    "release": "ddaa427f26fb2449e2cab5f90d48c3cf20e0f6ea84252ec879c62f46094f5bab"
+  },
+  "scripts/simv4_slots_model.py": {
+    "benchmark": "0685e9177fb515eccb6b3aa9d57547aff173f84df3591a8d44c72263eb2766b0",
+    "release": "48c42dea17142068d2b613231a9e159901c2aca56b5e92c110910daf1cb34297"
+  },
+  "scripts/simv4_slots_report.py": {
+    "benchmark": "12feb4c7b73511c4380282e8cfb458686fd67b93c043b76deeebe2a92d64ce7e",
+    "release": "8f27104ddfd3828b306952ffd6fcd9d2ae019e4752ac1a202541e8e90e4e42ee"
+  },
+  "scripts/simv4_slots_run.py": {
+    "benchmark": "fdff3e9216b889426a8fc31a59bfbcaad1fead32e134525bdb4d1387b7b20ad0",
+    "release": "29837775ee49e11a376a2402f0ed46e9cae4052e1fd6b50181d2a12144f10603"
+  },
+  "scripts/simv4_slots_slip_core.py": {
+    "benchmark": "45bbce1287047a54675c675eaa4b5d7f193cb77221da9059e36f4c068e7c2fa6",
+    "release": "a3b237be96d04ef5869111d14e561ec8598a1185ea94aa181bffb83fbd6f05ec"
+  },
+  "scripts/simv4_slots_slip_physical.py": {
+    "benchmark": "0f2168a59560195b0e8c9490e85c90cafba8c034ce22f759b892d73ef2843d85",
+    "release": "90e0662b2b48ced7f57be2b0c6a036dfbb6c37a3815b2513bcb2ee486139d19c"
+  },
+  "scripts/simv4_slots_space.py": {
+    "benchmark": "4457a8d05139920fc5234c56ede25d92f4ec98693b3cbbc48a164338820414ad",
+    "release": "eca0388e2c5abd2ffa741ec33bb645c7ea0b9af08c2d1f684b4707b8a31b42fc"
+  },
+  "scripts/simv4_slots_space_audit.py": {
+    "benchmark": "66ccfc3990084c25a28a72e7bb79daa7de98c2d6d5975e2bebca2d49581db264",
+    "release": "a5cf7c24323c8d11bbe5512a802ed83c74127432a33a8bc11ab04f8235dcdb76"
+  },
+  "scripts/simv4_slots_teacher.py": {
+    "benchmark": "78851996044685e5c3bc2bf0ee1b1db009806fcadb461a72aa243603cf3f9e64",
+    "release": "1ca8a0264d7aefcc4a09bbe37cd36e68abfd24c2483b37a6d6b2816066da0b7e"
+  },
+  "scripts/simv4_slots_train.py": {
+    "benchmark": "c3bf09719690ad90ef56d5cecbcd01139337d0f9812f9decda2e38b77d9e78cb",
+    "release": "70753e28c18f122ea131a1b51a959158684c61ffd35b0a16b39f2d32ed89843b"
+  },
+  "scripts/simv4_smol.py": {
+    "benchmark": "42dd1ea8b62f058a0544335a69084ff56bc9cec706fc171c49cac44050201036",
+    "release": "52c261cf9f8974724068c917613305d06c5659d9426c56d0845696ec2ec6617d"
+  },
+  "scripts/simv4_sought_audit.py": {
+    "benchmark": "80b242f8d0edea4d0982b6ae7d3fc0e09c86e09f6dabc3243fcc05849f16c7ec",
+    "release": "121349d3a7990312b64e7e394f9d8a66870470b48803274dd907aff59e4ba287"
+  },
+  "scripts/simv4_sought_branch.py": {
+    "benchmark": "8aeb2b4ff333c261517dd4515f2886da07dfb8d6610914f2311fd4b4bb37f143",
+    "release": "20fcc4a1f223e03d880b21af272331b4e6e6f87a60e6bf5edeff2ff96f531f6d"
+  },
+  "scripts/simv4_sought_core.py": {
+    "benchmark": "6af7e749f73b2a98327220c1aae7597340e13c268ba571fa8d9d97d54b82f4b5",
+    "release": "83aa59f932b56d9fb10aea529bbb6f38994dcb7d04878b24bcf693458e358a80"
+  },
+  "scripts/simv4_sought_env.py": {
+    "benchmark": "e1ae5794d25d26c5946f1cc1a65206511146d149285d6b876b0ae787f6d78e3e",
+    "release": "931b528e9b21c97437f565d1f66ec75225192a5785bfbca1d90f48fe6dd5942f"
+  },
+  "scripts/simv4_sought_manual.py": {
+    "benchmark": "9023bdf1708662a7a0852ba239c3186d54bc9ccc01351d8b781b1258e08ac52d",
+    "release": "e280fab1762d05201e53b9d136c1f0410f1903c02eeadbc419eb3b4f7cef4e82"
+  },
+  "scripts/simv4_sought_pair.py": {
+    "benchmark": "2c31de3c677874e1aa9c277d96887d6899f5dbe97ecc73de1fa16e8184ee4b0b",
+    "release": "016ac6ff1ce9d4e5b55af6d3043a84f291c07349a08540cff1ecefc72417d33e"
+  },
+  "scripts/simv4_sought_register.py": {
+    "benchmark": "9dd26fcd7c68d3bd0bf7c196eb12ea06ffc98ed69549b224c9d56d68d130f580",
+    "release": "11c718e5a0e0529e2271e5d9e2d151ece55674f3b58432124af8ed68eec9d448"
+  },
+  "scripts/simv4_sought_retry.py": {
+    "benchmark": "4d9a6b295919694cf7f9ed1da1c1ee7255c8f93669768591690a25db4ba9ef0c",
+    "release": "5784c7e7dcadf6643ea759530ee34c25593224179dbee67c1d1058b18b418e6f"
+  },
+  "scripts/simv4_sought_retry_audit.py": {
+    "benchmark": "bec3fea6d92481b42884c0e3d6084f7a643daa4eb9bd274ea694c69d92288d55",
+    "release": "2f98a7be6bf71752a294c14a79942df2575fc3fe02a4bf2688a7a1687f40a407"
+  },
+  "scripts/simv4_sought_retry_core.py": {
+    "benchmark": "45482bc977aa137aaf3743f85d9033d6995a5ecba7db3bfd48d2c773daf2ddb1",
+    "release": "8aebd0fe0f2e819b1f242e377c5dd15c0bdfbbfec3ee32ec9cf4032a3fcbf672"
+  },
+  "scripts/simv4_sought_retry_register.py": {
+    "benchmark": "eeed9ab1d61a88dcdc1ef33f8d4ab3ee1b3d42528893111ef95c0975a50b106f",
+    "release": "08c21f33d6b2888d2abc20e1bfe8e124b6ad184af28d54d9b3bdd73ca8f616f2"
+  },
+  "scripts/simv4_sought_run.py": {
+    "benchmark": "7dd6c912c7112ad11c2a2ab67ce8caf78e091c3cbb6399b8b9e5bcfdca306c54",
+    "release": "f7e11d223fc29f031901b2201e1072318133abaaacc97ddaf5925a6e6ee24a88"
+  },
+  "scripts/simv4_sought_scan.py": {
+    "benchmark": "0dc797cbadc01146412aef8ce1c7db5bd3adfc50502ecca79cbb8ea85eae8190",
+    "release": "0ce98d19be0511aa9c093fe59744864d4017cd026cf31483d67197a256eff3dd"
+  },
+  "scripts/simv4_sought_vision.py": {
+    "benchmark": "2d6435971c35857db0d6e676efe4ad45070140a43d40ee356b5fd7b60221d778",
+    "release": "e17f34e6a45946756aa1d75fe9445ec0261d0f6bcacc0375edc0ff2cec0305db"
+  },
+  "scripts/simv4_split_audit.py": {
+    "benchmark": "87731425779316ab03cb1a7b9ba6dd9a4bf8c271875052a40a77d0ba491c39e7",
+    "release": "15a07f1656707ecbde1ed7612778f6cb7a4fc57a0d8c8f4665c523b6661e6cb3"
+  },
+  "scripts/simv4_square_audit.py": {
+    "benchmark": "15147fa78630fba85d73671e17d15aa743947b478955e421ede3f3a6b065f775",
+    "release": "36b30e7ba280f5b7a2a8a58198c879a4dd9c8f25c38bb2ebeba8212726d44e10"
+  },
+  "scripts/simv4_square_run.py": {
+    "benchmark": "32ff1f8f2b93465bafac93aadb13ee9093eab9b6c498106133960ec0a27903ea",
+    "release": "fbb89a6d4ecc693250d9c1fca85bb431eaf9d9d1a9653c01e8cc12794f37e43f"
+  },
+  "scripts/simv4_support_report.py": {
+    "benchmark": "0a95844cce6ea1757a3392c15883c262adada0b5eb7e51c9fd7e391c66c7efb9",
+    "release": "781130f13191b7e479c6ed73a65ea78c7a96e23d6c3ebf373a06d325e3d57f9b"
+  },
+  "scripts/simv4_table.py": {
+    "benchmark": "6c022ee741a71056f55c02cf80d0355a9b1cafcc10b716781a480b910302610e",
+    "release": "9d71e07e1c1740cdf9202db17a17c9585ee016103dc005f8f00fd1bbdfb772b7"
+  },
+  "scripts/simv4_teacher.py": {
+    "benchmark": "2b386dcd1bd1c67befe389cce7985677040fdd28456ccf0dc9b646076c362601",
+    "release": "a095f7bca2d335036f642918c7b50eafec8d0f63f774cf78fb8269cddc69b5a7"
+  },
+  "scripts/simv4_temporal_audit.py": {
+    "benchmark": "e607de099d0f19274a7959cd7c3fda435402304eb3b156ad23490c1a45de690c",
+    "release": "38ded349cbe5dad951ea8da7a1b2934e8953a1725370ebf5abf7120e9ec2ada2"
+  },
+  "scripts/simv4_temporal_report.py": {
+    "benchmark": "616d448597682f2b97a2efa3e3a95d81fb69736b70542a63cc476d236d4fcbbe",
+    "release": "463cfff720f217f1af67eb941f82d1c5aaaa7b92414c9c6e972c0c47c93bb61c"
+  },
+  "scripts/simv4_temporal_run.py": {
+    "benchmark": "f21a31a1b82d9159025d3cc09c0438a902b9c58486f3918fa9901e4ff49b2f94",
+    "release": "832e4dd011a48f0a42b60f1649b88c3e30943ee308087d0c18a1b75a714b76c0"
+  },
+  "scripts/simv4_train.py": {
+    "benchmark": "1d37733dcb116704f1f49cfecffcf6110fff71c6815b1db2b54664ae22aba86c",
+    "release": "e3f5c004b567b9424693c28d669023eaa9624e711e0ff323f144d125726a209a"
+  },
+  "scripts/simv4_tumble.py": {
+    "benchmark": "c43c053621317891d6257f64600babbd5cb48ff36de34ee56fbf486c2087f845",
+    "release": "a0d0d2168af03c985bc5f32cc5bc0e4a5969798d482b9e6fdfa4ec4bdd8c9178"
+  },
+  "scripts/simv4_unified.py": {
+    "benchmark": "8110b6f85d339e93a0c9844b24be2b44ed2a86bae829bf2058cebcf9753b659d",
+    "release": "246ad52ffafd8ba19a7d93bf5d563a565999581e72597a9420055abf5b9bc0eb"
+  },
+  "scripts/simv4_unified_audit.py": {
+    "benchmark": "303161b4ee6e3dcfc2dd144d02db5c3c396689990c29bb61818ec2d1f6ead46e",
+    "release": "8487331009bc459d051159009d8fdf8795e8a72b544edba6fbc778aba7fd5628"
+  },
+  "scripts/simv4_unified_core.py": {
+    "benchmark": "96d47f5497cca8502f0f62fe494e1555868940ab58b8d3bfcb8f65c7771fad8f",
+    "release": "65e89fa615498714875917a07adc920c087c181cd3962c064892e85df062ca08"
+  },
+  "scripts/simv4_unified_demo.py": {
+    "benchmark": "297229b0981cd19ac14062cceb26231e68de4e145dc147ac7adc729594626d16",
+    "release": "a89516dd8739335d8506f49bc233f5682da0432eb83cfac4a8e7a29351719051"
+  },
+  "scripts/simv4_unified_loss.py": {
+    "benchmark": "973a291becd20027399139cdfcbe692c2d9b4c0b22f363df4f255df0b79c5666",
+    "release": "78af50c91ff58181e1920e9fe05fdad087cc8f4a6c4840e691b8ee1c3fa19ec1"
+  },
+  "scripts/simv4_unified_report.py": {
+    "benchmark": "e70b17a79039598abf91d473e2f47b77336e822762ec4abb7ce88301fe2592d3",
+    "release": "606f359b714208ddbb11c9f4d3acbdbcf89ddf758d65ee36c0c694a09ff04d55"
+  },
+  "scripts/simv4_unified_spec.py": {
+    "benchmark": "bca69213597cf61d034f112a3162d43299f93bd00c3d64d1a5db3f5ef7fc97b5",
+    "release": "34d008928656beee41bf8f243b8cc01898907dec423a9e4e1f751e51c535e8d3"
+  },
+  "scripts/simv4_unified_video.py": {
+    "benchmark": "48e3d6c72987968d37f687288c2c8c97435d19c2a77646483797e04c78f53af5",
+    "release": "41ded10ccef8bf1f9f9242eb5d862c28045da5ba26af599a52c06b5f8aa90e37"
+  },
+  "scripts/simv4_video.py": {
+    "benchmark": "f3ac79a7ccd1128b19d98f0be6e672b5299bbe1b58f29d0c3e2aaffd8b6e5546",
+    "release": "25b4bdcd3f843eb6f597c7f8ff4db3f0295f775216ae0173f29752df7f2e884f"
+  },
+  "scripts/so101_kinematics.py": {
+    "benchmark": "18ba9b2a321b60acfa5fe90120559bf3222fcde3868ad2beab0311ff49e3dcda",
+    "release": "f5b7c42371de5945d7e2d1c6c364304e1dfc2c249f013aab1e504d884cdaa093"
+  },
+  "scripts/so101_sim_task.py": {
+    "benchmark": "4b9c8fa4401a26c0efce853d75c338ab209dda9d3a2388389664e96b84695d82",
+    "release": "29642fdc7ce15445eb93a913764c93f24f63d707b9c93cb3f871f3ee596c3c93"
+  },
+  "scripts/so101_vla_task.py": {
+    "benchmark": "0762fad43fd86ba96158b69d3f8783ecbe9d1ea1ecf5287f0fee0474d46ae19f",
+    "release": "ab80de35461d3c9d4147f68e24e32aa9d5704b3207f3a8622e1de490f3d4599f"
+  },
+  "scripts/train_rabbit_yolo.py": {
+    "benchmark": "26118f77d128997a8c416d614631aab4572eb99d0400ee237e404e876a31389a",
+    "release": "6e05709589875b8e29b63e11f5fc99507a62284ce5ca29654525577f7b7b8c82"
+  },
+  "src/rabbit_metrics.py": {
+    "benchmark": "dcd060d20a6765f55d787d4e4440e3b5078d2eab141454c17452f732d707f56b",
+    "release": "88d666201cec61f0e14dc38f66aa5c7cc248195a47fa8d47907c4fb21d8e364c"
+  },
+  "src/rabbit_placement.py": {
+    "benchmark": "56666c8bf46a2e95c02aa45f93be12e58308a5a40542c7ec8aec2389b7b45236",
+    "release": "5580ff4f17156a88dbb77fd7332ad426eaa3988a1c3cf28672f5294afcf744a5"
+  },
+  "src/rabbit_search.py": {
+    "benchmark": "9de4af88f69913ae2a2266e3ee7a4a2a817c198e76d53133cf08fefab75d7798",
+    "release": "2d856cf75f2c4ecc69f70a7599f296d90cb92d588f320c30b0fbf7538e388efd"
+  },
+  "src/rabbit_sim.py": {
+    "benchmark": "347cc9bb6e82b37210c086b965d0c9ae301272f8774ab3cfe966b6bbaaba991c",
+    "release": "8be74750ebe23d68b0e96b38bf451d160f478bfc781f2e4381a6db752af8cd00"
+  },
+  "src/simv4_action.py": {
+    "benchmark": "ecc62c9c94d3d323e9f74bb22fbf7c42291696c99330c99a41aa560a737d66ae",
+    "release": "9b9fed3029cb7cf797d08269cc960fa3fa43cdf6420c76626e98091d834b4d23"
+  },
+  "src/simv4_aim.py": {
+    "benchmark": "3e659d0e3b68ed4d9860ce1d1895f83a35637b8acf4338cc4ced46990017139f",
+    "release": "d132c4be0638752bfbf59fc44d9ef6f3561d4b165048e9ca88984ffc0e3faee4"
+  },
+  "src/simv4_appearance.py": {
+    "benchmark": "d6a214dd2b5b01ae8beef77713cd9c8f60864b8d7dc6a8bff56ade97cf66cd18",
+    "release": "a5aa55adef5a3f7f4ed3851919414f566da42eaf847f7cee43ce8633cfbb3a23"
+  },
+  "src/simv4_balance.py": {
+    "benchmark": "cadd5abb53680cc44a5eb0c7eb384dd03cf482d01eb70e8d590a19b9edaa3405",
+    "release": "136e4f7fe4e40cc55b81ca302c1fb9a1bab9d360bb449180774b1d954c8a2c00"
+  },
+  "src/simv4_cases.py": {
+    "benchmark": "be1a12bad84903dfdfc00aeb927bbb498ba74bfd7478ff33855e3a1bc4725c88",
+    "release": "64cd78ffb5cfa3db79a0fcba07b6f458fe997039fa83ce6815e07a23eca42597"
+  },
+  "src/simv4_features.py": {
+    "benchmark": "20fced035ea4639704c3eff0dd756ae4e2639c97bceb0e1331e830e2be9d8829",
+    "release": "f0aaa4377c820f38dd4f055fc7cadfec5fc569425443c521b0945f32e272f22f"
+  },
+  "src/simv4_feedback.py": {
+    "benchmark": "5ef33d781f0a1267c5e5f8fd3fcfafcce1ba59eaea98a31613a7f4959fdc14ae",
+    "release": "04b36f49bb5455f9da430a45c2e30c64093eeb96e2cff24a2ef54f403f07091b"
+  },
+  "src/simv4_horizon.py": {
+    "benchmark": "8dcdb5defd479cfc11ed86b5750b6fac7971e0ede2e68810fbcdd901fcb52182",
+    "release": "3ce44945ca9ef1875565fc2bd381909531a826a43a1a8e56b1e194bcedf7667a"
+  },
+  "src/simv4_inner.py": {
+    "benchmark": "d142caf3b0a224f8c3e9c3188106c9c81c3992d2861d736ad322798f17f4e198",
+    "release": "ad76c3f724d7fb362a035a62f2a7ec00daf009f348bf3b750b3a6e648362f49a"
+  },
+  "src/simv4_intent.py": {
+    "benchmark": "d7dae37c496aadc2a030c5298140556afd5e9add80f425c74d1e5b92917516af",
+    "release": "5559a5bb30703f6d2138d732991293fb95f8220433c9ef454e2fead6f8f8e0f1"
+  },
+  "src/simv4_manifest.py": {
+    "benchmark": "0c882ed9f9d16962a50ad3e6e2a5a1a69fcd85c59994546059bfdb0aa9709c26",
+    "release": "d1feee457a944e445c0e9b5232b8ee4eee85c6c22afdf6b4ab6da26878c8e353"
+  },
+  "src/simv4_marks.py": {
+    "benchmark": "d1c87417b2d8fb0882e7206c135af9c5b8410cd5e2b926e371d07381305d099b",
+    "release": "92fef821c30fa9516072206e1ed91b26e6999333a17b679f203a147fba509c57"
+  },
+  "src/simv4_multiface.py": {
+    "benchmark": "38e814c79e03588e30369465905e6ef7b8374ea2966bc29057dc991ae6fd35b0",
+    "release": "c78c8c552f679fb6196caa2b23481eefab4815f7bbc807ef7e2569d68669943b"
+  },
+  "src/simv4_online.py": {
+    "benchmark": "3dff7eab3bc96716872f3858628f84c0593e890fa49566a6436795370432bb0d",
+    "release": "66d1f9366f2a3381e29457f1d1e0c33b0451024d6f6d46b6ea45a12ba20851a5"
+  },
+  "src/simv4_render.py": {
+    "benchmark": "1c7be985e84f3765ed0e5524b7a4752c391753d7e29152a96f3e179985910a59",
+    "release": "782ee6401d64b73a1a7b68e448434beaa3c85c4b41a29151edd5167beb9edaaa"
+  },
+  "src/simv4_rgb.py": {
+    "benchmark": "836f6d461f6aefb4a25c661b16eed10504d87051143c87d0ea38d02852ccdec8",
+    "release": "dd31481bf804b5a3ba4fcbc69c80d9ffd3e909d0102e03371f0b5d6051ae1103"
+  },
+  "src/simv4_rgb6.py": {
+    "benchmark": "f5826e47b61f4c8ca0e0ada6b19db0d4f7478a86dd801c093eef83d5bf2a3f2c",
+    "release": "8bfefa79ef48fdbd08c0991854f6ea3ce0d2871d6275054017f612920cb575d7"
+  },
+  "src/simv4_score.py": {
+    "benchmark": "da4d47a0c78aace3bb728448fda5f26c39080f42c3613cfd0d13b8b8f93371a3",
+    "release": "0941c14892d01578f8c08fd81f779623bf60b85ecd4eeffa17cc610d96bb9148"
+  },
+  "src/simv4_selfcal.py": {
+    "benchmark": "b79a395e19f558dd0293999f8acee3fd0826f0e6a20459530a78f1b2b18176c1",
+    "release": "b25b6cf94a8e092f93e3da4037886d6c6aa6a3bd96a3f55d919c0732daa10963"
+  },
+  "src/simv4_slot_clock.py": {
+    "benchmark": "a8fc0852fab719cd6b8a28c7bafcb1280ef47823e172d7d0d3e3f64ed9b6f1df",
+    "release": "c549ac5694ea4c87d734f9dd0bb28abd33f46866e4cf42598e310f2c32af3fca"
+  },
+  "src/simv4_square.py": {
+    "benchmark": "b66ddd6c6f4ee1e9c6a27984b3ed2a49b25570b46e735908366c1c29620adb15",
+    "release": "d503ace55ad6cd000b50a767f07d7d5ea5ffbf9af9e84b3a543559a9f8962a55"
+  },
+  "src/simv4_support.py": {
+    "benchmark": "e13ecbb7a55646930b4832960a2c8ab3f47a99a9c066df3168d5770ae439f0e0",
+    "release": "7c89717cbc6f9f9f095b15f319b622104142236d18e99df17551a6c7abf2c841"
+  },
+  "src/simv4_temporal.py": {
+    "benchmark": "be013c5da21459768cf17a82fb549ca9157070eea98d6df62f410be240bfdc53",
+    "release": "ef24818f4a6057ea131706373f86aca690c40020eb04e9ef3920e7157e2ed2e4"
+  },
+  "src/simv4_wrist.py": {
+    "benchmark": "d57e4791920dc6a2384e5d74f1f29e139ba1de71a6aedbd308d03d105a85b90f",
+    "release": "b45cb627c6164667d46b8df1c5770e9dc5d81050ffb11f43b3057e15628cdc46"
+  },
+  "src/simv4_yolo.py": {
+    "benchmark": "e724b7baedf5d2fefd03bcbab476d053a0572049c7bbdf07a2631bff030437fa",
+    "release": "4ba307ba4d4272d5497ddb0b7df9d68d9e825040e230a42c08a21a64293cc037"
+  },
+  "src/simv4_yolo_retry.py": {
+    "benchmark": "f51fc38af43e4c1b5e5dd92d3f7db9b4b7e1d77dd53b37fd366354ebbec4f346",
+    "release": "6108de60d81ad67345a58515f3dc532cdff28d499c004536d5fed29a1aa743ce"
+  },
+  "src/simv4_yolo_torch.py": {
+    "benchmark": "2796cb09300102c65426b2bba898b22fc2beacdee082c1dd700886e064ce31ae",
+    "release": "c5f3820839a6360a454dece4635906211d491ec0c3656523806712df7c3329d4"
+  }
+}

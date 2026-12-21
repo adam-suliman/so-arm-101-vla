@@ -1,0 +1,36 @@
+{
+  "schema": "paired-mat-choice-1",
+  "plan": "f2cb7b913b92188b07cf2ece091987bdd5587960b10e318d399b1b26d267413a",
+  "choice": "ed7880f2686e41a2d91d94f21fdb64940e54f66bdcb1a187e60e63da48ce5d3b",
+  "checkpoint": "slots-4",
+  "models": {
+    "slots-1": {
+      "model": "slots-1",
+      "sources": "685c8f56ce0a044f572b9890156b5700d3be7fdaba2cc5a322d520898f9c4602",
+      "model_sha": "449dbd945c80fe8c0c624be098403e07eade0f86304e867037bda48db26efdef",
+      "audit": "3bfe0be3973868225c814c153352e411bc5a4dbcae1254444a28fd358ef36351",
+      "completed": 93,
+      "full": 87,
+      "rank": [
+        93,
+        87,
+        93,
+        -3.573
+      ]
+    },
+    "slots-4": {
+      "model": "slots-4",
+      "sources": "d67b09bd53fc72556250f46084d53ba3ad837f9d05a2441d3c9c2381f3ed6853",
+      "model_sha": "9b7ca20ebf3ffd753e610902e834a9476ea79c822d52f183ff947d98fc6a00ce",
+      "audit": "169bba5031e4f5a8d623e39747b34023825fbefd8a4ca81bf85c5a674aef7bd6",
+      "completed": 96,
+      "full": 95,
+      "rank": [
+        96,
+        95,
+        96,
+        -2.716
+      ]
+    }
+  }
+}

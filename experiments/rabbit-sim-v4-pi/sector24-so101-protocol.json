@@ -1,0 +1,21 @@
+{
+  "choices": {
+    "so101": "readout"
+  },
+  "compared": [
+    "base",
+    "adapted",
+    "readout",
+    "hybrid"
+  ],
+  "controls": [
+    "geometry",
+    "pan_mean"
+  ],
+  "selection_sha256": {
+    "so101": "8c51efc23933c237a81258356a7ec25b64e9e7a1d9b48ed675f4d67927c4a707"
+  },
+  "test_n": 24,
+  "test_sha256": "3027f7e7dfccf42d11c6d778531566a7ec0b9f18edb6ef845ffdf14bc29c2ff2",
+  "primary_protocol_sha256": "ac57858aa0bcd134f107a5651a29d85853d1b716f048929cc88712280806baf2"
+}

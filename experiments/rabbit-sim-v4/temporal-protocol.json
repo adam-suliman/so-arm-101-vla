@@ -1,0 +1,40 @@
+{
+  "version": "aligned-50-v1",
+  "base": "2d9ec058a1c31d40ae9259e0ae4a484b584059deb975a6b5f4a6bc7b93de5834",
+  "groups": {
+    "selection": {
+      "split": "dev_anywhere",
+      "begin": 450000,
+      "count": 48,
+      "sha": "b745ea4739f6f8656c7ecc4e45f3914ad0766c2dd47a478fbefd3087c94946fb",
+      "first": 59450000,
+      "last": 59450047
+    },
+    "field": {
+      "split": "test_anywhere",
+      "begin": 490000,
+      "count": 256,
+      "sha": "87abfafd561928a3867419a64ba520db017d0bff046e1fb9c52e47fe96c22671",
+      "first": 63490000,
+      "last": 63490255
+    },
+    "edge": {
+      "split": "test_flush",
+      "begin": 490000,
+      "count": 96,
+      "sha": "1c9e94622c882139a318ca127ec83146e91ce30e48c3b0327d3ca1e1f0a6a3c3",
+      "first": 62490000,
+      "last": 62490095
+    }
+  },
+  "files": {
+    "scripts/simv4_temporal_run.py": "f21a31a1b82d9159025d3cc09c0438a902b9c58486f3918fa9901e4ff49b2f94",
+    "src/simv4_temporal.py": "be013c5da21459768cf17a82fb549ca9157070eea98d6df62f410be240bfdc53",
+    "scripts/simv4_temporal_audit.py": "e607de099d0f19274a7959cd7c3fda435402304eb3b156ad23490c1a45de690c"
+  },
+  "scorer": "616d448597682f2b97a2efa3e3a95d81fb69736b70542a63cc476d236d4fcbbe",
+  "source": "https://arxiv.org/pdf/2304.13705",
+  "design": "Same initial cases, same measured wrist observations until first differing command. Every ten ticks extrapolate 50 commands. Compare raw first ten against a causal weighted average, reset on every rescan. Negative growth favours old predictions. No call to teacher.",
+  "rule": "Use the exact selected horizon model, vision and attempts. Select windows and growth only on development scenes. Prefer most completed, then strictly full, then first attempt, then shorter median. Lock choices before any holdout.",
+  "paired": true
+}

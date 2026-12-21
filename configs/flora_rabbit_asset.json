@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "origin": "team-provided flora-rabbit.zip",
+  "archive_sha256": "d784fac982c91534729e8dae704804cb055b758b5c6f72d464bc0f3b8afc5c84",
+  "source_files": [
+    {
+      "path": "textures/albedo.png",
+      "bytes": 16022192,
+      "sha256": "16ebc5ebeee495a9c981880b50a900f2a421b506c0becbbcd9ea25e02aec9399"
+    },
+    {
+      "path": "textures/normal.png",
+      "bytes": 8703693,
+      "sha256": "32e7c64d0e5a8282535e84d7fb99c848bf6b8d9317999a204b1b2227e16d436e"
+    },
+    {
+      "path": "textures/occlusion.png",
+      "bytes": 777272,
+      "sha256": "89eb5b2db73964d11eaa4efef85452849ad9cd805f2ef248a2d874f54aa70e1d"
+    },
+    {
+      "path": "textures/watermark.png",
+      "bytes": 298885,
+      "sha256": "506b35171de73f432f6d0212ddabca9fc58ed7cf12e26bfd260394465aaeb249"
+    },
+    {
+      "path": "flora_rabbit_family.usd",
+      "bytes": 1341847,
+      "sha256": "bc9545237adefe549b74ad074cf5c8f4a304f233f6ad74eac315e80c46838f64"
+    },
+    {
+      "path": "Sylvanian_Families_Flora_Rabbit_Family.gltf",
+      "bytes": 2591353,
+      "sha256": "ab99b704c0c18b312321a5d7a17df03bd83e590e8525d58b959635e038ef5811"
+    }
+  ],
+  "source_preserved": true,
+  "physical_scale_measured": false
+}
+

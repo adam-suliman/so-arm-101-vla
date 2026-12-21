@@ -1,0 +1,132 @@
+{
+  "experiment": "inner-train-20261219",
+  "task": "SO-101, кромка со стороны основания",
+  "source": "train_flush, разметка учителя по измеренной позе после 201 команды поиска",
+  "protocol": {
+    "physics": "Isaac Sim 5.1.0 PhysX CPU, исходные USD и приводы",
+    "simulator": "scripts/simv4_physx.py",
+    "python": "Kit Python 3.11, проверка через .cache/policy-env",
+    "state": "геометрия из симулятора для расчёта демонстраций",
+    "physical_robot": false,
+    "vla_inference": false,
+    "holdout_opened": false,
+    "hz": 30,
+    "dt_hz": 120,
+    "scan_steps": 201,
+    "prefilter_m": 0.073,
+    "radius_after_scan_m": 0.071,
+    "gate_feature": "sin(2*a) <= -0.768722280928444 при f[0] = [r,b,a]",
+    "negative_roll_id": 1,
+    "positive_roll_id": 2,
+    "positive_sector_deg": [
+      -64.8803554806,
+      -25.1196445194
+    ],
+    "pressure_measurement": "На каждом такте выбирается большая из двух сил контакта пальцев с фигуркой. Среднее и максимум вычисляются от начала подхода до конца подъёма включительно с учётом нулевых тактов. Сила контакта плеча с фигуркой в метрику не входит.",
+    "scoring": "src/simv4_score.py"
+  },
+  "stages": [
+    {
+      "name": "pick",
+      "begin": 14000,
+      "qualifying": 16,
+      "scanned_seeds": 64,
+      "variants": 7
+    },
+    {
+      "name": "fit",
+      "begin": 22000,
+      "qualifying": 40,
+      "scanned_seeds": 134,
+      "variants": 3
+    },
+    {
+      "name": "confirm",
+      "begin": 31000,
+      "qualifying": 32,
+      "scanned_seeds": 95,
+      "variants": 2
+    },
+    {
+      "name": "aim",
+      "begin": 39000,
+      "qualifying": 32,
+      "scanned_seeds": 98,
+      "variants": 2
+    }
+  ],
+  "commands": [
+    ".cache/policy-env/Scripts/python.exe -B -X utf8 scripts/simv4_inner_train.py --wait-until 2026-12-19T19:22:44+00:00 --until 2026-12-19T19:28:44+00:00",
+    ".cache/policy-env/Scripts/python.exe -B -X utf8 scripts/simv4_inner_aim.py --fit",
+    ".cache/policy-env/Scripts/python.exe -B -X utf8 scripts/simv4_inner_aim.py --until 2026-12-19T19:28:44+00:00",
+    ".cache/policy-env/Scripts/python.exe -B -X utf8 scripts/simv4_inner_validate.py",
+    ".cache/policy-env/Scripts/python.exe -B -X utf8 scripts/simv4_inner_compare.py"
+  ],
+  "execution": "Два последовательных запуска CPU Kit. Временные отметки фиксируют условия этого прогона. Для воспроизведения нужны актуальные сроки и свободные каталоги результатов.",
+  "selector": {
+    "profile": "experiments/rabbit-sim-v4/inner_train.json",
+    "audit": "outputs/rabbit-sim-v4/inner_train/audit.json",
+    "attempts": 296,
+    "wall_s": 330.168,
+    "free_commit_mib_at_start": 3115,
+    "n_pairs": 32,
+    "success_before_after": [
+      4,
+      29
+    ],
+    "full_before_after": [
+      3,
+      19
+    ],
+    "mean_N_before_after": [
+      11.89869,
+      1.43699
+    ],
+    "peak_N_before_after": [
+      54.26132,
+      10.31526
+    ],
+    "pairs_with_lower_peak": 32,
+    "gained": 25,
+    "lost": 0,
+    "selected": true,
+    "train_poses": "outputs/rabbit-sim-v4/inner_train/train_poses.npz"
+  },
+  "aim": {
+    "profile": "experiments/rabbit-sim-v4/inner_aim.json",
+    "audit": "outputs/rabbit-sim-v4/inner_aim/audit.json",
+    "attempts": 64,
+    "wall_s": 79.294,
+    "free_commit_mib_at_start": 6243,
+    "n_pairs": 32,
+    "fit_success_per_mode": [
+      11,
+      53,
+      32
+    ],
+    "success_before_after": [
+      31,
+      30
+    ],
+    "full_before_after": [
+      13,
+      24
+    ],
+    "full_gained": 14,
+    "full_lost": 3,
+    "paired_center_mean_mm_before_after": [
+      9.67013,
+      6.52443
+    ],
+    "paired_center_n": 30,
+    "selected": false,
+    "reason": "Основной показатель пересечения снизился на одну попытку. В единственной потерянной паре train_flush-039628 произошёл no_lift при одинаковых измеренных позах и одинаковых первых четырёх управляющих ключах. Независимые повторы динамики контактов вариативны."
+  },
+  "fingerprints": {
+    "src/simv4_inner.py": "d142caf3b0a224f8c3e9c3188106c9c81c3992d2861d736ad322798f17f4e198",
+    "scripts/simv4_inner_train.py": "3b121365ca3e5d2e7896ff8ed289146d37bb3eed356dc70835c3037c52232d53",
+    "scripts/simv4_inner_aim.py": "71e28695f6826675ef3551088534033cfd52094b753acb5d47d3cc943144bca0",
+    "scripts/simv4_inner_validate.py": "9daed3d2611835ed2c463981c633dd949b8d2b3b976b925811b565ac18f55815",
+    "scripts/simv4_inner_compare.py": "b2a1576b4c800d5e7986bbbcad9b34285f58af96d27fc64f0ce938285c63dd5e"
+  }
+}

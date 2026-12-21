@@ -1,0 +1,12 @@
+{
+  "follower": {
+    "type": "so101_follower",
+    "id": "team_follower",
+    "port": ""
+  },
+  "leader": {
+    "type": "so101_leader",
+    "id": "team_leader",
+    "port": ""
+  }
+}

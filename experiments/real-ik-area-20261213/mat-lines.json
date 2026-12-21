@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "description": "Pixels on the four black mat seams. Coordinates in raw wrist BGR, 640 x 480. All views refer to the last synchronized detection sample at rest.",
+  "lines": [
+    {
+      "source": "area-ipdr_1ft/trial-1-view-11",
+      "side": "near",
+      "pixels": [
+        [
+          4,
+          234
+        ],
+        [
+          350,
+          475
+        ]
+      ]
+    },
+    {
+      "source": "area-ipdr_1ft/trial-1-view-07",
+      "side": "near",
+      "pixels": [
+        [
+          170,
+          478
+        ],
+        [
+          405,
+          267
+        ]
+      ]
+    },
+    {
+      "source": "area-ipdr_1ft/trial-1-view-07",
+      "side": "right",
+      "pixels": [
+        [
+          382,
+          6
+        ],
+        [
+          471,
+          161
+        ]
+      ]
+    },
+    {
+      "source": "area-ipdr_1ft/trial-1-view-06",
+      "side": "right",
+      "pixels": [
+        [
+          325,
+          1
+        ],
+        [
+          488,
+          289
+        ]
+      ]
+    },
+    {
+      "source": "area-qt5lqhg0/trial-1-view-02",
+      "side": "right",
+      "pixels": [
+        [
+          369,
+          160
+        ],
+        [
+          423,
+          268
+        ]
+      ]
+    },
+    {
+      "source": "area-9o8qo4cz/trial-1-view-03",
+      "side": "right",
+      "pixels": [
+        [
+          533,
+          148
+        ],
+        [
+          552,
+          222
+        ]
+      ]
+    },
+    {
+      "source": "area-qt5lqhg0/trial-1-view-02",
+      "side": "far",
+      "pixels": [
+        [
+          3,
+          184
+        ],
+        [
+          326,
+          140
+        ]
+      ]
+    },
+    {
+      "source": "area-9o8qo4cz/trial-1-view-03",
+      "side": "far",
+      "pixels": [
+        [
+          3,
+          16
+        ],
+        [
+          507,
+          123
+        ]
+      ]
+    },
+    {
+      "source": "area-ipdr_1ft/trial-1-view-11",
+      "side": "left",
+      "pixels": [
+        [
+          1,
+          45
+        ],
+        [
+          48,
+          1
+        ]
+      ]
+    }
+  ]
+}

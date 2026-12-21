@@ -1,0 +1,159 @@
+{
+  "schema": "clearance-1",
+  "hz": 30,
+  "ends": [
+    21,
+    42,
+    67,
+    90,
+    111,
+    133,
+    154,
+    178,
+    201
+  ],
+  "rows": [
+    {
+      "id": "test_flush-535084",
+      "source": "outputs/rabbit-sim-v4/tempo-slots-final-edge/test_flush-535084.npz",
+      "input_sha": "0d6b68c716130d02b7136e68bacf33a3258654e503ee05479e921aebe5a75be3",
+      "output_sha": "a8f487ff5bee60ad770e1f713ba4089daf997b6bf2570a8af4c5752940165d96",
+      "log_sha": "1b849f1f641bfaa1bf57114d0bc5914fc8ea5b808f59d581f4307f4067a97f5c",
+      "reset_exact": true,
+      "scan_exact": false,
+      "max_archive_error": 7.620635986328125,
+      "peak_shift_mm": 22.776594161987305,
+      "end_shift_mm": 12.589171409606934,
+      "first_mm": 32,
+      "jaw_N": 0.0,
+      "links": [
+        "/World/Robot/shoulder",
+        "/World/Workcell/counter_right_main_group/geometry_0"
+      ],
+      "first_hit": 28,
+      "last_hit": 188,
+      "substep_contacts": 2357
+    },
+    {
+      "id": "test_flush-535024",
+      "source": "outputs/rabbit-sim-v4/tempo-slots-final-edge/test_flush-535024.npz",
+      "input_sha": "5370f4f30cdc608e27e5390b9456ea6b9ab353dac6df3619a4eb59a833c3b490",
+      "output_sha": "d1bfa7611e86ef13dc0e853776eb8807ffb9acab08c92f0c9804bc722df9e900",
+      "log_sha": "f690263204e03a17b8dc4a16ba2efc45d5a4c16eaae1705e7ecf6d2373b80aea",
+      "reset_exact": true,
+      "scan_exact": true,
+      "max_archive_error": 0.0,
+      "peak_shift_mm": 25.004884719848633,
+      "end_shift_mm": 20.896020889282227,
+      "first_mm": 25,
+      "jaw_N": 0.0,
+      "links": [
+        "/World/Robot/shoulder",
+        "/World/Workcell/counter_right_main_group/geometry_0"
+      ],
+      "first_hit": 0,
+      "last_hit": 182,
+      "substep_contacts": 3692
+    },
+    {
+      "id": "test_flush-535012",
+      "source": "outputs/rabbit-sim-v4/tempo-slots-final-edge/test_flush-535012.npz",
+      "input_sha": "7592424d1d154cfd6d1c473e2d60c6d931090c1e982c95100d48f8ad7e1cd6fd",
+      "output_sha": "72684a062816afd10be93331c74bbc387d85d2e6636427f99e8aff54e7cb281d",
+      "log_sha": "c687197f1257ea1f8187f0a71303028efaa6834a204cba01f64c3fe8056d88bd",
+      "reset_exact": true,
+      "scan_exact": true,
+      "max_archive_error": 0.0,
+      "peak_shift_mm": 16.623231887817383,
+      "end_shift_mm": 16.622499465942383,
+      "first_mm": 30,
+      "jaw_N": 0.0,
+      "links": [
+        "/World/Robot/shoulder"
+      ],
+      "first_hit": 28,
+      "last_hit": 200,
+      "substep_contacts": 1989
+    },
+    {
+      "id": "extreme_val-000002",
+      "source": "outputs/rabbit-sim-v4/horizon-extreme/extreme_val-000002.npz",
+      "input_sha": "f68c44f05726198509d280d521ced646b91bd74aad800c3c023233e941b4910c",
+      "output_sha": "0dc2856c2a938fc643ef324c42a790e05ca0e0d5c159794a7239ccea2a07fc66",
+      "log_sha": "3b6de291c71c3ddeb40222d86adda20e550f5b7e7b5b90a26c7f5d283530d35c",
+      "reset_exact": true,
+      "scan_exact": true,
+      "max_archive_error": 0.0,
+      "peak_shift_mm": 83.87677001953125,
+      "end_shift_mm": 82.88648986816406,
+      "first_mm": 25,
+      "jaw_N": 0.0,
+      "links": [
+        "/World/Robot/shoulder",
+        "/World/Workcell/counter_right_main_group/geometry_0"
+      ],
+      "first_hit": 0,
+      "last_hit": 86,
+      "substep_contacts": 1879
+    },
+    {
+      "id": "test_flush-535000",
+      "source": "outputs/rabbit-sim-v4/tempo-slots-final-edge/test_flush-535000.npz",
+      "input_sha": "7026afd0cf0bd63001c469141fe35548703b7c50f9484620ac2828c317a5db41",
+      "output_sha": "8f02f320ebfd04324d93f174b2b431eb04e2db0da3991b84eb56f652235888b3",
+      "log_sha": "715fccfad7de388e97ffc181402bfdd1f01f111c2bd783fbddbfbf9041082054",
+      "reset_exact": true,
+      "scan_exact": false,
+      "max_archive_error": 0.8070152997970581,
+      "peak_shift_mm": 7.628041744232178,
+      "end_shift_mm": 5.794052600860596,
+      "first_mm": 75,
+      "jaw_N": 0.0,
+      "links": [
+        "/World/Robot/shoulder",
+        "/World/Workcell/counter_right_main_group/geometry_0"
+      ],
+      "first_hit": 70,
+      "last_hit": 200,
+      "substep_contacts": 1813
+    },
+    {
+      "id": "test_flush-535001",
+      "source": "outputs/rabbit-sim-v4/tempo-slots-final-edge/test_flush-535001.npz",
+      "input_sha": "1e40ecb57aab749298c03f41b834f4385ebca8ab0411c4720bfe42a815b08124",
+      "output_sha": "4b5614b96ca27fec900f7d11c8a50fcbbf88d70900ed574cb0d8c8af3a472d6d",
+      "log_sha": "f4997072e93e785eb90cce8b7df1184edb284f77d5d70d10d3a38708a452a756",
+      "reset_exact": true,
+      "scan_exact": true,
+      "max_archive_error": 0.0,
+      "peak_shift_mm": 0.0,
+      "end_shift_mm": 0.0,
+      "first_mm": null,
+      "jaw_N": 0.0,
+      "links": [],
+      "first_hit": null,
+      "last_hit": null,
+      "substep_contacts": 0
+    }
+  ],
+  "links": [
+    "base",
+    "shoulder",
+    "upper_arm",
+    "lower_arm",
+    "wrist",
+    "gripper",
+    "jaw"
+  ],
+  "callback_errors": [],
+  "files": {
+    "scripts/simv4_clearance_hits.py": "2607dc33f4f02494831b86245a6646e7ef5b3f67eb264dbb2c2fc5fe58e260ed",
+    "scripts/simv4_physx.py": "b78f76677e47d2a9ddad151a2634d282dcc2f2cac473ce9ceecc7dc81009d0e7",
+    "src/simv4_action.py": "ecc62c9c94d3d323e9f74bb22fbf7c42291696c99330c99a41aa560a737d66ae",
+    "src/simv4_wrist.py": "d57e4791920dc6a2384e5d74f1f29e139ba1de71a6aedbd308d03d105a85b90f",
+    "src/simv4_cases.py": "be1a12bad84903dfdfc00aeb927bbb498ba74bfd7478ff33855e3a1bc4725c88",
+    "sim/robot.usda": "6e270ef208d9d5f73d0135454f6ae023d8138fd9f074b6dc5375a08f7edb914c",
+    "sim/workcell.usda": "fd36f0583a01e1191bf64d3660968d0625ca161458ab3989d1e638e845f8bb63",
+    "sim/so101_pick_place.usda": "ef596ed2d59c4e4738a10539f0d09374e39821b8f76f9b5b8b90baaa358d9cb5"
+  }
+}

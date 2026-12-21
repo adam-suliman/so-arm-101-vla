@@ -1,0 +1,129 @@
+{
+  "performance": {
+    "baseline": {
+      "steps": 10000,
+      "training_sec": 643.9716030999989,
+      "compute_ms_per_step": 63.4419857199955,
+      "examples_per_sec": 126.09945778350027,
+      "including_checkpoints_examples_per_sec": 124.22908031175596,
+      "gpu_mean_blocks": 99.22956514182425,
+      "gpu_mean_with_saves": 98.635730123535,
+      "temperature_max": 79.0,
+      "watts": 136.52656952803295,
+      "peak_reserved_mib": 6170.0,
+      "loss_first500": 0.3019582986831665,
+      "loss_last500": 0.07829128801822663
+    },
+    "extended": {
+      "steps": 22000,
+      "training_sec": 1032.9312127000012,
+      "compute_ms_per_step": 46.00629937272672,
+      "examples_per_sec": 173.88923058529087,
+      "including_checkpoints_examples_per_sec": 170.38888731026898,
+      "gpu_mean_blocks": 99.0455538019293,
+      "gpu_mean_with_saves": 98.10281662399055,
+      "temperature_max": 79.0,
+      "watts": 136.23169253496158,
+      "peak_reserved_mib": 7050.0,
+      "loss_first500": 0.30211596488952636,
+      "loss_last500": 0.04845283851027489
+    }
+  },
+  "selection": {
+    "split": "ba4cbf55c1befdb17e8f8e5381c9de6dfd6d4c5b9b5308ce315e6628010cadc1",
+    "validation_anchors": "37fba27ff56384909ab656b8571d0f6af7e7e5794c44960e82f3990948f86a77",
+    "criterion": "min validation moving_normalized_mae, horizon 30; earliest step on ties",
+    "previous": {
+      "step": 7500,
+      "path": "models/real-baseline-step-007500/pretrained_model",
+      "sha256": "db224f6103276688fc2639587834a97f71d4386b9134bf6b9d8349e4d1732993",
+      "score": 0.28795695304870605
+    },
+    "candidates": {
+      "baseline": {
+        "step": 8500,
+        "path": "outputs/rabbit-real-v3/baseline/best-008500/pretrained_model",
+        "sha256": "2208d445f92f0e6d1cafe5c0d41f0fe53fb92d360dc47585357728867cb18429",
+        "score": 0.26349198818206787
+      },
+      "extended": {
+        "step": 12500,
+        "path": "outputs/rabbit-real-v3/extended/best-012500/pretrained_model",
+        "sha256": "aea58dc2448b7139711b36f5bbb57d2e7867e77cb4670399152579252d1ae007",
+        "score": 0.2545396089553833
+      }
+    },
+    "winner": "extended"
+  },
+  "test_metrics": {
+    "previous": {
+      "1": {
+        "all": 0.1281214952468872,
+        "motion": 0.18991093337535858,
+        "hold_motion": 0.21916548907756805,
+        "arm_deg": 2.728953981399536,
+        "gripper_pp": 3.7623255252838135
+      },
+      "10": {
+        "all": 0.16457849740982056,
+        "motion": 0.2311079502105713,
+        "hold_motion": 0.23948657512664795,
+        "arm_deg": 3.472410535812378,
+        "gripper_pp": 4.731925964355469
+      },
+      "30": {
+        "all": 0.24027425050735474,
+        "motion": 0.3076188564300537,
+        "hold_motion": 0.31275278329849243,
+        "arm_deg": 5.161573982238769,
+        "gripper_pp": 6.445485591888428
+      }
+    },
+    "baseline": {
+      "1": {
+        "all": 0.09537741541862488,
+        "motion": 0.17248941957950592,
+        "hold_motion": 0.21916548907756805,
+        "arm_deg": 2.0702821254730224,
+        "gripper_pp": 2.637450933456421
+      },
+      "10": {
+        "all": 0.12552858889102936,
+        "motion": 0.1923711746931076,
+        "hold_motion": 0.23948657512664795,
+        "arm_deg": 2.740179181098938,
+        "gripper_pp": 3.3209404945373535
+      },
+      "30": {
+        "all": 0.1781821995973587,
+        "motion": 0.2337513267993927,
+        "hold_motion": 0.31275278329849243,
+        "arm_deg": 3.937042570114136,
+        "gripper_pp": 4.484689235687256
+      }
+    },
+    "extended": {
+      "1": {
+        "all": 0.09353390336036682,
+        "motion": 0.16895487904548645,
+        "hold_motion": 0.21916548907756805,
+        "arm_deg": 2.0026093244552614,
+        "gripper_pp": 2.6261777877807617
+      },
+      "10": {
+        "all": 0.12378474324941635,
+        "motion": 0.18874287605285645,
+        "hold_motion": 0.23948657512664795,
+        "arm_deg": 2.6964779138565063,
+        "gripper_pp": 3.2646021842956543
+      },
+      "30": {
+        "all": 0.1738472580909729,
+        "motion": 0.22807450592517853,
+        "hold_motion": 0.31275278329849243,
+        "arm_deg": 3.8526618480682373,
+        "gripper_pp": 4.328819751739502
+      }
+    }
+  }
+}

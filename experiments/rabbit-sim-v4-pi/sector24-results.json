@@ -1,0 +1,1263 @@
+{
+  "geometry": {
+    "n": 24,
+    "success": 21,
+    "full": 10,
+    "contact": 24,
+    "lift": 21,
+    "release": 21,
+    "settled": 24,
+    "success_rate": 0.875,
+    "wilson_95": [
+      0.6899611872950053,
+      0.9565566591987644
+    ],
+    "counts": {
+      "partial": 11,
+      "full": 10,
+      "no_lift": 3
+    },
+    "initial_max_diff_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "outcomes": [
+      "partial",
+      "full",
+      "partial",
+      "no_lift",
+      "full",
+      "full",
+      "partial",
+      "no_lift",
+      "full",
+      "partial",
+      "full",
+      "full",
+      "partial",
+      "full",
+      "full",
+      "no_lift",
+      "full",
+      "full",
+      "partial",
+      "partial",
+      "partial",
+      "partial",
+      "partial",
+      "partial"
+    ],
+    "source": "outputs/rabbit-sim-v4-pi/spatial/sector24.npz",
+    "source_sha256": "03cf05fd1ac0f04566f324dc32756263b34833343b4412af06226586b3bbde68",
+    "engine": "outputs/rabbit-sim-v4/sect-geo-1",
+    "rows_sha256": "3795bdaf1d72ec3904aa523b450023db2865ae7654c2c86d1b7e8f3f8a9e4bc7",
+    "initial_sha256": "dc5133a77cb9ddd0b035067fb329146f34d2f097876d0acd03c79d714293a37c",
+    "run_sha256": "a41b9eeb591f9c567f2ba189c8e32d76b614c4af5057c236194895284874c104",
+    "paired": {
+      "pan_mean": {
+        "success": {
+          "gained": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            8,
+            11,
+            14,
+            16,
+            18,
+            19,
+            21,
+            22,
+            23
+          ],
+          "lost": [
+            3,
+            7
+          ]
+        },
+        "full": {
+          "gained": [
+            1,
+            4,
+            5,
+            8,
+            10,
+            11,
+            13,
+            14,
+            16,
+            17
+          ],
+          "lost": [
+            12
+          ]
+        }
+      },
+      "geometry": {
+        "success": {
+          "gained": [],
+          "lost": []
+        },
+        "full": {
+          "gained": [],
+          "lost": []
+        }
+      }
+    }
+  },
+  "pan_mean": {
+    "n": 24,
+    "success": 9,
+    "full": 1,
+    "contact": 14,
+    "lift": 9,
+    "release": 9,
+    "settled": 24,
+    "success_rate": 0.375,
+    "wilson_95": [
+      0.21159367559549128,
+      0.5729003755732521
+    ],
+    "counts": {
+      "no_contact": 10,
+      "no_lift": 5,
+      "partial": 8,
+      "full": 1
+    },
+    "initial_max_diff_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "outcomes": [
+      "no_contact",
+      "no_lift",
+      "no_contact",
+      "partial",
+      "partial",
+      "no_lift",
+      "no_contact",
+      "partial",
+      "no_contact",
+      "partial",
+      "partial",
+      "no_contact",
+      "full",
+      "partial",
+      "no_contact",
+      "no_lift",
+      "no_contact",
+      "partial",
+      "no_contact",
+      "no_lift",
+      "partial",
+      "no_contact",
+      "no_lift",
+      "no_contact"
+    ],
+    "source": "outputs/rabbit-sim-v4-pi/controls/sector24.npz",
+    "source_sha256": "9421575f4a748efce3062f7af0e4e0841a981261b6cfd1dcb14661ec1d840c67",
+    "engine": "outputs/rabbit-sim-v4/sect-pan-1",
+    "rows_sha256": "68f1defc2d35d31c6f3ca224abedaf8d0e9fd240a2a0589c0e6b530ce97cfc1b",
+    "initial_sha256": "dc5133a77cb9ddd0b035067fb329146f34d2f097876d0acd03c79d714293a37c",
+    "run_sha256": "838a52e49c8daca6a650c3f6d8c482494f61dec29167ace53b601ec9cc7aef59",
+    "paired": {
+      "pan_mean": {
+        "success": {
+          "gained": [],
+          "lost": []
+        },
+        "full": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "geometry": {
+        "success": {
+          "gained": [
+            3,
+            7
+          ],
+          "lost": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            8,
+            11,
+            14,
+            16,
+            18,
+            19,
+            21,
+            22,
+            23
+          ]
+        },
+        "full": {
+          "gained": [
+            12
+          ],
+          "lost": [
+            1,
+            4,
+            5,
+            8,
+            10,
+            11,
+            13,
+            14,
+            16,
+            17
+          ]
+        }
+      }
+    }
+  },
+  "pi05/base": {
+    "n": 24,
+    "success": 0,
+    "full": 0,
+    "contact": 0,
+    "lift": 0,
+    "release": 0,
+    "settled": 0,
+    "success_rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.13797620467497365
+    ],
+    "counts": {
+      "no_contact": 23,
+      "unreachable": 1
+    },
+    "initial_max_diff_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "outcomes": [
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "unreachable",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact"
+    ],
+    "source": "outputs/rabbit-sim-v4-pi/pi05/sim-key-t3/sector24-base.npz",
+    "source_sha256": "32c37c4dba0248b6b3013fc6d94deeebb7f3c0356bb7c1cf1b49ca27c6a584f8",
+    "engine": "outputs/rabbit-sim-v4/sect-pi05-base",
+    "rows_sha256": "52ade6b3449f0481a62a21405b3ddc00c563cf52d9127c395f2785dc41516cf7",
+    "initial_sha256": "dc5133a77cb9ddd0b035067fb329146f34d2f097876d0acd03c79d714293a37c",
+    "run_sha256": "ecf2697bbd2f4d3e88dc8667604d37c4340ba402bccc33afc81805a1faead562",
+    "selected_on_validation": false,
+    "paired": {
+      "pan_mean": {
+        "success": {
+          "gained": [],
+          "lost": [
+            3,
+            4,
+            7,
+            9,
+            10,
+            12,
+            13,
+            17,
+            20
+          ]
+        },
+        "full": {
+          "gained": [],
+          "lost": [
+            12
+          ]
+        }
+      },
+      "geometry": {
+        "success": {
+          "gained": [],
+          "lost": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        "full": {
+          "gained": [],
+          "lost": [
+            1,
+            4,
+            5,
+            8,
+            10,
+            11,
+            13,
+            14,
+            16,
+            17
+          ]
+        }
+      }
+    }
+  },
+  "pi05/adapted": {
+    "n": 24,
+    "success": 0,
+    "full": 0,
+    "contact": 0,
+    "lift": 0,
+    "release": 0,
+    "settled": 19,
+    "success_rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.13797620467497365
+    ],
+    "counts": {
+      "no_contact": 19,
+      "unreachable": 5
+    },
+    "initial_max_diff_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "outcomes": [
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "unreachable",
+      "unreachable",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "unreachable",
+      "no_contact",
+      "unreachable",
+      "no_contact",
+      "no_contact",
+      "unreachable",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact"
+    ],
+    "source": "outputs/rabbit-sim-v4-pi/pi05/sim-key-t3/sector24-adapted.npz",
+    "source_sha256": "e85fc9eae09e2851482a1fee2811a1ab1a24fc5fadfe875a29ddd7162f68d265",
+    "engine": "outputs/rabbit-sim-v4/sect-pi05-adapted",
+    "rows_sha256": "9fbf8495385ccb5ecb7df60daa4d9890377a0742ce8a7064b4f2a3ee5655b0f0",
+    "initial_sha256": "dc5133a77cb9ddd0b035067fb329146f34d2f097876d0acd03c79d714293a37c",
+    "run_sha256": "6316435fd4a2ef519f210291b813af3ea5565c0b0ccd4d66feed53e4f149301a",
+    "selected_on_validation": false,
+    "paired": {
+      "pan_mean": {
+        "success": {
+          "gained": [],
+          "lost": [
+            3,
+            4,
+            7,
+            9,
+            10,
+            12,
+            13,
+            17,
+            20
+          ]
+        },
+        "full": {
+          "gained": [],
+          "lost": [
+            12
+          ]
+        }
+      },
+      "geometry": {
+        "success": {
+          "gained": [],
+          "lost": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        "full": {
+          "gained": [],
+          "lost": [
+            1,
+            4,
+            5,
+            8,
+            10,
+            11,
+            13,
+            14,
+            16,
+            17
+          ]
+        }
+      }
+    }
+  },
+  "pi05/readout": {
+    "n": 24,
+    "success": 20,
+    "full": 5,
+    "contact": 22,
+    "lift": 20,
+    "release": 20,
+    "settled": 24,
+    "success_rate": 0.8333333333333334,
+    "wilson_95": [
+      0.6414692935030154,
+      0.933213236713669
+    ],
+    "counts": {
+      "partial": 15,
+      "no_contact": 2,
+      "full": 5,
+      "no_lift": 2
+    },
+    "initial_max_diff_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "outcomes": [
+      "partial",
+      "no_contact",
+      "full",
+      "partial",
+      "partial",
+      "partial",
+      "partial",
+      "partial",
+      "no_lift",
+      "full",
+      "full",
+      "partial",
+      "partial",
+      "full",
+      "no_contact",
+      "no_lift",
+      "partial",
+      "partial",
+      "partial",
+      "partial",
+      "full",
+      "partial",
+      "partial",
+      "partial"
+    ],
+    "source": "outputs/rabbit-sim-v4-pi/pi05/sim-key-t3/sector24-readout.npz",
+    "source_sha256": "8176d0e65a1a1a0316486332b9294dc91fd07a71f0f7d1ba4b6998d9d54aed0f",
+    "engine": "outputs/rabbit-sim-v4/sect-pi05-readout",
+    "rows_sha256": "b0416266d4ee2a738246bb2beb2d4e149aa4060088a1b1a8cbab24348f7ca97b",
+    "initial_sha256": "dc5133a77cb9ddd0b035067fb329146f34d2f097876d0acd03c79d714293a37c",
+    "run_sha256": "77e6c27d7dfc6837e791043307027e4ff45f188e18d60e573a61a6d0e569f2c3",
+    "selected_on_validation": true,
+    "paired": {
+      "pan_mean": {
+        "success": {
+          "gained": [
+            0,
+            2,
+            5,
+            6,
+            11,
+            16,
+            18,
+            19,
+            21,
+            22,
+            23
+          ],
+          "lost": []
+        },
+        "full": {
+          "gained": [
+            2,
+            9,
+            10,
+            13,
+            20
+          ],
+          "lost": [
+            12
+          ]
+        }
+      },
+      "geometry": {
+        "success": {
+          "gained": [
+            3,
+            7
+          ],
+          "lost": [
+            1,
+            8,
+            14
+          ]
+        },
+        "full": {
+          "gained": [
+            2,
+            9,
+            20
+          ],
+          "lost": [
+            1,
+            4,
+            5,
+            8,
+            11,
+            14,
+            16,
+            17
+          ]
+        }
+      }
+    }
+  },
+  "pi05/hybrid": {
+    "n": 24,
+    "success": 22,
+    "full": 8,
+    "contact": 24,
+    "lift": 22,
+    "release": 22,
+    "settled": 24,
+    "success_rate": 0.9166666666666666,
+    "wilson_95": [
+      0.7415119780678994,
+      0.9768411847029559
+    ],
+    "counts": {
+      "partial": 14,
+      "full": 8,
+      "no_lift": 2
+    },
+    "initial_max_diff_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "outcomes": [
+      "partial",
+      "full",
+      "partial",
+      "full",
+      "partial",
+      "partial",
+      "partial",
+      "full",
+      "full",
+      "partial",
+      "full",
+      "partial",
+      "partial",
+      "partial",
+      "full",
+      "full",
+      "partial",
+      "full",
+      "partial",
+      "partial",
+      "partial",
+      "no_lift",
+      "partial",
+      "no_lift"
+    ],
+    "source": "outputs/rabbit-sim-v4-pi/pi05/sim-key-t3/spatial/sector24.npz",
+    "source_sha256": "cc04eb43accfca7eaf9539ce9d770280e097c085cee7f0e0d5ff2b7545b98db2",
+    "engine": "outputs/rabbit-sim-v4/sect-pi05-hybrid",
+    "rows_sha256": "c96e84dfbf06d67ef41876a0246045d643a52b0a8c4c01b05240e80a491b9160",
+    "initial_sha256": "dc5133a77cb9ddd0b035067fb329146f34d2f097876d0acd03c79d714293a37c",
+    "run_sha256": "df811b6e6baf365c1d32884ca761708d92923a24dabdfbdc2b8a64a8138cf5ae",
+    "changed_outcomes_vs_geometry": [
+      3,
+      4,
+      5,
+      7,
+      11,
+      13,
+      15,
+      16,
+      21,
+      23
+    ],
+    "vla_rms_deg": 1.1661411195782427,
+    "paired": {
+      "pan_mean": {
+        "success": {
+          "gained": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            8,
+            11,
+            14,
+            15,
+            16,
+            18,
+            19,
+            22
+          ],
+          "lost": []
+        },
+        "full": {
+          "gained": [
+            1,
+            3,
+            7,
+            8,
+            10,
+            14,
+            15,
+            17
+          ],
+          "lost": [
+            12
+          ]
+        }
+      },
+      "geometry": {
+        "success": {
+          "gained": [
+            3,
+            7,
+            15
+          ],
+          "lost": [
+            21,
+            23
+          ]
+        },
+        "full": {
+          "gained": [
+            3,
+            7,
+            15
+          ],
+          "lost": [
+            4,
+            5,
+            11,
+            13,
+            16
+          ]
+        }
+      }
+    }
+  },
+  "pi0/base": {
+    "n": 24,
+    "success": 0,
+    "full": 0,
+    "contact": 0,
+    "lift": 0,
+    "release": 0,
+    "settled": 0,
+    "success_rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.13797620467497365
+    ],
+    "counts": {
+      "no_contact": 24
+    },
+    "initial_max_diff_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "outcomes": [
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact"
+    ],
+    "source": "outputs/rabbit-sim-v4-pi/pi0/sim-key-t3/sector24-base.npz",
+    "source_sha256": "355a4301b35b0c7bcf07f525c2964039dd68cea7848a3ab472fca4b069c2da13",
+    "engine": "outputs/rabbit-sim-v4/sect-pi0-base",
+    "rows_sha256": "e6b24f0059c0c7de52705dd98b4da82b754eda674d52efb084f52113370b3d95",
+    "initial_sha256": "dc5133a77cb9ddd0b035067fb329146f34d2f097876d0acd03c79d714293a37c",
+    "run_sha256": "1315e5bea5cef54bbd779656c223d2f59f847f400d0fc7328253fead9efbc355",
+    "selected_on_validation": false,
+    "paired": {
+      "pan_mean": {
+        "success": {
+          "gained": [],
+          "lost": [
+            3,
+            4,
+            7,
+            9,
+            10,
+            12,
+            13,
+            17,
+            20
+          ]
+        },
+        "full": {
+          "gained": [],
+          "lost": [
+            12
+          ]
+        }
+      },
+      "geometry": {
+        "success": {
+          "gained": [],
+          "lost": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        "full": {
+          "gained": [],
+          "lost": [
+            1,
+            4,
+            5,
+            8,
+            10,
+            11,
+            13,
+            14,
+            16,
+            17
+          ]
+        }
+      }
+    }
+  },
+  "pi0/adapted": {
+    "n": 24,
+    "success": 0,
+    "full": 0,
+    "contact": 0,
+    "lift": 0,
+    "release": 0,
+    "settled": 22,
+    "success_rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.13797620467497365
+    ],
+    "counts": {
+      "no_contact": 22,
+      "unreachable": 2
+    },
+    "initial_max_diff_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "outcomes": [
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "unreachable",
+      "no_contact",
+      "unreachable",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact",
+      "no_contact"
+    ],
+    "source": "outputs/rabbit-sim-v4-pi/pi0/sim-key-t3/sector24-adapted.npz",
+    "source_sha256": "d1ce0ef98b9f5ec153227f5a0b2b14438117b2cd0086304cb2b9ffb0f2fbb51f",
+    "engine": "outputs/rabbit-sim-v4/sect-pi0-adapted",
+    "rows_sha256": "44c1aaccadf72f0b770a8176847d9412d6d6d52655f681199578e07c3141a74c",
+    "initial_sha256": "dc5133a77cb9ddd0b035067fb329146f34d2f097876d0acd03c79d714293a37c",
+    "run_sha256": "bad66fd19f85ca42025d5927766c56807379a737cc25bfd31ce8103263ff038d",
+    "selected_on_validation": false,
+    "paired": {
+      "pan_mean": {
+        "success": {
+          "gained": [],
+          "lost": [
+            3,
+            4,
+            7,
+            9,
+            10,
+            12,
+            13,
+            17,
+            20
+          ]
+        },
+        "full": {
+          "gained": [],
+          "lost": [
+            12
+          ]
+        }
+      },
+      "geometry": {
+        "success": {
+          "gained": [],
+          "lost": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        "full": {
+          "gained": [],
+          "lost": [
+            1,
+            4,
+            5,
+            8,
+            10,
+            11,
+            13,
+            14,
+            16,
+            17
+          ]
+        }
+      }
+    }
+  },
+  "pi0/readout": {
+    "n": 24,
+    "success": 23,
+    "full": 10,
+    "contact": 24,
+    "lift": 23,
+    "release": 23,
+    "settled": 24,
+    "success_rate": 0.9583333333333334,
+    "wilson_95": [
+      0.797581935213447,
+      0.992606543834494
+    ],
+    "counts": {
+      "partial": 13,
+      "full": 10,
+      "no_lift": 1
+    },
+    "initial_max_diff_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "outcomes": [
+      "partial",
+      "full",
+      "full",
+      "partial",
+      "partial",
+      "full",
+      "partial",
+      "partial",
+      "partial",
+      "full",
+      "full",
+      "full",
+      "partial",
+      "partial",
+      "no_lift",
+      "partial",
+      "full",
+      "partial",
+      "full",
+      "partial",
+      "full",
+      "partial",
+      "partial",
+      "full"
+    ],
+    "source": "outputs/rabbit-sim-v4-pi/pi0/sim-key-t3/sector24-readout.npz",
+    "source_sha256": "668c4aa4c8ac802af8f478b8029950eedb5dd029e7738c10a1bc756f77739dd9",
+    "engine": "outputs/rabbit-sim-v4/sect-pi0-readout",
+    "rows_sha256": "33a69351cb6675e7b4009e336706ed28397c978fec3757325852230c924aaaa3",
+    "initial_sha256": "dc5133a77cb9ddd0b035067fb329146f34d2f097876d0acd03c79d714293a37c",
+    "run_sha256": "9bc74efdf08c888c759bfedb876a208a0e02e472bf2fbee070e41c71f2078747",
+    "selected_on_validation": true,
+    "paired": {
+      "pan_mean": {
+        "success": {
+          "gained": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            8,
+            11,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            23
+          ],
+          "lost": []
+        },
+        "full": {
+          "gained": [
+            1,
+            2,
+            5,
+            9,
+            10,
+            11,
+            16,
+            18,
+            20,
+            23
+          ],
+          "lost": [
+            12
+          ]
+        }
+      },
+      "geometry": {
+        "success": {
+          "gained": [
+            3,
+            7,
+            15
+          ],
+          "lost": [
+            14
+          ]
+        },
+        "full": {
+          "gained": [
+            2,
+            9,
+            18,
+            20,
+            23
+          ],
+          "lost": [
+            4,
+            8,
+            13,
+            14,
+            17
+          ]
+        }
+      }
+    }
+  },
+  "pi0/hybrid": {
+    "n": 24,
+    "success": 24,
+    "full": 14,
+    "contact": 24,
+    "lift": 24,
+    "release": 24,
+    "settled": 24,
+    "success_rate": 1.0,
+    "wilson_95": [
+      0.8620237953250264,
+      1.0
+    ],
+    "counts": {
+      "partial": 10,
+      "full": 14
+    },
+    "initial_max_diff_deg": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "outcomes": [
+      "partial",
+      "full",
+      "full",
+      "full",
+      "partial",
+      "partial",
+      "full",
+      "full",
+      "full",
+      "full",
+      "full",
+      "partial",
+      "partial",
+      "partial",
+      "full",
+      "full",
+      "full",
+      "full",
+      "full",
+      "partial",
+      "full",
+      "partial",
+      "partial",
+      "partial"
+    ],
+    "source": "outputs/rabbit-sim-v4-pi/pi0/sim-key-t3/spatial/sector24.npz",
+    "source_sha256": "0485a2594b098387f637655c3052330a8f603456accb4387b4e7e4088b725aeb",
+    "engine": "outputs/rabbit-sim-v4/sect-pi0-hybrid",
+    "rows_sha256": "783afe840da340d884a7fa089a3a7780389afba40c9a8a1e1ccbc346e83fd7d0",
+    "initial_sha256": "dc5133a77cb9ddd0b035067fb329146f34d2f097876d0acd03c79d714293a37c",
+    "run_sha256": "32a58173e89560d2976033500eb834a97b5f0ce0d6ae4c82e60dd654eb10c341",
+    "changed_outcomes_vs_geometry": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      11,
+      13,
+      15,
+      18,
+      20
+    ],
+    "vla_rms_deg": 1.5336721370118753,
+    "paired": {
+      "pan_mean": {
+        "success": {
+          "gained": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            8,
+            11,
+            14,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            23
+          ],
+          "lost": []
+        },
+        "full": {
+          "gained": [
+            1,
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            14,
+            15,
+            16,
+            17,
+            18,
+            20
+          ],
+          "lost": [
+            12
+          ]
+        }
+      },
+      "geometry": {
+        "success": {
+          "gained": [
+            3,
+            7,
+            15
+          ],
+          "lost": []
+        },
+        "full": {
+          "gained": [
+            2,
+            3,
+            6,
+            7,
+            9,
+            15,
+            18,
+            20
+          ],
+          "lost": [
+            4,
+            5,
+            11,
+            13
+          ]
+        }
+      }
+    }
+  }
+}

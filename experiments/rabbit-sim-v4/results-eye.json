@@ -1,0 +1,125 @@
+{
+  "choice": "c56c29381dce64d15858dc2c5420595a3903f112b650b741dec9374a611b0a93",
+  "groups": {
+    "field": {
+      "name": "eye-final-field",
+      "options": {
+        "checkpoint": "eye2",
+        "plugin": "simv4_eye",
+        "weights": "0f38cb583190342910dc5714a383ef2c6a2e71fd811126714e4941a54b955682",
+        "model": "3acb98ae2ace166d2f46f9f84f8fc1c82f97b5c18d45f315c17b7d49ceafa3c6",
+        "sources": "336e6821c5c960fa0469a45056b058f4a6cc4982f6cae2c3f248d1042f185262"
+      },
+      "summary": {
+        "n": 256,
+        "contact": 250,
+        "lift": 249,
+        "release": 249,
+        "settled": 249,
+        "success": 249,
+        "full": 233,
+        "outcomes": {
+          "full": 233,
+          "partial": 16,
+          "no_contact": 6,
+          "no_lift": 1
+        },
+        "retried": 7,
+        "recovered": 0,
+        "actual_losses": 0,
+        "returned": 256,
+        "first_success": 249,
+        "recovered_after_forced": 0,
+        "completed": 249,
+        "completed_full": 233,
+        "hashes": "90c89fedf37ec9bd79e58b76c9ca632774360132a29d1ba4a79ee6007428a64f",
+        "logs": "1942c5aafc5c1dc50b89d3a1437fde5b390aa1e84f31e98dad733d84cfe80630",
+        "tracks": "e332a3fef660086451e4cdcd78b16372c1c8646a686f3d24c5985500d11a834f",
+        "verified_frames": 2367,
+        "errors": {},
+        "policy_ms": {
+          "min": 33.3427,
+          "p50": 45.1056,
+          "p90": 56.50484,
+          "p95": 59.93111,
+          "p99": 73.65117,
+          "max": 279.8096
+        },
+        "interval95": [
+          94.464,
+          98.669
+        ]
+      },
+      "rank": [
+        249,
+        233,
+        249
+      ],
+      "sha": "b0e5d2e4bcdb70c6b8edf23119a7889ab3387f819f8f57d5e5b5c8e13bbc743b",
+      "strict_ci": [
+        86.88,
+        93.939
+      ]
+    },
+    "edge": {
+      "name": "eye-final-edge",
+      "options": {
+        "checkpoint": "eye2",
+        "plugin": "simv4_eye",
+        "weights": "0f38cb583190342910dc5714a383ef2c6a2e71fd811126714e4941a54b955682",
+        "model": "3acb98ae2ace166d2f46f9f84f8fc1c82f97b5c18d45f315c17b7d49ceafa3c6",
+        "sources": "336e6821c5c960fa0469a45056b058f4a6cc4982f6cae2c3f248d1042f185262"
+      },
+      "summary": {
+        "n": 96,
+        "contact": 86,
+        "lift": 84,
+        "release": 84,
+        "settled": 84,
+        "success": 84,
+        "full": 77,
+        "outcomes": {
+          "full": 77,
+          "no_lift": 2,
+          "no_contact": 10,
+          "partial": 7
+        },
+        "retried": 13,
+        "recovered": 1,
+        "actual_losses": 0,
+        "returned": 96,
+        "first_success": 83,
+        "recovered_after_forced": 0,
+        "completed": 84,
+        "completed_full": 77,
+        "hashes": "413fec096b1b2fbf7d65818079d072c6c4e3f9eada4a8e6b90902e0ea4aa9601",
+        "logs": "003b91190a5ad059d8dd21437c4f17bb9fc5f66b1160ec9e497db9d683ba20bc",
+        "tracks": "8e975f94fac3a6bf9766d0d9ce0ca49429e580d3e03ad99969af0018c06a85b9",
+        "verified_frames": 981,
+        "errors": {},
+        "policy_ms": {
+          "min": 35.5453,
+          "p50": 43.9054,
+          "p90": 56.98652,
+          "p95": 65.5707,
+          "p99": 79.33608,
+          "max": 194.6701
+        },
+        "interval95": [
+          79.412,
+          92.703
+        ]
+      },
+      "rank": [
+        84,
+        77,
+        83
+      ],
+      "sha": "30e584da658d3812051203d76a24d3867fe3c01d576ae3dde093950c673c9a90",
+      "strict_ci": [
+        71.145,
+        86.947
+      ]
+    }
+  }
+}

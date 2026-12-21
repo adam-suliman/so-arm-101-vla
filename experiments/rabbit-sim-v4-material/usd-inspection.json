@@ -1,0 +1,202 @@
+{
+  "status": "OpenUSD inspection only, no PhysX attachment and no policy trial",
+  "scene_script": "ec345658ff3f0eb1fbbd50e09a8b3dcd15b3acf07f1e372ed1a55bf82f8f63b3",
+  "protocol": "c32a21ffb64e36c4c6decf5145d68ac3f3ee987c9ae586e25180121a54f2278f",
+  "usd_version": [
+    0,
+    25,
+    11
+  ],
+  "assets": {
+    "sim/robot.usda": "6e270ef208d9d5f73d0135454f6ae023d8138fd9f074b6dc5375a08f7edb914c",
+    "sim/so101_pick_place.usda": "ef596ed2d59c4e4738a10539f0d09374e39821b8f76f9b5b8b90baaa358d9cb5",
+    "sim/vendor/flora_rabbit/source/flora_rabbit_family.usd": "bc9545237adefe549b74ad074cf5c8f4a304f233f6ad74eac315e80c46838f64",
+    "sim/vendor/leisaac/assets/robots/so101_follower.usd": "64a877c3b82cdc4a48ab8a1f321a2dd3ef7c55d4b10bce222b58c530d978ae58",
+    "sim/vendor/leisaac/assets/scenes/table_with_cube/cube/cube.usd": "720f577f81d6b5e8ebe6510a7cf492b117dfd265b402ac62e9892a2cbfb2e628",
+    "sim/vendor/leisaac/assets/scenes/table_with_cube/scene.usd": "654443f27a55bdf8ce07bd8fb1c60dec14bd7de230304056c185b4f90fb05cbc",
+    "sim/workcell.usda": "fd36f0583a01e1191bf64d3660968d0625ca161458ab3989d1e638e845f8bb63"
+  },
+  "nominal": {
+    "layers": [
+      "sim/robot.usda",
+      "sim/so101_pick_place.usda",
+      "sim/vendor/flora_rabbit/source/flora_rabbit_family.usd",
+      "sim/vendor/leisaac/assets/robots/so101_follower.usd",
+      "sim/vendor/leisaac/assets/scenes/table_with_cube/cube/cube.usd",
+      "sim/vendor/leisaac/assets/scenes/table_with_cube/scene.usd",
+      "sim/workcell.usda"
+    ],
+    "kg_per_unit": 1.0,
+    "m_per_unit": 1.0,
+    "mass_kg": 0.019999999552965164,
+    "inherited_density": 364.7250061035156,
+    "inertia": [
+      1.1796296348620672e-05,
+      1.1235405509069096e-05,
+      6.6983679971599486e-06
+    ],
+    "com": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "principal_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "shell": {
+      "path": "/World/Workcell/cube/cube/Figure/collisions/convexHull",
+      "approximation": "convexHull",
+      "material": "/World/Workcell/ProjectLooks/Contact",
+      "properties": [
+        1.2000000476837158,
+        1.0,
+        0.0
+      ],
+      "binding": "/World/Workcell/cube/cube/Figure/collisions/convexHull.material:binding:physics"
+    },
+    "table": {
+      "path": "/World/Workcell/counter_right_main_group/geometry_0",
+      "approximation": "convexHull",
+      "material": "/World/Workcell/ProjectLooks/Contact",
+      "properties": [
+        1.2000000476837158,
+        1.0,
+        0.0
+      ],
+      "binding": "/World/Workcell/counter_right_main_group/geometry_0.material:binding:physics"
+    },
+    "hands": [
+      {
+        "path": "/World/Robot/gripper/collisions",
+        "approximation": "convexDecomposition",
+        "material": null,
+        "properties": null
+      },
+      {
+        "path": "/World/Robot/jaw/collisions",
+        "approximation": "convexDecomposition",
+        "material": null,
+        "properties": null
+      }
+    ]
+  },
+  "profiles": {
+    "baseline": {
+      "mass_kg": 0.019999999552965164,
+      "inertia": [
+        1.1796296348620672e-05,
+        1.1235405509069096e-05,
+        6.6983679971599486e-06
+      ],
+      "shell": [
+        1.2000000476837158,
+        1.0,
+        0.0
+      ],
+      "table": [
+        1.2000000476837158,
+        1.0,
+        0.0
+      ],
+      "session_empty": true
+    },
+    "light": {
+      "mass_kg": 0.01600000075995922,
+      "inertia": [
+        9.437037078896537e-06,
+        8.988324225356337e-06,
+        5.358694579626899e-06
+      ],
+      "shell": [
+        1.2000000476837158,
+        1.0,
+        0.0
+      ],
+      "table": [
+        1.2000000476837158,
+        1.0,
+        0.0
+      ],
+      "session_empty": false
+    },
+    "heavy": {
+      "mass_kg": 0.024000000208616257,
+      "inertia": [
+        1.4155555618344806e-05,
+        1.3482486792781856e-05,
+        8.038041414692998e-06
+      ],
+      "shell": [
+        1.2000000476837158,
+        1.0,
+        0.0
+      ],
+      "table": [
+        1.2000000476837158,
+        1.0,
+        0.0
+      ],
+      "session_empty": false
+    },
+    "low": {
+      "mass_kg": 0.019999999552965164,
+      "inertia": [
+        1.1796296348620672e-05,
+        1.1235405509069096e-05,
+        6.6983679971599486e-06
+      ],
+      "shell": [
+        0.9599999785423279,
+        0.800000011920929,
+        0.0
+      ],
+      "table": [
+        1.2000000476837158,
+        1.0,
+        0.0
+      ],
+      "session_empty": false
+    },
+    "high": {
+      "mass_kg": 0.019999999552965164,
+      "inertia": [
+        1.1796296348620672e-05,
+        1.1235405509069096e-05,
+        6.6983679971599486e-06
+      ],
+      "shell": [
+        1.440000057220459,
+        1.2000000476837158,
+        0.0
+      ],
+      "table": [
+        1.2000000476837158,
+        1.0,
+        0.0
+      ],
+      "session_empty": false
+    },
+    "mixed": {
+      "mass_kg": 0.024000000208616257,
+      "inertia": [
+        1.4155555618344806e-05,
+        1.3482486792781856e-05,
+        8.038041414692998e-06
+      ],
+      "shell": [
+        0.9599999785423279,
+        0.800000011920929,
+        0.0
+      ],
+      "table": [
+        1.2000000476837158,
+        1.0,
+        0.0
+      ],
+      "session_empty": false
+    }
+  }
+}

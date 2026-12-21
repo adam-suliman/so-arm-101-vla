@@ -1,0 +1,67 @@
+{
+  "schema": "closed-rtx-profile-1",
+  "choice_file": "experiments/rabbit-sim-v4/slots-choice.json",
+  "choice_sha256": "4fc0cbb0cdcc54974371076ae0b61e6981b3363f866a337379e2e2d4a1722009",
+  "selection_protocol_sha256": "7c6f6434821b31941397d2fb51b8cdbe57bc5277fba9eed4a2c1a6d8863f193a",
+  "source_run": "tempo-slots-dev1-six",
+  "source_audit_sha256": "93e41b6faa19017c556b0c215038547405c17d36d20e005b7676417ecdfe406e",
+  "source_options": {
+    "checkpoint": "slots-1",
+    "vision": "six",
+    "attempts": 2,
+    "windows": 1,
+    "growth": 0,
+    "model": "449dbd945c80fe8c0c624be098403e07eade0f86304e867037bda48db26efdef",
+    "files": "a3f1868dd4e5f2fd7e0384a25984a102c53409e6b7efe1a3407db9752d8f6275"
+  },
+  "profile": {
+    "checkpoint": "slots-1",
+    "vision": "six",
+    "attempts": 1,
+    "windows": 1,
+    "growth": 0,
+    "model": "449dbd945c80fe8c0c624be098403e07eade0f86304e867037bda48db26efdef",
+    "files": "a3f1868dd4e5f2fd7e0384a25984a102c53409e6b7efe1a3407db9752d8f6275",
+    "channels": "RGB",
+    "shape": [
+      480,
+      640,
+      3
+    ],
+    "steps_per_prediction": 10,
+    "forecast_steps": 50,
+    "rate_hz": 30,
+    "clock": "phase",
+    "denoise": 1,
+    "hint": 1
+  },
+  "pilot": {
+    "run": "sx1dev",
+    "split": "rtx_dev",
+    "begin": 0,
+    "count": 16,
+    "until": 2,
+    "spec_sha256": "63b28556d16cf63fa7859aa204c7614547ee29c03af6d0bd3dbd9591060bc1b4"
+  },
+  "evaluation": {
+    "run": "sx1hold",
+    "split": "rtx_test",
+    "begin": 100,
+    "count": 32,
+    "until": 45,
+    "first_seed": 51000100,
+    "last_seed": 51000131
+  },
+  "primary_metric": "full_cycle",
+  "secondary_metrics": [
+    "completed",
+    "contact",
+    "lift",
+    "release",
+    "settled",
+    "full",
+    "returned"
+  ],
+  "denominator": 32,
+  "include_search_failures": true
+}

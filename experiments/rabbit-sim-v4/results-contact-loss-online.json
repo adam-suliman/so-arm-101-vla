@@ -1,0 +1,189 @@
+{
+  "parts": {
+    "lift": {
+      "n": 48,
+      "completed": 48,
+      "old": 0,
+      "released": 0,
+      "release_above20": 0,
+      "airborne": 0,
+      "recovered": 0,
+      "regrasp": 0,
+      "rechecked": 0,
+      "recovery_ci95": null,
+      "original_mm": {
+        "min": -1.5141,
+        "p50": 0.00958,
+        "p90": 0.07708,
+        "p95": 0.08551,
+        "p99": 0.11622,
+        "max": 0.12874
+      },
+      "height_mm": null,
+      "delay_frames": null,
+      "logs_sha": "cb8a3fcf2b2176d02b168749fadcaa6c3a3f9d1ab784998336b445d062949c87"
+    },
+    "transfer": {
+      "n": 48,
+      "completed": 48,
+      "old": 48,
+      "released": 48,
+      "release_above20": 48,
+      "airborne": 48,
+      "recovered": 48,
+      "regrasp": 48,
+      "rechecked": 0,
+      "recovery_ci95": [
+        92.59,
+        100.0
+      ],
+      "original_mm": {
+        "min": -0.88884,
+        "p50": 0.00091,
+        "p90": 0.03913,
+        "p95": 0.0586,
+        "p99": 0.09002,
+        "max": 0.09487
+      },
+      "height_mm": {
+        "min": 22.53034,
+        "p50": 46.57446,
+        "p90": 55.28652,
+        "p95": 55.54686,
+        "p99": 56.29208,
+        "max": 56.62389
+      },
+      "delay_frames": {
+        "min": 6.0,
+        "p50": 7.0,
+        "p90": 8.0,
+        "p95": 8.0,
+        "p99": 9.0,
+        "max": 9.0
+      },
+      "logs_sha": "4189046ff10ea32317dfaf4c127737fc6a635415a73c9a17e273d1293ef65857"
+    },
+    "late": {
+      "n": 48,
+      "completed": 48,
+      "old": 48,
+      "released": 48,
+      "release_above20": 48,
+      "airborne": 48,
+      "recovered": 48,
+      "regrasp": 48,
+      "rechecked": 0,
+      "recovery_ci95": [
+        92.59,
+        100.0
+      ],
+      "original_mm": {
+        "min": -2.91524,
+        "p50": 0.01341,
+        "p90": 0.10739,
+        "p95": 0.13108,
+        "p99": 0.1659,
+        "max": 0.19217
+      },
+      "height_mm": {
+        "min": 21.88912,
+        "p50": 47.658,
+        "p90": 55.10273,
+        "p95": 60.28159,
+        "p99": 64.8086,
+        "max": 65.0268
+      },
+      "delay_frames": {
+        "min": 1.0,
+        "p50": 3.0,
+        "p90": 3.0,
+        "p95": 3.0,
+        "p99": 3.0,
+        "max": 3.0
+      },
+      "logs_sha": "9ce87fdff2894688ed8d06d30cb28e2779e55d07f966b11d5faa78a4c0f8298d"
+    },
+    "lower": {
+      "n": 48,
+      "completed": 48,
+      "old": 48,
+      "released": 48,
+      "release_above20": 47,
+      "airborne": 47,
+      "recovered": 47,
+      "regrasp": 9,
+      "rechecked": 4,
+      "recovery_ci95": [
+        92.444,
+        100
+      ],
+      "original_mm": {
+        "min": -3.22475,
+        "p50": 0.01836,
+        "p90": 0.09038,
+        "p95": 0.10344,
+        "p99": 0.1432,
+        "max": 0.15426
+      },
+      "height_mm": {
+        "min": 15.19742,
+        "p50": 39.00931,
+        "p90": 49.1746,
+        "p95": 50.82595,
+        "p99": 54.42429,
+        "max": 55.76649
+      },
+      "delay_frames": {
+        "min": 1.0,
+        "p50": 3.0,
+        "p90": 4.0,
+        "p95": 4.0,
+        "p99": 4.0,
+        "max": 4.0
+      },
+      "logs_sha": "822a1107badfa96326dcc51a2a56fabc87eb63ae037fa5144660a447f1377e4e"
+    },
+    "release": {
+      "n": 48,
+      "completed": 48,
+      "old": 48,
+      "released": 48,
+      "release_above20": 3,
+      "airborne": 3,
+      "recovered": 3,
+      "regrasp": 0,
+      "rechecked": 0,
+      "recovery_ci95": [
+        43.85,
+        100
+      ],
+      "original_mm": {
+        "min": -0.81136,
+        "p50": 0.00292,
+        "p90": 0.07938,
+        "p95": 0.09665,
+        "p99": 0.11154,
+        "max": 0.12131
+      },
+      "height_mm": {
+        "min": -0.9573,
+        "p50": 13.55548,
+        "p90": 19.23732,
+        "p95": 19.9658,
+        "p99": 21.07476,
+        "max": 21.13775
+      },
+      "delay_frames": {
+        "min": 1.0,
+        "p50": 3.0,
+        "p90": 3.0,
+        "p95": 3.0,
+        "p99": 3.53,
+        "max": 4.0
+      },
+      "logs_sha": "8f9da2d55038a224d4f6531ec49e0b13c7302e7fba84bf6f135f558aa66218f0"
+    }
+  },
+  "plan": "dbce0949a8c0d66758547d4e61112620eb109b6212cc3b2abb7b7ba43f3055e2",
+  "csv": "3a48dd58839e3b53990293aa61225b1622d27a1da759b2776a937babf5f8820d"
+}

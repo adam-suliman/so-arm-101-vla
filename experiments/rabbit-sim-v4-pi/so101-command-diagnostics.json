@@ -1,0 +1,270 @@
+{
+  "so101/base": {
+    "executed": 20,
+    "contact": 18,
+    "first_pair_phase": {
+      "lower": 14,
+      "release": 3,
+      "transfer": 1
+    },
+    "phase_order": [
+      "align",
+      "descend",
+      "close",
+      "lift",
+      "transfer",
+      "lower",
+      "release",
+      "retreat"
+    ],
+    "by_trial_contact_phase": {
+      "sector-000002": "lower",
+      "sector-000003": "lower",
+      "sector-000005": "lower",
+      "sector-000006": "lower",
+      "sector-000007": "lower",
+      "sector-000009": "lower",
+      "sector-000010": "lower",
+      "sector-000011": "lower",
+      "sector-000012": "lower",
+      "sector-000014": "release",
+      "sector-000015": "lower",
+      "sector-000016": "lower",
+      "sector-000017": "lower",
+      "sector-000018": "release",
+      "sector-000019": "lower",
+      "sector-000020": "lower",
+      "sector-000022": "release",
+      "sector-000023": "transfer"
+    },
+    "median_jaw_target_deg": [
+      30.080045651205978,
+      30.037724043563244,
+      30.080753147792265,
+      30.24531143044505,
+      29.521803728027557,
+      4.904918524943035,
+      -9.677107496684851,
+      -9.345466006715498
+    ],
+    "median_abs_pan_delta_lift_to_transfer_deg": 0.2613224983215341,
+    "median_abs_pan_total_range_deg": 1.8993692845106125,
+    "height_min_median_max_mm": [
+      0.0,
+      0.025,
+      3.24
+    ],
+    "max_height_no_lift_mm": 3.24,
+    "success_identifiers": []
+  },
+  "so101/adapted": {
+    "executed": 23,
+    "contact": 4,
+    "first_pair_phase": {
+      "close": 4
+    },
+    "phase_order": [
+      "align",
+      "descend",
+      "close",
+      "lift",
+      "transfer",
+      "lower",
+      "release",
+      "retreat"
+    ],
+    "by_trial_contact_phase": {
+      "sector-000009": "close",
+      "sector-000012": "close",
+      "sector-000019": "close",
+      "sector-000021": "close"
+    },
+    "median_jaw_target_deg": [
+      65.1995155359159,
+      42.795790586273775,
+      10.927846824627842,
+      -0.8445118086694006,
+      3.414786503235087,
+      -0.5882501357376384,
+      5.69219089791567,
+      50.20613941283673
+    ],
+    "median_abs_pan_delta_lift_to_transfer_deg": 26.04690170288086,
+    "median_abs_pan_total_range_deg": 54.69532108306885,
+    "height_min_median_max_mm": [
+      0.0,
+      0.02,
+      53.53
+    ],
+    "max_height_no_lift_mm": 0.05,
+    "success_identifiers": [
+      "sector-000009"
+    ]
+  },
+  "so101/readout": {
+    "executed": 24,
+    "contact": 23,
+    "first_pair_phase": {
+      "close": 22,
+      "lift": 1
+    },
+    "phase_order": [
+      "align",
+      "descend",
+      "close",
+      "lift",
+      "transfer",
+      "lower",
+      "release",
+      "retreat"
+    ],
+    "by_trial_contact_phase": {
+      "sector-000000": "close",
+      "sector-000002": "close",
+      "sector-000003": "close",
+      "sector-000004": "close",
+      "sector-000005": "close",
+      "sector-000006": "close",
+      "sector-000007": "close",
+      "sector-000008": "close",
+      "sector-000009": "close",
+      "sector-000010": "close",
+      "sector-000011": "close",
+      "sector-000012": "lift",
+      "sector-000013": "close",
+      "sector-000014": "close",
+      "sector-000015": "close",
+      "sector-000016": "close",
+      "sector-000017": "close",
+      "sector-000018": "close",
+      "sector-000019": "close",
+      "sector-000020": "close",
+      "sector-000021": "close",
+      "sector-000022": "close",
+      "sector-000023": "close"
+    },
+    "median_jaw_target_deg": [
+      61.87944187412884,
+      61.87944187412884,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      61.87944187412884,
+      61.87944187412884
+    ],
+    "median_abs_pan_delta_lift_to_transfer_deg": 56.96382278202174,
+    "median_abs_pan_total_range_deg": 56.96581060478725,
+    "height_min_median_max_mm": [
+      0.01,
+      53.82,
+      58.54
+    ],
+    "max_height_no_lift_mm": 0.12,
+    "success_identifiers": [
+      "sector-000002",
+      "sector-000003",
+      "sector-000004",
+      "sector-000005",
+      "sector-000006",
+      "sector-000007",
+      "sector-000008",
+      "sector-000009",
+      "sector-000010",
+      "sector-000012",
+      "sector-000013",
+      "sector-000017",
+      "sector-000018",
+      "sector-000020",
+      "sector-000021",
+      "sector-000022"
+    ]
+  },
+  "so101/hybrid": {
+    "executed": 24,
+    "contact": 24,
+    "first_pair_phase": {
+      "close": 24
+    },
+    "phase_order": [
+      "align",
+      "descend",
+      "close",
+      "lift",
+      "transfer",
+      "lower",
+      "release",
+      "retreat"
+    ],
+    "by_trial_contact_phase": {
+      "sector-000000": "close",
+      "sector-000001": "close",
+      "sector-000002": "close",
+      "sector-000003": "close",
+      "sector-000004": "close",
+      "sector-000005": "close",
+      "sector-000006": "close",
+      "sector-000007": "close",
+      "sector-000008": "close",
+      "sector-000009": "close",
+      "sector-000010": "close",
+      "sector-000011": "close",
+      "sector-000012": "close",
+      "sector-000013": "close",
+      "sector-000014": "close",
+      "sector-000015": "close",
+      "sector-000016": "close",
+      "sector-000017": "close",
+      "sector-000018": "close",
+      "sector-000019": "close",
+      "sector-000020": "close",
+      "sector-000021": "close",
+      "sector-000022": "close",
+      "sector-000023": "close"
+    },
+    "median_jaw_target_deg": [
+      61.8794418741289,
+      61.8794418741289,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      61.8794418741289,
+      61.8794418741289
+    ],
+    "median_abs_pan_delta_lift_to_transfer_deg": 58.637786583644996,
+    "median_abs_pan_total_range_deg": 58.63939402194514,
+    "height_min_median_max_mm": [
+      52.72,
+      56.045,
+      58.09
+    ],
+    "max_height_no_lift_mm": null,
+    "success_identifiers": [
+      "sector-000000",
+      "sector-000001",
+      "sector-000002",
+      "sector-000003",
+      "sector-000004",
+      "sector-000005",
+      "sector-000006",
+      "sector-000007",
+      "sector-000008",
+      "sector-000009",
+      "sector-000010",
+      "sector-000011",
+      "sector-000012",
+      "sector-000013",
+      "sector-000014",
+      "sector-000015",
+      "sector-000016",
+      "sector-000017",
+      "sector-000018",
+      "sector-000019",
+      "sector-000020",
+      "sector-000021",
+      "sector-000022",
+      "sector-000023"
+    ]
+  }
+}

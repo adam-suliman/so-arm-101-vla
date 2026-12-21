@@ -1,0 +1,10 @@
+{
+  "oblique": {
+    "camera_name": "overview",
+    "camera_eye_xyz_m": [0.43, -0.45, 1.20],
+    "camera_look_at_xyz_m": [0.19, 0.02, 0.80],
+    "camera_resolution": [640, 480],
+    "camera_horizontal_fov_deg": 45.0,
+    "camera_calibration_status": "simulation_oblique_preview_unmeasured"
+  }
+}

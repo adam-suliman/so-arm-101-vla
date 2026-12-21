@@ -1,0 +1,31 @@
+{
+  "schema": "simv4-precision-1",
+  "checkpoint": "slots-4",
+  "comparison": "Paired complete cycles, then full cycles, with return. Count all misses. Also report bilateral lift and carried to deliberate release, first-pass completions, fixed paired discordances and final distance. No assertion of population equivalence.",
+  "groups": [
+    "field",
+    "near",
+    "edge",
+    "far"
+  ],
+  "files": {
+    "scripts/simv4_precision_plan.py": "aac071542b07b9981bbe1c77ed79aa35affbd747a6f256abe884fc3dc8097b8d",
+    "src/simv4_cases.py": "be1a12bad84903dfdfc00aeb927bbb498ba74bfd7478ff33855e3a1bc4725c88",
+    "src/simv4_square.py": "b66ddd6c6f4ee1e9c6a27984b3ed2a49b25570b46e735908366c1c29620adb15",
+    "src/rabbit_placement.py": "56666c8bf46a2e95c02aa45f93be12e58308a5a40542c7ec8aec2389b7b45236",
+    "configs/sim_workcell.json": "cfa38255b5b2e6d8c4a1008bc59a498603fd0db68f8741804f596febd17473e8",
+    "experiments/rabbit-sim-v4/hull.json": "90b5841438c0da7f2d50b783d787fdb52ecd43d307fb387706d23bcb32332114",
+    "experiments/rabbit-sim-v4-precision/seeds.json": "9f0e6bf53d930d10a2d8c22d1e64161d9b6296aca37d320e643a91135dd88fd0"
+  },
+  "splits": {
+    "pilot": {
+      "n": 8,
+      "sha256": "955feaa7dcc7a6cc87bb58c4246c55ca0b33056b77b54f038ae72cef5bf7ebb9"
+    },
+    "test": {
+      "n": 128,
+      "sha256": "a7a82dd303a7a24593abd9b367acfab302ffbb8bc4ddf0a61a72fd81b24f1eca"
+    }
+  },
+  "geometry_sha256": "2a15b0f90a72cd8cda13a28f7bae6072178ead58fe02ebe784d51fc346c07ba0"
+}

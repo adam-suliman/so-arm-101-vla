@@ -1,0 +1,1 @@
+{"case": {"id": "test_flush-535001", "seed": 62535001, "source": "sim", "task": "Pick up the rabbit figure and place it on the white square.", "start": [0.3411871809409386, 0.017427140913493337], "goal": [0.271883107726713, -0.07815752465104427], "yaw": 0.18186869408718476}, "reset": [], "hits": [], "contacts": []}

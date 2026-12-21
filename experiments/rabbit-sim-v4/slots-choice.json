@@ -1,0 +1,425 @@
+{
+  "candidates": [
+    {
+      "name": "tempo-slots-dev1-six",
+      "options": {
+        "checkpoint": "slots-1",
+        "vision": "six",
+        "attempts": 2,
+        "windows": 1,
+        "growth": 0.0,
+        "model": "449dbd945c80fe8c0c624be098403e07eade0f86304e867037bda48db26efdef",
+        "files": "a3f1868dd4e5f2fd7e0384a25984a102c53409e6b7efe1a3407db9752d8f6275"
+      },
+      "audit": "93e41b6faa19017c556b0c215038547405c17d36d20e005b7676417ecdfe406e",
+      "scores": {
+        "n": 48,
+        "contact": 48,
+        "lift": 48,
+        "release": 48,
+        "settled": 48,
+        "success": 48,
+        "full": 48,
+        "outcomes": {
+          "full": 48
+        },
+        "completed": 48,
+        "full_cycle": 48,
+        "returned": 48,
+        "retry": 0,
+        "query_count": 2208,
+        "rows": "721c76ff886ce18741ff35f71514a0fc649affa7ed2bd0687bb781d01b70e10d",
+        "spec": "f41b368023af1ec9d62306b2144d66d9b8706126f897e92cab5c69f59591bbb2",
+        "images": 2592,
+        "run": "tempo-slots-dev1-six",
+        "script": "ef6511e31a0e614c28ee51d83f47cd16952628bd96f8914912cd708e47219391",
+        "completion_ci95": [
+          92.59,
+          100.0
+        ],
+        "full_ci95": [
+          92.59,
+          100.0
+        ],
+        "mixture": "758ca12897e43aa1db4eece39ced68b380bc3eaebdd7db285fc683432f500011",
+        "forecasts": 2160,
+        "windows": 1,
+        "growth": 0.0,
+        "source": {
+          "scripts/simv4_temporal_run.py": "f21a31a1b82d9159025d3cc09c0438a902b9c58486f3918fa9901e4ff49b2f94",
+          "src/simv4_temporal.py": "be013c5da21459768cf17a82fb549ca9157070eea98d6df62f410be240bfdc53",
+          "scripts/simv4_temporal_audit.py": "e607de099d0f19274a7959cd7c3fda435402304eb3b156ad23490c1a45de690c"
+        },
+        "extra": "808db5d2ec4980d2049fb28162e7337835f4ec4bc75bec2bfe223d916469720e",
+        "initial_conditions": 2160
+      },
+      "rank": [
+        48,
+        48,
+        48,
+        -24.6
+      ]
+    },
+    {
+      "name": "tempo-slots-dev2-six",
+      "options": {
+        "checkpoint": "slots-2",
+        "vision": "six",
+        "attempts": 2,
+        "windows": 1,
+        "growth": 0.0,
+        "model": "c8fb92ed41f4135ff6adcb7ca0eb36d89b66a30ddc3512a67e4ecd18551eda0a",
+        "files": "d9952ceae8b5656370bc56aa7dbf88f984e38176648825fa933e53015be44813"
+      },
+      "audit": "f601e3c87f09350072c5ab6c16e7c2bad83907381b23be46159ed525d01354ce",
+      "scores": {
+        "n": 48,
+        "contact": 48,
+        "lift": 48,
+        "release": 48,
+        "settled": 48,
+        "success": 48,
+        "full": 48,
+        "outcomes": {
+          "full": 48
+        },
+        "completed": 48,
+        "full_cycle": 48,
+        "returned": 48,
+        "retry": 0,
+        "query_count": 2208,
+        "rows": "53b25e3fb784f2e0096c0e12b6d60ba313f724a78c79b4da37c6509ccd0ad30a",
+        "spec": "9b166c7ba0ac4dd0c0d01d3d6ca33ee03f570f41886b9e8fe086b77c4b33117c",
+        "images": 2592,
+        "run": "tempo-slots-dev2-six",
+        "script": "ef6511e31a0e614c28ee51d83f47cd16952628bd96f8914912cd708e47219391",
+        "completion_ci95": [
+          92.59,
+          100.0
+        ],
+        "full_ci95": [
+          92.59,
+          100.0
+        ],
+        "mixture": "b473aca744275d94dd60458fc15775418146179c8cd4d2c3636a24bee0fd2d87",
+        "forecasts": 2160,
+        "windows": 1,
+        "growth": 0.0,
+        "source": {
+          "scripts/simv4_temporal_run.py": "f21a31a1b82d9159025d3cc09c0438a902b9c58486f3918fa9901e4ff49b2f94",
+          "src/simv4_temporal.py": "be013c5da21459768cf17a82fb549ca9157070eea98d6df62f410be240bfdc53",
+          "scripts/simv4_temporal_audit.py": "e607de099d0f19274a7959cd7c3fda435402304eb3b156ad23490c1a45de690c"
+        },
+        "extra": "335672a26cc031f3169a0f60d8a2cb084889ad1088642deac06531763b4c0db5",
+        "initial_conditions": 2160
+      },
+      "rank": [
+        48,
+        48,
+        48,
+        -24.6
+      ]
+    },
+    {
+      "name": "tempo-slots-dev1-act",
+      "options": {
+        "checkpoint": "slots-1",
+        "vision": "six",
+        "attempts": 2,
+        "windows": 5,
+        "growth": -0.55,
+        "model": "449dbd945c80fe8c0c624be098403e07eade0f86304e867037bda48db26efdef",
+        "files": "a3f1868dd4e5f2fd7e0384a25984a102c53409e6b7efe1a3407db9752d8f6275"
+      },
+      "audit": "315f61ac9cf2e3b8774736a85cacfa8a0ce65cf72fd72e2aff7d236b89242fcd",
+      "scores": {
+        "n": 48,
+        "contact": 48,
+        "lift": 48,
+        "release": 48,
+        "settled": 48,
+        "success": 48,
+        "full": 48,
+        "outcomes": {
+          "full": 48
+        },
+        "completed": 48,
+        "full_cycle": 48,
+        "returned": 48,
+        "retry": 0,
+        "query_count": 2208,
+        "rows": "141474a1ecc8b60e15538d93ac101b9db342ef59ad3852b14293303cbc0839a5",
+        "spec": "00ea912092237bbf394d9914337175ebbde76a4f4c4ad954f1cb8029fe80ef26",
+        "images": 2592,
+        "run": "tempo-slots-dev1-act",
+        "script": "ef6511e31a0e614c28ee51d83f47cd16952628bd96f8914912cd708e47219391",
+        "completion_ci95": [
+          92.59,
+          100.0
+        ],
+        "full_ci95": [
+          92.59,
+          100.0
+        ],
+        "mixture": "d9b18d77a84926dbb9d017a985a1a11660971f2f975376c99d2b341132b82858",
+        "forecasts": 2160,
+        "windows": 5,
+        "growth": -0.55,
+        "source": {
+          "scripts/simv4_temporal_run.py": "f21a31a1b82d9159025d3cc09c0438a902b9c58486f3918fa9901e4ff49b2f94",
+          "src/simv4_temporal.py": "be013c5da21459768cf17a82fb549ca9157070eea98d6df62f410be240bfdc53",
+          "scripts/simv4_temporal_audit.py": "e607de099d0f19274a7959cd7c3fda435402304eb3b156ad23490c1a45de690c"
+        },
+        "extra": "2430a19f587becc44ecff91eaf87c90a56837a9e7ee6f8922f5c63f2a13b71ea",
+        "initial_conditions": 2160
+      },
+      "rank": [
+        48,
+        48,
+        48,
+        -24.6
+      ]
+    },
+    {
+      "name": "tempo-slots-dev2-act",
+      "options": {
+        "checkpoint": "slots-2",
+        "vision": "six",
+        "attempts": 2,
+        "windows": 5,
+        "growth": -0.55,
+        "model": "c8fb92ed41f4135ff6adcb7ca0eb36d89b66a30ddc3512a67e4ecd18551eda0a",
+        "files": "d9952ceae8b5656370bc56aa7dbf88f984e38176648825fa933e53015be44813"
+      },
+      "audit": "9f810518146c1ada751c8c1aeed4a8e210b71f7bfdffc4af62f96d0d72c21a15",
+      "scores": {
+        "n": 48,
+        "contact": 48,
+        "lift": 48,
+        "release": 48,
+        "settled": 48,
+        "success": 48,
+        "full": 48,
+        "outcomes": {
+          "full": 48
+        },
+        "completed": 48,
+        "full_cycle": 48,
+        "returned": 48,
+        "retry": 0,
+        "query_count": 2208,
+        "rows": "3fadd516cad413921d254a1c991d2c05b72521b3b959cd4a2b4d0c9a59cd49f6",
+        "spec": "e5cfec3e319e7808a2f9fbde9d0f1dcb24169dcad36d81b8a9d6573b48ee83b2",
+        "images": 2592,
+        "run": "tempo-slots-dev2-act",
+        "script": "ef6511e31a0e614c28ee51d83f47cd16952628bd96f8914912cd708e47219391",
+        "completion_ci95": [
+          92.59,
+          100.0
+        ],
+        "full_ci95": [
+          92.59,
+          100.0
+        ],
+        "mixture": "62ce26612406c8da092160ab84ef90f40547d8980cadd9c5f4ccfcb1bbabc4d2",
+        "forecasts": 2160,
+        "windows": 5,
+        "growth": -0.55,
+        "source": {
+          "scripts/simv4_temporal_run.py": "f21a31a1b82d9159025d3cc09c0438a902b9c58486f3918fa9901e4ff49b2f94",
+          "src/simv4_temporal.py": "be013c5da21459768cf17a82fb549ca9157070eea98d6df62f410be240bfdc53",
+          "scripts/simv4_temporal_audit.py": "e607de099d0f19274a7959cd7c3fda435402304eb3b156ad23490c1a45de690c"
+        },
+        "extra": "c3e30de2b250333dd020a98817b3182baebcc6053d996d5a4d4ac838076b8e21",
+        "initial_conditions": 2160
+      },
+      "rank": [
+        48,
+        48,
+        48,
+        -24.6
+      ]
+    },
+    {
+      "name": "tempo-slots-dev1",
+      "options": {
+        "checkpoint": "slots-1",
+        "vision": "multi",
+        "attempts": 1,
+        "windows": 1,
+        "growth": 0.0,
+        "model": "449dbd945c80fe8c0c624be098403e07eade0f86304e867037bda48db26efdef",
+        "files": "b0d4a28dc8f53605de0fc689fbd882e219609b336343953531872ffea6f621d2"
+      },
+      "audit": "1cc04957fa33c46faa4ea431ae58363f2c333afbb4f7c90448541db77a10c643",
+      "scores": {
+        "n": 48,
+        "contact": 48,
+        "lift": 48,
+        "release": 48,
+        "settled": 48,
+        "success": 48,
+        "full": 48,
+        "outcomes": {
+          "full": 48
+        },
+        "completed": 48,
+        "full_cycle": 48,
+        "returned": 48,
+        "retry": 0,
+        "query_count": 2208,
+        "rows": "ba50cc7de98c3848c214a8a114096bdeae6a21b4607c919d4cb2b4ed0559e970",
+        "spec": "b3914b3e17b309736d4f019c7262b40daf09fdd252aebd567378afcd390cea31",
+        "images": 2592,
+        "run": "tempo-slots-dev1",
+        "script": "ef6511e31a0e614c28ee51d83f47cd16952628bd96f8914912cd708e47219391",
+        "completion_ci95": [
+          92.59,
+          100.0
+        ],
+        "full_ci95": [
+          92.59,
+          100.0
+        ],
+        "mixture": "69f1ed61bb1a16f339706bd2fa919d412da416ea8953cd895d5882f7606721af",
+        "forecasts": 2160,
+        "windows": 1,
+        "growth": 0.0,
+        "source": {
+          "scripts/simv4_temporal_run.py": "f21a31a1b82d9159025d3cc09c0438a902b9c58486f3918fa9901e4ff49b2f94",
+          "src/simv4_temporal.py": "be013c5da21459768cf17a82fb549ca9157070eea98d6df62f410be240bfdc53",
+          "scripts/simv4_temporal_audit.py": "e607de099d0f19274a7959cd7c3fda435402304eb3b156ad23490c1a45de690c"
+        },
+        "extra": "6599e07e0e78b3f1ea7b5f90589ff08169f845ea050f7b8d887f22a5f91f1ce0",
+        "initial_conditions": 2160
+      },
+      "rank": [
+        48,
+        48,
+        48,
+        -24.6
+      ]
+    },
+    {
+      "name": "tempo-slots-dev2",
+      "options": {
+        "checkpoint": "slots-2",
+        "vision": "multi",
+        "attempts": 1,
+        "windows": 1,
+        "growth": 0.0,
+        "model": "c8fb92ed41f4135ff6adcb7ca0eb36d89b66a30ddc3512a67e4ecd18551eda0a",
+        "files": "20e292a287a9a108035bf26a59351f54d9f459363b284147a72117866a42dad7"
+      },
+      "audit": "91a66ae368c60081b8ae0499aecc85c6fe89b8e84996db766670702d2318b0ec",
+      "scores": {
+        "n": 48,
+        "contact": 48,
+        "lift": 48,
+        "release": 48,
+        "settled": 48,
+        "success": 48,
+        "full": 48,
+        "outcomes": {
+          "full": 48
+        },
+        "completed": 48,
+        "full_cycle": 48,
+        "returned": 48,
+        "retry": 0,
+        "query_count": 2208,
+        "rows": "5947789833a2298758c2a43fae51a3e9b172d78f5ad7e05318b37173ff76fd48",
+        "spec": "f92fcb1a29ec537d52804060be39b2e9e61669f9df84e1b2f65f9bc2d975e070",
+        "images": 2592,
+        "run": "tempo-slots-dev2",
+        "script": "ef6511e31a0e614c28ee51d83f47cd16952628bd96f8914912cd708e47219391",
+        "completion_ci95": [
+          92.59,
+          100.0
+        ],
+        "full_ci95": [
+          92.59,
+          100.0
+        ],
+        "mixture": "b0a144bf95359ac7baa457770b395f5e64c4c590902f558a3cd39d80c82558b4",
+        "forecasts": 2160,
+        "windows": 1,
+        "growth": 0.0,
+        "source": {
+          "scripts/simv4_temporal_run.py": "f21a31a1b82d9159025d3cc09c0438a902b9c58486f3918fa9901e4ff49b2f94",
+          "src/simv4_temporal.py": "be013c5da21459768cf17a82fb549ca9157070eea98d6df62f410be240bfdc53",
+          "scripts/simv4_temporal_audit.py": "e607de099d0f19274a7959cd7c3fda435402304eb3b156ad23490c1a45de690c"
+        },
+        "extra": "e94423e60bcb3d5cf70090c981659868813af1138646a2bf76cee21c68427429",
+        "initial_conditions": 2160
+      },
+      "rank": [
+        48,
+        48,
+        48,
+        -24.6
+      ]
+    }
+  ],
+  "chosen": {
+    "name": "tempo-slots-dev1-six",
+    "options": {
+      "checkpoint": "slots-1",
+      "vision": "six",
+      "attempts": 2,
+      "windows": 1,
+      "growth": 0.0,
+      "model": "449dbd945c80fe8c0c624be098403e07eade0f86304e867037bda48db26efdef",
+      "files": "a3f1868dd4e5f2fd7e0384a25984a102c53409e6b7efe1a3407db9752d8f6275"
+    },
+    "audit": "93e41b6faa19017c556b0c215038547405c17d36d20e005b7676417ecdfe406e",
+    "scores": {
+      "n": 48,
+      "contact": 48,
+      "lift": 48,
+      "release": 48,
+      "settled": 48,
+      "success": 48,
+      "full": 48,
+      "outcomes": {
+        "full": 48
+      },
+      "completed": 48,
+      "full_cycle": 48,
+      "returned": 48,
+      "retry": 0,
+      "query_count": 2208,
+      "rows": "721c76ff886ce18741ff35f71514a0fc649affa7ed2bd0687bb781d01b70e10d",
+      "spec": "f41b368023af1ec9d62306b2144d66d9b8706126f897e92cab5c69f59591bbb2",
+      "images": 2592,
+      "run": "tempo-slots-dev1-six",
+      "script": "ef6511e31a0e614c28ee51d83f47cd16952628bd96f8914912cd708e47219391",
+      "completion_ci95": [
+        92.59,
+        100.0
+      ],
+      "full_ci95": [
+        92.59,
+        100.0
+      ],
+      "mixture": "758ca12897e43aa1db4eece39ced68b380bc3eaebdd7db285fc683432f500011",
+      "forecasts": 2160,
+      "windows": 1,
+      "growth": 0.0,
+      "source": {
+        "scripts/simv4_temporal_run.py": "f21a31a1b82d9159025d3cc09c0438a902b9c58486f3918fa9901e4ff49b2f94",
+        "src/simv4_temporal.py": "be013c5da21459768cf17a82fb549ca9157070eea98d6df62f410be240bfdc53",
+        "scripts/simv4_temporal_audit.py": "e607de099d0f19274a7959cd7c3fda435402304eb3b156ad23490c1a45de690c"
+      },
+      "extra": "808db5d2ec4980d2049fb28162e7337835f4ec4bc75bec2bfe223d916469720e",
+      "initial_conditions": 2160
+    },
+    "rank": [
+      48,
+      48,
+      48,
+      -24.6
+    ]
+  },
+  "lock": "7c6f6434821b31941397d2fb51b8cdbe57bc5277fba9eed4a2c1a6d8863f193a"
+}

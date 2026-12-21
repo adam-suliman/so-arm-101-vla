@@ -1,0 +1,39 @@
+{
+  "groups": {
+    "tempo-slots-1-extended-test": {
+      "n": 768,
+      "scanned": 768,
+      "completion": 762,
+      "full": 698,
+      "moved": 20,
+      "end_gt1": 19,
+      "end_gt5": 13,
+      "peak_mm": 35.35943603464514,
+      "pad_contacts": 0,
+      "outside": 2,
+      "moved_success": 20,
+      "clean_completed": 742,
+      "clean_full": 682,
+      "source": "6d87bff80e023502a994c43272462bddcae4a4f69a5e7a98c1475fde435f21c9"
+    },
+    "tempo-slots-4-extended-test": {
+      "n": 768,
+      "scanned": 768,
+      "completion": 766,
+      "full": 744,
+      "moved": 20,
+      "end_gt1": 19,
+      "end_gt5": 13,
+      "peak_mm": 35.35943603464514,
+      "pad_contacts": 0,
+      "outside": 2,
+      "moved_success": 20,
+      "clean_completed": 746,
+      "clean_full": 728,
+      "source": "af313caccb307155a9b719624e39c6f6c80e599865afbea858d9ab39e549c644"
+    }
+  },
+  "csv": "30a71afa410278946c17e69ad7c70129af6e1f72e0066bee39bd1bb2824851a1",
+  "source": "2ebc3af67a5a515132a5ff5d1db01871ceba9025e652762b7dfac556aba5ccea",
+  "rule": "At any tick of initial search or bridge, center of axis-aligned XY bounds of the actual convex hull changed by >1 mm relative to its settled starting position. Outside at handoff uses 0.1mm tolerance. Both clean counts use all scenes as the denominator. Descriptive secondary analysis."
+}

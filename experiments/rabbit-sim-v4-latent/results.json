@@ -1,0 +1,256 @@
+{
+  "check": "6a97097d0956de75935a1644ecd601b260f758f8b830eeeef7fad2a730d624e9",
+  "model": "eye1",
+  "overall": {
+    "n": 768,
+    "completed": 733,
+    "full": 689,
+    "returned": 768,
+    "ci95": [
+      93.728,
+      96.705
+    ],
+    "full_ci95": [
+      87.364,
+      91.668
+    ],
+    "lifted": 734,
+    "median_mm": 3.216,
+    "median_latency_ms": 63.837749999947846,
+    "p95_latency_ms": 93.40555999442584,
+    "no_scan_drift_completed": 719,
+    "no_scan_drift_full": 678,
+    "moved_over_1mm": 18,
+    "maximum_shift_mm": 35.17527957747152,
+    "failures": {
+      "no_contact": 26,
+      "no_lift": 8,
+      "miss": 1
+    }
+  },
+  "subsets": {
+    "anywhere": {
+      "n": 512,
+      "completed": 493,
+      "full": 472,
+      "returned": 512,
+      "ci95": [
+        94.277,
+        97.612
+      ],
+      "full_ci95": [
+        89.536,
+        94.21
+      ],
+      "lifted": 493,
+      "median_mm": 3.104,
+      "median_latency_ms": 63.65425000694813,
+      "p95_latency_ms": 89.66264500268153,
+      "no_scan_drift_completed": 491,
+      "no_scan_drift_full": 470,
+      "moved_over_1mm": 3,
+      "maximum_shift_mm": 9.157279382246994,
+      "failures": {
+        "no_contact": 15,
+        "no_lift": 4
+      }
+    },
+    "flush": {
+      "n": 128,
+      "completed": 118,
+      "full": 107,
+      "returned": 128,
+      "ci95": [
+        86.215,
+        95.701
+      ],
+      "full_ci95": [
+        76.218,
+        89.012
+      ],
+      "lifted": 118,
+      "median_mm": 3.4635,
+      "median_latency_ms": 65.27990000176942,
+      "p95_latency_ms": 102.54362499981647,
+      "no_scan_drift_completed": 108,
+      "no_scan_drift_full": 99,
+      "moved_over_1mm": 13,
+      "maximum_shift_mm": 33.64983680462709,
+      "failures": {
+        "no_lift": 4,
+        "no_contact": 6
+      }
+    },
+    "edge": {
+      "n": 64,
+      "completed": 62,
+      "full": 57,
+      "returned": 64,
+      "ci95": [
+        89.303,
+        99.139
+      ],
+      "full_ci95": [
+        79.101,
+        94.6
+      ],
+      "lifted": 62,
+      "median_mm": 4.2,
+      "median_latency_ms": 64.31064999924274,
+      "p95_latency_ms": 86.59834500431313,
+      "no_scan_drift_completed": 61,
+      "no_scan_drift_full": 57,
+      "moved_over_1mm": 1,
+      "maximum_shift_mm": 35.17527957747152,
+      "failures": {
+        "no_contact": 2
+      }
+    },
+    "near": {
+      "n": 64,
+      "completed": 60,
+      "full": 53,
+      "returned": 64,
+      "ci95": [
+        85.003,
+        97.543
+      ],
+      "full_ci95": [
+        71.787,
+        90.122
+      ],
+      "lifted": 61,
+      "median_mm": 4.1455,
+      "median_latency_ms": 61.87694999971427,
+      "p95_latency_ms": 75.73514499890733,
+      "no_scan_drift_completed": 59,
+      "no_scan_drift_full": 52,
+      "moved_over_1mm": 1,
+      "maximum_shift_mm": 7.099648297721327,
+      "failures": {
+        "miss": 1,
+        "no_contact": 3
+      }
+    }
+  },
+  "diagnostic": {
+    "roll_near_90": {
+      "n": 70,
+      "completed": 39,
+      "full": 37,
+      "returned": 70,
+      "ci95": [
+        44.084,
+        66.75
+      ],
+      "full_ci95": [
+        41.322,
+        64.095
+      ],
+      "lifted": 39,
+      "median_mm": 3.273,
+      "median_latency_ms": 62.32414999976754,
+      "p95_latency_ms": 78.87889499761513,
+      "no_scan_drift_completed": 38,
+      "no_scan_drift_full": 36,
+      "moved_over_1mm": 3,
+      "maximum_shift_mm": 16.15081393073133,
+      "failures": {
+        "no_contact": 26,
+        "no_lift": 5
+      }
+    },
+    "near_base": {
+      "n": 9,
+      "completed": 4,
+      "full": 3,
+      "returned": 9,
+      "ci95": [
+        18.878,
+        73.335
+      ],
+      "full_ci95": [
+        12.058,
+        64.58
+      ],
+      "lifted": 4,
+      "median_mm": 8.1365,
+      "median_latency_ms": 63.444600004004315,
+      "p95_latency_ms": 89.14243999461178,
+      "no_scan_drift_completed": 1,
+      "no_scan_drift_full": 1,
+      "moved_over_1mm": 7,
+      "maximum_shift_mm": 23.494320009154457,
+      "failures": {
+        "no_lift": 4,
+        "no_contact": 1
+      }
+    },
+    "shift_above_mm": {
+      "n": 18,
+      "completed": 14,
+      "full": 11,
+      "returned": 18,
+      "ci95": [
+        54.785,
+        90.999
+      ],
+      "full_ci95": [
+        38.619,
+        79.695
+      ],
+      "lifted": 14,
+      "median_mm": 6.531499999999999,
+      "median_latency_ms": 63.17934999970021,
+      "p95_latency_ms": 87.92642500047803,
+      "no_scan_drift_completed": 0,
+      "no_scan_drift_full": 0,
+      "moved_over_1mm": 18,
+      "maximum_shift_mm": 35.17527957747152,
+      "failures": {
+        "no_lift": 3,
+        "no_contact": 1
+      }
+    }
+  },
+  "failed": [
+    5,
+    32,
+    103,
+    116,
+    117,
+    134,
+    145,
+    220,
+    252,
+    253,
+    279,
+    320,
+    356,
+    376,
+    380,
+    440,
+    494,
+    499,
+    502,
+    528,
+    530,
+    533,
+    540,
+    549,
+    560,
+    588,
+    604,
+    624,
+    635,
+    684,
+    703,
+    716,
+    725,
+    732,
+    754
+  ],
+  "note": "Diagnostic groups are exploratory and may overlap. Roll is the predicted second wrist code. The 71 mm shoulder radius uses the requested start. Shift refers to the maximum 2D footprint center displacement during the first nine images. Controls never receive these measures.",
+  "table": "bc8b930170ae1ba1c79160b9c7bf1844e78fe51268f2d243b20a134ccbf08312",
+  "script": "1a0a568e003c784a41cbb358887102135b442d3570e165d8d625169e959870fe"
+}

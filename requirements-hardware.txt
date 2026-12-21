@@ -1,0 +1,5 @@
+# Legacy Python 3.10 setup used by scripts/setup_hardware.ps1.
+# Current slots-4 environments are documented in docs/run.md.
+lerobot[feetech]==0.4.3
+feetech-servo-sdk==1.0.0
+pyserial==3.5

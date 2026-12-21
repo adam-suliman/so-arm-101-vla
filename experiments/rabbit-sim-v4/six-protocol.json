@@ -1,0 +1,32 @@
+{
+  "schema": "six-paired-v1",
+  "primary": "f6d13fbf6b5428c0db1ee226eaefcaf0f06655d0f8308d9bd0f7375aabcdfb2c",
+  "method": "d01cecf5074df3671c906b13301f11edb44b28379297c06b7891cbd89a61f25f",
+  "cases": {
+    "six_dev": {
+      "first": 78000000,
+      "n": 96,
+      "sha": "a9021f927f6f9d0bfeb091da4e7e1b9536ee6a3ac3a1aa87a9731bda018bf680"
+    },
+    "six_test": {
+      "first": 79000000,
+      "n": 384,
+      "sha": "86273ed438a9984a2ac330f9e37aaba069888faf02f05c8d20011a4bddaa5b58"
+    }
+  },
+  "model": {
+    "mode": "feedback",
+    "checkpoint": "key4",
+    "vision": "yolo-gpu-retry-aim",
+    "slip": false,
+    "save_tracks": true
+  },
+  "candidates": [
+    "base",
+    "six"
+  ],
+  "render": "raster_fast",
+  "objective": "Same success plus return as tumble, strict endpoint full plus return. All drops count.",
+  "comparison": "Switch only the object pose regressor after YOLO confirmation. Same seed, full scan, same weights and settings within each comparison. Report the actual reset differences.",
+  "decision": "Report both. Prefer six if it has no fewer completed and strictly more completed_full in test. Do not change the pre-existing key4 test. No re-training on test data."
+}

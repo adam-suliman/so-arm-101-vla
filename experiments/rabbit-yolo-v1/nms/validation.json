@@ -1,0 +1,93 @@
+[
+  {
+    "variant": "rgb",
+    "split": "val",
+    "images": 62,
+    "episodes": 20,
+    "positives": 49,
+    "threshold": 0.7,
+    "val_plateau": [
+      0.66,
+      0.74
+    ],
+    "iou50": {
+      "confidence": 0.7,
+      "tp": 49,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "iou75": {
+      "confidence": 0.7,
+      "tp": 48,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.9795918367346939,
+      "recall": 0.9795918367346939,
+      "f1": 0.9795918367346939
+    },
+    "errors": [],
+    "p50_ms": 10.042899999461952,
+    "p95_ms": 12.126459999126382,
+    "weights": "outputs/rabbit-yolo-v1/rgb/weights/best.pt",
+    "sha256": "8f67ab26b9763494a98584e57d5078bfb8fe2c7524bc1857e12360a444bd0a8f"
+  },
+  {
+    "variant": "clahe",
+    "split": "val",
+    "images": 62,
+    "episodes": 20,
+    "positives": 49,
+    "threshold": 0.56,
+    "val_plateau": [
+      0.31,
+      0.81
+    ],
+    "iou50": {
+      "confidence": 0.56,
+      "tp": 49,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.98,
+      "recall": 1.0,
+      "f1": 0.98989898989899
+    },
+    "iou75": {
+      "confidence": 0.56,
+      "tp": 49,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.98,
+      "recall": 1.0,
+      "f1": 0.98989898989899
+    },
+    "errors": [
+      {
+        "file": "wrist_20261123-173937_e000_f0132.png",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "top": [
+          [
+            0.818359375,
+            0.654314715205602
+          ],
+          [
+            0.810546875,
+            0.932282881922152
+          ],
+          [
+            0.015838623046875,
+            0.5449607724803862
+          ]
+        ]
+      }
+    ],
+    "p50_ms": 13.410899999144021,
+    "p95_ms": 15.562360001058549,
+    "weights": "outputs/rabbit-yolo-v1/clahe50/weights/best.pt",
+    "sha256": "e6d0655ee433569489e517d2de38d17716c526452382060a36cd8d8712cdfac4"
+  }
+]

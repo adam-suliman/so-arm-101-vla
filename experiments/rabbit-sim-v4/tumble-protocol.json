@@ -1,0 +1,34 @@
+{
+  "schema": "tumble-v1",
+  "model": {
+    "mode": "feedback",
+    "checkpoint": "key4",
+    "vision": "yolo-gpu-retry-aim",
+    "slip": false,
+    "save_tracks": true
+  },
+  "policy_sha256": "14e1d7f4b21e7c2a616115e965eb183faf9ba70ea47e8662b85846a2cb43d46c",
+  "primary_selection_sha256": "f6d13fbf6b5428c0db1ee226eaefcaf0f06655d0f8308d9bd0f7375aabcdfb2c",
+  "sets": {
+    "dev": {
+      "n": 64,
+      "first": 74000000,
+      "sha256": "991ecf3572af7f073cfd7e32c2f68f9d63a1ab874a2f484ea26313454f06786b"
+    },
+    "control": {
+      "n": 256,
+      "first": 75000000,
+      "sha256": "319d15b3d5c326336e61cdc3a9e60b5131bcefcf022b79684cbb0f6e7fb705e7"
+    }
+  },
+  "pilot_first_8_dev_sha256": "136b573478ece960d0b5cefa365eac2967798e091833ef0db4cfea9db8395afd",
+  "sampler": "SO(3) Haar WXYZ, projected bounds center 45 mm inset, bottom 10–35 mm above table, square within mat at least 85 mm from start center",
+  "settle": "30 consecutive ticks at 30 Hz, linear <0.025 m/s, angular <0.5 rad/s, bottom within 8 mm of table, check every 15 ticks through 180",
+  "inclusion": "Every drop counts. Unstable or center outside mat fails. Partial edge remains eligible.",
+  "objective": "Same feedback score plus measured home return within 3 degrees on five axes. Pilot is a subset of dev. Separate from primary benchmark.",
+  "prior_seed_book": {
+    "metadata_files": 115,
+    "unique_seeds": 23442,
+    "sha256": "dcaf84210ceb22808d7594f8aa2e373f80d904b4b59dcb57f792475dceafa2a0"
+  }
+}

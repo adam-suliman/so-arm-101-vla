@@ -1,0 +1,22 @@
+{
+  "choices": {
+    "pi05": "readout",
+    "pi0": "readout"
+  },
+  "compared": [
+    "base",
+    "adapted",
+    "readout",
+    "hybrid"
+  ],
+  "controls": [
+    "geometry",
+    "pan_mean"
+  ],
+  "selection_sha256": {
+    "pi05": "4e30cfe52495b3075360e29b57b0126cf14e3fd1a09538f1c35b49303362e998",
+    "pi0": "c757d3814ca4fbb16d5531ff9e254e455fd25c9f84e7db2898ec3d5dd493c9e0"
+  },
+  "test_n": 24,
+  "test_sha256": "3027f7e7dfccf42d11c6d778531566a7ec0b9f18edb6ef845ffdf14bc29c2ff2"
+}

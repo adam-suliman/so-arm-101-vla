@@ -1,0 +1,41 @@
+{
+  "schema": "horizon-control-1",
+  "sets": {
+    "selection": {
+      "split": "dev_anywhere",
+      "begin": 450000,
+      "count": 48,
+      "sha": "b745ea4739f6f8656c7ecc4e45f3914ad0766c2dd47a478fbefd3087c94946fb",
+      "first": 59450000,
+      "last": 59450047
+    },
+    "field": {
+      "split": "test_anywhere",
+      "begin": 490000,
+      "count": 256,
+      "sha": "87abfafd561928a3867419a64ba520db017d0bff046e1fb9c52e47fe96c22671",
+      "first": 63490000,
+      "last": 63490255
+    },
+    "edge": {
+      "split": "test_flush",
+      "begin": 490000,
+      "count": 96,
+      "sha": "1c9e94622c882139a318ca127ec83146e91ce30e48c3b0327d3ca1e1f0a6a3c3",
+      "first": 62490000,
+      "last": 62490095
+    }
+  },
+  "collection": "fd5b3836d379218fc7ad59e95f74ca937751bf5ff84e73cd534829c3d4df2be6",
+  "score": "Full physical cycle with successful lift, release, overlap in final second and return within 3 degrees. Also report strict full enclosure with return for every case. No excluded starts.",
+  "selection": "Select on development field by number of completed cycles, then strictly full, then first attempts, then smaller median time. Register all submitted candidates before field or edge.",
+  "contract": "Wrist frames + joints only in pipe. Calibrated memory after nine-view search. Fresh image and 50x6 prediction every ten frames. No expert calls after training.",
+  "rule": "At most one retry with measured gripper feedback. Score on last attempt including return.",
+  "hashes": {
+    "scripts/simv4_horizon_report.py": "9310290c8227082bcbe22505c74fb3f1797d2ce8e2750c5872034fbc3c5cbc1d",
+    "src/simv4_horizon.py": "8dcdb5defd479cfc11ed86b5750b6fac7971e0ede2e68810fbcdd901fcb52182",
+    "scripts/simv4_horizon_collect.py": "e4916b996d4edfd7ec61f1ba001309b11d3ea4a127be0d70c7fdeadb4b5563a5",
+    "scripts/simv4_horizon_cache.py": "64d4cb03512870d20502083a7fde1931ba3b87636992c3bb6ba73af63b4e1a2b",
+    "scripts/simv4_horizon_train.py": "b3bbfefed972b9da28b8b5bf3d4b7009bc5faf7a780d612d0dfc821a64ff1497"
+  }
+}

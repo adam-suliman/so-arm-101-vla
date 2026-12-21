@@ -1,0 +1,35 @@
+{
+  "assist": {
+    "cross_mm": 0,
+    "along_mm": 0,
+    "goal_offset_mm": [
+      1,
+      -7
+    ],
+    "hover_mm": 80,
+    "grasp_mm": 22,
+    "lower_mm": 24,
+    "goal_roll_deg": 0,
+    "open_rad": 1.08,
+    "close_rad": 0,
+    "plan_rad": 0.5,
+    "vla_steps": 10,
+    "fast": false
+  },
+  "scan_extra_deg": [
+    [
+      19,
+      -17,
+      82,
+      0,
+      30
+    ],
+    [
+      -26,
+      32,
+      82,
+      0,
+      30
+    ]
+  ]
+}

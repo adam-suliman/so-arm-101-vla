@@ -1,0 +1,1166 @@
+{
+  "protocol_sha256": "2553fe0dd9df789c679ccf136288011843299e7550456772ab25b0aa0ceb0086",
+  "selection_sha256": "f6d13fbf6b5428c0db1ee226eaefcaf0f06655d0f8308d9bd0f7375aabcdfb2c",
+  "result": {
+    "n": 256,
+    "contact": 256,
+    "lift": 256,
+    "release": 256,
+    "settled": 256,
+    "success": 256,
+    "full": 255,
+    "outcomes": {
+      "full": 255,
+      "partial": 1
+    },
+    "rates": {
+      "contact": {
+        "success": 256,
+        "n": 256,
+        "percent": 100.0,
+        "ci95": [
+          98.522,
+          100
+        ]
+      },
+      "lift": {
+        "success": 256,
+        "n": 256,
+        "percent": 100.0,
+        "ci95": [
+          98.522,
+          100
+        ]
+      },
+      "release": {
+        "success": 256,
+        "n": 256,
+        "percent": 100.0,
+        "ci95": [
+          98.522,
+          100
+        ]
+      },
+      "settled": {
+        "success": 256,
+        "n": 256,
+        "percent": 100.0,
+        "ci95": [
+          98.522,
+          100
+        ]
+      },
+      "success": {
+        "success": 256,
+        "n": 256,
+        "percent": 100.0,
+        "ci95": [
+          98.522,
+          100
+        ]
+      },
+      "full": {
+        "success": 255,
+        "n": 256,
+        "percent": 99.609,
+        "ci95": [
+          97.821,
+          99.931
+        ]
+      }
+    },
+    "detected": {
+      "success": 256,
+      "n": 256,
+      "percent": 100.0,
+      "ci95": [
+        98.522,
+        100
+      ]
+    },
+    "scanned": 256,
+    "yolo_confirmed": 256,
+    "yolo_retry": 1,
+    "nonfirst_object_view": 235,
+    "latency_ms": {
+      "min": 109.5953,
+      "p50": 159.5116,
+      "p90": 194.4925,
+      "p95": 201.1155,
+      "p99": 214.06549,
+      "max": 228.9271
+    },
+    "sim_seconds": {
+      "min": 24.7,
+      "p50": 24.7,
+      "p90": 24.7,
+      "p95": 24.7,
+      "p99": 24.76667,
+      "max": 24.8
+    },
+    "yolo_first_station": 45,
+    "yolo_after_first": 211,
+    "success_late_detection": {
+      "success": 211,
+      "n": 211,
+      "percent": 100.0,
+      "ci95": [
+        98.212,
+        100.0
+      ]
+    },
+    "full_late_detection": {
+      "success": 210,
+      "n": 211,
+      "percent": 99.526,
+      "ci95": [
+        97.365,
+        99.916
+      ]
+    },
+    "feedback": {
+      "returned": {
+        "success": 256,
+        "n": 256,
+        "percent": 100.0,
+        "ci95": [
+          98.522,
+          100
+        ]
+      },
+      "success_and_return": {
+        "success": 256,
+        "n": 256,
+        "percent": 100.0,
+        "ci95": [
+          98.522,
+          100
+        ]
+      },
+      "full_and_return": {
+        "success": 255,
+        "n": 256,
+        "percent": 99.609,
+        "ci95": [
+          97.821,
+          99.931
+        ]
+      },
+      "first_success": {
+        "success": 256,
+        "n": 256,
+        "percent": 100.0,
+        "ci95": [
+          98.522,
+          100
+        ]
+      },
+      "home_max_error_deg": {
+        "min": 1.97997,
+        "p50": 1.98016,
+        "p90": 1.98024,
+        "p95": 1.98027,
+        "p99": 1.98033,
+        "max": 1.98045
+      },
+      "retried": 0,
+      "recovered": {
+        "success": 0,
+        "n": 0,
+        "percent": null,
+        "ci95": null
+      },
+      "forced_attempts": 0,
+      "actual_losses": 0,
+      "recovered_after_loss": {
+        "success": 0,
+        "n": 0,
+        "percent": null,
+        "ci95": null
+      },
+      "full_after_loss": {
+        "success": 0,
+        "n": 0,
+        "percent": null,
+        "ci95": null
+      }
+    },
+    "run": "final-sides",
+    "seconds_wall": 255.75023910000164,
+    "hashes": {
+      "audit.json": "2b99d519ed398042624e47f3ff05e6d87463c0bc68807cdcb00547ee7afb07d8",
+      "run.json": "afc33aab47443eb1d3a7dd458eefcc2e26090d230590f1cd68566acbf5772f4a",
+      "episodes.jsonl": "78652187db5557557f8181def264ac3c93b4b0a5508103a372af581c493e5761",
+      "result.json": "1e5114a6e122b1f669c69f398ef081979d9136fc1468ab3bc90f87395e79cf4f",
+      "policy.json": "e6beb4ce5632e57d43366495e5b9cf8ee860a41c088ded2426ec7d4f110c1aba",
+      "tracks.json": "9f2b2765b0aac6de7921f1d746eb2e48f66aad94979a2ff2c7132d29c59d8518"
+    },
+    "metrics": {
+      "reset_xy_drift_mm": {
+        "min": 9e-05,
+        "p50": 0.00175,
+        "p90": 4.74046,
+        "p95": 4.744,
+        "p99": 5.50041,
+        "max": 5.51464
+      },
+      "vision_ms": {
+        "min": 43.613,
+        "p50": 80.05715,
+        "p90": 107.6142,
+        "p95": 111.41635,
+        "p99": 116.70203,
+        "max": 166.2018
+      },
+      "policy_ms": {
+        "min": 53.1679,
+        "p50": 78.91755,
+        "p90": 96.5014,
+        "p95": 102.94733,
+        "p99": 107.10716,
+        "max": 113.4672
+      },
+      "target_mm": {
+        "min": 0.00872,
+        "p50": 0.09457,
+        "p90": 0.1544,
+        "p95": 0.16429,
+        "p99": 0.17686,
+        "max": 0.24711
+      },
+      "rabbit_mm": {
+        "min": 0.00695,
+        "p50": 0.15569,
+        "p90": 0.45007,
+        "p95": 0.56082,
+        "p99": 0.81491,
+        "max": 1.98954
+      },
+      "grasp_angle_deg": {
+        "min": 0.00093,
+        "p50": 0.21706,
+        "p90": 0.6688,
+        "p95": 0.88868,
+        "p99": 1.33227,
+        "max": 4.28285
+      },
+      "search_grasp_force_n": {
+        "min": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      },
+      "search_3d_motion_mm": {
+        "min": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "p99": 0.00676,
+        "max": 57.09809
+      },
+      "home_measured_delta_deg": {
+        "min": 0.0218,
+        "p50": 0.022,
+        "p90": 0.02405,
+        "p95": 0.02505,
+        "p99": 0.08905,
+        "max": 0.4878
+      },
+      "home_max_error_deg": {
+        "min": 1.97997,
+        "p50": 1.98016,
+        "p90": 1.98024,
+        "p95": 1.98027,
+        "p99": 1.98033,
+        "max": 1.98045
+      },
+      "continuous_lift_s": {
+        "min": 4.13333,
+        "p50": 4.53333,
+        "p90": 4.63333,
+        "p95": 4.66667,
+        "p99": 4.73333,
+        "max": 4.76667
+      },
+      "sim_seconds": {
+        "min": 24.7,
+        "p50": 24.7,
+        "p90": 24.7,
+        "p95": 24.7,
+        "p99": 24.76667,
+        "max": 24.8
+      },
+      "achieved_height_mm": {
+        "min": 47.95,
+        "p50": 58.205,
+        "p90": 67.73,
+        "p95": 70.775,
+        "p99": 77.495,
+        "max": 79.24
+      },
+      "distance_mm": {
+        "min": 0.138,
+        "p50": 2.351,
+        "p90": 5.944,
+        "p95": 6.94075,
+        "p99": 8.2356,
+        "max": 8.575
+      },
+      "margin_mm": {
+        "min": -0.368,
+        "p50": 5.855,
+        "p90": 7.013,
+        "p95": 7.242,
+        "p99": 7.6584,
+        "max": 7.724
+      },
+      "wall_sec": {
+        "min": 0.79204,
+        "p50": 0.99206,
+        "p90": 1.1214,
+        "p95": 1.14268,
+        "p99": 1.2727,
+        "max": 1.42472
+      },
+      "success_distance_mm": {
+        "min": 0.138,
+        "p50": 2.351,
+        "p90": 5.944,
+        "p95": 6.94075,
+        "p99": 8.2356,
+        "max": 8.575
+      }
+    },
+    "independent_of_open_angle": {
+      "free_stable": 256,
+      "touch": 256,
+      "full": 255,
+      "lift_and_touch": 256,
+      "lift_and_full": 255
+    }
+  },
+  "supports": [
+    {
+      "side": 0,
+      "template": {
+        "source": "rest",
+        "quat": [
+          0.7827087640762329,
+          -0.5628934502601624,
+          -0.19045279920101166,
+          -0.18505577743053436
+        ],
+        "group": 0,
+        "height_mm": 33.5646,
+        "normal": [
+          0.5064715429461192,
+          -0.8106745282046937,
+          0.2937573582157128
+        ]
+      },
+      "result": {
+        "n": 64,
+        "contact": 64,
+        "lift": 64,
+        "release": 64,
+        "settled": 64,
+        "success": 64,
+        "full": 64,
+        "outcomes": {
+          "full": 64
+        },
+        "rates": {
+          "contact": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "lift": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "release": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "settled": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "success": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "full": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          }
+        },
+        "detected": {
+          "success": 64,
+          "n": 64,
+          "percent": 100.0,
+          "ci95": [
+            94.338,
+            100
+          ]
+        },
+        "scanned": 64,
+        "yolo_confirmed": 64,
+        "yolo_retry": 1,
+        "nonfirst_object_view": 55,
+        "latency_ms": {
+          "min": 114.7879,
+          "p50": 162.6074,
+          "p90": 196.78699,
+          "p95": 202.92088,
+          "p99": 221.22006,
+          "max": 228.9271
+        },
+        "sim_seconds": {
+          "min": 24.7,
+          "p50": 24.7,
+          "p90": 24.7,
+          "p95": 24.7,
+          "p99": 24.72467,
+          "max": 24.76667
+        },
+        "yolo_first_station": 18,
+        "yolo_after_first": 46,
+        "success_late_detection": {
+          "success": 46,
+          "n": 46,
+          "percent": 100.0,
+          "ci95": [
+            92.293,
+            100
+          ]
+        },
+        "full_late_detection": {
+          "success": 46,
+          "n": 46,
+          "percent": 100.0,
+          "ci95": [
+            92.293,
+            100
+          ]
+        },
+        "feedback": {
+          "returned": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "success_and_return": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "full_and_return": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "first_success": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "home_max_error_deg": {
+            "min": 1.98001,
+            "p50": 1.98014,
+            "p90": 1.98022,
+            "p95": 1.98024,
+            "p99": 1.98026,
+            "max": 1.98026
+          },
+          "retried": 0,
+          "recovered": {
+            "success": 0,
+            "n": 0,
+            "percent": null,
+            "ci95": null
+          },
+          "forced_attempts": 0,
+          "actual_losses": 0,
+          "recovered_after_loss": {
+            "success": 0,
+            "n": 0,
+            "percent": null,
+            "ci95": null
+          },
+          "full_after_loss": {
+            "success": 0,
+            "n": 0,
+            "percent": null,
+            "ci95": null
+          }
+        }
+      }
+    },
+    {
+      "side": 1,
+      "template": {
+        "source": "feedback1/dev-003001",
+        "tick": 796,
+        "group": 1,
+        "quat": [
+          0.31409749388694763,
+          -0.6155397295951843,
+          -0.05475158616900444,
+          0.7207329273223877
+        ],
+        "sha256": "968005c421d978b1a9a43875e2a351be4471b5cfcfaa0eea5568f580f7657aa9",
+        "height_mm": 34.9157,
+        "normal": [
+          -0.8528847595177405,
+          -0.4656014761704119,
+          0.23622627366637253
+        ]
+      },
+      "result": {
+        "n": 64,
+        "contact": 64,
+        "lift": 64,
+        "release": 64,
+        "settled": 64,
+        "success": 64,
+        "full": 64,
+        "outcomes": {
+          "full": 64
+        },
+        "rates": {
+          "contact": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "lift": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "release": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "settled": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "success": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "full": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          }
+        },
+        "detected": {
+          "success": 64,
+          "n": 64,
+          "percent": 100.0,
+          "ci95": [
+            94.338,
+            100
+          ]
+        },
+        "scanned": 64,
+        "yolo_confirmed": 64,
+        "yolo_retry": 0,
+        "nonfirst_object_view": 61,
+        "latency_ms": {
+          "min": 109.5953,
+          "p50": 157.64465,
+          "p90": 194.5671,
+          "p95": 198.37952,
+          "p99": 207.10871,
+          "max": 210.5933
+        },
+        "sim_seconds": {
+          "min": 24.7,
+          "p50": 24.7,
+          "p90": 24.7,
+          "p95": 24.7,
+          "p99": 24.76667,
+          "max": 24.76667
+        },
+        "yolo_first_station": 11,
+        "yolo_after_first": 53,
+        "success_late_detection": {
+          "success": 53,
+          "n": 53,
+          "percent": 100.0,
+          "ci95": [
+            93.242,
+            100
+          ]
+        },
+        "full_late_detection": {
+          "success": 53,
+          "n": 53,
+          "percent": 100.0,
+          "ci95": [
+            93.242,
+            100
+          ]
+        },
+        "feedback": {
+          "returned": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "success_and_return": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "full_and_return": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "first_success": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "home_max_error_deg": {
+            "min": 1.98004,
+            "p50": 1.98016,
+            "p90": 1.98027,
+            "p95": 1.9803,
+            "p99": 1.98033,
+            "max": 1.98034
+          },
+          "retried": 0,
+          "recovered": {
+            "success": 0,
+            "n": 0,
+            "percent": null,
+            "ci95": null
+          },
+          "forced_attempts": 0,
+          "actual_losses": 0,
+          "recovered_after_loss": {
+            "success": 0,
+            "n": 0,
+            "percent": null,
+            "ci95": null
+          },
+          "full_after_loss": {
+            "success": 0,
+            "n": 0,
+            "percent": null,
+            "ci95": null
+          }
+        }
+      }
+    },
+    {
+      "side": 2,
+      "template": {
+        "source": "feedback1/dev-003018",
+        "tick": 796,
+        "group": 2,
+        "quat": [
+          0.5866125822067261,
+          -0.6633186340332031,
+          0.1364717334508896,
+          0.44415047764778137
+        ],
+        "sha256": "c9c2223a494d1c942f894c7f6cd8181ae041477e8511bb64d1802a5e66649e84",
+        "height_mm": 38.5164,
+        "normal": [
+          -0.7493385637537144,
+          -0.6569940682436256,
+          0.08276781478455897
+        ]
+      },
+      "result": {
+        "n": 64,
+        "contact": 64,
+        "lift": 64,
+        "release": 64,
+        "settled": 64,
+        "success": 64,
+        "full": 64,
+        "outcomes": {
+          "full": 64
+        },
+        "rates": {
+          "contact": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "lift": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "release": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "settled": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "success": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "full": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          }
+        },
+        "detected": {
+          "success": 64,
+          "n": 64,
+          "percent": 100.0,
+          "ci95": [
+            94.338,
+            100
+          ]
+        },
+        "scanned": 64,
+        "yolo_confirmed": 64,
+        "yolo_retry": 0,
+        "nonfirst_object_view": 57,
+        "latency_ms": {
+          "min": 114.1531,
+          "p50": 158.56565,
+          "p90": 181.26027,
+          "p95": 188.69564,
+          "p99": 212.07627,
+          "max": 212.1525
+        },
+        "sim_seconds": {
+          "min": 24.7,
+          "p50": 24.7,
+          "p90": 24.7,
+          "p95": 24.7,
+          "p99": 24.737,
+          "max": 24.8
+        },
+        "yolo_first_station": 11,
+        "yolo_after_first": 53,
+        "success_late_detection": {
+          "success": 53,
+          "n": 53,
+          "percent": 100.0,
+          "ci95": [
+            93.242,
+            100
+          ]
+        },
+        "full_late_detection": {
+          "success": 53,
+          "n": 53,
+          "percent": 100.0,
+          "ci95": [
+            93.242,
+            100
+          ]
+        },
+        "feedback": {
+          "returned": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "success_and_return": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "full_and_return": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "first_success": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "home_max_error_deg": {
+            "min": 1.97997,
+            "p50": 1.98017,
+            "p90": 1.98024,
+            "p95": 1.98026,
+            "p99": 1.98032,
+            "max": 1.98036
+          },
+          "retried": 0,
+          "recovered": {
+            "success": 0,
+            "n": 0,
+            "percent": null,
+            "ci95": null
+          },
+          "forced_attempts": 0,
+          "actual_losses": 0,
+          "recovered_after_loss": {
+            "success": 0,
+            "n": 0,
+            "percent": null,
+            "ci95": null
+          },
+          "full_after_loss": {
+            "success": 0,
+            "n": 0,
+            "percent": null,
+            "ci95": null
+          }
+        }
+      }
+    },
+    {
+      "side": 3,
+      "template": {
+        "source": "key2base/dev_base-001088",
+        "tick": 453,
+        "group": 2,
+        "quat": [
+          0.7208548188209534,
+          -0.4009566009044647,
+          0.5573415160179138,
+          -0.09472448378801346
+        ],
+        "sha256": "dccc07c59760bedd54962890c2f8d9d33890a618dfecabead62a1de6053a78c8",
+        "height_mm": 39.4811,
+        "normal": [
+          -0.7275637053834577,
+          -0.6836506619427831,
+          0.05720862726798748
+        ]
+      },
+      "result": {
+        "n": 64,
+        "contact": 64,
+        "lift": 64,
+        "release": 64,
+        "settled": 64,
+        "success": 64,
+        "full": 63,
+        "outcomes": {
+          "full": 63,
+          "partial": 1
+        },
+        "rates": {
+          "contact": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "lift": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "release": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "settled": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "success": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "full": {
+            "success": 63,
+            "n": 64,
+            "percent": 98.438,
+            "ci95": [
+              91.666,
+              99.724
+            ]
+          }
+        },
+        "detected": {
+          "success": 64,
+          "n": 64,
+          "percent": 100.0,
+          "ci95": [
+            94.338,
+            100
+          ]
+        },
+        "scanned": 64,
+        "yolo_confirmed": 64,
+        "yolo_retry": 0,
+        "nonfirst_object_view": 62,
+        "latency_ms": {
+          "min": 110.6361,
+          "p50": 162.5322,
+          "p90": 193.21385,
+          "p95": 200.55995,
+          "p99": 211.67803,
+          "max": 216.4036
+        },
+        "sim_seconds": {
+          "min": 24.7,
+          "p50": 24.7,
+          "p90": 24.7,
+          "p95": 24.7,
+          "p99": 24.72467,
+          "max": 24.76667
+        },
+        "yolo_first_station": 5,
+        "yolo_after_first": 59,
+        "success_late_detection": {
+          "success": 59,
+          "n": 59,
+          "percent": 100.0,
+          "ci95": [
+            93.887,
+            100
+          ]
+        },
+        "full_late_detection": {
+          "success": 58,
+          "n": 59,
+          "percent": 98.305,
+          "ci95": [
+            91.004,
+            99.7
+          ]
+        },
+        "feedback": {
+          "returned": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "success_and_return": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "full_and_return": {
+            "success": 63,
+            "n": 64,
+            "percent": 98.438,
+            "ci95": [
+              91.666,
+              99.724
+            ]
+          },
+          "first_success": {
+            "success": 64,
+            "n": 64,
+            "percent": 100.0,
+            "ci95": [
+              94.338,
+              100
+            ]
+          },
+          "home_max_error_deg": {
+            "min": 1.97999,
+            "p50": 1.98016,
+            "p90": 1.98023,
+            "p95": 1.98027,
+            "p99": 1.98034,
+            "max": 1.98045
+          },
+          "retried": 0,
+          "recovered": {
+            "success": 0,
+            "n": 0,
+            "percent": null,
+            "ci95": null
+          },
+          "forced_attempts": 0,
+          "actual_losses": 0,
+          "recovered_after_loss": {
+            "success": 0,
+            "n": 0,
+            "percent": null,
+            "ci95": null
+          },
+          "full_after_loss": {
+            "success": 0,
+            "n": 0,
+            "percent": null,
+            "ci95": null
+          }
+        }
+      }
+    }
+  ],
+  "report_sha256": "0a95844cce6ea1757a3392c15883c262adada0b5eb7e51c9fd7e391c66c7efb9"
+}

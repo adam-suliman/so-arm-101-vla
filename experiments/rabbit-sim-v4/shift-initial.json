@@ -1,0 +1,39 @@
+{
+  "groups": {
+    "tempo-slots-final-field": {
+      "n": 256,
+      "scanned": 256,
+      "completion": 256,
+      "full": 255,
+      "moved": 0,
+      "end_gt1": 0,
+      "end_gt5": 0,
+      "peak_mm": 0.0,
+      "pad_contacts": 0,
+      "outside": 0,
+      "moved_success": 0,
+      "clean_completed": 256,
+      "clean_full": 255,
+      "source": "82fd1076e73c148e7e0e484f03dc654ce51b0c86cca0a4deb17b665df4544e0a"
+    },
+    "tempo-slots-final-edge": {
+      "n": 96,
+      "scanned": 96,
+      "completion": 94,
+      "full": 80,
+      "moved": 10,
+      "end_gt1": 9,
+      "end_gt5": 8,
+      "peak_mm": 40.589932004933665,
+      "pad_contacts": 0,
+      "outside": 2,
+      "moved_success": 10,
+      "clean_completed": 84,
+      "clean_full": 75,
+      "source": "dd913157a6854b90033bd7d77838208f4d87c7d89ae225409d25ff15dde069d3"
+    }
+  },
+  "csv": "6318b0f90f1dc5c9092891940179a1bb6df3c02039a4d0319a2e1aec8a00de8c",
+  "source": "2ebc3af67a5a515132a5ff5d1db01871ceba9025e652762b7dfac556aba5ccea",
+  "rule": "At any tick of initial search or bridge, center of axis-aligned XY bounds of the actual convex hull changed by >1 mm relative to its settled starting position. Outside at handoff uses 0.1mm tolerance. Both clean counts use all scenes as the denominator. Descriptive secondary analysis."
+}

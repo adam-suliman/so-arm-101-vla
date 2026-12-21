@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "sets": {
+    "sides_train": {
+      "n": 512,
+      "sha256": "85b671f9366b962f1b6631e611a13d67bac72ca03018f60dcac3d82372fddcb3"
+    },
+    "sides_dev": {
+      "n": 128,
+      "sha256": "76ec1101b6a7d1a12b53507056d5f680e58a7e4909a832489647baa3d11d090e"
+    },
+    "sides_test": {
+      "n": 256,
+      "sha256": "77e7e45d1474ff79e682d3976868773f1ef5ba6ceb438156b10b4032985c121b"
+    },
+    "sides_demo": {
+      "n": 24,
+      "sha256": "1f1154381d9f708d44d5dbb3be6e23bdc6dfea0cc7c9c1a1308bbf06999179c6"
+    }
+  },
+  "template_sha256": "cbcf50753903f43932dd981c150152a5131076b47a188d15f2cb3847ec6c2054",
+  "initial_surface": "same mat, same plot size as random, clearance 38 mm, uniform relative yaw",
+  "criterion": "same physical score, feedback with at most one retry",
+  "included_in_primary": false
+}

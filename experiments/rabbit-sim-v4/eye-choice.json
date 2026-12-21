@@ -1,0 +1,182 @@
+{
+  "entries": [
+    {
+      "name": "eye-dev1",
+      "options": {
+        "checkpoint": "eye1",
+        "plugin": "simv4_eye",
+        "weights": "f840b7d839654975f9c5e46a4520818b95dbf8bcd114f6ab659cca09fef2d9ad",
+        "model": "f7af1339f0dc1e220db1c7e03805526514fcb38ac1aa7fb58b96c7558eedc6d8",
+        "sources": "308fb001d0abf44a295a1341d21a17ae93b970f07ff2470ccce5ebbad150f3e3"
+      },
+      "summary": {
+        "n": 64,
+        "contact": 62,
+        "lift": 62,
+        "release": 62,
+        "settled": 62,
+        "success": 62,
+        "full": 58,
+        "outcomes": {
+          "full": 58,
+          "partial": 4,
+          "no_contact": 2
+        },
+        "retried": 2,
+        "recovered": 0,
+        "actual_losses": 0,
+        "returned": 64,
+        "first_success": 62,
+        "recovered_after_forced": 0,
+        "completed": 62,
+        "completed_full": 58,
+        "hashes": "16c0a2de2a47be890f88781ef30f6b663a46865415e61e1921a6dfe00cc72155",
+        "logs": "aa9aa1058a2d1f71d22e20d05023fc9994506e8e204d7fd077891fb4a93c5219",
+        "tracks": "f3c135982d181816aa4b5af1bcac7667c1e52b3d5a2e41519656bf1ec73aaad2",
+        "verified_frames": 594,
+        "errors": {},
+        "policy_ms": {
+          "min": 32.8369,
+          "p50": 38.7707,
+          "p90": 42.07685,
+          "p95": 42.94292,
+          "p99": 94.05985,
+          "max": 186.2682
+        },
+        "interval95": [
+          89.303,
+          99.139
+        ]
+      },
+      "rank": [
+        62,
+        58,
+        62
+      ],
+      "sha": "20217ffb9c1e69aedee60d0719867c7a27da7c9db2db788cc6cee80fbbdb8108",
+      "strict_ci": [
+        81.017,
+        95.632
+      ]
+    },
+    {
+      "name": "eye-dev2",
+      "options": {
+        "checkpoint": "eye2",
+        "plugin": "simv4_eye",
+        "weights": "0f38cb583190342910dc5714a383ef2c6a2e71fd811126714e4941a54b955682",
+        "model": "3acb98ae2ace166d2f46f9f84f8fc1c82f97b5c18d45f315c17b7d49ceafa3c6",
+        "sources": "336e6821c5c960fa0469a45056b058f4a6cc4982f6cae2c3f248d1042f185262"
+      },
+      "summary": {
+        "n": 64,
+        "contact": 62,
+        "lift": 62,
+        "release": 62,
+        "settled": 62,
+        "success": 62,
+        "full": 59,
+        "outcomes": {
+          "full": 59,
+          "partial": 3,
+          "no_contact": 2
+        },
+        "retried": 2,
+        "recovered": 0,
+        "actual_losses": 0,
+        "returned": 64,
+        "first_success": 62,
+        "recovered_after_forced": 0,
+        "completed": 62,
+        "completed_full": 59,
+        "hashes": "795aeef75554da894eabe19b12e0aa75ae744df5b322ae72a0831bb4a1c0ad48",
+        "logs": "0d64e6d2e4d580d30bba9d7ffa44b0c75d9ee3a67cb043c6ce5eedfbbe0ace29",
+        "tracks": "b4ee31345b60bde171fe140a6f522a2d520ea3fa219c35318e2577c28db07c7d",
+        "verified_frames": 594,
+        "errors": {},
+        "policy_ms": {
+          "min": 34.4088,
+          "p50": 38.41525,
+          "p90": 42.8294,
+          "p95": 43.29523,
+          "p99": 96.03988,
+          "max": 186.3321
+        },
+        "interval95": [
+          89.303,
+          99.139
+        ]
+      },
+      "rank": [
+        62,
+        59,
+        62
+      ],
+      "sha": "472edc0f8334feb60a6c6ddc3a7cc25972b81fee2abef13613de25aa40d6e3f8",
+      "strict_ci": [
+        82.98,
+        96.617
+      ]
+    }
+  ],
+  "chosen": {
+    "name": "eye-dev2",
+    "options": {
+      "checkpoint": "eye2",
+      "plugin": "simv4_eye",
+      "weights": "0f38cb583190342910dc5714a383ef2c6a2e71fd811126714e4941a54b955682",
+      "model": "3acb98ae2ace166d2f46f9f84f8fc1c82f97b5c18d45f315c17b7d49ceafa3c6",
+      "sources": "336e6821c5c960fa0469a45056b058f4a6cc4982f6cae2c3f248d1042f185262"
+    },
+    "summary": {
+      "n": 64,
+      "contact": 62,
+      "lift": 62,
+      "release": 62,
+      "settled": 62,
+      "success": 62,
+      "full": 59,
+      "outcomes": {
+        "full": 59,
+        "partial": 3,
+        "no_contact": 2
+      },
+      "retried": 2,
+      "recovered": 0,
+      "actual_losses": 0,
+      "returned": 64,
+      "first_success": 62,
+      "recovered_after_forced": 0,
+      "completed": 62,
+      "completed_full": 59,
+      "hashes": "795aeef75554da894eabe19b12e0aa75ae744df5b322ae72a0831bb4a1c0ad48",
+      "logs": "0d64e6d2e4d580d30bba9d7ffa44b0c75d9ee3a67cb043c6ce5eedfbbe0ace29",
+      "tracks": "b4ee31345b60bde171fe140a6f522a2d520ea3fa219c35318e2577c28db07c7d",
+      "verified_frames": 594,
+      "errors": {},
+      "policy_ms": {
+        "min": 34.4088,
+        "p50": 38.41525,
+        "p90": 42.8294,
+        "p95": 43.29523,
+        "p99": 96.03988,
+        "max": 186.3321
+      },
+      "interval95": [
+        89.303,
+        99.139
+      ]
+    },
+    "rank": [
+      62,
+      59,
+      62
+    ],
+    "sha": "472edc0f8334feb60a6c6ddc3a7cc25972b81fee2abef13613de25aa40d6e3f8",
+    "strict_ci": [
+      82.98,
+      96.617
+    ]
+  },
+  "registration": "7a96ee9126789f8791a86454fcd54c5ddd424c162ea44c6419f955905adfdc88"
+}

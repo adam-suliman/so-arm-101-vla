@@ -1,0 +1,44 @@
+[
+  {
+    "path": "flora-rabbit-real-20261210-181038-15ep-all-usable.zip",
+    "sha256": "4b355f16a51e0229cf6d1407867b2c7aea90a79511977428a7321bfd3494401e",
+    "size": 17557260,
+    "sessions": [
+      "flora-rabbit-real-20261210-181038"
+    ]
+  },
+  {
+    "path": "flora-rabbit-real-20261210-inframe-10-of-12-usable.zip",
+    "sha256": "80ce53f193d5c0553a226f0dec8cb07a2936fcafe62bcc8fc075b7c0052854bc",
+    "size": 18884497,
+    "sessions": [
+      "flora-rabbit-real-20261210-172646"
+    ]
+  },
+  {
+    "path": "flora-rabbit-real-20261210-inframe-14-of-14-usable.zip",
+    "sha256": "729cae74e3991715db37d13e6cf0b932d2fd104126baedb23e179f7367e911ae",
+    "size": 18386785,
+    "sessions": [
+      "flora-rabbit-real-20261210-174000"
+    ]
+  },
+  {
+    "path": "flora-rabbit-real-20261210-inframe-15-of-15-usable.zip",
+    "sha256": "566b9cf01bf21cbd3d96dced880c109eaa86a93219925203eff8943742757667",
+    "size": 23770534,
+    "sessions": [
+      "flora-rabbit-real-20261210-175755"
+    ]
+  },
+  {
+    "path": "flora-rabbit-real-20261210-inframe-26-of-29ep-usable.zip",
+    "sha256": "a061fb9efef51e6c0b40eda02698e7b5b44ad3cb620ffd5d906662235f1f4c70",
+    "size": 74454326,
+    "sessions": [
+      "flora-rabbit-real-20261210-161842",
+      "flora-rabbit-real-20261210-163202",
+      "flora-rabbit-real-20261210-164438"
+    ]
+  }
+]

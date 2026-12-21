@@ -1,0 +1,1275 @@
+{
+  "checked": 116,
+  "recomputed": 111,
+  "rejected": 5,
+  "series": {
+    "so101_val_base": {
+      "files": {
+        "pi_val-000000": {
+          "outcome": "no_contact",
+          "track_sha256": "df0bc712dbeb81cad84cc85f53b3f8630002be5139f90af46071922ef330bbcc",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "pi_val-000001": {
+          "outcome": "no_lift",
+          "track_sha256": "2c371555c49f236bf290d1b793494d288d5c9a8b0efd9a5dfdc2a69496eb3603",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "pi_val-000002": {
+          "outcome": "no_lift",
+          "track_sha256": "efed00c7f12ef5767de0d4b13f6eca2c134fa4f41571ccb9e4ad6d0a1a955341",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "pi_val-000003": {
+          "outcome": "no_contact",
+          "track_sha256": "cc3d77da113c551f0ee891687ccbf72f14384e1063ef6faab6daa773368b1cd8",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "pi_val-000004": {
+          "outcome": "no_contact",
+          "track_sha256": "31879ea0121e0271ce25fe2a20da1cfa625500c062851e0ed14ef36975bceaf6",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        }
+      },
+      "source": {
+        "input": "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/fixed-val-base.npz",
+        "sha256": "fa29779630f5f03909ae7510423c7821e167e481aca2f63d68f3b17f4517cf47"
+      },
+      "start_sha256": "adbd6511ec17309df995a728c09fdbc3a0261db20ca32122af6e34481e8155c3",
+      "rows_sha256": "3af67ed7c7d96701399474d6b0607b60de46a9784af4bd13f8a7108a4cbc9b45",
+      "result_sha256": "d9f995192d10e930c51a1a06dac0a83c537584db3f2e40b52aa22792cbddbd2e",
+      "outcomes": {
+        "no_contact": 3,
+        "no_lift": 2
+      },
+      "memory": {
+        "run": "so101_val_base",
+        "utc": "2026-12-19T23:17:48Z",
+        "finished": "2026-12-19T23:17:52Z",
+        "elapsed_s": 3.547,
+        "command": [
+          ".cache/policy-env/Scripts/python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/simv4_physx.py",
+          "--mode",
+          "external",
+          "--split",
+          "pi_val",
+          "--count",
+          "5",
+          "--vision",
+          "wrist",
+          "--save-tracks",
+          "--run",
+          "so101_val_base",
+          "--predictions",
+          "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/fixed-val-base.npz"
+        ],
+        "budget_before": {
+          "ram": 13017,
+          "disk": 211242,
+          "commit": 4705,
+          "limit": 39745,
+          "vram": 5843,
+          "gpu_used": 6102,
+          "gpu_pct": 2
+        },
+        "min_observed_commit_mib": 3025,
+        "peak_observed_private_tree_mib": 411.6,
+        "result": {
+          "n": 5,
+          "contact": 2,
+          "lift": 0,
+          "release": 0,
+          "settled": 0,
+          "success": 0,
+          "full": 0,
+          "outcomes": {
+            "no_contact": 3,
+            "no_lift": 2
+          },
+          "wall": 1.5601729999907548
+        },
+        "log_sha256": "630085e7f080b9e7ecd46e8f5a4b01c4ce7bc507f0c64c4e04f1f4acfa415112",
+        "result_sha256": "d9f995192d10e930c51a1a06dac0a83c537584db3f2e40b52aa22792cbddbd2e"
+      }
+    },
+    "so101_val_adapted": {
+      "files": {
+        "pi_val-000000": {
+          "outcome": "no_contact",
+          "track_sha256": "83032107db90afd76f1964af9ab33f8156b34d5a1a0fe2ffecf6554b7497d955",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "pi_val-000001": {
+          "outcome": "no_contact",
+          "track_sha256": "bc3fbf89b6c0c90395383108f13dab155e31f7c86b484cac6d1ced82f36bbf2d",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "pi_val-000002": {
+          "outcome": "partial",
+          "track_sha256": "c385c55670e4394143c0a39fc51383a7d338494dcd7e9e569c83dfc47d8b6ba3",
+          "overlap_mm2": 1889.31,
+          "steps": 453
+        },
+        "pi_val-000003": {
+          "outcome": "no_contact",
+          "track_sha256": "cd3cddec43dbed28f351c3307453bb647d854da6f17b7a700da11f7e31a6da66",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "pi_val-000004": {
+          "outcome": "no_contact",
+          "track_sha256": "1802d17e9fd840ef5603138e0b141ad2a151f3115292fa0adaf9d53824bb3ae0",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        }
+      },
+      "source": {
+        "input": "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/fixed-val-adapted.npz",
+        "sha256": "a3d6699b1509e595594f75ad186191a12067530cc585aea0d420d0b21e87f518"
+      },
+      "start_sha256": "adbd6511ec17309df995a728c09fdbc3a0261db20ca32122af6e34481e8155c3",
+      "rows_sha256": "81209b19a7726937a92c2f82e594745189e5eff7ed3ada8e94a20a40f1b2e09c",
+      "result_sha256": "56fba19fec89eadee38525cf9bc4e30adf1de6eb076b327b91794fd242f2fcc9",
+      "outcomes": {
+        "no_contact": 4,
+        "partial": 1
+      },
+      "memory": {
+        "run": "so101_val_adapted",
+        "utc": "2026-12-19T23:17:56Z",
+        "finished": "2026-12-19T23:17:59Z",
+        "elapsed_s": 3.625,
+        "command": [
+          ".cache/policy-env/Scripts/python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/simv4_physx.py",
+          "--mode",
+          "external",
+          "--split",
+          "pi_val",
+          "--count",
+          "5",
+          "--vision",
+          "wrist",
+          "--save-tracks",
+          "--run",
+          "so101_val_adapted",
+          "--predictions",
+          "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/fixed-val-adapted.npz"
+        ],
+        "budget_before": {
+          "ram": 12015,
+          "disk": 211241,
+          "commit": 3461,
+          "limit": 39745,
+          "vram": 5509,
+          "gpu_used": 6436,
+          "gpu_pct": 0
+        },
+        "min_observed_commit_mib": 3013,
+        "peak_observed_private_tree_mib": 416.1,
+        "result": {
+          "n": 5,
+          "contact": 1,
+          "lift": 1,
+          "release": 1,
+          "settled": 4,
+          "success": 1,
+          "full": 0,
+          "outcomes": {
+            "no_contact": 4,
+            "partial": 1
+          },
+          "wall": 1.5063223000033759
+        },
+        "log_sha256": "a8b3b1a0539136db1e272882bc28372111ab66d98517167bc89f16aa512d791c",
+        "result_sha256": "56fba19fec89eadee38525cf9bc4e30adf1de6eb076b327b91794fd242f2fcc9"
+      }
+    },
+    "so101_val_readout": {
+      "files": {
+        "pi_val-000000": {
+          "outcome": "partial",
+          "track_sha256": "9f01c08bb6865444d10121016d6db4354049d433e92789f509433811043399fe",
+          "overlap_mm2": 1780.95,
+          "steps": 453
+        },
+        "pi_val-000001": {
+          "outcome": "full",
+          "track_sha256": "2c012a5327fdde612b228a2be6672afa4ed86593ceb212309e0aad046b6d6a09",
+          "overlap_mm2": 2137.83,
+          "steps": 453
+        },
+        "pi_val-000002": {
+          "outcome": "full",
+          "track_sha256": "d51ada657ef70859ce2f25bd79a59111f4bcc7aba6bdea9a4752d33678d3efa0",
+          "overlap_mm2": 2137.8,
+          "steps": 453
+        },
+        "pi_val-000003": {
+          "outcome": "no_lift",
+          "track_sha256": "fa0944636a58bf9cb35cad99b914ef6cdce8c1740f4e5aa39d3aaa4f9c64b2ec",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "pi_val-000004": {
+          "outcome": "no_lift",
+          "track_sha256": "042e65933481dcd49ac875e7d519913279feb6692416ab27f1e6688477e0e52d",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        }
+      },
+      "source": {
+        "input": "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/fixed-val-readout.npz",
+        "sha256": "a70c2fd4f977f56f7034bbeae4951b6ee3e70b18b058c61addb179e35e76f98a"
+      },
+      "start_sha256": "adbd6511ec17309df995a728c09fdbc3a0261db20ca32122af6e34481e8155c3",
+      "rows_sha256": "95eb9333e706f84b6d16d78001cb15de15a2783f26d65a1ffbb0350a8f348ca0",
+      "result_sha256": "feb4cac61d85135cd1ca1d2699058c4281dcb986c4ee7ac22fa9ef2c3ad1c087",
+      "outcomes": {
+        "partial": 1,
+        "full": 2,
+        "no_lift": 2
+      },
+      "memory": {
+        "run": "so101_val_readout",
+        "utc": "2026-12-19T23:17:59Z",
+        "finished": "2026-12-19T23:18:03Z",
+        "elapsed_s": 3.875,
+        "command": [
+          ".cache/policy-env/Scripts/python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/simv4_physx.py",
+          "--mode",
+          "external",
+          "--split",
+          "pi_val",
+          "--count",
+          "5",
+          "--vision",
+          "wrist",
+          "--save-tracks",
+          "--run",
+          "so101_val_readout",
+          "--predictions",
+          "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/fixed-val-readout.npz"
+        ],
+        "budget_before": {
+          "ram": 12006,
+          "disk": 211240,
+          "commit": 3453,
+          "limit": 39745,
+          "vram": 5509,
+          "gpu_used": 6436,
+          "gpu_pct": 0
+        },
+        "min_observed_commit_mib": 2777,
+        "peak_observed_private_tree_mib": 408.1,
+        "result": {
+          "n": 5,
+          "contact": 5,
+          "lift": 3,
+          "release": 3,
+          "settled": 5,
+          "success": 3,
+          "full": 2,
+          "outcomes": {
+            "partial": 1,
+            "full": 2,
+            "no_lift": 2
+          },
+          "wall": 1.6654171999980463
+        },
+        "log_sha256": "150e47a7bc7a5d15be0e9ddc3371d41d26541bb22f63cc02d685b3497da81e54",
+        "result_sha256": "feb4cac61d85135cd1ca1d2699058c4281dcb986c4ee7ac22fa9ef2c3ad1c087"
+      }
+    },
+    "so101_val_hybrid": {
+      "files": {
+        "pi_val-000000": {
+          "outcome": "full",
+          "track_sha256": "1b37bffed9ef0190694c140c08fae889121737974107fc02736a33b65adf377a",
+          "overlap_mm2": 2137.82,
+          "steps": 453
+        },
+        "pi_val-000001": {
+          "outcome": "full",
+          "track_sha256": "775de03567c607a048db39be2fd11a9a31604c165c0be988c509b4f538f040e2",
+          "overlap_mm2": 2137.82,
+          "steps": 453
+        },
+        "pi_val-000002": {
+          "outcome": "full",
+          "track_sha256": "f9d93cb1c97941d8246d4a6f280d1d8a6235910bc7356c66dc563b140d392ec1",
+          "overlap_mm2": 2137.83,
+          "steps": 453
+        },
+        "pi_val-000003": {
+          "outcome": "full",
+          "track_sha256": "3f78030e71a872b13f586bcde21368cea923e959673774cc1daf351bac052028",
+          "overlap_mm2": 2137.79,
+          "steps": 453
+        },
+        "pi_val-000004": {
+          "outcome": "full",
+          "track_sha256": "7fa36d89f6b90b908337022419fa175bf40eb174b1ec5ddb643cf945f41df871",
+          "overlap_mm2": 2137.79,
+          "steps": 453
+        }
+      },
+      "source": {
+        "input": "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/spatial/fixed-val-hybrid.npz",
+        "sha256": "c1ab5b829ecb3124a9b2b2c66aadc447dc724c2addfbda780fa1f2fff631bf7e"
+      },
+      "start_sha256": "adbd6511ec17309df995a728c09fdbc3a0261db20ca32122af6e34481e8155c3",
+      "rows_sha256": "86353d081f85a2de78fd84298122781d3b214f481a91133ba66605dc05c1ba62",
+      "result_sha256": "56a983801afc3dd51b518094ca9bcc6d527e341420f702ae1ac4d156cf0309c0",
+      "outcomes": {
+        "full": 5
+      },
+      "memory": {
+        "run": "so101_val_hybrid",
+        "utc": "2026-12-19T23:18:03Z",
+        "finished": "2026-12-19T23:18:07Z",
+        "elapsed_s": 4.062,
+        "command": [
+          ".cache/policy-env/Scripts/python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/simv4_physx.py",
+          "--mode",
+          "external",
+          "--split",
+          "pi_val",
+          "--count",
+          "5",
+          "--vision",
+          "wrist",
+          "--save-tracks",
+          "--run",
+          "so101_val_hybrid",
+          "--predictions",
+          "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/spatial/fixed-val-hybrid.npz"
+        ],
+        "budget_before": {
+          "ram": 11768,
+          "disk": 211239,
+          "commit": 3204,
+          "limit": 39745,
+          "vram": 5509,
+          "gpu_used": 6436,
+          "gpu_pct": 42
+        },
+        "min_observed_commit_mib": 2730,
+        "peak_observed_private_tree_mib": 409.2,
+        "result": {
+          "n": 5,
+          "contact": 5,
+          "lift": 5,
+          "release": 5,
+          "settled": 5,
+          "success": 5,
+          "full": 5,
+          "outcomes": {
+            "full": 5
+          },
+          "wall": 1.927023399999598
+        },
+        "log_sha256": "e3fdcaae007f8c5a05daa6b10f6f082aba15c85821f38c18d8436316a48a09e0",
+        "result_sha256": "56a983801afc3dd51b518094ca9bcc6d527e341420f702ae1ac4d156cf0309c0"
+      }
+    },
+    "sect-so101-base": {
+      "files": {
+        "sector-000000": {
+          "outcome": "unreachable",
+          "rejected": "Target outside USD"
+        },
+        "sector-000001": {
+          "outcome": "no_contact",
+          "track_sha256": "87be974dd1137960a677008cdd9294b0fe20e6b186dcedf7ff4975dc6119bb3d",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000002": {
+          "outcome": "no_lift",
+          "track_sha256": "d2dcbb7bed9f2c0c879cb42dee785a76688f26037daae56027bbea98be243034",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000003": {
+          "outcome": "no_lift",
+          "track_sha256": "0e147dc2d154c86866c06e5d7c9617fd45f29dfeb797fbdd016b1f9cfaba37ed",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000004": {
+          "outcome": "unreachable",
+          "rejected": "Target outside USD"
+        },
+        "sector-000005": {
+          "outcome": "no_lift",
+          "track_sha256": "d528002aa85008530d59af74492a03f147d57666443424eace64a0004998b0a7",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000006": {
+          "outcome": "no_lift",
+          "track_sha256": "7de463576683c6554f63f6e2bf20153981d3fb5e1d7008604502be642739f4f8",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000007": {
+          "outcome": "no_lift",
+          "track_sha256": "409f6b250fd4d0a18241cbab1246a4dc9bc4f79e54c93dc2a7ffa381054cf458",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000008": {
+          "outcome": "no_contact",
+          "track_sha256": "8171d6d52ea751031eb9508ea855ac725da5d224a96e62a9d0fe2a918044dda1",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000009": {
+          "outcome": "no_lift",
+          "track_sha256": "8ad75050017adf388dc67457cde33baa17d523d0b739e05738a2dce31a2ad2d2",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000010": {
+          "outcome": "no_lift",
+          "track_sha256": "4d52056145ef32c24d2bb1b2d0d68cfc5ac5ffa2ab25fa06584eb51a58a1a908",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000011": {
+          "outcome": "no_lift",
+          "track_sha256": "3c780d36113624e9f619fecdfc5d80bbef59b7b6a8718f6c019a46c2d21a10f1",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000012": {
+          "outcome": "no_lift",
+          "track_sha256": "8ab68f1c83b3393c74734c278d71dd8b915030dde3055405fd9d3c1f2d593724",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000013": {
+          "outcome": "unreachable",
+          "rejected": "Target outside USD"
+        },
+        "sector-000014": {
+          "outcome": "no_lift",
+          "track_sha256": "d3d62d467b768731efeb1333380b8d2963a6648df1b997d712c6a7265a43f8db",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000015": {
+          "outcome": "no_lift",
+          "track_sha256": "e60a599f465bdf896ed1bf0a132d0ac1db7920576e1484f405532ac3aa12512e",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000016": {
+          "outcome": "no_lift",
+          "track_sha256": "12bd18a312fc53184d3e390a12a46be500358d47e13da093c371ab7855d75f02",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000017": {
+          "outcome": "no_lift",
+          "track_sha256": "52142974e4a757d19ea54cac296746bc5564f66e254f800afd1763b7662b77fa",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000018": {
+          "outcome": "no_lift",
+          "track_sha256": "d282045b1f8739acc2f943f979f9072df3d87a45b109065b1cd14ff673a3c15d",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000019": {
+          "outcome": "no_lift",
+          "track_sha256": "53fab00d81223c1322b414239322ac99273163bbfba841d3c99b260017961556",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000020": {
+          "outcome": "no_lift",
+          "track_sha256": "e4a4b052932a86687eead74e742329bed07645be74bc3710b35f4f33d717d3d7",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000021": {
+          "outcome": "unreachable",
+          "rejected": "Target outside USD"
+        },
+        "sector-000022": {
+          "outcome": "no_lift",
+          "track_sha256": "c1e3cfed6210f2178b7302a4a77ba76a3abc65df9e4c8fe0a442f504cba9a184",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000023": {
+          "outcome": "no_lift",
+          "track_sha256": "30883786e95e99c41f23dc536d813df2dddbe77640442f3a2b090b0539c059db",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        }
+      },
+      "source": {
+        "input": "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/sector24-base.npz",
+        "sha256": "671fef36d395d107ea26f5749a1c0993805f874ea21a554205cc482b7e0ea1f0"
+      },
+      "start_sha256": "f4c84ab1cad8d3f9d4c3b82e2cf8771a1593b0437f944d7a48b6893be69d6835",
+      "rows_sha256": "7ba617f8cc74e618ae0d3c29139ee9810cc10bdf12ac13c0859c3a2a7af7032a",
+      "result_sha256": "a2aa5a4cc5cc6ee90f960f2b3277e507e5aba9a30523e31ed6feabfd89852b99",
+      "outcomes": {
+        "unreachable": 4,
+        "no_contact": 2,
+        "no_lift": 18
+      },
+      "memory": {
+        "run": "sect-so101-base",
+        "utc": "2026-12-19T23:27:41Z",
+        "finished": "2026-12-19T23:27:52Z",
+        "elapsed_s": 11.484,
+        "command": [
+          ".cache/policy-env/Scripts/python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/simv4_physx.py",
+          "--mode",
+          "external",
+          "--split",
+          "sector",
+          "--count",
+          "24",
+          "--vision",
+          "wrist",
+          "--save-tracks",
+          "--run",
+          "sect-so101-base",
+          "--predictions",
+          "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/sector24-base.npz"
+        ],
+        "budget_before": {
+          "ram": 13569,
+          "disk": 242768,
+          "commit": 6170,
+          "limit": 39739,
+          "vram": 6841,
+          "gpu_used": 5104,
+          "gpu_pct": 0,
+          "samples": [
+            6368,
+            6180,
+            6169,
+            6218,
+            6170
+          ]
+        },
+        "min_observed_commit_mib": 2810,
+        "peak_observed_private_tree_mib": 411.9,
+        "result": {
+          "n": 24,
+          "contact": 18,
+          "lift": 0,
+          "release": 0,
+          "settled": 0,
+          "success": 0,
+          "full": 0,
+          "outcomes": {
+            "unreachable": 4,
+            "no_contact": 2,
+            "no_lift": 18
+          },
+          "wall": 8.546567299999879
+        },
+        "log_sha256": "12185f66900739ae8cdf5641fb1c30c8ea0003985f1729b710065b30c96cdeee",
+        "result_sha256": "a2aa5a4cc5cc6ee90f960f2b3277e507e5aba9a30523e31ed6feabfd89852b99"
+      }
+    },
+    "sect-so101-adapted": {
+      "files": {
+        "sector-000000": {
+          "outcome": "no_contact",
+          "track_sha256": "1707ad7579826377c0be90a6d3c210495595f1a5d5930db4cd68d64574252062",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000001": {
+          "outcome": "no_contact",
+          "track_sha256": "f527061e4295f64964faa46b81817dbf8e51b2ed1835ea50cce01c6d160c2769",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000002": {
+          "outcome": "no_contact",
+          "track_sha256": "eed096d8b52a40212a04a3f2ab64b7f96d4a144a59840a553d8c8de2e0a47189",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000003": {
+          "outcome": "no_contact",
+          "track_sha256": "f255a6b83ae772e4df41c0bf15ae54e415910d1a1bde7a0498fc9ed397fd2f53",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000004": {
+          "outcome": "no_contact",
+          "track_sha256": "bb5869a8d16fb13ba113d2af3c0913a8bdb2fee8c260501ac5fb15d8e96d308a",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000005": {
+          "outcome": "no_contact",
+          "track_sha256": "cc948e7bf0ba999b4ce5ff317829ef3f2c722cb2dd3d31c2d6f612c8c0cd5125",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000006": {
+          "outcome": "no_contact",
+          "track_sha256": "5fafc66fc5dc34e42c0ab2d66911933b5df20ebe64dd563d0d8d372a47a1e924",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000007": {
+          "outcome": "no_contact",
+          "track_sha256": "513bac1299cdcb42405ae1044c5aac6a2a7c7dd1dec90f2091d8310abadff045",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000008": {
+          "outcome": "unreachable",
+          "rejected": "Target outside USD"
+        },
+        "sector-000009": {
+          "outcome": "partial",
+          "track_sha256": "5752e47c2289a5f6bf0f4dd55588aeb0cecd4927b76db6415de02c218ac5167a",
+          "overlap_mm2": 1926.12,
+          "steps": 453
+        },
+        "sector-000010": {
+          "outcome": "no_contact",
+          "track_sha256": "543bfd96a3a891cfec949d7fc41477444501dfcc56fd3ff58df9170ae68a0a28",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000011": {
+          "outcome": "no_contact",
+          "track_sha256": "29bd978fad4f979009f3b88d3e023769225331beb69e76a8ee6d5349246b2bc5",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000012": {
+          "outcome": "no_lift",
+          "track_sha256": "a074a6e492ca27654e4c1717ae4b862a65c544de03f0028b3689c85729d02b5a",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000013": {
+          "outcome": "no_contact",
+          "track_sha256": "0277ec98ea8c6590048292e1f918105da7b5391f2698a724d15955d60f2f57a9",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000014": {
+          "outcome": "no_contact",
+          "track_sha256": "036acc93ee31230cade14b5771ad1ee084dd0f3ee5350f7a2316d8266cd0e771",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000015": {
+          "outcome": "no_contact",
+          "track_sha256": "5845f2f560fd1c829818262016ddaa95ae9c47ac4a936751316146144ec3377a",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000016": {
+          "outcome": "no_contact",
+          "track_sha256": "8444c4d4446f5269d63e903b2444a478b8df60bb260566361b504f0dc19efa7c",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000017": {
+          "outcome": "no_contact",
+          "track_sha256": "8d1d3f0a350e91b0de42b4f355f5685c161b6a83329ab11f787723cc03115c88",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000018": {
+          "outcome": "no_contact",
+          "track_sha256": "b5689f6db132fbb861d07d2323ed984dc027eb542d6470506807482f0aba41f5",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000019": {
+          "outcome": "no_lift",
+          "track_sha256": "8da863b3eae9a80099465478eefaca2d5ca07411ccacd58a5726745e69f0e05d",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000020": {
+          "outcome": "no_contact",
+          "track_sha256": "34b0ff0b9d4528ac887cb4bd6c4798c89c4b7eea7824d08804596f576b2f8a5b",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000021": {
+          "outcome": "no_lift",
+          "track_sha256": "bf5b0cd6f10d61fab2e3fb79b97c39923fdd33e7490ea62bcc9a06cef440e0b4",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000022": {
+          "outcome": "no_contact",
+          "track_sha256": "b106de92c96078f72de57880c47f8be49b0a6d67e8f952bf4943a0f598400464",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000023": {
+          "outcome": "no_contact",
+          "track_sha256": "4cfd0143162bdd9d0b4aae40bf760c9779e742c00b881c959280af944d6b8a48",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        }
+      },
+      "source": {
+        "input": "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/sector24-adapted.npz",
+        "sha256": "33bd6cf95eab02d580245c2f1ff63232fe45dedcae075dff1f3e7cd20c9490de"
+      },
+      "start_sha256": "f4c84ab1cad8d3f9d4c3b82e2cf8771a1593b0437f944d7a48b6893be69d6835",
+      "rows_sha256": "b205a0956e160600425708b3236367ad078bc7f58f6dd61945a7d8e97c3a0b2b",
+      "result_sha256": "6589eae470971009e1fb8c0fd4ddd71a463c3e89ce4f5346ed15f69eee0c8b03",
+      "outcomes": {
+        "no_contact": 19,
+        "unreachable": 1,
+        "partial": 1,
+        "no_lift": 3
+      },
+      "memory": {
+        "run": "sect-so101-adapted",
+        "utc": "2026-12-19T23:27:53Z",
+        "finished": "2026-12-19T23:28:03Z",
+        "elapsed_s": 9.407,
+        "command": [
+          ".cache/policy-env/Scripts/python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/simv4_physx.py",
+          "--mode",
+          "external",
+          "--split",
+          "sector",
+          "--count",
+          "24",
+          "--vision",
+          "wrist",
+          "--save-tracks",
+          "--run",
+          "sect-so101-adapted",
+          "--predictions",
+          "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/sector24-adapted.npz"
+        ],
+        "budget_before": {
+          "ram": 11991,
+          "disk": 242749,
+          "commit": 3065,
+          "limit": 39739,
+          "vram": 5574,
+          "gpu_used": 6371,
+          "gpu_pct": 0,
+          "samples": [
+            3130,
+            3002,
+            2965,
+            2996,
+            3065
+          ]
+        },
+        "min_observed_commit_mib": 3065,
+        "peak_observed_private_tree_mib": 410.7,
+        "result": {
+          "n": 24,
+          "contact": 4,
+          "lift": 1,
+          "release": 1,
+          "settled": 23,
+          "success": 1,
+          "full": 0,
+          "outcomes": {
+            "no_contact": 19,
+            "unreachable": 1,
+            "partial": 1,
+            "no_lift": 3
+          },
+          "wall": 7.181338399997912
+        },
+        "log_sha256": "4928bacaaf8b07c889b1abb9c0eeb6e66a0e850b0e99ef61479ca31a2c44c599",
+        "result_sha256": "6589eae470971009e1fb8c0fd4ddd71a463c3e89ce4f5346ed15f69eee0c8b03"
+      }
+    },
+    "sect-so101-readout": {
+      "files": {
+        "sector-000000": {
+          "outcome": "no_lift",
+          "track_sha256": "5d9893b6309ff015ddddbcd8a0f825288ae292b3b6c74a539b18f9728ad0355e",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000001": {
+          "outcome": "no_contact",
+          "track_sha256": "bc0527d3d455c84d8ef08c913f5a8387733d863c4eb5594cd36aa154cd71d6e9",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000002": {
+          "outcome": "partial",
+          "track_sha256": "39f5fcf0e51b1b79963c5a0b04660e153e7d2072dc582c3dd1edf9f8d6c77ef4",
+          "overlap_mm2": 2057.64,
+          "steps": 453
+        },
+        "sector-000003": {
+          "outcome": "partial",
+          "track_sha256": "b991306aa474cb2864000279ad7c4587666bf22ecd6cc71af3d3c89838606d84",
+          "overlap_mm2": 1916.9,
+          "steps": 453
+        },
+        "sector-000004": {
+          "outcome": "partial",
+          "track_sha256": "a5ef015bda2b1a337e83f410a698d67eeacaf57f488cb06ba8db7e8af765346f",
+          "overlap_mm2": 2124.04,
+          "steps": 453
+        },
+        "sector-000005": {
+          "outcome": "partial",
+          "track_sha256": "a6af553dcd022a7cd4b2766107f9b3cde43f1b92675edc9ca7da2f90d650e70e",
+          "overlap_mm2": 2121.23,
+          "steps": 453
+        },
+        "sector-000006": {
+          "outcome": "partial",
+          "track_sha256": "0269bf5605a1e997425bf8a5262908542a65050086620fd7ca126e81ffd379d1",
+          "overlap_mm2": 1963.69,
+          "steps": 453
+        },
+        "sector-000007": {
+          "outcome": "partial",
+          "track_sha256": "908873952795788f35fcadc7f61f6f2c023819e51bb15b11ad068742ce897597",
+          "overlap_mm2": 2129.41,
+          "steps": 453
+        },
+        "sector-000008": {
+          "outcome": "full",
+          "track_sha256": "43fdc76fb0659ff53e8f480dd6abf218e5aa76561c977096ed06d98e9e77ca58",
+          "overlap_mm2": 2137.82,
+          "steps": 453
+        },
+        "sector-000009": {
+          "outcome": "full",
+          "track_sha256": "a892bad8712a7396d8cf39c22cf0e4582d8ca0711e18ca19be1ec68a3ab3d894",
+          "overlap_mm2": 2137.81,
+          "steps": 453
+        },
+        "sector-000010": {
+          "outcome": "full",
+          "track_sha256": "9407991d38561faede1a7b79b4d4e515d6455dc17b78de1d1b727eb7af3745c4",
+          "overlap_mm2": 2137.83,
+          "steps": 453
+        },
+        "sector-000011": {
+          "outcome": "no_lift",
+          "track_sha256": "cbfa264585129160e0258054e5925144b75ab71a8e7e18a84e360ae66344f19c",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000012": {
+          "outcome": "partial",
+          "track_sha256": "e6ad1c1ff72142146fb138ef002dd7cef085bab3c367210596f3981ef270d6aa",
+          "overlap_mm2": 2063.18,
+          "steps": 453
+        },
+        "sector-000013": {
+          "outcome": "partial",
+          "track_sha256": "62186c84ebdefb26aa152fb3da67b9013257cc3e778692d1614ff7ca201e7a88",
+          "overlap_mm2": 1668.42,
+          "steps": 453
+        },
+        "sector-000014": {
+          "outcome": "no_lift",
+          "track_sha256": "d40a190956b787f8bac32ddf2321cda4e42e09a41c30ecf3e7fa07fa865e3c2d",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000015": {
+          "outcome": "no_lift",
+          "track_sha256": "e7624a8c97da278242bac3319bba9201a78ead1ee83d72a04cbe07ba1eeaeee9",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000016": {
+          "outcome": "no_lift",
+          "track_sha256": "aa8606a4bccde349fd50002fa681a6d7af983cd75984c3e90cc6e77c42baeb1b",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000017": {
+          "outcome": "full",
+          "track_sha256": "899896b9d7b1db7e09a6c19cd21190fcf96d64ea66aa57e52de1c5111b1cb593",
+          "overlap_mm2": 2137.83,
+          "steps": 453
+        },
+        "sector-000018": {
+          "outcome": "partial",
+          "track_sha256": "53ea370bb227736b3b547ff068a20be142b47f178d4978f67287581a545563a7",
+          "overlap_mm2": 1905.48,
+          "steps": 453
+        },
+        "sector-000019": {
+          "outcome": "no_lift",
+          "track_sha256": "156b67dd3f796fecbbd34757d8b6d5825bfc9c689398bf3ec799f5aa616242f8",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        },
+        "sector-000020": {
+          "outcome": "partial",
+          "track_sha256": "5b29b399320099269916d5ab2ff24e9e16efb71868f11374e65e3db1f300de18",
+          "overlap_mm2": 1975.85,
+          "steps": 453
+        },
+        "sector-000021": {
+          "outcome": "partial",
+          "track_sha256": "6e3683be536bfe4a154d8c5b158c6bbaa76c764e62e49aded5f3401dcc1b7f51",
+          "overlap_mm2": 1984.75,
+          "steps": 453
+        },
+        "sector-000022": {
+          "outcome": "partial",
+          "track_sha256": "483d24dcbf111ef72df3e820a8b6460ecdf854d18e9776d5b3d0246cd1891316",
+          "overlap_mm2": 2062.08,
+          "steps": 453
+        },
+        "sector-000023": {
+          "outcome": "no_lift",
+          "track_sha256": "2c737ca6db83382be0a1339d165071e886f8bcc9ba01e955ae808d7002f374e3",
+          "overlap_mm2": 0.0,
+          "steps": 453
+        }
+      },
+      "source": {
+        "input": "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/sector24-readout.npz",
+        "sha256": "61dab7083555579fe1776d9cf06abeb696b5e40b82280eec4018a715e3db5c9b"
+      },
+      "start_sha256": "f4c84ab1cad8d3f9d4c3b82e2cf8771a1593b0437f944d7a48b6893be69d6835",
+      "rows_sha256": "8bc1577795fc755cd37bd4a3742d70b3af115311887386ba3eca75c4c60c8cb7",
+      "result_sha256": "4cfa8ec061c5d0de7051a29f133feb199809a9ddd2fdb93d35f8ca1b657b5c1f",
+      "outcomes": {
+        "no_lift": 7,
+        "no_contact": 1,
+        "partial": 12,
+        "full": 4
+      },
+      "memory": {
+        "run": "sect-so101-readout",
+        "utc": "2026-12-19T23:28:04Z",
+        "finished": "2026-12-19T23:28:13Z",
+        "elapsed_s": 9.75,
+        "command": [
+          ".cache/policy-env/Scripts/python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/simv4_physx.py",
+          "--mode",
+          "external",
+          "--split",
+          "sector",
+          "--count",
+          "24",
+          "--vision",
+          "wrist",
+          "--save-tracks",
+          "--run",
+          "sect-so101-readout",
+          "--predictions",
+          "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/sector24-readout.npz"
+        ],
+        "budget_before": {
+          "ram": 14015,
+          "disk": 242748,
+          "commit": 6801,
+          "limit": 39739,
+          "vram": 6849,
+          "gpu_used": 5096,
+          "gpu_pct": 5,
+          "samples": [
+            6574,
+            6596,
+            6596,
+            6612,
+            6801
+          ]
+        },
+        "min_observed_commit_mib": 6219,
+        "peak_observed_private_tree_mib": 417.5,
+        "result": {
+          "n": 24,
+          "contact": 23,
+          "lift": 16,
+          "release": 16,
+          "settled": 24,
+          "success": 16,
+          "full": 4,
+          "outcomes": {
+            "no_lift": 7,
+            "no_contact": 1,
+            "partial": 12,
+            "full": 4
+          },
+          "wall": 7.616827799996827
+        },
+        "log_sha256": "b91a22be4f38aecd7ac98f5ee1daac9fbf9d61cd249dcbf7b2ebdd6828f528ea",
+        "result_sha256": "4cfa8ec061c5d0de7051a29f133feb199809a9ddd2fdb93d35f8ca1b657b5c1f"
+      }
+    },
+    "sect-so101-hybrid": {
+      "files": {
+        "sector-000000": {
+          "outcome": "partial",
+          "track_sha256": "f97beaa25ff21b9cddb6ca865d69b21335827d2e92693dcb61809a80635866c5",
+          "overlap_mm2": 2083.06,
+          "steps": 453
+        },
+        "sector-000001": {
+          "outcome": "full",
+          "track_sha256": "b87cc2bc6cde9b5927a91127faa2c78fe71417b9119c6e3916606afe5951a00d",
+          "overlap_mm2": 2137.83,
+          "steps": 453
+        },
+        "sector-000002": {
+          "outcome": "partial",
+          "track_sha256": "c7bf6b73a5200ad8a5974901b9560dde3ac94df1284971d1ce0036006918e385",
+          "overlap_mm2": 2109.42,
+          "steps": 453
+        },
+        "sector-000003": {
+          "outcome": "full",
+          "track_sha256": "24bc698d414229a93e9c3e3b74eb54536dbb9bc861819c24e49558f61747a2ae",
+          "overlap_mm2": 2137.81,
+          "steps": 453
+        },
+        "sector-000004": {
+          "outcome": "partial",
+          "track_sha256": "68b5574f3871261715a13c3f2b28f3bb020b761a6bd6d5b7250ef4af0afff5ce",
+          "overlap_mm2": 2135.49,
+          "steps": 453
+        },
+        "sector-000005": {
+          "outcome": "full",
+          "track_sha256": "334509390eab8d0341ee29c0abe028eab135577e5ff6728cad8264f74defd442",
+          "overlap_mm2": 2137.84,
+          "steps": 453
+        },
+        "sector-000006": {
+          "outcome": "partial",
+          "track_sha256": "1513ec24ba9d64e913fb01d246bbc7ac316b319f63c4a9698d4e7f86faabbb59",
+          "overlap_mm2": 2137.8,
+          "steps": 453
+        },
+        "sector-000007": {
+          "outcome": "full",
+          "track_sha256": "623dbf8e6f0df6ec9c6d21782cd16738bc70eb0e54fbc40501f703e4c82a0dbf",
+          "overlap_mm2": 2137.86,
+          "steps": 453
+        },
+        "sector-000008": {
+          "outcome": "full",
+          "track_sha256": "aaf5c1d40551a443708cb7ff11517f7e2ee3c69ce3ead74f48330596ca4c00bf",
+          "overlap_mm2": 2137.78,
+          "steps": 453
+        },
+        "sector-000009": {
+          "outcome": "full",
+          "track_sha256": "ef2b8f683a8438e9060cfb3ca1442d6d5865e9b905514283c3afdc04abbd8017",
+          "overlap_mm2": 2137.81,
+          "steps": 453
+        },
+        "sector-000010": {
+          "outcome": "full",
+          "track_sha256": "8024933122bb39529b68800da912e224277fb3c96960799f59c6c6700cb73940",
+          "overlap_mm2": 2137.79,
+          "steps": 453
+        },
+        "sector-000011": {
+          "outcome": "full",
+          "track_sha256": "eeb3d14366a0ef9844b1364cd98b10f7dca73f23e1c504d63a822cc86e5d1708",
+          "overlap_mm2": 2137.82,
+          "steps": 453
+        },
+        "sector-000012": {
+          "outcome": "full",
+          "track_sha256": "83d80e02e1e4330f6ff34424788129d4ebe707cbdc066281028cfebc9065d78f",
+          "overlap_mm2": 2137.85,
+          "steps": 453
+        },
+        "sector-000013": {
+          "outcome": "full",
+          "track_sha256": "552605b0a8ac149d90cccd64b54474d90a76347e4755dcefe671d785064d4b71",
+          "overlap_mm2": 2137.77,
+          "steps": 453
+        },
+        "sector-000014": {
+          "outcome": "full",
+          "track_sha256": "4427e4dc9365e438bea1c32f5be2430e9fb106262e8638370a87b4f3804eabaf",
+          "overlap_mm2": 2137.78,
+          "steps": 453
+        },
+        "sector-000015": {
+          "outcome": "full",
+          "track_sha256": "0dba977c82e2c7aac72ea47df993ac18b7107d939efe05bf6166b2bb2995ba6c",
+          "overlap_mm2": 2137.8,
+          "steps": 453
+        },
+        "sector-000016": {
+          "outcome": "full",
+          "track_sha256": "f406b5e20ff5c7571fc628a9dbbb9a7ab05c639b0d05c261a543518dede75f48",
+          "overlap_mm2": 2137.87,
+          "steps": 453
+        },
+        "sector-000017": {
+          "outcome": "full",
+          "track_sha256": "07649798320bebaeaeeaebfe8cff234ed844b3169b07735c33ad25981112f2a1",
+          "overlap_mm2": 2137.81,
+          "steps": 453
+        },
+        "sector-000018": {
+          "outcome": "full",
+          "track_sha256": "1070a6e860d7b1b063554e4260a08eeae4013adcfe48f14f2ecb3d35eaa7ac85",
+          "overlap_mm2": 2137.84,
+          "steps": 453
+        },
+        "sector-000019": {
+          "outcome": "partial",
+          "track_sha256": "16160a78552049a9d321215b116c8d76803b90ba6b8aca8edc43df575d01c191",
+          "overlap_mm2": 2083.46,
+          "steps": 453
+        },
+        "sector-000020": {
+          "outcome": "partial",
+          "track_sha256": "f47aea36ab931d11c7211d964d2dae6c9db75f0964e5f5b2d8595794f642e2e4",
+          "overlap_mm2": 2121.83,
+          "steps": 453
+        },
+        "sector-000021": {
+          "outcome": "partial",
+          "track_sha256": "0829065f38368e03bc9249170e1302066310fc6bc46f52cdb3bba426c99389e2",
+          "overlap_mm2": 2036.61,
+          "steps": 453
+        },
+        "sector-000022": {
+          "outcome": "partial",
+          "track_sha256": "6d09bfce85334715b033c9e19970f4ada8daf9c7b3f664ac9b4003fcfa144fce",
+          "overlap_mm2": 2136.47,
+          "steps": 453
+        },
+        "sector-000023": {
+          "outcome": "partial",
+          "track_sha256": "1bf7b9204ddc082fced386887122365036f4571ab6dd6de0a49d21766739b11d",
+          "overlap_mm2": 2037.62,
+          "steps": 453
+        }
+      },
+      "source": {
+        "input": "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/spatial/sector24.npz",
+        "sha256": "54e417fe71b328bbddfdcacceb807c36843ca6865360447adbb3fdf5b129ba3a"
+      },
+      "start_sha256": "f4c84ab1cad8d3f9d4c3b82e2cf8771a1593b0437f944d7a48b6893be69d6835",
+      "rows_sha256": "753c589cbf954eaa4afb994effd55d88c091bf6061d693bc6ea6f4f68ef42672",
+      "result_sha256": "0f7fefb709f28dd60508fba955dd71945eb1fc86124d11a48b85deb2fc819127",
+      "outcomes": {
+        "partial": 9,
+        "full": 15
+      },
+      "memory": {
+        "run": "sect-so101-hybrid",
+        "utc": "2026-12-19T23:28:14Z",
+        "finished": "2026-12-19T23:28:25Z",
+        "elapsed_s": 10.828,
+        "command": [
+          ".cache/policy-env/Scripts/python.exe",
+          "-B",
+          "-X",
+          "utf8",
+          "scripts/simv4_physx.py",
+          "--mode",
+          "external",
+          "--split",
+          "sector",
+          "--count",
+          "24",
+          "--vision",
+          "wrist",
+          "--save-tracks",
+          "--run",
+          "sect-so101-hybrid",
+          "--predictions",
+          "outputs/rabbit-sim-v4-pi/so101/sim-key-t3/spatial/sector24.npz"
+        ],
+        "budget_before": {
+          "ram": 14659,
+          "disk": 242752,
+          "commit": 7973,
+          "limit": 39739,
+          "vram": 6978,
+          "gpu_used": 4967,
+          "gpu_pct": 1,
+          "samples": [
+            7976,
+            7965,
+            7929,
+            7924,
+            7973
+          ]
+        },
+        "min_observed_commit_mib": 5622,
+        "peak_observed_private_tree_mib": 417.3,
+        "result": {
+          "n": 24,
+          "contact": 24,
+          "lift": 24,
+          "release": 24,
+          "settled": 24,
+          "success": 24,
+          "full": 15,
+          "outcomes": {
+            "partial": 9,
+            "full": 15
+          },
+          "wall": 8.652648700008285
+        },
+        "log_sha256": "f7ffe9681e3ba750b2989d0da613e37e7984aec40578b23dea5edbfc262eb7cc",
+        "result_sha256": "0f7fefb709f28dd60508fba955dd71945eb1fc86124d11a48b85deb2fc819127"
+      }
+    }
+  }
+}

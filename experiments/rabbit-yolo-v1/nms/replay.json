@@ -1,0 +1,47 @@
+[
+  {
+    "uid": "flora-rabbit-real-20261210-181038:5",
+    "split": "test",
+    "name": "rabbit-181038-e05",
+    "weights_sha256": "8f67ab26b9763494a98584e57d5078bfb8fe2c7524bc1857e12360a444bd0a8f",
+    "variant": "rgb",
+    "threshold": 0.7,
+    "frames": 431,
+    "fps": 30,
+    "duration_s": 14.367,
+    "with_detection": 315,
+    "multiple": 0,
+    "p50_ms": 9.748,
+    "p95_ms": 11.194,
+    "video": ".cache/rabbit-review/raw/flora-rabbit-real-20261210-181038/videos/observation.images.wrist/chunk-000/file-000.mp4",
+    "video_start": 1330,
+    "checked_frames": [
+      0,
+      48,
+      99
+    ]
+  },
+  {
+    "uid": "flora-rabbit-real-20261210-161842:0",
+    "split": "test",
+    "name": "rabbit-161842-e00",
+    "weights_sha256": "8f67ab26b9763494a98584e57d5078bfb8fe2c7524bc1857e12360a444bd0a8f",
+    "variant": "rgb",
+    "threshold": 0.7,
+    "frames": 683,
+    "fps": 30,
+    "duration_s": 22.767,
+    "with_detection": 321,
+    "multiple": 1,
+    "p50_ms": 9.578,
+    "p95_ms": 10.941,
+    "video": ".cache/rabbit-review/raw/flora-rabbit-real-20261210-161842/videos/observation.images.wrist/chunk-000/file-000.mp4",
+    "video_start": 0,
+    "checked_frames": [
+      237,
+      333,
+      576,
+      648
+    ]
+  }
+]

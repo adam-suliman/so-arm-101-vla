@@ -1,0 +1,423 @@
+{
+  "schema": "key4-start-distance-v1",
+  "files": {
+    "experiments/rabbit-sim-v4/results-primary.json": "13e1440752eaf1fa9f226e43edef56a23887a12ca91a6c8947ad921c6d6e01dd",
+    "scripts/simv4_novelty.py": "2d4b9c583382f1a9ab37960f436ebc23bec4ef09c157b8bdbd5f4dbbe40fb8d2",
+    "outputs/rabbit-sim-v4/keyset4/train-scenes.json": "08f9fba5998666fe35dac5956eda37893ec4ba4d23ec542db1344fca5c87047f",
+    "outputs/rabbit-sim-v4/keyset4/val-scenes.json": "ff52977369be5e0e0b2d865817dd088112fe7bc25138af849a9bef0ea89c66f1",
+    "outputs/rabbit-sim-v4/final-random/run.json": "4d7fbcdd92657e413200656d264dd8b49192fb829d89155db4319d89cf7cc681",
+    "outputs/rabbit-sim-v4/final-random/audit.json": "36e3abbafd48335ef491c131b6a29ceb8ea942e0014d9f754fddcc979c51baf0",
+    "outputs/rabbit-sim-v4/final-random/episodes.jsonl": "09cff5bcd056f2a4264098527623646685c761f037e5caa7391f78274cd57b2e",
+    "outputs/rabbit-sim-v4/final-anywhere/run.json": "e8cef6cafd96e752d4c2f59a44c9433fd9818838d9f03c0dbceccfdfa3d1b254",
+    "outputs/rabbit-sim-v4/final-anywhere/audit.json": "eef5b30a9ea77712cb7fdc8510d0df609ac472d789410098f7caba9e5a09c974",
+    "outputs/rabbit-sim-v4/final-anywhere/episodes.jsonl": "2239d49fcce33ebffdb3aa00b7f92c712357327bedc00e578dff96abd355df93",
+    "outputs/rabbit-sim-v4/final-fixed/run.json": "cc762c2838d99eb18aa572347a645fd02768d29957a716b8033a54fe2ee30ce4",
+    "outputs/rabbit-sim-v4/final-fixed/audit.json": "4a12973ecdcb35d3be25b364186d56ce18d92bef0f0e685c388dff7f53b17568",
+    "outputs/rabbit-sim-v4/final-fixed/episodes.jsonl": "d73ba81a487ddf54f803277201111d787a8cddf02ad407fc85f8772b11fceb2d",
+    "outputs/rabbit-sim-v4/final-edge/run.json": "ae970ee3fa1648f9454a1f7327eae8027ac088d1dcd4cb71b4576cb3db547ede",
+    "outputs/rabbit-sim-v4/final-edge/audit.json": "9be5249892ee08e807976b67f2410ac5a05df989a21f77b0c4484177bf60584e",
+    "outputs/rabbit-sim-v4/final-edge/episodes.jsonl": "c2c578706a9528328a097426347d2dc99f5b40a4bf980951d287670c2a02ad0a",
+    "outputs/rabbit-sim-v4/final-flush/run.json": "10522a530a986725fc73eea94fa5097a236cc673d8e085ffa90b3e0458811f78",
+    "outputs/rabbit-sim-v4/final-flush/audit.json": "a2b8d4dbe44aea460028c1026b2e7fcaca711ec377b8a2058119a4bcd743e9c9",
+    "outputs/rabbit-sim-v4/final-flush/episodes.jsonl": "23ddee29af024f39df079e9d6f26263f160d55b13c09b37d2e7238debcc0d4e5",
+    "outputs/rabbit-sim-v4/final-near/run.json": "01c140d990a131164a051995d863e0844af22fe30fba25e8098ea79d25bb6bf4",
+    "outputs/rabbit-sim-v4/final-near/audit.json": "a7e79247310069ef10488680b078643ef646c60ae4ec54ceaa1a68f2f99dc1d9",
+    "outputs/rabbit-sim-v4/final-near/episodes.jsonl": "2f46bd439e53df4574a0cec49b6876ad27e6cfce5f81d646c199869db4b27132",
+    "outputs/rabbit-sim-v4/final-loop/run.json": "03b7516f69b88b194be8d26fab4df24000b1027a6b95fd32ff4cb2974c328457",
+    "outputs/rabbit-sim-v4/final-loop/audit.json": "8d72c341994c4dccadac05c87afea8447682b94128d36bc8ccce78209b9bc835",
+    "outputs/rabbit-sim-v4/final-loop/episodes.jsonl": "aecbf55032df3e35ca15985bbfdaf688f2391aef2c95c1d24d8d4f0f3ed1a6d2",
+    "outputs/rabbit-sim-v4/final-slip/run.json": "72dc1621c2ca745564e2c672f233d54f05a2a33a23c5e5c09a6444eb487f1ddd",
+    "outputs/rabbit-sim-v4/final-slip/audit.json": "bd9323c2fe6f69634d8e65d92b645611d33de7c221e623df51c367afedab0168",
+    "outputs/rabbit-sim-v4/final-slip/episodes.jsonl": "652f2fde3ec27ea096ff0ce820366cdd443e80f0594cecc61724135a20f86b17"
+  },
+  "train": 9272,
+  "validation": 640,
+  "unique_train_seeds": 9272,
+  "unique_validation_seeds": 640,
+  "independent_test_seeds": 1504,
+  "seed_overlap": 0,
+  "definition": "For each test case minimize max(rabbit XY distance, target XY distance) over individual training rows, in mm. No yaw, height, settling, images or joint data. Positions are requested start centres before settling. Descriptive post-hoc analysis. Distance subgroups are nested, never pooled.",
+  "all": {
+    "mm_min_p25_p50_p75_p95_max": [
+      1.7228,
+      11.8253,
+      15.0506,
+      18.2095,
+      25.0289,
+      42.6011
+    ],
+    "exact": 0,
+    "bands": {
+      "all": {
+        "n": 1504,
+        "success": 1501,
+        "full": 1492
+      },
+      "within_5": {
+        "n": 16,
+        "success": 16,
+        "full": 15
+      },
+      "over_5": {
+        "n": 1488,
+        "success": 1485,
+        "full": 1477
+      },
+      "over_10": {
+        "n": 1271,
+        "success": 1271,
+        "full": 1265
+      },
+      "over_20": {
+        "n": 251,
+        "success": 251,
+        "full": 250
+      }
+    }
+  },
+  "ordinary": {
+    "mm_min_p25_p50_p75_p95_max": [
+      1.7228,
+      12.0675,
+      15.0849,
+      17.9192,
+      22.4032,
+      30.4075
+    ],
+    "exact": 0,
+    "bands": {
+      "all": {
+        "n": 640,
+        "success": 640,
+        "full": 638
+      },
+      "within_5": {
+        "n": 8,
+        "success": 8,
+        "full": 8
+      },
+      "over_5": {
+        "n": 632,
+        "success": 632,
+        "full": 630
+      },
+      "over_10": {
+        "n": 553,
+        "success": 553,
+        "full": 551
+      },
+      "over_20": {
+        "n": 87,
+        "success": 87,
+        "full": 86
+      }
+    }
+  },
+  "groups": {
+    "random": {
+      "mm_min_p25_p50_p75_p95_max": [
+        1.7228,
+        11.9775,
+        15.0756,
+        18.3958,
+        22.7456,
+        30.4075
+      ],
+      "exact": 0,
+      "bands": {
+        "all": {
+          "n": 256,
+          "success": 256,
+          "full": 256
+        },
+        "within_5": {
+          "n": 3,
+          "success": 3,
+          "full": 3
+        },
+        "over_5": {
+          "n": 253,
+          "success": 253,
+          "full": 253
+        },
+        "over_10": {
+          "n": 216,
+          "success": 216,
+          "full": 216
+        },
+        "over_20": {
+          "n": 45,
+          "success": 45,
+          "full": 45
+        }
+      }
+    },
+    "anywhere": {
+      "mm_min_p25_p50_p75_p95_max": [
+        3.6951,
+        12.1287,
+        15.0927,
+        17.6615,
+        22.0265,
+        27.482
+      ],
+      "exact": 0,
+      "bands": {
+        "all": {
+          "n": 384,
+          "success": 384,
+          "full": 382
+        },
+        "within_5": {
+          "n": 5,
+          "success": 5,
+          "full": 5
+        },
+        "over_5": {
+          "n": 379,
+          "success": 379,
+          "full": 377
+        },
+        "over_10": {
+          "n": 337,
+          "success": 337,
+          "full": 335
+        },
+        "over_20": {
+          "n": 42,
+          "success": 42,
+          "full": 41
+        }
+      }
+    },
+    "fixed": {
+      "mm_min_p25_p50_p75_p95_max": [
+        2.4488,
+        11.1923,
+        14.7558,
+        17.4396,
+        20.2919,
+        24.3985
+      ],
+      "exact": 0,
+      "bands": {
+        "all": {
+          "n": 128,
+          "success": 128,
+          "full": 128
+        },
+        "within_5": {
+          "n": 3,
+          "success": 3,
+          "full": 3
+        },
+        "over_5": {
+          "n": 125,
+          "success": 125,
+          "full": 125
+        },
+        "over_10": {
+          "n": 102,
+          "success": 102,
+          "full": 102
+        },
+        "over_20": {
+          "n": 11,
+          "success": 11,
+          "full": 11
+        }
+      }
+    },
+    "edge": {
+      "mm_min_p25_p50_p75_p95_max": [
+        9.1336,
+        13.0705,
+        17.8225,
+        22.4758,
+        30.8328,
+        36.8616
+      ],
+      "exact": 0,
+      "bands": {
+        "all": {
+          "n": 48,
+          "success": 48,
+          "full": 48
+        },
+        "within_5": {
+          "n": 0,
+          "success": 0,
+          "full": 0
+        },
+        "over_5": {
+          "n": 48,
+          "success": 48,
+          "full": 48
+        },
+        "over_10": {
+          "n": 45,
+          "success": 45,
+          "full": 45
+        },
+        "over_20": {
+          "n": 18,
+          "success": 18,
+          "full": 18
+        }
+      }
+    },
+    "flush": {
+      "mm_min_p25_p50_p75_p95_max": [
+        3.7892,
+        9.5627,
+        13.4435,
+        16.8354,
+        23.9836,
+        29.2182
+      ],
+      "exact": 0,
+      "bands": {
+        "all": {
+          "n": 192,
+          "success": 189,
+          "full": 183
+        },
+        "within_5": {
+          "n": 5,
+          "success": 5,
+          "full": 4
+        },
+        "over_5": {
+          "n": 187,
+          "success": 184,
+          "full": 179
+        },
+        "over_10": {
+          "n": 137,
+          "success": 137,
+          "full": 134
+        },
+        "over_20": {
+          "n": 24,
+          "success": 24,
+          "full": 24
+        }
+      }
+    },
+    "near": {
+      "mm_min_p25_p50_p75_p95_max": [
+        20.6034,
+        29.7036,
+        34.6592,
+        36.9251,
+        41.5818,
+        42.6011
+      ],
+      "exact": 0,
+      "bands": {
+        "all": {
+          "n": 48,
+          "success": 48,
+          "full": 48
+        },
+        "within_5": {
+          "n": 0,
+          "success": 0,
+          "full": 0
+        },
+        "over_5": {
+          "n": 48,
+          "success": 48,
+          "full": 48
+        },
+        "over_10": {
+          "n": 48,
+          "success": 48,
+          "full": 48
+        },
+        "over_20": {
+          "n": 48,
+          "success": 48,
+          "full": 48
+        }
+      }
+    },
+    "loop": {
+      "mm_min_p25_p50_p75_p95_max": [
+        5.2484,
+        12.3084,
+        15.3209,
+        18.1718,
+        22.5604,
+        29.3692
+      ],
+      "exact": 0,
+      "bands": {
+        "all": {
+          "n": 256,
+          "success": 256,
+          "full": 256
+        },
+        "within_5": {
+          "n": 0,
+          "success": 0,
+          "full": 0
+        },
+        "over_5": {
+          "n": 256,
+          "success": 256,
+          "full": 256
+        },
+        "over_10": {
+          "n": 224,
+          "success": 224,
+          "full": 224
+        },
+        "over_20": {
+          "n": 39,
+          "success": 39,
+          "full": 39
+        }
+      }
+    },
+    "slip": {
+      "mm_min_p25_p50_p75_p95_max": [
+        5.7662,
+        10.9714,
+        14.1526,
+        17.4101,
+        22.5893,
+        30.0151
+      ],
+      "exact": 0,
+      "bands": {
+        "all": {
+          "n": 192,
+          "success": 192,
+          "full": 191
+        },
+        "within_5": {
+          "n": 0,
+          "success": 0,
+          "full": 0
+        },
+        "over_5": {
+          "n": 192,
+          "success": 192,
+          "full": 191
+        },
+        "over_10": {
+          "n": 162,
+          "success": 162,
+          "full": 161
+        },
+        "over_20": {
+          "n": 24,
+          "success": 24,
+          "full": 24
+        }
+      }
+    }
+  },
+  "csv_sha256": "22261fd02ba1440dc9c6ce5222de7e87cf8f0c81b482d29c7e7e83e355a6c1b9"
+}

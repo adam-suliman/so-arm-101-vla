@@ -1,0 +1,197 @@
+{
+  "train": {
+    "trphys0": {
+      "episodes": 512,
+      "valid": 511,
+      "hash": "089a73e53aaac136a9cbf5588cb6f6eca2902141e2529c76179bdd162c526ff2",
+      "cases": "46c064ce72ab7cfa8035802c18c811244057907d2e5b77792239d89ece729bc4"
+    },
+    "trphys1": {
+      "episodes": 512,
+      "valid": 478,
+      "hash": "138cade5bf982c90f3ea768e4086ee21af15dfce914e7bcf5ffc8a1a74fa2eef",
+      "cases": "c8284749b6515682839222cb6d84245ff8817fe2f75f4e71fed0aa38d64352c6"
+    },
+    "trphys2": {
+      "episodes": 512,
+      "valid": 507,
+      "hash": "91444a44badf0220486e20403a489f86179777a2470526502bda5251b2b50862",
+      "cases": "e7d39c480bcfb983213b2aa2622e9c8b81ebe3e0dd2e3ace95466d0864e89a0a"
+    },
+    "trphys3": {
+      "episodes": 512,
+      "valid": 482,
+      "hash": "d25915f5fb9c2e5f61b57b14fa75a6a5a9b2c24a91b613a802c4d6b5bbe215db",
+      "cases": "eb7751f69b4574180759a0100f06fe0d8bbec16696e3ac3d0e64bb9bf6b548b0"
+    }
+  },
+  "validation": {
+    "rgbdev": {
+      "episodes": 128,
+      "valid": 128,
+      "hash": "d400a6c2951c93a712c709cbcf483b01e77feebef87721d11fa322183f91dcb1",
+      "cases": "ce504c1f52ac755953d59beceb0bd525f6e95cbbaf4a683988ab1fd97646f3c6",
+      "original": {
+        "mean_mm": 3.270035944824807,
+        "p95_mm": 6.443182932012983,
+        "max_mm": 11.705639196558213
+      },
+      "residual": {
+        "mean_mm": 2.6370950425970454,
+        "p95_mm": 5.298817011174937,
+        "max_mm": 10.854697367806216
+      },
+      "magnitude": {
+        "mean_mm": 1.941940687773169,
+        "p95_mm": 4.320481142257286,
+        "max_mm": 6.201133992488542
+      }
+    },
+    "rgbbase": {
+      "episodes": 96,
+      "valid": 96,
+      "hash": "58449f48f626276c091412ce828ffec5a3c10ca3fee7658846419ca4c59919e7",
+      "cases": "f5bd509c5d5443ff72f926d84e19a85ea9dc18c3ddb0b698b8fa11db2c6503f4",
+      "original": {
+        "mean_mm": 4.411114537966129,
+        "p95_mm": 10.715853858196844,
+        "max_mm": 15.744188324585044
+      },
+      "residual": {
+        "mean_mm": 2.9046108805432334,
+        "p95_mm": 5.989431196211029,
+        "max_mm": 8.980504282215982
+      },
+      "magnitude": {
+        "mean_mm": 3.326797144158752,
+        "p95_mm": 7.591198034065465,
+        "max_mm": 11.000000000000004
+      }
+    },
+    "rgbfar": {
+      "episodes": 64,
+      "valid": 64,
+      "hash": "83e4585a3b0f637b8e33876f81916378b85ab2ab7521ae4ad2b72b61dd10b85c",
+      "cases": "ec3062d7676a85344e171082c4e23a530736ec4ae14e1ab353c303f5595e6421",
+      "original": {
+        "mean_mm": 3.520652034809102,
+        "p95_mm": 7.422220160897267,
+        "max_mm": 9.73055111491636
+      },
+      "residual": {
+        "mean_mm": 2.938402032475696,
+        "p95_mm": 6.4301811175421975,
+        "max_mm": 9.652918372918858
+      },
+      "magnitude": {
+        "mean_mm": 1.5460028480176207,
+        "p95_mm": 3.954581293966055,
+        "max_mm": 5.618658352694009
+      }
+    },
+    "rgbwide": {
+      "episodes": 96,
+      "valid": 95,
+      "hash": "f7165d7ffc6c1cad7038a42dc49877f5f2d1718de1d229fc44714b11205a769e",
+      "cases": "d230fbd45f32a47b1fc685a55a617211d4a151f657c6ffc0cba7447abc1cb8b2",
+      "original": {
+        "mean_mm": 3.161196126865141,
+        "p95_mm": 6.329157883244299,
+        "max_mm": 8.982133488208689
+      },
+      "residual": {
+        "mean_mm": 2.48025800213061,
+        "p95_mm": 5.300840332349857,
+        "max_mm": 6.04503354944793
+      },
+      "magnitude": {
+        "mean_mm": 1.902728623567976,
+        "p95_mm": 4.178002118358624,
+        "max_mm": 6.752501887216019
+      }
+    },
+    "rgbflush": {
+      "episodes": 96,
+      "valid": 90,
+      "hash": "ac7ccc62eebe1b3ff29ac976893fd1d8770711f9dd6a20a7d4d86078dec623f3",
+      "cases": "e052b68b76308ec6cba3243e209852c856e181f393af5e1e09e55636a4b03dc5",
+      "original": {
+        "mean_mm": 4.349668549965754,
+        "p95_mm": 10.287979513221913,
+        "max_mm": 16.63410189941134
+      },
+      "residual": {
+        "mean_mm": 3.2590664744761737,
+        "p95_mm": 7.245323869894301,
+        "max_mm": 13.966257784086093
+      },
+      "magnitude": {
+        "mean_mm": 2.612276286088932,
+        "p95_mm": 9.58941412504643,
+        "max_mm": 11.0
+      }
+    },
+    "rgbgoal": {
+      "episodes": 64,
+      "valid": 64,
+      "hash": "21bfc406ece5257130eddb260577364e77958f6df7126215259d42aade8ddc63",
+      "cases": "769000e7d271586ebe8f4927bf80f6c4eaae1b23c76b807750ae9143c58a1891",
+      "original": {
+        "mean_mm": 3.612673383081346,
+        "p95_mm": 7.607200780637764,
+        "max_mm": 8.852868970000628
+      },
+      "residual": {
+        "mean_mm": 3.1851279807248285,
+        "p95_mm": 6.171896173162284,
+        "max_mm": 9.113629014364616
+      },
+      "magnitude": {
+        "mean_mm": 1.870996028334507,
+        "p95_mm": 5.390994491352743,
+        "max_mm": 6.004061214122263
+      }
+    }
+  },
+  "ridge": 1.5,
+  "files": {
+    "scripts/simv4_aim_fit.py": "cb86675d9875cf02ac7acc36c14e89bf83af03158052ab704a99b9e88efc2252",
+    "src/simv4_aim.py": "1b7f67be4db113d88bb337b9881ff48bb14abc8f98a2516a5ebdb7513a865cae",
+    "experiments/rabbit-sim-v4/local6.json": "e036792665a55aaca2afdf758003d767e4b5341f66925081a6350ff658862042"
+  },
+  "fit": {
+    "original": {
+      "mean_mm": 3.788230189830027,
+      "p95_mm": 8.743580937685763,
+      "max_mm": 66.8386170563096
+    },
+    "residual": {
+      "mean_mm": 2.7610611168364554,
+      "p95_mm": 5.914400504334932,
+      "max_mm": 68.8274871879641
+    },
+    "magnitude": {
+      "mean_mm": 2.2958992866518884,
+      "p95_mm": 6.084190176875483,
+      "max_mm": 11.000000000000002
+    }
+  },
+  "seed_count": 2048,
+  "seed_hash": "5737e37d789aa8b0888d2213f07a7c405447cc790e582f768cad3b9099bb4590",
+  "cmd": [
+    "--train",
+    "trphys0",
+    "trphys1",
+    "trphys2",
+    "trphys3",
+    "--dev",
+    "rgbdev",
+    "rgbbase",
+    "rgbfar",
+    "rgbwide",
+    "rgbflush",
+    "rgbgoal"
+  ],
+  "note": "Диагностика по отложенным старым смещениям. Изменение успеха требует новых симуляций.",
+  "sha256": "527c71e1368bfd6049be864de1610b0f4c8b0a1d828a2b9582371bb8f3286a79"
+}

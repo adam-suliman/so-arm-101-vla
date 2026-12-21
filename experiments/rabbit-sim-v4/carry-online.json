@@ -1,0 +1,521 @@
+{
+  "schema": "contact-support-v1",
+  "hz": 30,
+  "csv": "a1faf8185bb5d9333c624ca29c2c75e6c10468439b152bdcc956dabb74551e11",
+  "source": "6821ccf6a5cefa90f70c9e8b99ec1d646587ec68af5960bbd5ad81f9fd1937b1",
+  "groups": {
+    "live-final-regular": {
+      "n": 256,
+      "verified_by": "8b72a7b377527bd20c583f2ef0f2f399c9fa7e26c1b75e4fd967dd4f7eddc5dc",
+      "logs": "9f9840e18497b1e959d9fbccb3650cad5d79b7db2fd64774599901c73ada8a6b",
+      "accepted": 256,
+      "full": 256,
+      "controlled": 256,
+      "sustained": 256,
+      "sustained_full": 256,
+      "off_early": 0,
+      "with_home": 256,
+      "accepted_without_sustained": [],
+      "sustained_only": {
+        "arrival_mm": {
+          "n": 256,
+          "p05_p50_p95": [
+            1.0342,
+            2.82769,
+            6.85605
+          ]
+        },
+        "start_distance_mm": {
+          "n": 256,
+          "p05_p50_p95": [
+            93.12758,
+            167.96156,
+            288.44507
+          ]
+        },
+        "carried_mm": {
+          "n": 256,
+          "p05_p50_p95": [
+            90.85629,
+            169.94254,
+            288.10057
+          ]
+        },
+        "progress_fraction": {
+          "n": 256,
+          "p05_p50_p95": [
+            0.95403,
+            0.98293,
+            0.99386
+          ]
+        },
+        "bilateral_fraction": {
+          "n": 256,
+          "p05_p50_p95": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "contact_gap_ticks": {
+          "n": 256,
+          "p05_p50_p95": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "live-final-edge": {
+      "n": 192,
+      "verified_by": "f55d1c1334dd9cb5bbf7ac2f2a1d4552b688b2802334848555d6672d43deaeac",
+      "logs": "f214a699156f3e41a7de561837501dcd8f5f2caf0cbaa79b67479b4e63d3a1d0",
+      "accepted": 191,
+      "full": 187,
+      "controlled": 188,
+      "sustained": 188,
+      "sustained_full": 185,
+      "off_early": 0,
+      "with_home": 192,
+      "accepted_without_sustained": [
+        "test_flush-090104",
+        "test_flush-090145",
+        "test_flush-090179"
+      ],
+      "sustained_only": {
+        "arrival_mm": {
+          "n": 188,
+          "p05_p50_p95": [
+            0.85438,
+            3.65912,
+            10.4363
+          ]
+        },
+        "start_distance_mm": {
+          "n": 188,
+          "p05_p50_p95": [
+            98.90409,
+            210.29958,
+            344.2439
+          ]
+        },
+        "carried_mm": {
+          "n": 188,
+          "p05_p50_p95": [
+            98.80876,
+            208.29218,
+            346.09666
+          ]
+        },
+        "progress_fraction": {
+          "n": 188,
+          "p05_p50_p95": [
+            0.93392,
+            0.98018,
+            0.9961
+          ]
+        },
+        "bilateral_fraction": {
+          "n": 188,
+          "p05_p50_p95": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "contact_gap_ticks": {
+          "n": 188,
+          "p05_p50_p95": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "live-final-lift": {
+      "n": 48,
+      "verified_by": "1388b3cdb82f2f02f9a80340228c5eeb4e22ee6ffd11cb620a0ce9a8e27084f0",
+      "logs": "cb8a3fcf2b2176d02b168749fadcaa6c3a3f9d1ab784998336b445d062949c87",
+      "accepted": 48,
+      "full": 48,
+      "controlled": 48,
+      "sustained": 48,
+      "sustained_full": 48,
+      "off_early": 0,
+      "with_home": 48,
+      "accepted_without_sustained": [],
+      "sustained_only": {
+        "arrival_mm": {
+          "n": 48,
+          "p05_p50_p95": [
+            1.09708,
+            3.91728,
+            7.31682
+          ]
+        },
+        "start_distance_mm": {
+          "n": 48,
+          "p05_p50_p95": [
+            95.32658,
+            166.86612,
+            275.16199
+          ]
+        },
+        "carried_mm": {
+          "n": 48,
+          "p05_p50_p95": [
+            94.43338,
+            168.70826,
+            278.79262
+          ]
+        },
+        "progress_fraction": {
+          "n": 48,
+          "p05_p50_p95": [
+            0.95102,
+            0.97666,
+            0.99481
+          ]
+        },
+        "bilateral_fraction": {
+          "n": 48,
+          "p05_p50_p95": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "contact_gap_ticks": {
+          "n": 48,
+          "p05_p50_p95": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "live-final-transfer": {
+      "n": 48,
+      "verified_by": "07dbd7e62cca64dd7b884465ab90408ffe893a9dd8f6c2f98dd631fca1b0dead",
+      "logs": "4189046ff10ea32317dfaf4c127737fc6a635415a73c9a17e273d1293ef65857",
+      "accepted": 48,
+      "full": 48,
+      "controlled": 48,
+      "sustained": 48,
+      "sustained_full": 48,
+      "off_early": 0,
+      "with_home": 48,
+      "accepted_without_sustained": [],
+      "sustained_only": {
+        "arrival_mm": {
+          "n": 48,
+          "p05_p50_p95": [
+            1.22014,
+            3.31476,
+            6.5681
+          ]
+        },
+        "start_distance_mm": {
+          "n": 48,
+          "p05_p50_p95": [
+            89.41224,
+            154.78613,
+            249.98373
+          ]
+        },
+        "carried_mm": {
+          "n": 48,
+          "p05_p50_p95": [
+            88.42529,
+            155.97092,
+            250.12469
+          ]
+        },
+        "progress_fraction": {
+          "n": 47,
+          "p05_p50_p95": [
+            0.95772,
+            0.97741,
+            0.99273
+          ]
+        },
+        "bilateral_fraction": {
+          "n": 48,
+          "p05_p50_p95": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "contact_gap_ticks": {
+          "n": 48,
+          "p05_p50_p95": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "live-final-late": {
+      "n": 48,
+      "verified_by": "a4780e60914b16dc39cc2b3c0e14e2f20a978f601ddec8eadaedb9a131da3257",
+      "logs": "9ce87fdff2894688ed8d06d30cb28e2779e55d07f966b11d5faa78a4c0f8298d",
+      "accepted": 48,
+      "full": 48,
+      "controlled": 48,
+      "sustained": 48,
+      "sustained_full": 48,
+      "off_early": 0,
+      "with_home": 48,
+      "accepted_without_sustained": [],
+      "sustained_only": {
+        "arrival_mm": {
+          "n": 48,
+          "p05_p50_p95": [
+            1.07467,
+            2.72897,
+            3.95506
+          ]
+        },
+        "start_distance_mm": {
+          "n": 48,
+          "p05_p50_p95": [
+            10.1566,
+            22.77899,
+            44.44013
+          ]
+        },
+        "carried_mm": {
+          "n": 48,
+          "p05_p50_p95": [
+            11.6304,
+            23.88477,
+            46.2668
+          ]
+        },
+        "progress_fraction": null,
+        "bilateral_fraction": {
+          "n": 48,
+          "p05_p50_p95": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "contact_gap_ticks": {
+          "n": 48,
+          "p05_p50_p95": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "live-final-lower": {
+      "n": 48,
+      "verified_by": "110ceabcc80b85793dc776bd62200bc97b0a70749292a491e9b120788b902ef3",
+      "logs": "822a1107badfa96326dcc51a2a56fabc87eb63ae037fa5144660a447f1377e4e",
+      "accepted": 48,
+      "full": 39,
+      "controlled": 9,
+      "sustained": 9,
+      "sustained_full": 8,
+      "off_early": 39,
+      "with_home": 48,
+      "accepted_without_sustained": [
+        "test_anywhere-091000",
+        "test_anywhere-091002",
+        "test_anywhere-091004",
+        "test_anywhere-091005",
+        "test_anywhere-091006",
+        "test_anywhere-091008",
+        "test_anywhere-091009",
+        "test_anywhere-091010",
+        "test_anywhere-091011",
+        "test_anywhere-091012",
+        "test_anywhere-091013",
+        "test_anywhere-091014",
+        "test_anywhere-091015",
+        "test_anywhere-091016",
+        "test_anywhere-091017",
+        "test_anywhere-091018",
+        "test_anywhere-091020",
+        "test_anywhere-091021",
+        "test_anywhere-091023",
+        "test_anywhere-091024",
+        "test_anywhere-091025",
+        "test_anywhere-091026",
+        "test_anywhere-091027",
+        "test_anywhere-091028",
+        "test_anywhere-091029",
+        "test_anywhere-091030",
+        "test_anywhere-091031",
+        "test_anywhere-091032",
+        "test_anywhere-091033",
+        "test_anywhere-091035",
+        "test_anywhere-091036",
+        "test_anywhere-091037",
+        "test_anywhere-091039",
+        "test_anywhere-091040",
+        "test_anywhere-091042",
+        "test_anywhere-091044",
+        "test_anywhere-091045",
+        "test_anywhere-091046",
+        "test_anywhere-091047"
+      ],
+      "sustained_only": {
+        "arrival_mm": {
+          "n": 9,
+          "p05_p50_p95": [
+            1.27512,
+            2.1611,
+            7.94483
+          ]
+        },
+        "start_distance_mm": {
+          "n": 9,
+          "p05_p50_p95": [
+            33.24413,
+            36.52487,
+            65.95952
+          ]
+        },
+        "carried_mm": {
+          "n": 9,
+          "p05_p50_p95": [
+            35.1836,
+            36.8515,
+            68.71649
+          ]
+        },
+        "progress_fraction": null,
+        "bilateral_fraction": {
+          "n": 9,
+          "p05_p50_p95": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "contact_gap_ticks": {
+          "n": 9,
+          "p05_p50_p95": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "live-final-release": {
+      "n": 48,
+      "verified_by": "a96fda3190f2ab72cd94665da482618281c2304436582e66238a43268779a437",
+      "logs": "8f9da2d55038a224d4f6531ec49e0b13c7302e7fba84bf6f135f558aa66218f0",
+      "accepted": 48,
+      "full": 39,
+      "controlled": 1,
+      "sustained": 1,
+      "sustained_full": 1,
+      "off_early": 47,
+      "with_home": 48,
+      "accepted_without_sustained": [
+        "test_anywhere-091000",
+        "test_anywhere-091001",
+        "test_anywhere-091002",
+        "test_anywhere-091003",
+        "test_anywhere-091004",
+        "test_anywhere-091005",
+        "test_anywhere-091006",
+        "test_anywhere-091007",
+        "test_anywhere-091008",
+        "test_anywhere-091009",
+        "test_anywhere-091010",
+        "test_anywhere-091011",
+        "test_anywhere-091012",
+        "test_anywhere-091013",
+        "test_anywhere-091014",
+        "test_anywhere-091015",
+        "test_anywhere-091016",
+        "test_anywhere-091017",
+        "test_anywhere-091018",
+        "test_anywhere-091019",
+        "test_anywhere-091020",
+        "test_anywhere-091021",
+        "test_anywhere-091022",
+        "test_anywhere-091024",
+        "test_anywhere-091025",
+        "test_anywhere-091026",
+        "test_anywhere-091027",
+        "test_anywhere-091028",
+        "test_anywhere-091029",
+        "test_anywhere-091030",
+        "test_anywhere-091031",
+        "test_anywhere-091032",
+        "test_anywhere-091033",
+        "test_anywhere-091034",
+        "test_anywhere-091035",
+        "test_anywhere-091036",
+        "test_anywhere-091037",
+        "test_anywhere-091038",
+        "test_anywhere-091039",
+        "test_anywhere-091040",
+        "test_anywhere-091041",
+        "test_anywhere-091042",
+        "test_anywhere-091043",
+        "test_anywhere-091044",
+        "test_anywhere-091045",
+        "test_anywhere-091046",
+        "test_anywhere-091047"
+      ],
+      "sustained_only": {
+        "arrival_mm": {
+          "n": 1,
+          "p05_p50_p95": [
+            1.77264,
+            1.77264,
+            1.77264
+          ]
+        },
+        "start_distance_mm": {
+          "n": 1,
+          "p05_p50_p95": [
+            36.3703,
+            36.3703,
+            36.3703
+          ]
+        },
+        "carried_mm": {
+          "n": 1,
+          "p05_p50_p95": [
+            40.43428,
+            40.43428,
+            40.43428
+          ]
+        },
+        "progress_fraction": null,
+        "bilateral_fraction": {
+          "n": 1,
+          "p05_p50_p95": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "contact_gap_ticks": {
+          "n": 1,
+          "p05_p50_p95": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "rule": "Keep every start in the denominator. Inspect the last executed approach. Require original success and, for cycles, home. Require at least one two-finger contact in the five ticks before scheduled opening, after a verified lift. First fully free frame must be within the opening interval. Sustained adds no three consecutive frames with both fingertip forces <0.005 N before opening. Distance is horizontal displacement between the start of the first 6-tick verified lift and the final bilateral contact before opening. Progress is fractional reduction in center distance to the goal by that last contact, only for starts 85 mm or further. It is descriptive and does not change acceptance."
+}

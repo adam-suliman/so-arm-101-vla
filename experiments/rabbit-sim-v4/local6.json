@@ -1,0 +1,16 @@
+{
+  "local": true,
+  "minimum": 0.082,
+  "near_pitch": 18,
+  "pitch_at": 0.106,
+  "rise": 0.69,
+  "height_at": 0.121,
+  "inward": 111,
+  "inward_at": 0.098,
+  "radial": [
+    -0.002,
+    0.004,
+    -0.004
+  ],
+  "cross": 0.0025
+}

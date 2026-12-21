@@ -1,0 +1,79 @@
+{
+  "schema": "rabbit-material-1",
+  "nominal": {
+    "mass_kg": 0.02,
+    "inertia_kg_m2": [
+      0.000011796296,
+      0.0000112354055,
+      0.000006698368
+    ],
+    "static": 1.2,
+    "dynamic": 1,
+    "restitution": 0
+  },
+  "factors": [
+    "rigid_mass_and_inertia",
+    "shell_static_and_dynamic_friction"
+  ],
+  "profiles": {
+    "baseline": [
+      1,
+      1
+    ],
+    "light": [
+      0.8,
+      1
+    ],
+    "heavy": [
+      1.2,
+      1
+    ],
+    "low": [
+      1,
+      0.8
+    ],
+    "high": [
+      1,
+      1.2
+    ],
+    "mixed": [
+      1.2,
+      0.8
+    ]
+  },
+  "controller": {
+    "checkpoint": "key4",
+    "engine": "cal",
+    "vision": "yolo-gpu-retry-aim",
+    "graph": true,
+    "attempts": 2,
+    "scale": 0.72,
+    "full_scan": false,
+    "pulse": "none",
+    "effect": "clean"
+  },
+  "pilot": {
+    "cases_sha256": "57c8c98825b1bebc5564c0dbb48d2f8f3f060d93e84754be1542991e8de9f8b2",
+    "split": "dev_anywhere",
+    "begin": 625000,
+    "count": 3,
+    "seeds": [
+      59625000,
+      59625002
+    ]
+  },
+  "test": {
+    "cases_sha256": "30214a8e13431aa8eeaf7181600946b4bb6d8a4b4f0d752a4e8bcf3b5f2e438a",
+    "split": "test_anywhere",
+    "begin": 625000,
+    "count": 64,
+    "seeds": [
+      63625000,
+      63625063
+    ]
+  },
+  "criterion": "Keep every reset, report completed with overlap and return, completed_full with strict containment and return, paired gains and losses vs baseline. No selection or retraining on test.",
+  "intervention": "Only the figure. Separate material on the convex hull, unchanged floor and hand. The factors refer to a single shape, not the effective pair. No real robot friction or payload claim.",
+  "reference": "Original script simv4_adaptive.py. Require bit-identical typed arrays and sensor hashes on matched dev replay. Time, profiling fields and ZIP metadata excluded.",
+  "witness": "Separate pulse on airborne body, then identical sliding initialization after controller and before close. Probe data excluded from policy and scores."
+}

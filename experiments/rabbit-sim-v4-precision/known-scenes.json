@@ -1,0 +1,39 @@
+{
+  "schema": "simv4-precision-1",
+  "scope": "known diagnostics only, excluded from all performance statistics",
+  "scenes": [
+    {
+      "id": "test_flush-861012",
+      "seed": 62861012,
+      "source": "sim",
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "start": [
+        0.3371563884562672,
+        0.17398663668216013
+      ],
+      "goal": [
+        0.12838292049309516,
+        0.1507574475735287
+      ],
+      "yaw": -2.7847080476848727,
+      "stratum": "known"
+    },
+    {
+      "id": "test_anywhere-861040",
+      "seed": 63861040,
+      "source": "sim",
+      "task": "Pick up the rabbit figure and place it on the white square.",
+      "start": [
+        0.32159174580594263,
+        0.16094288105890853
+      ],
+      "goal": [
+        0.1018421406164754,
+        0.16887820687963395
+      ],
+      "yaw": -2.899139598832613,
+      "stratum": "known"
+    }
+  ],
+  "hash": "607605311bc29f2ab363c253891d0eae42948c2e74e542780143bd4a0c7e11ea"
+}

@@ -1,0 +1,12 @@
+﻿method,n,contact,lift,release,success,full,success_rate,full_rate,wilson95_low,wilson95_high,engine
+SmolVLA/key4,24,24,24,24,24,24,1.0,1.0,0.8620237953250264,1.0,outputs/rabbit-sim-v4/sect-smol4
+geometry,24,24,21,21,21,10,0.875,0.4166666666666667,0.6899611872950053,0.9565566591987644,outputs/rabbit-sim-v4/sect-geo-1
+pan_mean,24,14,9,9,9,1,0.375,0.041666666666666664,0.21159367559549128,0.5729003755732521,outputs/rabbit-sim-v4/sect-pan-1
+pi05/base,24,0,0,0,0,0,0.0,0.0,0.0,0.13797620467497365,outputs/rabbit-sim-v4/sect-pi05-base
+pi05/adapted,24,0,0,0,0,0,0.0,0.0,0.0,0.13797620467497365,outputs/rabbit-sim-v4/sect-pi05-adapted
+pi05/readout,24,22,20,20,20,5,0.8333333333333334,0.20833333333333334,0.6414692935030154,0.933213236713669,outputs/rabbit-sim-v4/sect-pi05-readout
+pi05/hybrid,24,24,22,22,22,8,0.9166666666666666,0.3333333333333333,0.7415119780678994,0.9768411847029559,outputs/rabbit-sim-v4/sect-pi05-hybrid
+pi0/base,24,0,0,0,0,0,0.0,0.0,0.0,0.13797620467497365,outputs/rabbit-sim-v4/sect-pi0-base
+pi0/adapted,24,0,0,0,0,0,0.0,0.0,0.0,0.13797620467497365,outputs/rabbit-sim-v4/sect-pi0-adapted
+pi0/readout,24,24,23,23,23,10,0.9583333333333334,0.4166666666666667,0.797581935213447,0.992606543834494,outputs/rabbit-sim-v4/sect-pi0-readout
+pi0/hybrid,24,24,24,24,24,14,1.0,0.5833333333333334,0.8620237953250264,1.0,outputs/rabbit-sim-v4/sect-pi0-hybrid

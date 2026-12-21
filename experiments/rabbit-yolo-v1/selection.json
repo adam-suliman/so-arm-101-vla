@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "protocol_sha256": "962e9b4cd9454252932408daeb5ee871704980ea24911936cc59383ef1a45b69",
+  "variant": "clahe",
+  "weights": "models/rabbit-yolo26s-v1/best.pt",
+  "sha256": "e6d0655ee433569489e517d2de38d17716c526452382060a36cd8d8712cdfac4",
+  "threshold": 0.21,
+  "input": "BGR uint8 640x480",
+  "class_id": 0,
+  "class_name": "flora_rabbit",
+  "predict": {
+    "device": 0,
+    "imgsz": 640,
+    "rect": true,
+    "quantize": 16,
+    "nms": false,
+    "batch": 1,
+    "conf": 0.21,
+    "save": false,
+    "verbose": false
+  },
+  "preprocessing": {
+    "space": "OpenCV Lab",
+    "channel": "L",
+    "clip_limit": 2.0,
+    "tile_grid": [
+      8,
+      8
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "mode": "graph",
+  "steps": 10000,
+  "seed": 42,
+  "source": "lerobot/smolvla_base",
+  "base_revision": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+  "base_sha256": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+  "vlm_revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+  "batch_size": 8,
+  "accumulation": 1,
+  "train_episodes": 85,
+  "validation_episodes": 20,
+  "test_episodes": 19,
+  "train_frames": 33277,
+  "split_sha256": "ba4cbf55c1befdb17e8f8e5381c9de6dfd6d4c5b9b5308ce315e6628010cadc1",
+  "stats_sha256": "76dc9c579fae66ec1c57906685727bcccb439d584d0169392c08e4e7337e73d3",
+  "camera": "observation.images.wrist",
+  "state": "observation.state",
+  "task": "Pick up the rabbit figure and place it on the white square.",
+  "fps": 30,
+  "chunk": 50,
+  "image_size": [
+    512,
+    512
+  ],
+  "photometric_augmentation": false,
+  "train_expert_only": true,
+  "train_state_proj": true,
+  "precision": "bf16 autocast",
+  "optimizer": "AdamW fused",
+  "weight_decay": 1e-10,
+  "betas": [
+    0.9,
+    0.95
+  ],
+  "eps": 1e-08,
+  "grad_clip": 10,
+  "warmup": 300,
+  "lr": 0.0001,
+  "lr_end": 2.5e-06,
+  "decay": "LeRobot cosine",
+  "executable": ".cache\\policy-env\\Scripts\\python.exe",
+  "argv": [
+    "scripts/rabbit_v3_pilot.py",
+    "graph"
+  ],
+  "python": "3.12.12 (main, Feb 12 2026, 00:40:26) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "gpu_mib": 12199.75,
+  "ram_mib": 32488.26953125,
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "transformers": "5.5.4",
+    "lerobot": "0.6.2",
+    "datasets": "4.8.5",
+    "av": "15.1.0",
+    "pyarrow": "26.0.1"
+  },
+  "cuda": "12.8",
+  "script_hashes": {
+    "prepare_rabbit_v3.py": "4c4bbac295c5d4a1c1cdf01106dab0728a55a9c053d34642d7a7b609525d17f5",
+    "rabbit_v3_engine.py": "5ca9bf37dc680858374f3f3a3d2d862d922408d3a10069348d0a7bc836d14ce0",
+    "rabbit_v3_pilot.py": "7e07973beb20de98dae8afefff0417226c1b13b9a3cf5d90a93f6b25c40d57a2",
+    "rabbit_v3_runtime.py": "044140c8e2c1d1cba95967ea517b69b522745cdb0f6e1c697d2727507ad427b6",
+    "train_rabbit_v3.py": "251f790872a2c050372d33494ff75601737e09ac907db9701dd1adc79413aaae"
+  },
+  "parameters": 99880992,
+  "parity": {
+    "reference": 0.7437711954116821,
+    "fast": 0.7445103526115417,
+    "grad_cosine": [
+      0.9999433755874634,
+      0.9999912977218628,
+      0.999991774559021
+    ],
+    "indices": [
+      0,
+      15,
+      48,
+      850,
+      11630,
+      17733,
+      25000,
+      33276
+    ]
+  },
+  "steps_done": 100,
+  "ms_per_step": 49.35281333330042,
+  "median_ms": 49.071311950683594,
+  "p95_ms": 50.8768705368042,
+  "examples_per_sec": 162.09815529608449,
+  "loss_first": 0.5860557556152344,
+  "loss_last": 0.39795032143592834,
+  "loss_avg_last10": 0.28548792004585266,
+  "perf": {
+    "samples": 22,
+    "gpu_mean": 100.0,
+    "gpu_max": 100.0,
+    "gpu_p10": 100.0,
+    "watts_mean": 135.77781818181822,
+    "temp_max": 67.0,
+    "rss_mib": 2604.3671875,
+    "allocated_mib": 6213.57421875,
+    "reserved_mib": 7296.0
+  },
+  "checkpoint": "outputs/rabbit-real-v3/pilot/graph/pretrained_model",
+  "probe": {
+    "inference_ms": [
+      315.20740000269143,
+      240.11219999738387,
+      260.1834000015515,
+      270.0083999989147
+    ],
+    "median_warm_ms": 260.1834000015515,
+    "first": [
+      -23.426111221313477,
+      -47.28167724609375,
+      27.71912384033203,
+      74.88707733154297,
+      -8.138191223144531,
+      3.0059814453125
+    ]
+  },
+  "overall": {
+    "samples": 221,
+    "gpu_mean": 14.846153846153847,
+    "gpu_max": 100.0,
+    "gpu_p10": 0.0,
+    "watts_mean": 35.48820814479638,
+    "temp_max": 67.0,
+    "rss_mib": 5325.80078125,
+    "allocated_mib": 6376.53662109375,
+    "reserved_mib": 7354.0
+  },
+  "overall_sec": 45.71417360000123
+}

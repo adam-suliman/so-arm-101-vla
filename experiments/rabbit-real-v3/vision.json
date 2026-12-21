@@ -1,0 +1,21 @@
+{
+  "shape": [
+    33277,
+    64,
+    960
+  ],
+  "dtype": "bfloat16",
+  "seconds": 280.6593725999992,
+  "split": "ba4cbf55c1befdb17e8f8e5381c9de6dfd6d4c5b9b5308ce315e6628010cadc1",
+  "base": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+  "batch": 48,
+  "rgb_checks": [
+    0,
+    42,
+    11630,
+    15641,
+    25000,
+    33276
+  ],
+  "sha256": "6d2662e2abb59da3d2a68b86cccbce85eda7c5bee38851f42a85c933a7c17abf"
+}

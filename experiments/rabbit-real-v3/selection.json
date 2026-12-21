@@ -1,0 +1,26 @@
+{
+  "split": "ba4cbf55c1befdb17e8f8e5381c9de6dfd6d4c5b9b5308ce315e6628010cadc1",
+  "validation_anchors": "37fba27ff56384909ab656b8571d0f6af7e7e5794c44960e82f3990948f86a77",
+  "criterion": "min validation moving_normalized_mae, horizon 30; earliest step on ties",
+  "previous": {
+    "step": 7500,
+    "path": "models/real-baseline-step-007500/pretrained_model",
+    "sha256": "db224f6103276688fc2639587834a97f71d4386b9134bf6b9d8349e4d1732993",
+    "score": 0.28795695304870605
+  },
+  "candidates": {
+    "baseline": {
+      "step": 8500,
+      "path": "outputs/rabbit-real-v3/baseline/best-008500/pretrained_model",
+      "sha256": "2208d445f92f0e6d1cafe5c0d41f0fe53fb92d360dc47585357728867cb18429",
+      "score": 0.26349198818206787
+    },
+    "extended": {
+      "step": 12500,
+      "path": "outputs/rabbit-real-v3/extended/best-012500/pretrained_model",
+      "sha256": "aea58dc2448b7139711b36f5bbb57d2e7867e77cb4670399152579252d1ae007",
+      "score": 0.2545396089553833
+    }
+  },
+  "winner": "extended"
+}

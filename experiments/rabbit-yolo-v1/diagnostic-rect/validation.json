@@ -1,0 +1,72 @@
+[
+  {
+    "variant": "rgb",
+    "split": "val",
+    "images": 62,
+    "episodes": 20,
+    "positives": 49,
+    "threshold": 0.67,
+    "val_plateau": [
+      0.61,
+      0.74
+    ],
+    "iou50": {
+      "confidence": 0.67,
+      "tp": 49,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "iou75": {
+      "confidence": 0.67,
+      "tp": 19,
+      "fp": 30,
+      "fn": 30,
+      "precision": 0.3877551020408163,
+      "recall": 0.3877551020408163,
+      "f1": 0.3877551020408163
+    },
+    "errors": [],
+    "p50_ms": 8.212700000512996,
+    "p95_ms": 15.713399999367528,
+    "weights": "outputs/rabbit-yolo-v1/rgb/weights/best.pt",
+    "sha256": "8f67ab26b9763494a98584e57d5078bfb8fe2c7524bc1857e12360a444bd0a8f"
+  },
+  {
+    "variant": "clahe",
+    "split": "val",
+    "images": 62,
+    "episodes": 20,
+    "positives": 49,
+    "threshold": 0.5,
+    "val_plateau": [
+      0.2,
+      0.81
+    ],
+    "iou50": {
+      "confidence": 0.5,
+      "tp": 49,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "iou75": {
+      "confidence": 0.5,
+      "tp": 18,
+      "fp": 31,
+      "fn": 31,
+      "precision": 0.3673469387755102,
+      "recall": 0.3673469387755102,
+      "f1": 0.3673469387755102
+    },
+    "errors": [],
+    "p50_ms": 10.89479999973264,
+    "p95_ms": 14.962079999531852,
+    "weights": "outputs/rabbit-yolo-v1/clahe50/weights/best.pt",
+    "sha256": "e6d0655ee433569489e517d2de38d17716c526452382060a36cd8d8712cdfac4"
+  }
+]

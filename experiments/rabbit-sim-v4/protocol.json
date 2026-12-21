@@ -1,0 +1,94 @@
+{
+  "sets": {
+    "random": {
+      "split": "test",
+      "begin": 0,
+      "n": 256,
+      "sha256": "669ec269400e8a647cd69931d45510bc1027ea3a5754f8c44b3d35e5c90cd451",
+      "mode": "learned",
+      "slip": false
+    },
+    "anywhere": {
+      "split": "test_anywhere",
+      "begin": 0,
+      "n": 384,
+      "sha256": "adc57fe7edb43deb4665ce435d4cfb639f7ea878ee7278a27b82de0d92e8107f",
+      "mode": "learned",
+      "slip": false
+    },
+    "fixed": {
+      "split": "fixed_test",
+      "begin": 0,
+      "n": 128,
+      "sha256": "d57de3875429cde1fca52e87990551422659c141087eab5158f2e970af12e2a4",
+      "mode": "learned",
+      "slip": false
+    },
+    "edge": {
+      "split": "edge",
+      "begin": 0,
+      "n": 48,
+      "sha256": "be13d476a84195aa1240ac83e763f10826979b13e80818c18f00997f45269b27",
+      "mode": "learned",
+      "slip": false
+    },
+    "flush": {
+      "split": "test_flush",
+      "begin": 0,
+      "n": 192,
+      "sha256": "4e6c60377ecc05b7bb8f6a8f41cb1a57814d4ee9a97b884381233d7dcc137d21",
+      "mode": "learned",
+      "slip": false
+    },
+    "near": {
+      "split": "near",
+      "begin": 0,
+      "n": 48,
+      "sha256": "04f726de9a57adac97c19e359f5af84d2882f951936c79deb6e46badecbed337",
+      "mode": "learned",
+      "slip": false
+    },
+    "loop": {
+      "split": "test_anywhere",
+      "begin": 20000,
+      "n": 256,
+      "sha256": "1f6f080cb1dbab65726de6c5b23f91bc996721132e8c8e4fe17efc769eabfbf2",
+      "mode": "feedback",
+      "slip": false
+    },
+    "slip": {
+      "split": "test",
+      "begin": 10000,
+      "n": 192,
+      "sha256": "d001d702d41a9ee771cab502c1ca801294601008f4e5719d292c59b7784c2f08",
+      "mode": "feedback",
+      "slip": true
+    }
+  },
+  "groups": {
+    "ordinary": [
+      "random",
+      "anywhere"
+    ],
+    "fixed": [
+      "fixed"
+    ],
+    "stress": [
+      "edge",
+      "flush",
+      "near"
+    ],
+    "with_return": [
+      "loop"
+    ],
+    "loss_recovery": [
+      "slip"
+    ]
+  },
+  "counts_including_reset": true,
+  "all": 1504,
+  "scoring": "Both contacts >0.005 N, closed fingers, lowest point above 20 mm for 0.2 s. After release, no contact, open jaw, stable positive overlap for final second. Full requires all projected vertices inside for the same second.",
+  "primary": "ordinary",
+  "threshold_percent": 90,
+  "selection": "Only development splits and training validation can inform model selection. Use all cases. Never exclude a failed grasp, unsuccessful perception, or unstable reset. Simulated grasp and release are mandatory even if object starts on goal."
+}

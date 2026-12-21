@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "camera": "observation.images.wrist",
+  "format": "RGB PNG 640x480",
+  "fps": 30,
+  "opencv": "5.1.0",
+  "source_episodes": 136,
+  "source_frames": 54687,
+  "selected": 350,
+  "episodes": 124,
+  "sessions": {
+    "flora-rabbit-real-20261123-172046": "val",
+    "flora-rabbit-real-20261123-172955": "train",
+    "flora-rabbit-real-20261123-173752": "val",
+    "flora-rabbit-real-20261123-173937": "val",
+    "flora-rabbit-real-20261123-174212": "val",
+    "flora-rabbit-real-20261123-174659": "train",
+    "flora-rabbit-real-20261123-180907": "train",
+    "flora-rabbit-real-20261123-182303": "train",
+    "flora-rabbit-real-20261210-181038": "test",
+    "flora-rabbit-real-20261210-172646": "val",
+    "flora-rabbit-real-20261210-174000": "train",
+    "flora-rabbit-real-20261210-175755": "train",
+    "flora-rabbit-real-20261210-161842": "test",
+    "flora-rabbit-real-20261210-163202": "test",
+    "flora-rabbit-real-20261210-164438": "train"
+  },
+  "split": {
+    "train": {
+      "background": 33,
+      "rabbit": 209,
+      "episodes": 85
+    },
+    "val": {
+      "background": 13,
+      "rabbit": 49,
+      "episodes": 20
+    },
+    "test": {
+      "rabbit": 42,
+      "background": 4,
+      "episodes": 19
+    }
+  },
+  "split_method": "fixed sessions, no random sampling",
+  "seed": null,
+  "excluded": {
+    "flora-rabbit-real-20261123-170745:0": "reviewed_split",
+    "flora-rabbit-real-20261123-170745:1": "reviewed_split",
+    "flora-rabbit-real-20261123-172955:0": "reviewed_split",
+    "flora-rabbit-real-20261123-174659:9": "reviewed_split",
+    "flora-rabbit-real-20261123-180907:14": "reviewed_split",
+    "flora-rabbit-real-20261123-182303:0": "reviewed_split",
+    "flora-rabbit-real-20261210-172646:10": "10-of-12, 13 entries in metadata, keep first ten",
+    "flora-rabbit-real-20261210-172646:11": "10-of-12, 13 entries in metadata, keep first ten",
+    "flora-rabbit-real-20261210-172646:12": "10-of-12, 13 entries in metadata, keep first ten",
+    "flora-rabbit-real-20261210-163202:2": "BAD: only 166 frames (5.5 s); video is static for the full episode and joint motion is minimal.",
+    "flora-rabbit-real-20261210-164438:19": "BAD: reverse/reset-like motion; starts with the rabbit on the target sheet, then moves it off the target.",
+    "flora-rabbit-real-20261210-164438:20": "BAD: reverse/reset-like motion; starts with the rabbit on the target sheet, then moves it off the target."
+  },
+  "archive_sha256": "7876bf9f8a59a8d916d84cae18059c00fb4899357e58a1c4ee593040e5413ef2",
+  "manifest_sha256": "631149adefcf08fcb6ea1d9726f3b04ddd3a8c54648d98618078e0f3c8d9a239"
+}

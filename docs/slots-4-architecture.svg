@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080" role="img" aria-labelledby="head desc">
+<title id="head">SO-101 · Путь данных в SmolVLA slots-4</title>
+<desc id="desc">Новый кадр с запястья, инструкция, память девяти ракурсов и время задают контекст модели. Эксперт получает также пятьдесят будущих слотов с отдельным временем. Он выдаёт суставные цели. Программа согласует их с прошлым прогнозом и контролирует фактический захват. Прямой вход шести суставов в сеть обнулён.</desc>
+<defs>
+  <style>
+    svg{--paper:#fafbfc;--ink:#172938;--soft:#465d6c;--edge:#b5c4ce;--pale:#fff;--a:#135c9e;--aa:#eaf4ff;--b:#9b480b;--bb:#fff1e1;--g:#006b58;--gg:#e1f5ed}
+    @media (prefers-color-scheme:dark){svg{--paper:#101922;--ink:#edf5ff;--soft:#bdd1de;--edge:#4f6878;--pale:#16232f;--a:#90c7ff;--aa:#142e47;--b:#ffc084;--bb:#3c2b1d;--g:#80d8c2;--gg:#123934}}
+    text{font:20px 'Segoe UI',Arial,sans-serif;fill:var(--ink)}
+    .h{font-size:34px;font-weight:650;letter-spacing:-.6px}
+    .title{font-size:23px;font-weight:650}
+    .num{font:600 18px Consolas,'DejaVu Sans Mono',monospace;font-variant-numeric:tabular-nums}
+    .meta{font-size:17px;fill:var(--soft)}
+    .tag{font-weight:650;font-size:15px;letter-spacing:1.4px}
+    .a{fill:var(--a)} .b{fill:var(--b)} .g{fill:var(--g)}
+    .box{fill:var(--pale);stroke:var(--edge);stroke-width:1.25;rx:14px}
+    .context{fill:var(--aa);stroke:var(--a)}
+    .learn{fill:var(--bb);stroke:var(--b)}
+    .control{fill:var(--gg);stroke:var(--g)}
+    .wire{stroke:var(--a);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#ba)}
+    .cmd{stroke:var(--b);marker-end:url(#ea)}
+    .feed{stroke:var(--g);marker-end:url(#ga)}
+    .fb{stroke-dasharray:6 6}
+  </style>
+  <marker id="ba" refX="9" refY="5" markerWidth="11" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path stroke="var(--a)" fill="none" stroke-width="2" d="M1 1L9 5L1 9"/></marker>
+  <marker id="ea" refX="9" refY="5" markerWidth="11" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path stroke="var(--b)" fill="none" stroke-width="2" d="M1 1L9 5L1 9"/></marker>
+  <marker id="ga" refX="9" refY="5" markerWidth="11" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path stroke="var(--g)" fill="none" stroke-width="2" d="M1 1L9 5L1 9"/></marker>
+</defs>
+<rect width="1440" height="1080" fill="var(--paper)"/>
+<text x="60" y="51" class="h">Как slots-4 управляет SO-101</text>
+<text x="1380" y="49" class="meta" text-anchor="end">Перенос после обзора  /  45 запросов  /  450 шагов</text>
+<text x="60" y="89" class="tag a">НАБЛЮДЕНИЕ И УСЛОВИЯ ЗАДАЧИ</text>
+<rect class="box" x="60" y="107" width="300" height="145"/>
+<text class="title" x="81" y="141">Камера запястья</text>
+<text x="81" y="174">RGB 640 × 480</text>
+<text x="81" y="204">Кадр с полями 256 × 256</text>
+<text class="meta" x="81" y="232">Снова через 10 шагов</text>
+<rect class="box" x="380" y="107" width="271" height="145"/>
+<text class="title" x="401" y="141">Инструкция</text>
+<text x="401" y="174">Перенести зайца</text>
+<text x="401" y="204">на белый квадрат</text>
+<text class="meta" x="401" y="232">Фиксированный текст</text>
+<rect class="box" x="706" y="107" width="388" height="145"/>
+<text class="title" x="728" y="141">Обзор из 9 поз</text>
+<text x="728" y="174">YOLO26s, контур и калибровка</text>
+<text x="728" y="204">Заяц и точка отпускания</text>
+<text class="meta" x="728" y="232">8 + 8 признаков · один раз</text>
+<rect class="box" x="1114" y="107" width="266" height="145"/>
+<text class="title" x="1136" y="141">Часы движения</text>
+<text x="1136" y="174">8 фаз и прогресс</text>
+<text x="1136" y="204">внутри фазы</text>
+<text class="meta" x="1136" y="232">10 признаков на шаг</text>
+<path class="wire" d="M210 259V296"/><path class="wire" d="M515 259V296"/>
+<path class="wire" d="M898 259V296"/><path class="wire" d="M1246 259V296"/>
+<rect class="box context" x="60" y="304" width="591" height="137"/>
+<text class="title a" x="81" y="339">Контекст · 65 позиций по 960 чисел</text>
+<text x="81" y="375">16 зрительных + 48 текстовых + 1 состояние</text>
+<text class="meta" x="81" y="410">Текст занимает 14 позиций. Остальные 34 скрыты маской.</text>
+<rect class="box context" x="706" y="304" width="674" height="137"/>
+<text class="title a" x="728" y="339">Состояние сейчас · 32 → 960</text>
+<text x="728" y="375">6 углов  +  16 памяти обзора  +  10 времени</text>
+<text class="meta" x="728" y="410">Веса при всех шести углах равны нулю. Остальные входы активны.</text>
+<path class="wire" d="M699 369H659"/>
+<path class="wire" d="M351 448V486"/>
+<path class="wire" d="M1035 448V486"/>
+<text class="meta a" x="1051" y="473">Память и расписание</text>
+<rect class="box context" x="60" y="493" width="591" height="130"/>
+<text class="title a" x="81" y="528">SmolVLM2 · контекст для эксперта</text>
+<text x="81" y="563">16 слоёв трансформера · ширина 960</text>
+<text class="meta" x="81" y="597">Зрительный кодер и языковая часть заморожены.</text>
+<rect class="box learn" x="706" y="493" width="674" height="130"/>
+<text class="title b" x="728" y="528">Будущие позиции · 50 строк по 32 числа</text>
+<text x="728" y="563">6 нулей  +  16 памяти обзора  +  10 времени этой строки</text>
+<text class="meta" x="728" y="597">Проекция 32 → 720 и отдельный код времени интегрирования.</text>
+<path class="wire" d="M351 630V674"/>
+<path class="wire cmd" d="M1035 630V652H755V674"/>
+<rect class="box learn" x="60" y="681" width="806" height="129"/>
+<text class="title b" x="81" y="717">Эксперт действий · 16 слоёв шириной 720</text>
+<text x="81" y="751">Связывает будущие позиции друг с другом и с контекстом.</text>
+<text class="meta" x="81" y="785">Дообучены слои 14 и 15, нормализация и проекции · 13 916 512 параметров</text>
+<path class="wire cmd" d="M873 745H922"/>
+<rect class="box learn" x="930" y="681" width="450" height="129"/>
+<text class="title b" x="952" y="717">Один шаг Euler с RTC</text>
+<text x="952" y="751">Проекция 720 → 32 · первые 6 осей</text>
+<text class="num b" x="952" y="785">50 × 6 абсолютных углов</text>
+<path class="wire cmd" d="M1155 817V858"/>
+<path class="wire cmd fb" d="M1256 817V825H1410V745H1387"/>
+<text x="1380" y="849" class="meta b" text-anchor="end">Хвост прогноза</text>
+<text x="60" y="848" class="tag g">ИСПОЛНЕНИЕ НА РОБОТЕ</text>
+<rect class="box control" x="930" y="866" width="450" height="134"/>
+<text class="title g" x="952" y="900">Следующие 10 шагов</text>
+<text x="952" y="933">1–4 шага уже запланированы</text>
+<text class="meta" x="952" y="969">В первом блоке исполняются все 10 новых.</text>
+<rect class="box control" x="387" y="866" width="479" height="134"/>
+<text class="title g" x="408" y="900">MotionPlan и контроллер</text>
+<text x="408" y="933">Сглаживание, подшаги, контакт</text>
+<text class="meta" x="408" y="969">Цели в градусах и процентах раскрытия</text>
+<rect class="box control" x="60" y="866" width="270" height="134"/>
+<text class="title g" x="81" y="900">SO-101</text>
+<text x="81" y="933">5 осей и захват</text>
+<text class="meta" x="81" y="969">Затем возврат в обзор</text>
+<path class="wire feed" d="M923 933H874"/><path class="wire feed" d="M380 933H338"/>
+<path class="wire feed fb" d="M53 928H25V179H52"/>
+<path class="wire feed fb" d="M194 1008V1041H624V1008"/>
+<text x="645" y="1048" class="meta g">Показания суставов и нагрузка привода захвата</text>
+</svg>

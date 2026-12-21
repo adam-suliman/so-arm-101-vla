@@ -1,0 +1,4819 @@
+{
+  "schema": "wide-mat-plan-1",
+  "offsets": {
+    "original": [
+      0.0,
+      0.0
+    ],
+    "shifted": [
+      0.02,
+      0.0207909
+    ]
+  },
+  "profiles": {
+    "original": {
+      "layout": "original",
+      "poses_deg": [
+        [
+          63.9,
+          -67.2,
+          36.2,
+          92.5,
+          0.9,
+          30.0
+        ],
+        [
+          46.5,
+          -67.0,
+          45.9,
+          92.6,
+          22.5,
+          30.0
+        ],
+        [
+          36.4,
+          -62.9,
+          24.8,
+          90.5,
+          -10.7,
+          30.0
+        ],
+        [
+          19.6,
+          -43.8,
+          37.7,
+          92.0,
+          10.7,
+          30.0
+        ],
+        [
+          16.3,
+          -54.3,
+          24.5,
+          88.6,
+          -3.0,
+          30.0
+        ],
+        [
+          -4.4,
+          -53.4,
+          43.4,
+          92.8,
+          4.5,
+          30.0
+        ],
+        [
+          -5.7,
+          -60.1,
+          25.4,
+          91.8,
+          -1.2,
+          30.0
+        ],
+        [
+          -31.1,
+          -65.2,
+          28.1,
+          92.8,
+          -4.4,
+          30.0
+        ],
+        [
+          -43.8,
+          -45.4,
+          32.9,
+          92.5,
+          21.8,
+          30.0
+        ]
+      ],
+      "ends": [
+        21,
+        42,
+        67,
+        90,
+        111,
+        133,
+        154,
+        178,
+        201
+      ],
+      "scan_sha256": "23d1fbfc94cf56f093bb5594c041e7a50a67420178276f262403720d0a97edc9"
+    },
+    "shifted": {
+      "layout": "shifted",
+      "poses_deg": [
+        [
+          63.9,
+          -67.2,
+          36.2,
+          92.5,
+          0.9,
+          30.0
+        ],
+        [
+          46.5,
+          -67.0,
+          45.9,
+          92.6,
+          22.5,
+          30.0
+        ],
+        [
+          36.4,
+          -62.9,
+          24.8,
+          90.5,
+          -10.7,
+          30.0
+        ],
+        [
+          19.6,
+          -43.8,
+          37.7,
+          92.0,
+          10.7,
+          30.0
+        ],
+        [
+          16.3,
+          -54.3,
+          24.5,
+          88.6,
+          -3.0,
+          30.0
+        ],
+        [
+          -4.4,
+          -53.4,
+          43.4,
+          92.8,
+          4.5,
+          30.0
+        ],
+        [
+          -5.7,
+          -60.1,
+          25.4,
+          91.8,
+          -1.2,
+          30.0
+        ],
+        [
+          -31.1,
+          -65.2,
+          28.1,
+          92.8,
+          -4.4,
+          30.0
+        ],
+        [
+          -43.8,
+          -45.4,
+          32.9,
+          92.5,
+          21.8,
+          30.0
+        ]
+      ],
+      "ends": [
+        21,
+        42,
+        67,
+        90,
+        111,
+        133,
+        154,
+        178,
+        201
+      ],
+      "scan_sha256": "23d1fbfc94cf56f093bb5594c041e7a50a67420178276f262403720d0a97edc9"
+    },
+    "angles": {
+      "layout": "shifted",
+      "poses_deg": [
+        [
+          63.9,
+          -67.2,
+          36.2,
+          92.5,
+          0.9,
+          30.0
+        ],
+        [
+          46.5,
+          -67.0,
+          45.9,
+          92.6,
+          22.5,
+          30.0
+        ],
+        [
+          20.4,
+          -62.9,
+          20.8,
+          90.5,
+          -10.7,
+          30.0
+        ],
+        [
+          19.6,
+          -43.8,
+          37.7,
+          92.0,
+          10.7,
+          30.0
+        ],
+        [
+          16.3,
+          -54.3,
+          24.5,
+          88.6,
+          -3.0,
+          30.0
+        ],
+        [
+          -4.4,
+          -53.4,
+          43.4,
+          92.8,
+          4.5,
+          30.0
+        ],
+        [
+          -24.3,
+          -60.1,
+          23.9,
+          91.8,
+          -1.2,
+          30.0
+        ],
+        [
+          -50.9,
+          -65.2,
+          23.1,
+          92.8,
+          -5.9,
+          30.0
+        ],
+        [
+          -43.8,
+          -45.4,
+          32.9,
+          92.5,
+          21.8,
+          30.0
+        ]
+      ],
+      "ends": [
+        21,
+        42,
+        67,
+        90,
+        111,
+        133,
+        154,
+        178,
+        201
+      ],
+      "scan_sha256": "d6e6cb8ca83a7fa8f4c0c4ef48da660ead6e6dd894947e52ed6b95ebc68f4731"
+    }
+  },
+  "scenarios": {
+    "pilot": [
+      {
+        "seed": 195000000,
+        "id": "wide_pilot-000000",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.9115934692469345,
+        "start": [
+          0.09243631077907428,
+          -0.17877842696886687
+        ],
+        "goal": [
+          0.27265350671507826,
+          0.0769270324774412
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 195000001,
+        "id": "wide_pilot-000001",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.2870315433360937,
+        "start": [
+          0.2146736914894421,
+          0.06560241956825039
+        ],
+        "goal": [
+          0.3034899984801019,
+          0.011773759535558178
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 195000002,
+        "id": "wide_pilot-000002",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.698422759499963,
+        "start": [
+          0.3248102308191131,
+          0.18841328739308574
+        ],
+        "goal": [
+          0.1375437977393673,
+          -0.04951811989993284
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 195000003,
+        "id": "wide_pilot-000003",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.473637064260083,
+        "start": [
+          0.31115727536043547,
+          -0.0017726859962561286
+        ],
+        "goal": [
+          0.1,
+          0.06854485805202239
+        ],
+        "group": "goal_edge",
+        "edge": "x-"
+      },
+      {
+        "seed": 195000004,
+        "id": "wide_pilot-000004",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.8501647280498226,
+        "start": [
+          0.09335343525098615,
+          0.1805122468425856
+        ],
+        "goal": [
+          0.261342763151273,
+          0.1070220839722576
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 195000005,
+        "id": "wide_pilot-000005",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.3343265909930901,
+        "start": [
+          0.21108407069758645,
+          -0.17031056567759537
+        ],
+        "goal": [
+          0.14073947558848304,
+          0.15383732578163217
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 195000006,
+        "id": "wide_pilot-000006",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.6451139235835814,
+        "start": [
+          0.32893547420079666,
+          -0.17738584412062874
+        ],
+        "goal": [
+          0.228088109601416,
+          -0.10186168547250553
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 195000007,
+        "id": "wide_pilot-000007",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.5316028918744164,
+        "start": [
+          0.0895772073441376,
+          0.011455946088365095
+        ],
+        "goal": [
+          0.11510937869558424,
+          0.09951774090935293
+        ],
+        "group": "shoulder",
+        "edge": null
+      }
+    ],
+    "test": [
+      {
+        "seed": 196000000,
+        "id": "wide_test-000000",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.1695895290249374,
+        "start": [
+          0.08241598736642525,
+          -0.17486187726859126
+        ],
+        "goal": [
+          0.2921290810950109,
+          -0.12257590022714585
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000001,
+        "id": "wide_test-000001",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.7940678619405173,
+        "start": [
+          0.12113178348936254,
+          0.16906547817840528
+        ],
+        "goal": [
+          0.13274410835053263,
+          -0.15729400366159235
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000002,
+        "id": "wide_test-000002",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.6182280219902525,
+        "start": [
+          0.3248493862736501,
+          0.18999498871320966
+        ],
+        "goal": [
+          0.2326037119476395,
+          0.11321058174385694
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000003,
+        "id": "wide_test-000003",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.666212374881753,
+        "start": [
+          0.14957015449187458,
+          -0.035331524490215836
+        ],
+        "goal": [
+          0.1,
+          -0.13421075206375624
+        ],
+        "group": "goal_edge",
+        "edge": "x-"
+      },
+      {
+        "seed": 196000004,
+        "id": "wide_test-000004",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.7681911007226905,
+        "start": [
+          0.09028679187278081,
+          0.17713671952596363
+        ],
+        "goal": [
+          0.2648660389757269,
+          0.1545332781947817
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000005,
+        "id": "wide_test-000005",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.452244611982633,
+        "start": [
+          0.1963143951088112,
+          0.14210057384580507
+        ],
+        "goal": [
+          0.23190561196165418,
+          -0.08328266198411885
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000006,
+        "id": "wide_test-000006",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.38725782070052306,
+        "start": [
+          0.33702322242025307,
+          -0.17454337606628798
+        ],
+        "goal": [
+          0.20199167844197624,
+          -0.023963138338764123
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000007,
+        "id": "wide_test-000007",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.48993754517298704,
+        "start": [
+          0.08495704275952229,
+          0.009349033532610004
+        ],
+        "goal": [
+          0.27318980720795816,
+          0.15637761309932613
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000008,
+        "id": "wide_test-000008",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.9552958890248444,
+        "start": [
+          0.0840666320983397,
+          -0.17298157047890805
+        ],
+        "goal": [
+          0.24997862197751536,
+          0.07203179787524487
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000009,
+        "id": "wide_test-000009",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.2419625604751188,
+        "start": [
+          0.16997317790604755,
+          0.15725841284738046
+        ],
+        "goal": [
+          0.16816725936940008,
+          -0.036244781851746004
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000010,
+        "id": "wide_test-000010",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.7778527031345437,
+        "start": [
+          0.322181227097178,
+          0.18887244723838503
+        ],
+        "goal": [
+          0.17410471909921704,
+          0.11888958176103682
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000011,
+        "id": "wide_test-000011",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.058710929584693705,
+        "start": [
+          0.09198967508288582,
+          0.04753455256937437
+        ],
+        "goal": [
+          0.31999999999999995,
+          0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000012,
+        "id": "wide_test-000012",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.749633983972148,
+        "start": [
+          0.094222129672604,
+          0.17810035365828794
+        ],
+        "goal": [
+          0.18721391073799865,
+          -0.10550101832315628
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000013,
+        "id": "wide_test-000013",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.4897286887593597,
+        "start": [
+          0.2141303291149616,
+          0.009660526849131839
+        ],
+        "goal": [
+          0.11660910555395754,
+          -0.05676153095917241
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000014,
+        "id": "wide_test-000014",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.1200950119796773,
+        "start": [
+          0.32222773924669634,
+          -0.18297296705365854
+        ],
+        "goal": [
+          0.1722866704576811,
+          -0.1415509672067271
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000015,
+        "id": "wide_test-000015",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.149155151235296,
+        "start": [
+          0.0963353584047544,
+          0.03556813755391278
+        ],
+        "goal": [
+          0.19301509348592255,
+          0.08929496086472843
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000016,
+        "id": "wide_test-000016",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.4534556514900498,
+        "start": [
+          0.0949249203014466,
+          -0.19248858715346656
+        ],
+        "goal": [
+          0.20711368127990393,
+          -0.1159715211091596
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000017,
+        "id": "wide_test-000017",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.07775952164659072,
+        "start": [
+          0.19194087551852385,
+          -0.06143509151447584
+        ],
+        "goal": [
+          0.16026543085254671,
+          0.02096643517104364
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000018,
+        "id": "wide_test-000018",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.2062707702308035,
+        "start": [
+          0.3272678923900945,
+          0.179046478608701
+        ],
+        "goal": [
+          0.12416126989247925,
+          0.03640446579936343
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000019,
+        "id": "wide_test-000019",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.2902372516760523,
+        "start": [
+          0.09846010411460746,
+          -0.1619817183532428
+        ],
+        "goal": [
+          0.31999999999999995,
+          -0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000020,
+        "id": "wide_test-000020",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.272737134176679,
+        "start": [
+          0.09553006867835714,
+          0.1889407549533361
+        ],
+        "goal": [
+          0.11273550469006476,
+          -0.10422547054799075
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000021,
+        "id": "wide_test-000021",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.5760136106148845,
+        "start": [
+          0.19163791516822615,
+          -0.16625171701647198
+        ],
+        "goal": [
+          0.2869208227223048,
+          -0.004055058157333242
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000022,
+        "id": "wide_test-000022",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.666623917246689,
+        "start": [
+          0.32481235679348736,
+          -0.18902440974547244
+        ],
+        "goal": [
+          0.2312523456976331,
+          -0.11071565417392826
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000023,
+        "id": "wide_test-000023",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.9223823310677104,
+        "start": [
+          0.07922425333717001,
+          -0.008374743597071087
+        ],
+        "goal": [
+          0.241013086662237,
+          -0.0028538950752471834
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000024,
+        "id": "wide_test-000024",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.5785128983916525,
+        "start": [
+          0.08741804861591787,
+          -0.17328413558350445
+        ],
+        "goal": [
+          0.12434860358028735,
+          0.09957722366998098
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000025,
+        "id": "wide_test-000025",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.3020537950119198,
+        "start": [
+          0.27876650645317097,
+          -0.15297038591562098
+        ],
+        "goal": [
+          0.11912957823537085,
+          -0.10338534210869756
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000026,
+        "id": "wide_test-000026",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.1518355945166885,
+        "start": [
+          0.3411089468288804,
+          0.17453501549963032
+        ],
+        "goal": [
+          0.2547111699477294,
+          0.10983667222842466
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000027,
+        "id": "wide_test-000027",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.6860671608805395,
+        "start": [
+          0.16827409170159985,
+          -0.06886294346228278
+        ],
+        "goal": [
+          0.1,
+          0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000028,
+        "id": "wide_test-000028",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.1956018720830257,
+        "start": [
+          0.0813574312724605,
+          0.1717748630182915
+        ],
+        "goal": [
+          0.1471608628358711,
+          -0.004373440241640522
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000029,
+        "id": "wide_test-000029",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.8698191426560897,
+        "start": [
+          0.12702760790724205,
+          0.17858960433680354
+        ],
+        "goal": [
+          0.31509966018732716,
+          0.058988730674058416
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000030,
+        "id": "wide_test-000030",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.960182675155159,
+        "start": [
+          0.3227161024695153,
+          -0.18651165583272325
+        ],
+        "goal": [
+          0.1815394384189745,
+          -0.01973932119361454
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000031,
+        "id": "wide_test-000031",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.0998395508589196,
+        "start": [
+          0.07874745134662887,
+          -0.008786085015392592
+        ],
+        "goal": [
+          0.20843918094400288,
+          -0.06249980261680466
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000032,
+        "id": "wide_test-000032",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.6785917491081346,
+        "start": [
+          0.09519261950531793,
+          -0.1887918847140126
+        ],
+        "goal": [
+          0.18778413530145271,
+          0.009920271284013843
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000033,
+        "id": "wide_test-000033",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 3.0082078317416627,
+        "start": [
+          0.09048108395594628,
+          0.13991313874345715
+        ],
+        "goal": [
+          0.2527545836555998,
+          -0.11779257351792151
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000034,
+        "id": "wide_test-000034",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.752283976129383,
+        "start": [
+          0.3369812273102524,
+          0.17454838676888162
+        ],
+        "goal": [
+          0.3178019574679852,
+          -0.06741223281479114
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000035,
+        "id": "wide_test-000035",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.14102699616046177,
+        "start": [
+          0.2740822850079853,
+          0.17195501557116932
+        ],
+        "goal": [
+          0.1,
+          -0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000036,
+        "id": "wide_test-000036",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.47213655854900916,
+        "start": [
+          0.08463202294023939,
+          0.17487506792505753
+        ],
+        "goal": [
+          0.30647018145366106,
+          -0.06593042759105415
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000037,
+        "id": "wide_test-000037",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.2814366264129893,
+        "start": [
+          0.19310482249875235,
+          -0.1771543723167204
+        ],
+        "goal": [
+          0.20423272638612863,
+          -0.050547102488558295
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000038,
+        "id": "wide_test-000038",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.3419610317200754,
+        "start": [
+          0.33374513425363883,
+          -0.17517314870571035
+        ],
+        "goal": [
+          0.24332579209292993,
+          0.014899261537363595
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000039,
+        "id": "wide_test-000039",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.8891924490284087,
+        "start": [
+          0.09553820070052027,
+          -0.0031932713781680205
+        ],
+        "goal": [
+          0.30593061785667985,
+          -0.11776906161567506
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000040,
+        "id": "wide_test-000040",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.6644521037113424,
+        "start": [
+          0.08984473608854009,
+          -0.17488711954728509
+        ],
+        "goal": [
+          0.22547692615549056,
+          0.08677960114313972
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000041,
+        "id": "wide_test-000041",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.5382437249191163,
+        "start": [
+          0.1671805952309224,
+          0.10046487652605109
+        ],
+        "goal": [
+          0.18086881145822697,
+          -0.11499492217361143
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000042,
+        "id": "wide_test-000042",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.4705054258050563,
+        "start": [
+          0.33425310729648705,
+          0.17426190376955475
+        ],
+        "goal": [
+          0.22467768391763088,
+          -0.13004489436198066
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000043,
+        "id": "wide_test-000043",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.735488077342334,
+        "start": [
+          0.2140526523853814,
+          -0.006040322206477198
+        ],
+        "goal": [
+          0.31999999999999995,
+          0.14232258005401438
+        ],
+        "group": "goal_edge",
+        "edge": "x+"
+      },
+      {
+        "seed": 196000044,
+        "id": "wide_test-000044",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 3.0995291536591356,
+        "start": [
+          0.08127189823321354,
+          0.1744890427640377
+        ],
+        "goal": [
+          0.12412609783994964,
+          -0.109737062794639
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000045,
+        "id": "wide_test-000045",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.3668722307516745,
+        "start": [
+          0.27671052047986444,
+          -0.10793510997655703
+        ],
+        "goal": [
+          0.2171176348081063,
+          0.059694198105615374
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000046,
+        "id": "wide_test-000046",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.343829189239977,
+        "start": [
+          0.32781836605933296,
+          -0.1762055104979309
+        ],
+        "goal": [
+          0.111477096743712,
+          -0.1255012968711413
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000047,
+        "id": "wide_test-000047",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.6313837376051699,
+        "start": [
+          0.0967366667009204,
+          0.0015584478322488993
+        ],
+        "goal": [
+          0.13635548925574104,
+          0.0871124890018295
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000048,
+        "id": "wide_test-000048",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.208954693458344,
+        "start": [
+          0.09269957133379315,
+          -0.1790152822523139
+        ],
+        "goal": [
+          0.180400827975346,
+          -0.010523388832344048
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000049,
+        "id": "wide_test-000049",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.24048423413239162,
+        "start": [
+          0.23913476382842802,
+          0.006588837816582901
+        ],
+        "goal": [
+          0.11385491314811527,
+          0.0600763856164239
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000050,
+        "id": "wide_test-000050",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.4718059767365927,
+        "start": [
+          0.32481055170372186,
+          0.18896266651741994
+        ],
+        "goal": [
+          0.29025196949379917,
+          0.0018469513432792148
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000051,
+        "id": "wide_test-000051",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -3.0267052716690794,
+        "start": [
+          0.10663441730539082,
+          -0.138829504458454
+        ],
+        "goal": [
+          0.23990234844597003,
+          -0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "y-"
+      },
+      {
+        "seed": 196000052,
+        "id": "wide_test-000052",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.5237171793404096,
+        "start": [
+          0.08759519546539318,
+          0.17584631322987526
+        ],
+        "goal": [
+          0.1297457907172343,
+          -0.04449157341220295
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000053,
+        "id": "wide_test-000053",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.9472952647792412,
+        "start": [
+          0.16970419879939433,
+          -0.15731168199063797
+        ],
+        "goal": [
+          0.11044989544314134,
+          -0.05070006417959569
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000054,
+        "id": "wide_test-000054",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.8482918491917335,
+        "start": [
+          0.33475494098381914,
+          -0.17511260484881266
+        ],
+        "goal": [
+          0.10562970389283051,
+          0.04963606732744086
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000055,
+        "id": "wide_test-000055",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.3904958052326415,
+        "start": [
+          0.09522294559364054,
+          0.048462501654943146
+        ],
+        "goal": [
+          0.22962930752492117,
+          0.09780760401793408
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000056,
+        "id": "wide_test-000056",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.4145253278151895,
+        "start": [
+          0.09516546823115747,
+          -0.18617553827866415
+        ],
+        "goal": [
+          0.28906692241354776,
+          -0.10904430002700945
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000057,
+        "id": "wide_test-000057",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.016029347258109,
+        "start": [
+          0.23625337344309086,
+          0.08771795502198529
+        ],
+        "goal": [
+          0.1588253699195965,
+          0.0318081890971827
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000058,
+        "id": "wide_test-000058",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.950375559959099,
+        "start": [
+          0.33610128383929394,
+          0.1740399940344476
+        ],
+        "goal": [
+          0.2178486674915853,
+          0.1240840475854337
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000059,
+        "id": "wide_test-000059",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.941922041649906,
+        "start": [
+          0.2033720578488247,
+          0.10402867684223517
+        ],
+        "goal": [
+          0.11934912452989335,
+          0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "y+"
+      },
+      {
+        "seed": 196000060,
+        "id": "wide_test-000060",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.9228895351747601,
+        "start": [
+          0.09668335784135335,
+          0.18081478315950175
+        ],
+        "goal": [
+          0.26470116969536717,
+          -0.1432222547656579
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000061,
+        "id": "wide_test-000061",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.7648427198810999,
+        "start": [
+          0.2936929654434036,
+          0.14042010761858087
+        ],
+        "goal": [
+          0.22853416933107967,
+          -0.08505925724492822
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000062,
+        "id": "wide_test-000062",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.6106508849352261,
+        "start": [
+          0.32691373181471195,
+          -0.17612236586884542
+        ],
+        "goal": [
+          0.22222405713451923,
+          -0.0028087429667861706
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000063,
+        "id": "wide_test-000063",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.3990765001318826,
+        "start": [
+          0.09079520167191187,
+          0.03797505416225577
+        ],
+        "goal": [
+          0.20099133452076515,
+          0.02262354508017185
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000064,
+        "id": "wide_test-000064",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.5837882846902893,
+        "start": [
+          0.09030953605889613,
+          -0.17668757791930906
+        ],
+        "goal": [
+          0.2803248291073279,
+          -0.09329360568436702
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000065,
+        "id": "wide_test-000065",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.13166791811537681,
+        "start": [
+          0.3350467964016383,
+          0.1541086297619119
+        ],
+        "goal": [
+          0.11129506710558026,
+          0.1608554404048898
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000066,
+        "id": "wide_test-000066",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.675491825807895,
+        "start": [
+          0.3286045827191659,
+          0.1777773280852969
+        ],
+        "goal": [
+          0.2844837477844111,
+          -0.1328733149338228
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000067,
+        "id": "wide_test-000067",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.9730655451480263,
+        "start": [
+          0.2041349670792742,
+          -0.1365790613810651
+        ],
+        "goal": [
+          0.1,
+          -0.08068428887442768
+        ],
+        "group": "goal_edge",
+        "edge": "x-"
+      },
+      {
+        "seed": 196000068,
+        "id": "wide_test-000068",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.7050560241554407,
+        "start": [
+          0.08922033581894157,
+          0.17650238774386834
+        ],
+        "goal": [
+          0.3055541621865204,
+          -0.15463100201813218
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000069,
+        "id": "wide_test-000069",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.768225745624636,
+        "start": [
+          0.21686240315559327,
+          -0.057305916798249756
+        ],
+        "goal": [
+          0.1525413885858155,
+          0.04646889255552251
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000070,
+        "id": "wide_test-000070",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.6056782838064763,
+        "start": [
+          0.324834451172602,
+          -0.19025441663323361
+        ],
+        "goal": [
+          0.14530789445526088,
+          0.0967673129271717
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000071,
+        "id": "wide_test-000071",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.24845688501187313,
+        "start": [
+          0.08426147432931658,
+          0.04786111757916339
+        ],
+        "goal": [
+          0.19495300954193406,
+          -0.0038367119550346083
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000072,
+        "id": "wide_test-000072",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 3.0300968128599157,
+        "start": [
+          0.08286505789804205,
+          -0.17371445422531365
+        ],
+        "goal": [
+          0.2619155793398208,
+          -0.05001940340141731
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000073,
+        "id": "wide_test-000073",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.6320191060270535,
+        "start": [
+          0.2200149015124376,
+          0.10153398255668639
+        ],
+        "goal": [
+          0.13637413604765913,
+          -0.062412927604526956
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000074,
+        "id": "wide_test-000074",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.7136244271346621,
+        "start": [
+          0.3294555667262143,
+          0.1740825250765403
+        ],
+        "goal": [
+          0.18712852086370435,
+          -0.019549012574720866
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000075,
+        "id": "wide_test-000075",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.02241144835022313,
+        "start": [
+          0.18308746285283053,
+          0.07135257705797858
+        ],
+        "goal": [
+          0.31999999999999995,
+          0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000076,
+        "id": "wide_test-000076",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.4183353511466075,
+        "start": [
+          0.09743544420544553,
+          0.19047337045292376
+        ],
+        "goal": [
+          0.24367441482646937,
+          -0.09440390638926416
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000077,
+        "id": "wide_test-000077",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.4886300617199044,
+        "start": [
+          0.2399250000494557,
+          0.12150442920770063
+        ],
+        "goal": [
+          0.2923564904272539,
+          -0.1361863743817626
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000078,
+        "id": "wide_test-000078",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.4748203179169082,
+        "start": [
+          0.3243752973215337,
+          -0.187093297133667
+        ],
+        "goal": [
+          0.2604069380219503,
+          0.15346931635033306
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000079,
+        "id": "wide_test-000079",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.5335243260139269,
+        "start": [
+          0.09772928500681007,
+          0.028092574486197383
+        ],
+        "goal": [
+          0.23215984421804878,
+          -0.011267295261079845
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000080,
+        "id": "wide_test-000080",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.3366833270962166,
+        "start": [
+          0.09493807813397537,
+          -0.18606353193217345
+        ],
+        "goal": [
+          0.15991156742873744,
+          -0.09347096476865331
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000081,
+        "id": "wide_test-000081",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.5042826346236393,
+        "start": [
+          0.28176937367404276,
+          -0.059557028075708986
+        ],
+        "goal": [
+          0.1141502958452915,
+          0.0291846764718372
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000082,
+        "id": "wide_test-000082",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.2044250999104618,
+        "start": [
+          0.32594578048692263,
+          0.18209524917729628
+        ],
+        "goal": [
+          0.10896568083276838,
+          0.07958135247481948
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000083,
+        "id": "wide_test-000083",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.430037303349161,
+        "start": [
+          0.15366424196855966,
+          0.09272493398010313
+        ],
+        "goal": [
+          0.31999999999999995,
+          -0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000084,
+        "id": "wide_test-000084",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.0346703663520498,
+        "start": [
+          0.09470747513868956,
+          0.1841193831829219
+        ],
+        "goal": [
+          0.20765182217331385,
+          -0.11792963718637088
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000085,
+        "id": "wide_test-000085",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.4439346581572643,
+        "start": [
+          0.10740368697071184,
+          -0.06466680430213011
+        ],
+        "goal": [
+          0.29719630563466937,
+          0.04031642033712419
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000086,
+        "id": "wide_test-000086",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.630323926034381,
+        "start": [
+          0.32485826998208456,
+          -0.18974792380195937
+        ],
+        "goal": [
+          0.16801487465958193,
+          -0.049996265099450564
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000087,
+        "id": "wide_test-000087",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.1492619876962733,
+        "start": [
+          0.07760863117309305,
+          0.01422381898512904
+        ],
+        "goal": [
+          0.28989944879945106,
+          0.019986675024443196
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000088,
+        "id": "wide_test-000088",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -3.1102431298119964,
+        "start": [
+          0.07840995249953042,
+          -0.17359229786871813
+        ],
+        "goal": [
+          0.19241232914113326,
+          0.0013352167045588834
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000089,
+        "id": "wide_test-000089",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.77165917732181,
+        "start": [
+          0.15011270144746697,
+          -0.014125428291053484
+        ],
+        "goal": [
+          0.2341481587731121,
+          -0.09317580574539487
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000090,
+        "id": "wide_test-000090",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 3.1245333410579903,
+        "start": [
+          0.3378522103550544,
+          0.17424145113571624
+        ],
+        "goal": [
+          0.2287763846107566,
+          -0.07926735873443733
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000091,
+        "id": "wide_test-000091",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.39037883724923406,
+        "start": [
+          0.1963767061639202,
+          0.12636196819139373
+        ],
+        "goal": [
+          0.1,
+          0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000092,
+        "id": "wide_test-000092",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.366157231178246,
+        "start": [
+          0.09098308192317325,
+          0.17679769441711934
+        ],
+        "goal": [
+          0.22691901525938582,
+          -0.11598740266325921
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000093,
+        "id": "wide_test-000093",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.677471024798569,
+        "start": [
+          0.26928993960497194,
+          -0.10032321906470887
+        ],
+        "goal": [
+          0.12256562552726624,
+          0.010418439016443104
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000094,
+        "id": "wide_test-000094",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.6400233080492161,
+        "start": [
+          0.32954450456476114,
+          -0.1758220363205759
+        ],
+        "goal": [
+          0.25014520426126247,
+          0.13668891175904171
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000095,
+        "id": "wide_test-000095",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.08945776542187867,
+        "start": [
+          0.08329178795738791,
+          0.005330859575415854
+        ],
+        "goal": [
+          0.19634815135807873,
+          -0.010840221068076875
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000096,
+        "id": "wide_test-000096",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.11938815558986438,
+        "start": [
+          0.07751818522932097,
+          -0.17506320278768034
+        ],
+        "goal": [
+          0.23695364158618426,
+          -0.14025091746832388
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000097,
+        "id": "wide_test-000097",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.9352858610602777,
+        "start": [
+          0.18000489360916,
+          -0.05564091308585484
+        ],
+        "goal": [
+          0.22276429882475132,
+          0.11978716452712722
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000098,
+        "id": "wide_test-000098",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.706111619903046,
+        "start": [
+          0.3319808438330689,
+          0.17552071436596198
+        ],
+        "goal": [
+          0.3104615330468935,
+          -0.08433961111440243
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000099,
+        "id": "wide_test-000099",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.695617505697676,
+        "start": [
+          0.16090080320534073,
+          -0.1076453266039108
+        ],
+        "goal": [
+          0.1,
+          -0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000100,
+        "id": "wide_test-000100",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.789626193037817,
+        "start": [
+          0.09271655764065251,
+          0.17950697371428265
+        ],
+        "goal": [
+          0.15902329235886015,
+          -0.037654042429007786
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000101,
+        "id": "wide_test-000101",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.8501573057437524,
+        "start": [
+          0.22151123168693293,
+          0.019676438649384714
+        ],
+        "goal": [
+          0.20497361518569818,
+          0.1286965766956919
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000102,
+        "id": "wide_test-000102",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.1749721428481499,
+        "start": [
+          0.32456529485704344,
+          -0.18684845342059653
+        ],
+        "goal": [
+          0.1768401120092433,
+          0.021296087463420047
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000103,
+        "id": "wide_test-000103",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.7687643289310895,
+        "start": [
+          0.09029600830895332,
+          -0.0023211332932069305
+        ],
+        "goal": [
+          0.20009970402673422,
+          0.07757144247006209
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000104,
+        "id": "wide_test-000104",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.5404412292067184,
+        "start": [
+          0.08806768775945799,
+          -0.17367888220095687
+        ],
+        "goal": [
+          0.23725413743170998,
+          0.08146013235574032
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000105,
+        "id": "wide_test-000105",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -3.006045364549485,
+        "start": [
+          0.3083092649587146,
+          -0.04123043702640588
+        ],
+        "goal": [
+          0.3133272680421783,
+          0.0991875677946661
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000106,
+        "id": "wide_test-000106",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.24640452180679384,
+        "start": [
+          0.33840238541535905,
+          0.17387891139775685
+        ],
+        "goal": [
+          0.10055112959831068,
+          0.12605374998740748
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000107,
+        "id": "wide_test-000107",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.8476391155334322,
+        "start": [
+          0.21376591543424853,
+          0.12377276868301507
+        ],
+        "goal": [
+          0.31999999999999995,
+          0.027536907805714276
+        ],
+        "group": "goal_edge",
+        "edge": "x+"
+      },
+      {
+        "seed": 196000108,
+        "id": "wide_test-000108",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -3.0855369495323934,
+        "start": [
+          0.08062705532456815,
+          0.17382354006612227
+        ],
+        "goal": [
+          0.21432020307522087,
+          -0.027269516853461382
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000109,
+        "id": "wide_test-000109",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.397513022481216,
+        "start": [
+          0.09778032502266913,
+          0.14175412720697692
+        ],
+        "goal": [
+          0.31857789092973016,
+          -0.11744870286897453
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000110,
+        "id": "wide_test-000110",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.974265005533466,
+        "start": [
+          0.34097702514582684,
+          -0.17290966755289144
+        ],
+        "goal": [
+          0.1353628040627627,
+          -0.031966993226913695
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000111,
+        "id": "wide_test-000111",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.2104952060216096,
+        "start": [
+          0.09676737226489983,
+          0.023077311766396776
+        ],
+        "goal": [
+          0.29725387059466984,
+          0.008776939961814263
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000112,
+        "id": "wide_test-000112",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.5732159724467634,
+        "start": [
+          0.08668066465440716,
+          -0.17559966572073182
+        ],
+        "goal": [
+          0.3177511994482746,
+          0.009567341569227079
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000113,
+        "id": "wide_test-000113",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.36249043071683307,
+        "start": [
+          0.2069530331566413,
+          -0.08581390397859764
+        ],
+        "goal": [
+          0.1088388934666065,
+          -0.16270629644251505
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000114,
+        "id": "wide_test-000114",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.5603075348616127,
+        "start": [
+          0.3248266699768811,
+          0.19121796198018093
+        ],
+        "goal": [
+          0.2073222888676742,
+          0.08988684332534663
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000115,
+        "id": "wide_test-000115",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.9325334741924141,
+        "start": [
+          0.18733061336978768,
+          0.1760989185120405
+        ],
+        "goal": [
+          0.103622825930911,
+          -0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "y-"
+      },
+      {
+        "seed": 196000116,
+        "id": "wide_test-000116",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.8095508662432951,
+        "start": [
+          0.0909584106743773,
+          0.17762344132319743
+        ],
+        "goal": [
+          0.2648626248741302,
+          0.03478840022435458
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000117,
+        "id": "wide_test-000117",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.8221299053716407,
+        "start": [
+          0.1329014760701714,
+          0.16654069443881142
+        ],
+        "goal": [
+          0.1945972209272409,
+          0.016805952059738616
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000118,
+        "id": "wide_test-000118",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.1793311183406905,
+        "start": [
+          0.3253193455759389,
+          -0.18278160804917615
+        ],
+        "goal": [
+          0.13026731990144202,
+          0.028894930281444103
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000119,
+        "id": "wide_test-000119",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.409199003622285,
+        "start": [
+          0.0896916445605259,
+          0.033490319106551876
+        ],
+        "goal": [
+          0.20854674892889027,
+          0.056676958470085935
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000120,
+        "id": "wide_test-000120",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.2566472667155031,
+        "start": [
+          0.08500703662595009,
+          -0.17412095020722004
+        ],
+        "goal": [
+          0.27358976190586065,
+          0.08891053901574275
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000121,
+        "id": "wide_test-000121",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.0409400722421989,
+        "start": [
+          0.28942708301182724,
+          0.17392263929391086
+        ],
+        "goal": [
+          0.11493953928029223,
+          0.1654291164318159
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000122,
+        "id": "wide_test-000122",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.590049793524654,
+        "start": [
+          0.33142493092541725,
+          0.17304012964842666
+        ],
+        "goal": [
+          0.18711404670524648,
+          -0.008275413088065954
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000123,
+        "id": "wide_test-000123",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.4434081279946305,
+        "start": [
+          0.19927886071232212,
+          -0.1014671893790383
+        ],
+        "goal": [
+          0.1933416984609068,
+          0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "y+"
+      },
+      {
+        "seed": 196000124,
+        "id": "wide_test-000124",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.08157383048747491,
+        "start": [
+          0.07853243185524997,
+          0.17337299008833926
+        ],
+        "goal": [
+          0.14076968535173445,
+          -0.07332643127288424
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000125,
+        "id": "wide_test-000125",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.876367519524991,
+        "start": [
+          0.11902072197843985,
+          0.1346947829628866
+        ],
+        "goal": [
+          0.16331408263951433,
+          -0.06348234518623172
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000126,
+        "id": "wide_test-000126",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -3.1196598224521446,
+        "start": [
+          0.33993788379468004,
+          -0.17411288612823975
+        ],
+        "goal": [
+          0.28882357606575515,
+          0.1363684848425706
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000127,
+        "id": "wide_test-000127",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.0449708617394005,
+        "start": [
+          0.09697884909446,
+          0.051517288740700024
+        ],
+        "goal": [
+          0.2634421074410397,
+          -0.01389894432156595
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000128,
+        "id": "wide_test-000128",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.2072121243623475,
+        "start": [
+          0.09550366268022567,
+          -0.18751493486320603
+        ],
+        "goal": [
+          0.2981594267939199,
+          -0.14025486263132164
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000129,
+        "id": "wide_test-000129",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.9041463971538777,
+        "start": [
+          0.1864808750788682,
+          -0.05533618173378365
+        ],
+        "goal": [
+          0.15991673158176412,
+          0.09594102406651767
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000130,
+        "id": "wide_test-000130",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.44495380865834,
+        "start": [
+          0.3309270739334355,
+          0.17642785343067474
+        ],
+        "goal": [
+          0.2178306070837086,
+          0.06357928431843987
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000131,
+        "id": "wide_test-000131",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.2449641727132423,
+        "start": [
+          0.21220606748873733,
+          -0.0073252832630014185
+        ],
+        "goal": [
+          0.1,
+          -0.11497897714943228
+        ],
+        "group": "goal_edge",
+        "edge": "x-"
+      },
+      {
+        "seed": 196000132,
+        "id": "wide_test-000132",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.358626973453969,
+        "start": [
+          0.09052115349729678,
+          0.1773041748245425
+        ],
+        "goal": [
+          0.23958731490616567,
+          0.021047417754750473
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000133,
+        "id": "wide_test-000133",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.1263045278488004,
+        "start": [
+          0.23594802581839774,
+          0.004388369199641844
+        ],
+        "goal": [
+          0.17708754374327984,
+          0.068685278629983
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000134,
+        "id": "wide_test-000134",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.6805669945549222,
+        "start": [
+          0.3248070437809256,
+          -0.18875379849378834
+        ],
+        "goal": [
+          0.31503252616652344,
+          0.1579091826856385
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000135,
+        "id": "wide_test-000135",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.8483305201529823,
+        "start": [
+          0.0933359234788729,
+          0.013155130109796277
+        ],
+        "goal": [
+          0.16216629495314533,
+          0.14442526183046073
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000136,
+        "id": "wide_test-000136",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.9948375571227475,
+        "start": [
+          0.09457650804078803,
+          -0.18099775719095734
+        ],
+        "goal": [
+          0.10585419726256527,
+          -0.01688104778730185
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000137,
+        "id": "wide_test-000137",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.1178482852744618,
+        "start": [
+          0.11829940668677946,
+          0.14387296139136369
+        ],
+        "goal": [
+          0.2570881050937124,
+          0.1595152441917991
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000138,
+        "id": "wide_test-000138",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.06077332116264911,
+        "start": [
+          0.3405300975212001,
+          0.17429161832972556
+        ],
+        "goal": [
+          0.28898554008118305,
+          -0.08346784550496972
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000139,
+        "id": "wide_test-000139",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.6228627419943202,
+        "start": [
+          0.18748736216300846,
+          -0.08955073113031861
+        ],
+        "goal": [
+          0.31999999999999995,
+          0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000140,
+        "id": "wide_test-000140",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -3.016595620272406,
+        "start": [
+          0.07914374594914789,
+          0.17295217971429863
+        ],
+        "goal": [
+          0.31110283260657334,
+          -0.03813582580609264
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000141,
+        "id": "wide_test-000141",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.0766241745736789,
+        "start": [
+          0.18380475369991503,
+          0.055522188996669025
+        ],
+        "goal": [
+          0.2778256346510369,
+          -0.11782348433940863
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000142,
+        "id": "wide_test-000142",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 3.138114484872501,
+        "start": [
+          0.3382334898021101,
+          -0.1747306925302325
+        ],
+        "goal": [
+          0.29668789574311044,
+          0.007450102997693681
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000143,
+        "id": "wide_test-000143",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.387995432982695,
+        "start": [
+          0.09507829567208115,
+          0.03185790418656892
+        ],
+        "goal": [
+          0.17177071215218032,
+          0.16578958938903
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000144,
+        "id": "wide_test-000144",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.20136813693247957,
+        "start": [
+          0.08317628834169793,
+          -0.174942163458932
+        ],
+        "goal": [
+          0.20481570769820728,
+          0.08546212805325012
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000145,
+        "id": "wide_test-000145",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.8669083051977653,
+        "start": [
+          0.17611307255258568,
+          -0.02216066812486103
+        ],
+        "goal": [
+          0.11980710728340119,
+          -0.12741208940437238
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000146,
+        "id": "wide_test-000146",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -3.0695854152531394,
+        "start": [
+          0.3425857914084135,
+          0.174931722800513
+        ],
+        "goal": [
+          0.19580477044183048,
+          -0.1150577255055991
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000147,
+        "id": "wide_test-000147",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.408705054373157,
+        "start": [
+          0.1658981815760615,
+          -0.06097306067507191
+        ],
+        "goal": [
+          0.31999999999999995,
+          -0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000148,
+        "id": "wide_test-000148",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.446471568732787,
+        "start": [
+          0.09519120403071041,
+          0.1884757351999201
+        ],
+        "goal": [
+          0.15724698323109337,
+          -0.07419371354878233
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000149,
+        "id": "wide_test-000149",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.27645803008384817,
+        "start": [
+          0.1278620778780693,
+          -0.08562859420985444
+        ],
+        "goal": [
+          0.2478074322705164,
+          -0.06780122504739816
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000150,
+        "id": "wide_test-000150",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.7899200540656244,
+        "start": [
+          0.324640586965835,
+          -0.190777829757188
+        ],
+        "goal": [
+          0.18996314835990039,
+          0.13066656264401483
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000151,
+        "id": "wide_test-000151",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.7194132524598509,
+        "start": [
+          0.0951716763954683,
+          0.005981967543532852
+        ],
+        "goal": [
+          0.2080558397634848,
+          0.005333093646851501
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000152,
+        "id": "wide_test-000152",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.996244855877296,
+        "start": [
+          0.07829251782924784,
+          -0.1739367239792471
+        ],
+        "goal": [
+          0.20622773503834066,
+          -0.14132473896391984
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000153,
+        "id": "wide_test-000153",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.5242573194781226,
+        "start": [
+          0.2998918370518312,
+          -0.18483779222276014
+        ],
+        "goal": [
+          0.2372070965402836,
+          -0.0019256079204033004
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000154,
+        "id": "wide_test-000154",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.9699538079640835,
+        "start": [
+          0.3414667494950936,
+          0.17322201673798635
+        ],
+        "goal": [
+          0.24162874011100288,
+          -0.06232045141719082
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000155,
+        "id": "wide_test-000155",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.9736149913354335,
+        "start": [
+          0.16693753919056128,
+          0.041890143780204045
+        ],
+        "goal": [
+          0.1,
+          0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000156,
+        "id": "wide_test-000156",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.4723782989751746,
+        "start": [
+          0.09709970911791431,
+          0.19207410442482983
+        ],
+        "goal": [
+          0.21417232502511888,
+          -0.07334944894131597
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000157,
+        "id": "wide_test-000157",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.6631405139842044,
+        "start": [
+          0.26813328815861726,
+          0.15620152022027722
+        ],
+        "goal": [
+          0.21394319223110764,
+          -0.023750651178568154
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000158,
+        "id": "wide_test-000158",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.4419762995562326,
+        "start": [
+          0.32747429656813026,
+          -0.17695764805920403
+        ],
+        "goal": [
+          0.1747558877276615,
+          0.009171859693659782
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000159,
+        "id": "wide_test-000159",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.9255852383953398,
+        "start": [
+          0.09355984567903936,
+          0.029822126504608908
+        ],
+        "goal": [
+          0.22679737439030176,
+          -0.1352385550102653
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000160,
+        "id": "wide_test-000160",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -3.0867834222725103,
+        "start": [
+          0.07780345869905536,
+          -0.17488896730923298
+        ],
+        "goal": [
+          0.18895560188435567,
+          0.06825906837113427
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000161,
+        "id": "wide_test-000161",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.2630070941199096,
+        "start": [
+          0.11162281586611063,
+          0.1574154783812471
+        ],
+        "goal": [
+          0.2566276515924386,
+          0.05889670879987866
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000162,
+        "id": "wide_test-000162",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.212074051692337,
+        "start": [
+          0.325213107208011,
+          0.18341157692856164
+        ],
+        "goal": [
+          0.23548302291645734,
+          -0.11511096502422825
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000163,
+        "id": "wide_test-000163",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.9107979465280733,
+        "start": [
+          0.20591355911742587,
+          -0.10179115536211544
+        ],
+        "goal": [
+          0.1,
+          -0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000164,
+        "id": "wide_test-000164",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.05634600256579603,
+        "start": [
+          0.08018737621015282,
+          0.17486335788438817
+        ],
+        "goal": [
+          0.18967352931733328,
+          -0.0784471163399434
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000165,
+        "id": "wide_test-000165",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.6305505954676234,
+        "start": [
+          0.2263974779156882,
+          0.014978166993599393
+        ],
+        "goal": [
+          0.30768442263975565,
+          0.057053223330047004
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000166,
+        "id": "wide_test-000166",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.7948243062011415,
+        "start": [
+          0.33787187899996696,
+          -0.1744750096714979
+        ],
+        "goal": [
+          0.3103504926962601,
+          0.048061738238961885
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000167,
+        "id": "wide_test-000167",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.009302705490968,
+        "start": [
+          0.09446298663961676,
+          -0.005058294495864186
+        ],
+        "goal": [
+          0.20670891262691857,
+          -0.14336843670891886
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000168,
+        "id": "wide_test-000168",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.0866619713761727,
+        "start": [
+          0.09524052431751702,
+          -0.1829971095589195
+        ],
+        "goal": [
+          0.2933319001387655,
+          -0.06491416095324237
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000169,
+        "id": "wide_test-000169",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.0194567682997735,
+        "start": [
+          0.2851856882085896,
+          0.004098559463860771
+        ],
+        "goal": [
+          0.12835276401118284,
+          -0.077913375683118
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000170,
+        "id": "wide_test-000170",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.6255063516184336,
+        "start": [
+          0.3236397055450463,
+          0.19025689775032972
+        ],
+        "goal": [
+          0.15919959489368082,
+          -0.016427638634549567
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000171,
+        "id": "wide_test-000171",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.0889529639843136,
+        "start": [
+          0.11361292580194557,
+          -0.07865778001002978
+        ],
+        "goal": [
+          0.31999999999999995,
+          -0.09905568679519862
+        ],
+        "group": "goal_edge",
+        "edge": "x+"
+      },
+      {
+        "seed": 196000172,
+        "id": "wide_test-000172",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 3.1105921351559527,
+        "start": [
+          0.08241112372631854,
+          0.17207512805867067
+        ],
+        "goal": [
+          0.19523280254178638,
+          0.11569526080876971
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000173,
+        "id": "wide_test-000173",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.8029922122706066,
+        "start": [
+          0.17990317238114234,
+          0.07797861742210227
+        ],
+        "goal": [
+          0.30523350821937656,
+          0.11305661731365052
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000174,
+        "id": "wide_test-000174",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.27034896372005157,
+        "start": [
+          0.33825640338361684,
+          -0.17310527121998062
+        ],
+        "goal": [
+          0.3099264048409515,
+          0.047175577356544256
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000175,
+        "id": "wide_test-000175",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.7696808495508107,
+        "start": [
+          0.0926549106534125,
+          0.04067195095690858
+        ],
+        "goal": [
+          0.2535280458743182,
+          -0.019738344992479555
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000176,
+        "id": "wide_test-000176",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.760036189953629,
+        "start": [
+          0.0828595244672268,
+          -0.17453022999498052
+        ],
+        "goal": [
+          0.11630187987031161,
+          0.11878364910419971
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000177,
+        "id": "wide_test-000177",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.9538038568406764,
+        "start": [
+          0.26704222647504183,
+          0.04493129313788935
+        ],
+        "goal": [
+          0.16655692070673975,
+          0.14537176314325562
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000178,
+        "id": "wide_test-000178",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.989243927215805,
+        "start": [
+          0.32543484143661794,
+          0.182284371978541
+        ],
+        "goal": [
+          0.3024659238894334,
+          -0.08012506783430616
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000179,
+        "id": "wide_test-000179",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.223498065254843,
+        "start": [
+          0.17716733554631386,
+          0.15018147369997195
+        ],
+        "goal": [
+          0.1561910235605613,
+          -0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "y-"
+      },
+      {
+        "seed": 196000180,
+        "id": "wide_test-000180",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.336184199362811,
+        "start": [
+          0.09289424374316427,
+          0.17975842206189835
+        ],
+        "goal": [
+          0.31639750850497667,
+          -0.1465341846156195
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000181,
+        "id": "wide_test-000181",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.9472564989656664,
+        "start": [
+          0.12635146619521842,
+          0.16927477956862144
+        ],
+        "goal": [
+          0.10804589443014365,
+          -0.104342536076713
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000182,
+        "id": "wide_test-000182",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.7791464140407256,
+        "start": [
+          0.32740593481742186,
+          -0.179334546826814
+        ],
+        "goal": [
+          0.31888519316961167,
+          0.011653619287597826
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000183,
+        "id": "wide_test-000183",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.6978560310943331,
+        "start": [
+          0.09162052107649463,
+          0.005041961363900498
+        ],
+        "goal": [
+          0.1749006099329956,
+          0.09402250421082886
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000184,
+        "id": "wide_test-000184",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.8934323739353243,
+        "start": [
+          0.09676057797146333,
+          -0.18687156583852274
+        ],
+        "goal": [
+          0.2943510669965984,
+          -0.07045568398371695
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000185,
+        "id": "wide_test-000185",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.3084421879643306,
+        "start": [
+          0.29532420895285383,
+          0.16532181243999122
+        ],
+        "goal": [
+          0.22965352012284024,
+          -0.14242487770666692
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000186,
+        "id": "wide_test-000186",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.3167217412582688,
+        "start": [
+          0.33669985676945124,
+          0.17198082416178265
+        ],
+        "goal": [
+          0.1691913954323386,
+          0.04477941535678385
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000187,
+        "id": "wide_test-000187",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.6894276929616519,
+        "start": [
+          0.1938911313520457,
+          -0.1349692207839265
+        ],
+        "goal": [
+          0.26834043516701167,
+          0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "y+"
+      },
+      {
+        "seed": 196000188,
+        "id": "wide_test-000188",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.359159515524061,
+        "start": [
+          0.0953361764447892,
+          0.17691650372837608
+        ],
+        "goal": [
+          0.11247362589941064,
+          -0.005463062278258667
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000189,
+        "id": "wide_test-000189",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.8133759945829753,
+        "start": [
+          0.2057256853067222,
+          -0.03804234683989942
+        ],
+        "goal": [
+          0.308000195496096,
+          0.08334878151455198
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000190,
+        "id": "wide_test-000190",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.2567360797786544,
+        "start": [
+          0.3394264774610464,
+          -0.17325954319054537
+        ],
+        "goal": [
+          0.2999860549373358,
+          0.09515101348393294
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000191,
+        "id": "wide_test-000191",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.07120809932268779,
+        "start": [
+          0.08344177003865685,
+          0.047343058707234896
+        ],
+        "goal": [
+          0.27818250544489,
+          0.11150170199953632
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000192,
+        "id": "wide_test-000192",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -3.0669862076997263,
+        "start": [
+          0.07735492869116198,
+          -0.1749390872038113
+        ],
+        "goal": [
+          0.1764296510421281,
+          0.05022475088066395
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000193,
+        "id": "wide_test-000193",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.691471257053303,
+        "start": [
+          0.10783747333262109,
+          -0.0874076951626471
+        ],
+        "goal": [
+          0.1992043776973404,
+          0.14544251066056796
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000194,
+        "id": "wide_test-000194",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.3031145159159083,
+        "start": [
+          0.3245094428094051,
+          0.18963281548242733
+        ],
+        "goal": [
+          0.19276203207961073,
+          -0.04153684409690821
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000195,
+        "id": "wide_test-000195",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.2123691590921906,
+        "start": [
+          0.3176802991642658,
+          0.10628101653066525
+        ],
+        "goal": [
+          0.1,
+          0.16607429635228513
+        ],
+        "group": "goal_edge",
+        "edge": "x-"
+      },
+      {
+        "seed": 196000196,
+        "id": "wide_test-000196",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.23816917740176,
+        "start": [
+          0.09381275299499733,
+          0.1814555710630672
+        ],
+        "goal": [
+          0.3069577601036162,
+          -0.15545150630121818
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000197,
+        "id": "wide_test-000197",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.7504516511445756,
+        "start": [
+          0.2364628636454092,
+          0.14519292555170768
+        ],
+        "goal": [
+          0.22064174526596958,
+          -0.016092081840998404
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000198,
+        "id": "wide_test-000198",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.310095801183476,
+        "start": [
+          0.3386718759586026,
+          -0.1744633431501349
+        ],
+        "goal": [
+          0.2553799614157444,
+          0.1436215249900096
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000199,
+        "id": "wide_test-000199",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.784929858331372,
+        "start": [
+          0.08233891110314848,
+          0.022527148495646514
+        ],
+        "goal": [
+          0.25168600046096196,
+          0.034972551675083355
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000200,
+        "id": "wide_test-000200",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.2878979476564387,
+        "start": [
+          0.093812491804643,
+          -0.17759286692929038
+        ],
+        "goal": [
+          0.2765663348285752,
+          -0.14600201372463062
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000201,
+        "id": "wide_test-000201",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.327791228617139,
+        "start": [
+          0.2534160510549366,
+          0.06107106495628781
+        ],
+        "goal": [
+          0.12833916886294033,
+          0.16769562856660913
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000202,
+        "id": "wide_test-000202",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.923902843852071,
+        "start": [
+          0.33369068650859157,
+          0.17447035580924955
+        ],
+        "goal": [
+          0.16340584299500915,
+          -0.08293635268697372
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000203,
+        "id": "wide_test-000203",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.44267170756610064,
+        "start": [
+          0.14495873246904423,
+          -0.10045113633532256
+        ],
+        "goal": [
+          0.31999999999999995,
+          0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000204,
+        "id": "wide_test-000204",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.8296056082565708,
+        "start": [
+          0.09233193240460288,
+          0.17747873938488393
+        ],
+        "goal": [
+          0.30789036847231194,
+          0.16710314142806212
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000205,
+        "id": "wide_test-000205",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.2976580866970786,
+        "start": [
+          0.2495501541960745,
+          -0.17167377882386456
+        ],
+        "goal": [
+          0.19322880192830255,
+          0.12221216967912862
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000206,
+        "id": "wide_test-000206",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.2702110361730927,
+        "start": [
+          0.3240898343452733,
+          -0.18035028553293575
+        ],
+        "goal": [
+          0.14753623306521546,
+          0.003070502632727876
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000207,
+        "id": "wide_test-000207",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.046811321003211,
+        "start": [
+          0.09538003650645985,
+          0.0010891360291610426
+        ],
+        "goal": [
+          0.29337544789957076,
+          -0.032390754733013
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000208,
+        "id": "wide_test-000208",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.15675216620721244,
+        "start": [
+          0.08212732602336623,
+          -0.1748395031688318
+        ],
+        "goal": [
+          0.11631757691259358,
+          -0.005437974622929915
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000209,
+        "id": "wide_test-000209",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.21258353194317,
+        "start": [
+          0.30934761426603125,
+          0.12776545146074525
+        ],
+        "goal": [
+          0.1673795433831396,
+          0.1237189419262076
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000210,
+        "id": "wide_test-000210",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.7547787632729202,
+        "start": [
+          0.3248938479177437,
+          0.1872368123736855
+        ],
+        "goal": [
+          0.17885187027635777,
+          0.0884748357309589
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000211,
+        "id": "wide_test-000211",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.0415761873024882,
+        "start": [
+          0.21438926269638975,
+          -0.07442664991144013
+        ],
+        "goal": [
+          0.31999999999999995,
+          -0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000212,
+        "id": "wide_test-000212",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.27434475883677933,
+        "start": [
+          0.08483536743613918,
+          0.17511137178662659
+        ],
+        "goal": [
+          0.29879802130151284,
+          -0.03979934803059362
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000213,
+        "id": "wide_test-000213",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.8763235848588176,
+        "start": [
+          0.24067074098303884,
+          0.10925628026924336
+        ],
+        "goal": [
+          0.2823853224586659,
+          0.0015809220393617628
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000214,
+        "id": "wide_test-000214",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.5344986904737086,
+        "start": [
+          0.3341553075175516,
+          -0.17528013988697433
+        ],
+        "goal": [
+          0.17556064733177718,
+          0.1534597749668943
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000215,
+        "id": "wide_test-000215",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.6258706277609098,
+        "start": [
+          0.0951104524742279,
+          0.0007089039213287844
+        ],
+        "goal": [
+          0.2885048456481773,
+          -0.0922362359451534
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000216,
+        "id": "wide_test-000216",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.3011089299159146,
+        "start": [
+          0.09669478478800736,
+          -0.18824699576618945
+        ],
+        "goal": [
+          0.19627230312762567,
+          -0.0728186014018499
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000217,
+        "id": "wide_test-000217",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.81909737939809,
+        "start": [
+          0.09772587842465305,
+          0.039430008976496386
+        ],
+        "goal": [
+          0.201936147233155,
+          0.06794995371228751
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000218,
+        "id": "wide_test-000218",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.849545450236186,
+        "start": [
+          0.33403847337188297,
+          0.17499563128135884
+        ],
+        "goal": [
+          0.25499526714673937,
+          -0.16030279481090856
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000219,
+        "id": "wide_test-000219",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.466723778957311,
+        "start": [
+          0.24248680702599165,
+          -0.013385442589597722
+        ],
+        "goal": [
+          0.1,
+          0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000220,
+        "id": "wide_test-000220",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.8333862698888799,
+        "start": [
+          0.0958454513876213,
+          0.18426928696289546
+        ],
+        "goal": [
+          0.2987567429849406,
+          0.027953899027720566
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000221,
+        "id": "wide_test-000221",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.75499797450543,
+        "start": [
+          0.19705912865419065,
+          0.072664230647818
+        ],
+        "goal": [
+          0.19984771552696579,
+          -0.07284799864176898
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000222,
+        "id": "wide_test-000222",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.984434443828741,
+        "start": [
+          0.3398838802440337,
+          -0.173483324417567
+        ],
+        "goal": [
+          0.14212240535742726,
+          -0.15853489016927946
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000223,
+        "id": "wide_test-000223",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.4253456596779874,
+        "start": [
+          0.09763194562340767,
+          0.04257296206468738
+        ],
+        "goal": [
+          0.2988379237746993,
+          -0.04692636655893115
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000224,
+        "id": "wide_test-000224",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.0020520898980240787,
+        "start": [
+          0.07896419570998739,
+          -0.17482263625688654
+        ],
+        "goal": [
+          0.16030381844479907,
+          0.09925359904973802
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000225,
+        "id": "wide_test-000225",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.0564830092128297,
+        "start": [
+          0.31511023219215856,
+          -0.03249420258131106
+        ],
+        "goal": [
+          0.10959148746634222,
+          0.07754291279058964
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000226,
+        "id": "wide_test-000226",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.7537276259864107,
+        "start": [
+          0.32476763309749235,
+          0.19166088583303062
+        ],
+        "goal": [
+          0.28430154886946757,
+          -0.06142387586249022
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000227,
+        "id": "wide_test-000227",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.2457073728846879,
+        "start": [
+          0.09910698705312306,
+          0.13985645546734987
+        ],
+        "goal": [
+          0.1,
+          -0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000228,
+        "id": "wide_test-000228",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.3859170932104625,
+        "start": [
+          0.08711368212397205,
+          0.17529872435211186
+        ],
+        "goal": [
+          0.10365408803949781,
+          0.025372323313467907
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000229,
+        "id": "wide_test-000229",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.2297127492497182,
+        "start": [
+          0.10571426392956552,
+          0.12193825517157847
+        ],
+        "goal": [
+          0.24473275610041906,
+          -0.06048940254988036
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000230,
+        "id": "wide_test-000230",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.3503244543246036,
+        "start": [
+          0.3246358190401149,
+          -0.1907454157705613
+        ],
+        "goal": [
+          0.14611412804356527,
+          0.15784657055887605
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000231,
+        "id": "wide_test-000231",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.6865488093407004,
+        "start": [
+          0.08431258840203257,
+          0.0043961639019676445
+        ],
+        "goal": [
+          0.31437393639829286,
+          0.05290108302458261
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000232,
+        "id": "wide_test-000232",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.8345175334556427,
+        "start": [
+          0.09384424045714929,
+          -0.17615404713614782
+        ],
+        "goal": [
+          0.19527939038775663,
+          -0.0713502947017151
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000233,
+        "id": "wide_test-000233",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.7437984314626709,
+        "start": [
+          0.0957901549059046,
+          -0.059943162392378666
+        ],
+        "goal": [
+          0.27402196346404273,
+          -0.02292207403378848
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000234,
+        "id": "wide_test-000234",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.519726999641989,
+        "start": [
+          0.324341761893699,
+          0.18953417411189327
+        ],
+        "goal": [
+          0.17821482608757722,
+          -0.09870088809469095
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000235,
+        "id": "wide_test-000235",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.4203062441911185,
+        "start": [
+          0.0987701206075365,
+          0.11448018417294574
+        ],
+        "goal": [
+          0.31999999999999995,
+          -0.07798455647284323
+        ],
+        "group": "goal_edge",
+        "edge": "x+"
+      },
+      {
+        "seed": 196000236,
+        "id": "wide_test-000236",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.4695740084025317,
+        "start": [
+          0.09277125923254158,
+          0.17592824468797866
+        ],
+        "goal": [
+          0.24273160364384933,
+          0.02782613390281091
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000237,
+        "id": "wide_test-000237",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.580070720835937,
+        "start": [
+          0.1576771751877046,
+          -0.0955823777554618
+        ],
+        "goal": [
+          0.24613050406775436,
+          -0.1046266418577756
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000238,
+        "id": "wide_test-000238",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.21773564716825,
+        "start": [
+          0.32524007633957147,
+          -0.17685296036629006
+        ],
+        "goal": [
+          0.18110822080425062,
+          -0.03276292372188036
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000239,
+        "id": "wide_test-000239",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.0370517772637386,
+        "start": [
+          0.09750605001044774,
+          0.049016357814696224
+        ],
+        "goal": [
+          0.12394929880324834,
+          -0.06858010921612076
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000240,
+        "id": "wide_test-000240",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.3929441178637063,
+        "start": [
+          0.08996665111604522,
+          -0.17692624923197214
+        ],
+        "goal": [
+          0.29123576308950994,
+          -0.16104709245325913
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000241,
+        "id": "wide_test-000241",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.019315892452632433,
+        "start": [
+          0.3072979667120583,
+          0.06145160094598251
+        ],
+        "goal": [
+          0.1299664081168348,
+          0.010772553597134825
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000242,
+        "id": "wide_test-000242",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.206117654917043,
+        "start": [
+          0.32726604333302534,
+          0.1790482650568465
+        ],
+        "goal": [
+          0.1735747519696239,
+          -0.16867821593101925
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000243,
+        "id": "wide_test-000243",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.0584475245491585,
+        "start": [
+          0.3163507123758957,
+          0.12025031344838784
+        ],
+        "goal": [
+          0.30850678704152446,
+          -0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "y-"
+      },
+      {
+        "seed": 196000244,
+        "id": "wide_test-000244",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.263308086742578,
+        "start": [
+          0.0936078232910942,
+          0.18100010464231048
+        ],
+        "goal": [
+          0.16091623262237306,
+          -0.02001238360977392
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000245,
+        "id": "wide_test-000245",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 0.14343658057247666,
+        "start": [
+          0.16302231210131035,
+          -0.09259893193045661
+        ],
+        "goal": [
+          0.2949241790344858,
+          0.0025560621161071872
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000246,
+        "id": "wide_test-000246",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.182066382010988,
+        "start": [
+          0.32530904569881836,
+          -0.18283312629508686
+        ],
+        "goal": [
+          0.28661125343821725,
+          0.03717341945524294
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000247,
+        "id": "wide_test-000247",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.5219752441328773,
+        "start": [
+          0.0951234828295599,
+          -0.00045988482598841376
+        ],
+        "goal": [
+          0.2970235994844952,
+          0.12397414049759806
+        ],
+        "group": "shoulder",
+        "edge": null
+      },
+      {
+        "seed": 196000248,
+        "id": "wide_test-000248",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.3674475012936553,
+        "start": [
+          0.0917836053069662,
+          -0.17596357550614505
+        ],
+        "goal": [
+          0.13122565557244825,
+          0.14670864543147188
+        ],
+        "group": "corner",
+        "edge": "x-y-"
+      },
+      {
+        "seed": 196000249,
+        "id": "wide_test-000249",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -3.0541594825582825,
+        "start": [
+          0.1695759243423535,
+          -0.09952592001000583
+        ],
+        "goal": [
+          0.17002465619982726,
+          0.12571467038403009
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000250,
+        "id": "wide_test-000250",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.13594462953633002,
+        "start": [
+          0.33551784546610713,
+          0.1745360906806541
+        ],
+        "goal": [
+          0.2860133774345094,
+          -0.12688833579005557
+        ],
+        "group": "corner",
+        "edge": "x+y+"
+      },
+      {
+        "seed": 196000251,
+        "id": "wide_test-000251",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -1.4603194192255564,
+        "start": [
+          0.14480226447478386,
+          0.06692700037096795
+        ],
+        "goal": [
+          0.19633309998189766,
+          0.16999999999999998
+        ],
+        "group": "goal_edge",
+        "edge": "y+"
+      },
+      {
+        "seed": 196000252,
+        "id": "wide_test-000252",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -0.39506410641394485,
+        "start": [
+          0.0882528388897194,
+          0.17426255922767941
+        ],
+        "goal": [
+          0.2282573714499735,
+          -0.1543644525372632
+        ],
+        "group": "corner",
+        "edge": "x-y+"
+      },
+      {
+        "seed": 196000253,
+        "id": "wide_test-000253",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": -2.7924827870758957,
+        "start": [
+          0.29213613542980876,
+          -0.04762618792256494
+        ],
+        "goal": [
+          0.29053515763401155,
+          -0.15559478787494418
+        ],
+        "group": "field",
+        "edge": null
+      },
+      {
+        "seed": 196000254,
+        "id": "wide_test-000254",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 1.8753316606443562,
+        "start": [
+          0.32241959746528354,
+          -0.18687271284452572
+        ],
+        "goal": [
+          0.14745932521321614,
+          0.10633611749688741
+        ],
+        "group": "corner",
+        "edge": "x+y-"
+      },
+      {
+        "seed": 196000255,
+        "id": "wide_test-000255",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "yaw": 2.8124193797244423,
+        "start": [
+          0.08772790738082223,
+          -0.006459206127712001
+        ],
+        "goal": [
+          0.18430171890494118,
+          0.022925636263220566
+        ],
+        "group": "shoulder",
+        "edge": null
+      }
+    ]
+  },
+  "files": {
+    "scripts/simv4_clearance_wide_plan.py": "29bf6095520384e23237f670709469b80eb4f1d7258ca3916c18f183aef7ed6b",
+    "experiments/rabbit-sim-v4-clearance/angles.json": "67f6487d4a6164019dab2eb427f42aea103b6dcaa160575107093029632e2607",
+    "scripts/simv4_clearance_angles.py": "26523ee3ea91635f3dfb175cdb95ba9e550d082b7b232351fe78b403cb526537",
+    "scripts/simv4_clearance_plan.py": "4b5cee3d4e19c57ca400d3bea8b8b40b55882fb1808dc87898c4396d8c47ed71",
+    "scripts/simv4_clearance_physics.py": "822257c7721593b639966b689adf18bf7464dc73d9650d854f47af4981742906",
+    "src/simv4_wrist.py": "d57e4791920dc6a2384e5d74f1f29e139ba1de71a6aedbd308d03d105a85b90f",
+    "src/simv4_action.py": "ecc62c9c94d3d323e9f74bb22fbf7c42291696c99330c99a41aa560a737d66ae",
+    "src/simv4_cases.py": "be1a12bad84903dfdfc00aeb927bbb498ba74bfd7478ff33855e3a1bc4725c88",
+    "experiments/rabbit-sim-v4/hull.json": "90b5841438c0da7f2d50b783d787fdb52ecd43d307fb387706d23bcb32332114",
+    "configs/sim_workcell.json": "cfa38255b5b2e6d8c4a1008bc59a498603fd0db68f8741804f596febd17473e8"
+  },
+  "anchors": "Same selection as paired-mat-choice-1, development rank only. No test fitting.",
+  "contrasts": [
+    [
+      "original",
+      "shifted"
+    ],
+    [
+      "shifted",
+      "angles"
+    ],
+    [
+      "original",
+      "angles"
+    ]
+  ],
+  "primary": [
+    "first_shoulder",
+    "first_peak_gt1",
+    "completed",
+    "full_cycle",
+    "clean_completed"
+  ],
+  "diagnostics": [
+    "search_failure",
+    "returned",
+    "retry",
+    "first_xy_mm",
+    "first_goal_mm",
+    "first_axis_deg"
+  ],
+  "inference": "YOLO26s 0.25, RGB6, 50x6 SmolVLA, stride 10, two attempts, same exposure ticks."
+}

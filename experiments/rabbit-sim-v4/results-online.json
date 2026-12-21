@@ -1,0 +1,270 @@
+{
+  "groups": {
+    "regular": {
+      "n": 256,
+      "success": 256,
+      "full": 256,
+      "returns": 256,
+      "ci95": [
+        98.522,
+        100
+      ],
+      "full_ci95": [
+        98.522,
+        100
+      ],
+      "forced": 0,
+      "losses": 0,
+      "above20": 0,
+      "recovered_above20": 0,
+      "regrasp": 0,
+      "rechecked": 0,
+      "view_counts": {
+        "3": 9,
+        "6": 50,
+        "9": 197
+      },
+      "outcomes": {
+        "full": 256
+      },
+      "seconds": {
+        "min": 17.6,
+        "p50": 22.06667,
+        "p90": 22.23333,
+        "p95": 22.3,
+        "p99": 22.49667,
+        "max": 22.53333
+      },
+      "sha": "8b72a7b377527bd20c583f2ef0f2f399c9fa7e26c1b75e4fd967dd4f7eddc5dc"
+    },
+    "edge": {
+      "n": 192,
+      "success": 191,
+      "full": 187,
+      "returns": 192,
+      "ci95": [
+        97.109,
+        99.908
+      ],
+      "full_ci95": [
+        94.05,
+        98.883
+      ],
+      "forced": 0,
+      "losses": 0,
+      "above20": 0,
+      "recovered_above20": 0,
+      "regrasp": 2,
+      "rechecked": 0,
+      "view_counts": {
+        "3": 6,
+        "6": 45,
+        "9": 141
+      },
+      "outcomes": {
+        "full": 187,
+        "no_lift": 1,
+        "partial": 4
+      },
+      "seconds": {
+        "min": 17.6,
+        "p50": 22.13333,
+        "p90": 22.52333,
+        "p95": 22.715,
+        "p99": 24.81233,
+        "max": 36.8
+      },
+      "sha": "f55d1c1334dd9cb5bbf7ac2f2a1d4552b688b2802334848555d6672d43deaeac"
+    },
+    "lift": {
+      "n": 48,
+      "success": 48,
+      "full": 48,
+      "returns": 48,
+      "ci95": [
+        92.59,
+        100.0
+      ],
+      "full_ci95": [
+        92.59,
+        100.0
+      ],
+      "forced": 48,
+      "losses": 0,
+      "above20": 0,
+      "recovered_above20": 0,
+      "regrasp": 48,
+      "rechecked": 0,
+      "view_counts": {
+        "3": 1,
+        "6": 8,
+        "9": 39
+      },
+      "outcomes": {
+        "full": 48
+      },
+      "seconds": {
+        "min": 34.1,
+        "p50": 38.5,
+        "p90": 38.87667,
+        "p95": 39.01,
+        "p99": 39.29033,
+        "max": 39.4
+      },
+      "sha": "1388b3cdb82f2f02f9a80340228c5eeb4e22ee6ffd11cb620a0ce9a8e27084f0"
+    },
+    "transfer": {
+      "n": 48,
+      "success": 48,
+      "full": 48,
+      "returns": 48,
+      "ci95": [
+        92.59,
+        100.0
+      ],
+      "full_ci95": [
+        92.59,
+        100.0
+      ],
+      "forced": 48,
+      "losses": 48,
+      "above20": 0,
+      "recovered_above20": 0,
+      "regrasp": 48,
+      "rechecked": 0,
+      "view_counts": {
+        "3": 1,
+        "6": 8,
+        "9": 39
+      },
+      "outcomes": {
+        "full": 48
+      },
+      "seconds": {
+        "min": 36.06667,
+        "p50": 40.46667,
+        "p90": 40.74333,
+        "p95": 40.91833,
+        "p99": 41.08433,
+        "max": 41.1
+      },
+      "sha": "07dbd7e62cca64dd7b884465ab90408ffe893a9dd8f6c2f98dd631fca1b0dead"
+    },
+    "late": {
+      "n": 48,
+      "success": 48,
+      "full": 48,
+      "returns": 48,
+      "ci95": [
+        92.59,
+        100.0
+      ],
+      "full_ci95": [
+        92.59,
+        100.0
+      ],
+      "forced": 48,
+      "losses": 48,
+      "above20": 0,
+      "recovered_above20": 0,
+      "regrasp": 48,
+      "rechecked": 0,
+      "view_counts": {
+        "3": 1,
+        "6": 8,
+        "9": 39
+      },
+      "outcomes": {
+        "full": 48
+      },
+      "seconds": {
+        "min": 36.0,
+        "p50": 40.46667,
+        "p90": 40.65333,
+        "p95": 40.78833,
+        "p99": 40.88433,
+        "max": 40.9
+      },
+      "sha": "a4780e60914b16dc39cc2b3c0e14e2f20a978f601ddec8eadaedb9a131da3257"
+    },
+    "lower": {
+      "n": 48,
+      "success": 48,
+      "full": 39,
+      "returns": 48,
+      "ci95": [
+        92.59,
+        100.0
+      ],
+      "full_ci95": [
+        68.06,
+        89.809
+      ],
+      "forced": 48,
+      "losses": 48,
+      "above20": 0,
+      "recovered_above20": 0,
+      "regrasp": 9,
+      "rechecked": 4,
+      "view_counts": {
+        "3": 1,
+        "6": 8,
+        "9": 39
+      },
+      "outcomes": {
+        "full": 39,
+        "partial": 9
+      },
+      "seconds": {
+        "min": 17.6,
+        "p50": 22.1,
+        "p90": 44.47667,
+        "p95": 44.555,
+        "p99": 45.30267,
+        "max": 45.86667
+      },
+      "sha": "110ceabcc80b85793dc776bd62200bc97b0a70749292a491e9b120788b902ef3"
+    },
+    "release": {
+      "n": 48,
+      "success": 48,
+      "full": 39,
+      "returns": 48,
+      "ci95": [
+        92.59,
+        100.0
+      ],
+      "full_ci95": [
+        68.06,
+        89.809
+      ],
+      "forced": 48,
+      "losses": 48,
+      "above20": 0,
+      "recovered_above20": 0,
+      "regrasp": 1,
+      "rechecked": 0,
+      "view_counts": {
+        "3": 1,
+        "6": 8,
+        "9": 39
+      },
+      "outcomes": {
+        "full": 39,
+        "partial": 9
+      },
+      "seconds": {
+        "min": 17.93333,
+        "p50": 22.4,
+        "p90": 22.57667,
+        "p95": 22.77667,
+        "p99": 33.186,
+        "max": 42.36667
+      },
+      "sha": "a96fda3190f2ab72cd94665da482618281c2304436582e66238a43268779a437"
+    }
+  },
+  "choice_sha": "144c42104e5196e2b325a3ae9a4bc7ba775f2bbc8f13a0dc6935d83b914dd5b6",
+  "csv_sha": "bd1c98a37e066a067ec8518c0bcc8d7fef3c894f59ad863ff8bafec9f6501a25",
+  "script_sha": "e0204673e5f8d78501644d57b79475269606ecf5d3d293e78c1ba1af93ba22ad"
+}

@@ -1,0 +1,6482 @@
+{
+  "schema": 1,
+  "mode": "offline_geometry_only",
+  "mat": {
+    "schema": 1,
+    "model": "observed wrist plane, not metrology",
+    "lines": "experiments/real-ik-area-20261213/mat-lines.json",
+    "center_mm": [
+      267.949,
+      40.101
+    ],
+    "size_mm": [
+      310.181,
+      432.93
+    ],
+    "yaw_deg": 5.0339,
+    "points": 18,
+    "median_abs_error_mm": 4.318,
+    "max_abs_error_mm": 18.626
+  },
+  "assumption": "52 x 82 mm, known object pose after YOLO, approach from modelled view; no contact simulation",
+  "count": {
+    "no_path": 79,
+    "vertical": 240,
+    "tilted": 137,
+    "on_target": 12
+  },
+  "centers": 117,
+  "one_or_more": 105,
+  "all_angles": 84,
+  "rows": [
+    {
+      "offset_mm": [
+        -100,
+        -150
+      ],
+      "xy_mm": [
+        181.5,
+        -118.1
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1418 -0.1169  0.0569]"
+    },
+    {
+      "offset_mm": [
+        -100,
+        -150
+      ],
+      "xy_mm": [
+        181.5,
+        -118.1
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1571 -0.148   0.0717]"
+    },
+    {
+      "offset_mm": [
+        -100,
+        -150
+      ],
+      "xy_mm": [
+        181.5,
+        -118.1
+      ],
+      "axis": 90,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Границы пальцев [[ 0.1809 -0.0765  0.0827]"
+    },
+    {
+      "offset_mm": [
+        -100,
+        -150
+      ],
+      "xy_mm": [
+        181.5,
+        -118.1
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1543 -0.087   0.0584]"
+    },
+    {
+      "offset_mm": [
+        -100,
+        -125
+      ],
+      "xy_mm": [
+        179.3,
+        -93.2
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1397 -0.0921  0.0578]"
+    },
+    {
+      "offset_mm": [
+        -100,
+        -125
+      ],
+      "xy_mm": [
+        179.3,
+        -93.2
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1521 -0.1222  0.0566]"
+    },
+    {
+      "offset_mm": [
+        -100,
+        -125
+      ],
+      "xy_mm": [
+        179.3,
+        -93.2
+      ],
+      "axis": 90,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1823 -0.05    0.0576]"
+    },
+    {
+      "offset_mm": [
+        -100,
+        -125
+      ],
+      "xy_mm": [
+        179.3,
+        -93.2
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1523 -0.0622  0.0586]"
+    },
+    {
+      "offset_mm": [
+        -100,
+        -100
+      ],
+      "xy_mm": [
+        177.1,
+        -68.3
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1377 -0.0674  0.0581]"
+    },
+    {
+      "offset_mm": [
+        -100,
+        -100
+      ],
+      "xy_mm": [
+        177.1,
+        -68.3
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.15   -0.0974  0.0563]"
+    },
+    {
+      "offset_mm": [
+        -100,
+        -100
+      ],
+      "xy_mm": [
+        177.1,
+        -68.3
+      ],
+      "axis": 90,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1803 -0.0253  0.0572]"
+    },
+    {
+      "offset_mm": [
+        -100,
+        -100
+      ],
+      "xy_mm": [
+        177.1,
+        -68.3
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1502 -0.0375  0.0583]"
+    },
+    {
+      "offset_mm": [
+        -100,
+        -75
+      ],
+      "xy_mm": [
+        174.9,
+        -43.4
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 913,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        -75
+      ],
+      "xy_mm": [
+        174.9,
+        -43.4
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.148  -0.0727  0.0567]"
+    },
+    {
+      "offset_mm": [
+        -100,
+        -75
+      ],
+      "xy_mm": [
+        174.9,
+        -43.4
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1152,
+      "min_edge_mm": 14.09
+    },
+    {
+      "offset_mm": [
+        -100,
+        -75
+      ],
+      "xy_mm": [
+        174.9,
+        -43.4
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 915,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        -50
+      ],
+      "xy_mm": [
+        172.7,
+        -18.5
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 914,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        -50
+      ],
+      "xy_mm": [
+        172.7,
+        -18.5
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 1003,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        -50
+      ],
+      "xy_mm": [
+        172.7,
+        -18.5
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1137,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        -50
+      ],
+      "xy_mm": [
+        172.7,
+        -18.5
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 947,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        -25
+      ],
+      "xy_mm": [
+        170.5,
+        6.4
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 916,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        -25
+      ],
+      "xy_mm": [
+        170.5,
+        6.4
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 995,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        -25
+      ],
+      "xy_mm": [
+        170.5,
+        6.4
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1069,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        -25
+      ],
+      "xy_mm": [
+        170.5,
+        6.4
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 974,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        0
+      ],
+      "xy_mm": [
+        168.3,
+        31.3
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 918,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        0
+      ],
+      "xy_mm": [
+        168.3,
+        31.3
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 979,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        0
+      ],
+      "xy_mm": [
+        168.3,
+        31.3
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1060,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        0
+      ],
+      "xy_mm": [
+        168.3,
+        31.3
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1016,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        25
+      ],
+      "xy_mm": [
+        166.1,
+        56.2
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 919,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        25
+      ],
+      "xy_mm": [
+        166.1,
+        56.2
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 955,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        25
+      ],
+      "xy_mm": [
+        166.1,
+        56.2
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1042,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        25
+      ],
+      "xy_mm": [
+        166.1,
+        56.2
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1060,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        50
+      ],
+      "xy_mm": [
+        163.9,
+        81.1
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 929,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        50
+      ],
+      "xy_mm": [
+        163.9,
+        81.1
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 926,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        50
+      ],
+      "xy_mm": [
+        163.9,
+        81.1
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1019,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        50
+      ],
+      "xy_mm": [
+        163.9,
+        81.1
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1100,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        75
+      ],
+      "xy_mm": [
+        161.8,
+        106.0
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 942,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        75
+      ],
+      "xy_mm": [
+        161.8,
+        106.0
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 912,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        75
+      ],
+      "xy_mm": [
+        161.8,
+        106.0
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 990,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        75
+      ],
+      "xy_mm": [
+        161.8,
+        106.0
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1134,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        100
+      ],
+      "xy_mm": [
+        159.6,
+        130.9
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 979,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        100
+      ],
+      "xy_mm": [
+        159.6,
+        130.9
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 917,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        100
+      ],
+      "xy_mm": [
+        159.6,
+        130.9
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 969,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        100
+      ],
+      "xy_mm": [
+        159.6,
+        130.9
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1161,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        125
+      ],
+      "xy_mm": [
+        157.4,
+        155.8
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 1009,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        125
+      ],
+      "xy_mm": [
+        157.4,
+        155.8
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 938,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        125
+      ],
+      "xy_mm": [
+        157.4,
+        155.8
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 972,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        125
+      ],
+      "xy_mm": [
+        157.4,
+        155.8
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1184,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        150
+      ],
+      "xy_mm": [
+        155.2,
+        180.7
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 1034,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        150
+      ],
+      "xy_mm": [
+        155.2,
+        180.7
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 932,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        150
+      ],
+      "xy_mm": [
+        155.2,
+        180.7
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 975,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -100,
+        150
+      ],
+      "xy_mm": [
+        155.2,
+        180.7
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1073,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        -150
+      ],
+      "xy_mm": [
+        206.4,
+        -115.9
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1666 -0.115   0.056 ]"
+    },
+    {
+      "offset_mm": [
+        -75,
+        -150
+      ],
+      "xy_mm": [
+        206.4,
+        -115.9
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1791 -0.1452  0.056 ]"
+    },
+    {
+      "offset_mm": [
+        -75,
+        -150
+      ],
+      "xy_mm": [
+        206.4,
+        -115.9
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1077,
+      "min_edge_mm": 13.97
+    },
+    {
+      "offset_mm": [
+        -75,
+        -150
+      ],
+      "xy_mm": [
+        206.4,
+        -115.9
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1791 -0.085   0.0562]"
+    },
+    {
+      "offset_mm": [
+        -75,
+        -125
+      ],
+      "xy_mm": [
+        204.2,
+        -91.0
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1645 -0.0902  0.057 ]"
+    },
+    {
+      "offset_mm": [
+        -75,
+        -125
+      ],
+      "xy_mm": [
+        204.2,
+        -91.0
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1769 -0.1203  0.0569]"
+    },
+    {
+      "offset_mm": [
+        -75,
+        -125
+      ],
+      "xy_mm": [
+        204.2,
+        -91.0
+      ],
+      "axis": 90,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.2049 -0.0471  0.0242]"
+    },
+    {
+      "offset_mm": [
+        -75,
+        -125
+      ],
+      "xy_mm": [
+        204.2,
+        -91.0
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1749 -0.0591  0.0247]"
+    },
+    {
+      "offset_mm": [
+        -75,
+        -100
+      ],
+      "xy_mm": [
+        202.0,
+        -66.1
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1624 -0.0654  0.0567]"
+    },
+    {
+      "offset_mm": [
+        -75,
+        -100
+      ],
+      "xy_mm": [
+        202.0,
+        -66.1
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1748 -0.0955  0.0566]"
+    },
+    {
+      "offset_mm": [
+        -75,
+        -100
+      ],
+      "xy_mm": [
+        202.0,
+        -66.1
+      ],
+      "axis": 90,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.2048 -0.0232  0.0508]"
+    },
+    {
+      "offset_mm": [
+        -75,
+        -100
+      ],
+      "xy_mm": [
+        202.0,
+        -66.1
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1726 -0.0346  0.025 ]"
+    },
+    {
+      "offset_mm": [
+        -75,
+        -75
+      ],
+      "xy_mm": [
+        199.8,
+        -41.2
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 888,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        -75
+      ],
+      "xy_mm": [
+        199.8,
+        -41.2
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1727 -0.0707  0.0563]"
+    },
+    {
+      "offset_mm": [
+        -75,
+        -75
+      ],
+      "xy_mm": [
+        199.8,
+        -41.2
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1104,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        -75
+      ],
+      "xy_mm": [
+        199.8,
+        -41.2
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 894,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        -50
+      ],
+      "xy_mm": [
+        197.6,
+        -16.3
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 897,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        -50
+      ],
+      "xy_mm": [
+        197.6,
+        -16.3
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 969,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        -50
+      ],
+      "xy_mm": [
+        197.6,
+        -16.3
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1141,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        -50
+      ],
+      "xy_mm": [
+        197.6,
+        -16.3
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 926,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        -25
+      ],
+      "xy_mm": [
+        195.4,
+        8.6
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 904,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        -25
+      ],
+      "xy_mm": [
+        195.4,
+        8.6
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 956,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        -25
+      ],
+      "xy_mm": [
+        195.4,
+        8.6
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1054,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        -25
+      ],
+      "xy_mm": [
+        195.4,
+        8.6
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 967,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        0
+      ],
+      "xy_mm": [
+        193.2,
+        33.5
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 907,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        0
+      ],
+      "xy_mm": [
+        193.2,
+        33.5
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 943,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        0
+      ],
+      "xy_mm": [
+        193.2,
+        33.5
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1037,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        0
+      ],
+      "xy_mm": [
+        193.2,
+        33.5
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1007,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        25
+      ],
+      "xy_mm": [
+        191.0,
+        58.4
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 905,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        25
+      ],
+      "xy_mm": [
+        191.0,
+        58.4
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 923,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        25
+      ],
+      "xy_mm": [
+        191.0,
+        58.4
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1019,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        25
+      ],
+      "xy_mm": [
+        191.0,
+        58.4
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1046,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        50
+      ],
+      "xy_mm": [
+        188.9,
+        83.3
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 899,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        50
+      ],
+      "xy_mm": [
+        188.9,
+        83.3
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 900,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        50
+      ],
+      "xy_mm": [
+        188.9,
+        83.3
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1000,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        50
+      ],
+      "xy_mm": [
+        188.9,
+        83.3
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1080,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        75
+      ],
+      "xy_mm": [
+        186.7,
+        108.2
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 917,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        75
+      ],
+      "xy_mm": [
+        186.7,
+        108.2
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 888,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        75
+      ],
+      "xy_mm": [
+        186.7,
+        108.2
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 982,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        75
+      ],
+      "xy_mm": [
+        186.7,
+        108.2
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1110,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        100
+      ],
+      "xy_mm": [
+        184.5,
+        133.1
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 952,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        100
+      ],
+      "xy_mm": [
+        184.5,
+        133.1
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 908,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        100
+      ],
+      "xy_mm": [
+        184.5,
+        133.1
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 965,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        100
+      ],
+      "xy_mm": [
+        184.5,
+        133.1
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1137,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        125
+      ],
+      "xy_mm": [
+        182.3,
+        158.0
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 981,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        125
+      ],
+      "xy_mm": [
+        182.3,
+        158.0
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 929,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        125
+      ],
+      "xy_mm": [
+        182.3,
+        158.0
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 968,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        125
+      ],
+      "xy_mm": [
+        182.3,
+        158.0
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1161,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        150
+      ],
+      "xy_mm": [
+        180.1,
+        182.9
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 1006,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        150
+      ],
+      "xy_mm": [
+        180.1,
+        182.9
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 926,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        150
+      ],
+      "xy_mm": [
+        180.1,
+        182.9
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 971,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -75,
+        150
+      ],
+      "xy_mm": [
+        180.1,
+        182.9
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1072,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -150
+      ],
+      "xy_mm": [
+        231.3,
+        -113.7
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1915 -0.1131  0.0563]"
+    },
+    {
+      "offset_mm": [
+        -50,
+        -150
+      ],
+      "xy_mm": [
+        231.3,
+        -113.7
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.2031 -0.1426  0.0558]"
+    },
+    {
+      "offset_mm": [
+        -50,
+        -150
+      ],
+      "xy_mm": [
+        231.3,
+        -113.7
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1099,
+      "min_edge_mm": 14.67
+    },
+    {
+      "offset_mm": [
+        -50,
+        -150
+      ],
+      "xy_mm": [
+        231.3,
+        -113.7
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.204  -0.0831  0.0559]"
+    },
+    {
+      "offset_mm": [
+        -50,
+        -125
+      ],
+      "xy_mm": [
+        229.1,
+        -88.8
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1893 -0.0883  0.056 ]"
+    },
+    {
+      "offset_mm": [
+        -50,
+        -125
+      ],
+      "xy_mm": [
+        229.1,
+        -88.8
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.2018 -0.1184  0.056 ]"
+    },
+    {
+      "offset_mm": [
+        -50,
+        -125
+      ],
+      "xy_mm": [
+        229.1,
+        -88.8
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1056,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -125
+      ],
+      "xy_mm": [
+        229.1,
+        -88.8
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 900,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -100
+      ],
+      "xy_mm": [
+        226.9,
+        -63.9
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 897,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -100
+      ],
+      "xy_mm": [
+        226.9,
+        -63.9
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1997 -0.0936  0.0569]"
+    },
+    {
+      "offset_mm": [
+        -50,
+        -100
+      ],
+      "xy_mm": [
+        226.9,
+        -63.9
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1083,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -100
+      ],
+      "xy_mm": [
+        226.9,
+        -63.9
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 898,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -75
+      ],
+      "xy_mm": [
+        224.7,
+        -39.0
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 892,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -75
+      ],
+      "xy_mm": [
+        224.7,
+        -39.0
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Вне рабочей области у кабеля [[ 0.1976 -0.0688  0.056 ]"
+    },
+    {
+      "offset_mm": [
+        -50,
+        -75
+      ],
+      "xy_mm": [
+        224.7,
+        -39.0
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1111,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -75
+      ],
+      "xy_mm": [
+        224.7,
+        -39.0
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 898,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -50
+      ],
+      "xy_mm": [
+        222.5,
+        -14.1
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 890,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -50
+      ],
+      "xy_mm": [
+        222.5,
+        -14.1
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 960,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -50
+      ],
+      "xy_mm": [
+        222.5,
+        -14.1
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1143,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -50
+      ],
+      "xy_mm": [
+        222.5,
+        -14.1
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 930,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -25
+      ],
+      "xy_mm": [
+        220.3,
+        10.8
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 889,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -25
+      ],
+      "xy_mm": [
+        220.3,
+        10.8
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 944,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -25
+      ],
+      "xy_mm": [
+        220.3,
+        10.8
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1048,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        -25
+      ],
+      "xy_mm": [
+        220.3,
+        10.8
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 965,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        0
+      ],
+      "xy_mm": [
+        218.1,
+        35.7
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 890,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        0
+      ],
+      "xy_mm": [
+        218.1,
+        35.7
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 927,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        0
+      ],
+      "xy_mm": [
+        218.1,
+        35.7
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1032,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        0
+      ],
+      "xy_mm": [
+        218.1,
+        35.7
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1000,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        25
+      ],
+      "xy_mm": [
+        215.9,
+        60.6
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 890,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        25
+      ],
+      "xy_mm": [
+        215.9,
+        60.6
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 909,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        25
+      ],
+      "xy_mm": [
+        215.9,
+        60.6
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1017,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        25
+      ],
+      "xy_mm": [
+        215.9,
+        60.6
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1034,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        50
+      ],
+      "xy_mm": [
+        213.8,
+        85.5
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 893,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        50
+      ],
+      "xy_mm": [
+        213.8,
+        85.5
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 895,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        50
+      ],
+      "xy_mm": [
+        213.8,
+        85.5
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1000,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        50
+      ],
+      "xy_mm": [
+        213.8,
+        85.5
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1066,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        75
+      ],
+      "xy_mm": [
+        211.6,
+        110.4
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 905,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        75
+      ],
+      "xy_mm": [
+        211.6,
+        110.4
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 893,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        75
+      ],
+      "xy_mm": [
+        211.6,
+        110.4
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 984,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        75
+      ],
+      "xy_mm": [
+        211.6,
+        110.4
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1093,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        100
+      ],
+      "xy_mm": [
+        209.4,
+        135.3
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 928,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        100
+      ],
+      "xy_mm": [
+        209.4,
+        135.3
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 904,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        100
+      ],
+      "xy_mm": [
+        209.4,
+        135.3
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 968,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        100
+      ],
+      "xy_mm": [
+        209.4,
+        135.3
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1119,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        125
+      ],
+      "xy_mm": [
+        207.2,
+        160.2
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 957,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        125
+      ],
+      "xy_mm": [
+        207.2,
+        160.2
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 923,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        125
+      ],
+      "xy_mm": [
+        207.2,
+        160.2
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 966,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        125
+      ],
+      "xy_mm": [
+        207.2,
+        160.2
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1141,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        150
+      ],
+      "xy_mm": [
+        205.0,
+        185.1
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 984,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        150
+      ],
+      "xy_mm": [
+        205.0,
+        185.1
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 945,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        150
+      ],
+      "xy_mm": [
+        205.0,
+        185.1
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 970,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -50,
+        150
+      ],
+      "xy_mm": [
+        205.0,
+        185.1
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1153,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -150
+      ],
+      "xy_mm": [
+        256.2,
+        -111.5
+      ],
+      "axis": 0,
+      "status": "on_target"
+    },
+    {
+      "offset_mm": [
+        -25,
+        -150
+      ],
+      "xy_mm": [
+        256.2,
+        -111.5
+      ],
+      "axis": 45,
+      "status": "on_target"
+    },
+    {
+      "offset_mm": [
+        -25,
+        -150
+      ],
+      "xy_mm": [
+        256.2,
+        -111.5
+      ],
+      "axis": 90,
+      "status": "on_target"
+    },
+    {
+      "offset_mm": [
+        -25,
+        -150
+      ],
+      "xy_mm": [
+        256.2,
+        -111.5
+      ],
+      "axis": 135,
+      "status": "on_target"
+    },
+    {
+      "offset_mm": [
+        -25,
+        -125
+      ],
+      "xy_mm": [
+        254.0,
+        -86.6
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 912,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -125
+      ],
+      "xy_mm": [
+        254.0,
+        -86.6
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 982,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -125
+      ],
+      "xy_mm": [
+        254.0,
+        -86.6
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1059,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -125
+      ],
+      "xy_mm": [
+        254.0,
+        -86.6
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 912,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -100
+      ],
+      "xy_mm": [
+        251.8,
+        -61.7
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 905,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -100
+      ],
+      "xy_mm": [
+        251.8,
+        -61.7
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 977,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -100
+      ],
+      "xy_mm": [
+        251.8,
+        -61.7
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1086,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -100
+      ],
+      "xy_mm": [
+        251.8,
+        -61.7
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 909,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -75
+      ],
+      "xy_mm": [
+        249.6,
+        -36.8
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 899,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -75
+      ],
+      "xy_mm": [
+        249.6,
+        -36.8
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 967,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -75
+      ],
+      "xy_mm": [
+        249.6,
+        -36.8
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1115,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -75
+      ],
+      "xy_mm": [
+        249.6,
+        -36.8
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 909,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -50
+      ],
+      "xy_mm": [
+        247.4,
+        -11.9
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 896,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -50
+      ],
+      "xy_mm": [
+        247.4,
+        -11.9
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 953,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -50
+      ],
+      "xy_mm": [
+        247.4,
+        -11.9
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1146,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -50
+      ],
+      "xy_mm": [
+        247.4,
+        -11.9
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 933,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -25
+      ],
+      "xy_mm": [
+        245.2,
+        13.0
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 895,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -25
+      ],
+      "xy_mm": [
+        245.2,
+        13.0
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 939,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -25
+      ],
+      "xy_mm": [
+        245.2,
+        13.0
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1045,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        -25
+      ],
+      "xy_mm": [
+        245.2,
+        13.0
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 963,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        0
+      ],
+      "xy_mm": [
+        243.0,
+        37.9
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 895,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        0
+      ],
+      "xy_mm": [
+        243.0,
+        37.9
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 923,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        0
+      ],
+      "xy_mm": [
+        243.0,
+        37.9
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1031,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        0
+      ],
+      "xy_mm": [
+        243.0,
+        37.9
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 995,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        25
+      ],
+      "xy_mm": [
+        240.9,
+        62.8
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 897,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        25
+      ],
+      "xy_mm": [
+        240.9,
+        62.8
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 907,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        25
+      ],
+      "xy_mm": [
+        240.9,
+        62.8
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1015,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        25
+      ],
+      "xy_mm": [
+        240.9,
+        62.8
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1025,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        50
+      ],
+      "xy_mm": [
+        238.7,
+        87.7
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 899,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        50
+      ],
+      "xy_mm": [
+        238.7,
+        87.7
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 901,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        50
+      ],
+      "xy_mm": [
+        238.7,
+        87.7
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1001,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        50
+      ],
+      "xy_mm": [
+        238.7,
+        87.7
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1053,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        75
+      ],
+      "xy_mm": [
+        236.5,
+        112.6
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 904,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        75
+      ],
+      "xy_mm": [
+        236.5,
+        112.6
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 901,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        75
+      ],
+      "xy_mm": [
+        236.5,
+        112.6
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 988,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        75
+      ],
+      "xy_mm": [
+        236.5,
+        112.6
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1082,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        100
+      ],
+      "xy_mm": [
+        234.3,
+        137.5
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 928,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        100
+      ],
+      "xy_mm": [
+        234.3,
+        137.5
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 905,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        100
+      ],
+      "xy_mm": [
+        234.3,
+        137.5
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 973,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        100
+      ],
+      "xy_mm": [
+        234.3,
+        137.5
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1100,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        125
+      ],
+      "xy_mm": [
+        232.1,
+        162.4
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 948,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        125
+      ],
+      "xy_mm": [
+        232.1,
+        162.4
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 925,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        125
+      ],
+      "xy_mm": [
+        232.1,
+        162.4
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 959,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        125
+      ],
+      "xy_mm": [
+        232.1,
+        162.4
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1117,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        150
+      ],
+      "xy_mm": [
+        229.9,
+        187.3
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 956,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        150
+      ],
+      "xy_mm": [
+        229.9,
+        187.3
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 936,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        150
+      ],
+      "xy_mm": [
+        229.9,
+        187.3
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 959,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        -25,
+        150
+      ],
+      "xy_mm": [
+        229.9,
+        187.3
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1139,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -150
+      ],
+      "xy_mm": [
+        281.1,
+        -109.3
+      ],
+      "axis": 0,
+      "status": "on_target"
+    },
+    {
+      "offset_mm": [
+        0,
+        -150
+      ],
+      "xy_mm": [
+        281.1,
+        -109.3
+      ],
+      "axis": 45,
+      "status": "on_target"
+    },
+    {
+      "offset_mm": [
+        0,
+        -150
+      ],
+      "xy_mm": [
+        281.1,
+        -109.3
+      ],
+      "axis": 90,
+      "status": "on_target"
+    },
+    {
+      "offset_mm": [
+        0,
+        -150
+      ],
+      "xy_mm": [
+        281.1,
+        -109.3
+      ],
+      "axis": 135,
+      "status": "on_target"
+    },
+    {
+      "offset_mm": [
+        0,
+        -125
+      ],
+      "xy_mm": [
+        278.9,
+        -84.4
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 902,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -125
+      ],
+      "xy_mm": [
+        278.9,
+        -84.4
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 977,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -125
+      ],
+      "xy_mm": [
+        278.9,
+        -84.4
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1141,
+      "min_edge_mm": 15.53
+    },
+    {
+      "offset_mm": [
+        0,
+        -125
+      ],
+      "xy_mm": [
+        278.9,
+        -84.4
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 904,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -100
+      ],
+      "xy_mm": [
+        276.7,
+        -59.5
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 904,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -100
+      ],
+      "xy_mm": [
+        276.7,
+        -59.5
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 965,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -100
+      ],
+      "xy_mm": [
+        276.7,
+        -59.5
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1089,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -100
+      ],
+      "xy_mm": [
+        276.7,
+        -59.5
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 907,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -75
+      ],
+      "xy_mm": [
+        274.5,
+        -34.6
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 909,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -75
+      ],
+      "xy_mm": [
+        274.5,
+        -34.6
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 953,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -75
+      ],
+      "xy_mm": [
+        274.5,
+        -34.6
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1113,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -75
+      ],
+      "xy_mm": [
+        274.5,
+        -34.6
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 918,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -50
+      ],
+      "xy_mm": [
+        272.3,
+        -9.7
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 906,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -50
+      ],
+      "xy_mm": [
+        272.3,
+        -9.7
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 945,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -50
+      ],
+      "xy_mm": [
+        272.3,
+        -9.7
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1212,
+      "min_edge_mm": 15.27
+    },
+    {
+      "offset_mm": [
+        0,
+        -50
+      ],
+      "xy_mm": [
+        272.3,
+        -9.7
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 936,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -25
+      ],
+      "xy_mm": [
+        270.1,
+        15.2
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 905,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -25
+      ],
+      "xy_mm": [
+        270.1,
+        15.2
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 937,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -25
+      ],
+      "xy_mm": [
+        270.1,
+        15.2
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1032,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        0,
+        -25
+      ],
+      "xy_mm": [
+        270.1,
+        15.2
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 964,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        0,
+        0
+      ],
+      "xy_mm": [
+        267.9,
+        40.1
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 905,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        0,
+        0
+      ],
+      "xy_mm": [
+        267.9,
+        40.1
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 923,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        0,
+        0
+      ],
+      "xy_mm": [
+        267.9,
+        40.1
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1020,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        0,
+        0
+      ],
+      "xy_mm": [
+        267.9,
+        40.1
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 990,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        0,
+        25
+      ],
+      "xy_mm": [
+        265.8,
+        65.0
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 907,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        0,
+        25
+      ],
+      "xy_mm": [
+        265.8,
+        65.0
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 916,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        0,
+        25
+      ],
+      "xy_mm": [
+        265.8,
+        65.0
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 1007,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        0,
+        25
+      ],
+      "xy_mm": [
+        265.8,
+        65.0
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1016,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        0,
+        50
+      ],
+      "xy_mm": [
+        263.6,
+        89.9
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 910,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        50
+      ],
+      "xy_mm": [
+        263.6,
+        89.9
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 915,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        0,
+        50
+      ],
+      "xy_mm": [
+        263.6,
+        89.9
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 994,
+      "min_edge_mm": 11.36
+    },
+    {
+      "offset_mm": [
+        0,
+        50
+      ],
+      "xy_mm": [
+        263.6,
+        89.9
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1037,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        75
+      ],
+      "xy_mm": [
+        261.4,
+        114.8
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 911,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        75
+      ],
+      "xy_mm": [
+        261.4,
+        114.8
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 911,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        75
+      ],
+      "xy_mm": [
+        261.4,
+        114.8
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 981,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        75
+      ],
+      "xy_mm": [
+        261.4,
+        114.8
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1061,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        100
+      ],
+      "xy_mm": [
+        259.2,
+        139.7
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 917,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        100
+      ],
+      "xy_mm": [
+        259.2,
+        139.7
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 906,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        100
+      ],
+      "xy_mm": [
+        259.2,
+        139.7
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 968,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        100
+      ],
+      "xy_mm": [
+        259.2,
+        139.7
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1083,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        125
+      ],
+      "xy_mm": [
+        257.0,
+        164.6
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 931,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        125
+      ],
+      "xy_mm": [
+        257.0,
+        164.6
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 912,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        125
+      ],
+      "xy_mm": [
+        257.0,
+        164.6
+      ],
+      "axis": 90,
+      "status": "vertical",
+      "steps": 956,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        125
+      ],
+      "xy_mm": [
+        257.0,
+        164.6
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1172,
+      "min_edge_mm": 15.54
+    },
+    {
+      "offset_mm": [
+        0,
+        150
+      ],
+      "xy_mm": [
+        254.8,
+        189.5
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 945,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        150
+      ],
+      "xy_mm": [
+        254.8,
+        189.5
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 924,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        0,
+        150
+      ],
+      "xy_mm": [
+        254.8,
+        189.5
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1021,
+      "min_edge_mm": 15.45
+    },
+    {
+      "offset_mm": [
+        0,
+        150
+      ],
+      "xy_mm": [
+        254.8,
+        189.5
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1192,
+      "min_edge_mm": 15.78
+    },
+    {
+      "offset_mm": [
+        25,
+        -150
+      ],
+      "xy_mm": [
+        306.0,
+        -107.1
+      ],
+      "axis": 0,
+      "status": "on_target"
+    },
+    {
+      "offset_mm": [
+        25,
+        -150
+      ],
+      "xy_mm": [
+        306.0,
+        -107.1
+      ],
+      "axis": 45,
+      "status": "on_target"
+    },
+    {
+      "offset_mm": [
+        25,
+        -150
+      ],
+      "xy_mm": [
+        306.0,
+        -107.1
+      ],
+      "axis": 90,
+      "status": "on_target"
+    },
+    {
+      "offset_mm": [
+        25,
+        -150
+      ],
+      "xy_mm": [
+        306.0,
+        -107.1
+      ],
+      "axis": 135,
+      "status": "on_target"
+    },
+    {
+      "offset_mm": [
+        25,
+        -125
+      ],
+      "xy_mm": [
+        303.8,
+        -82.2
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 959,
+      "min_edge_mm": 15.64
+    },
+    {
+      "offset_mm": [
+        25,
+        -125
+      ],
+      "xy_mm": [
+        303.8,
+        -82.2
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 1034,
+      "min_edge_mm": 15.48
+    },
+    {
+      "offset_mm": [
+        25,
+        -125
+      ],
+      "xy_mm": [
+        303.8,
+        -82.2
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1151,
+      "min_edge_mm": 16.14
+    },
+    {
+      "offset_mm": [
+        25,
+        -125
+      ],
+      "xy_mm": [
+        303.8,
+        -82.2
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 965,
+      "min_edge_mm": 15.8
+    },
+    {
+      "offset_mm": [
+        25,
+        -100
+      ],
+      "xy_mm": [
+        301.6,
+        -57.3
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 901,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        -100
+      ],
+      "xy_mm": [
+        301.6,
+        -57.3
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 1023,
+      "min_edge_mm": 15.45
+    },
+    {
+      "offset_mm": [
+        25,
+        -100
+      ],
+      "xy_mm": [
+        301.6,
+        -57.3
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1172,
+      "min_edge_mm": 15.87
+    },
+    {
+      "offset_mm": [
+        25,
+        -100
+      ],
+      "xy_mm": [
+        301.6,
+        -57.3
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 906,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        -75
+      ],
+      "xy_mm": [
+        299.4,
+        -32.4
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 901,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        -75
+      ],
+      "xy_mm": [
+        299.4,
+        -32.4
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 949,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        -75
+      ],
+      "xy_mm": [
+        299.4,
+        -32.4
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1195,
+      "min_edge_mm": 15.68
+    },
+    {
+      "offset_mm": [
+        25,
+        -75
+      ],
+      "xy_mm": [
+        299.4,
+        -32.4
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 914,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        -50
+      ],
+      "xy_mm": [
+        297.2,
+        -7.5
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 901,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        -50
+      ],
+      "xy_mm": [
+        297.2,
+        -7.5
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 937,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        -50
+      ],
+      "xy_mm": [
+        297.2,
+        -7.5
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1217,
+      "min_edge_mm": 15.56
+    },
+    {
+      "offset_mm": [
+        25,
+        -50
+      ],
+      "xy_mm": [
+        297.2,
+        -7.5
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 931,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        -25
+      ],
+      "xy_mm": [
+        295.0,
+        17.4
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 902,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        -25
+      ],
+      "xy_mm": [
+        295.0,
+        17.4
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 925,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        -25
+      ],
+      "xy_mm": [
+        295.0,
+        17.4
+      ],
+      "axis": 90,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3000462024796756, -0.000608945349460023, 0.7979999999999999]: residual 0.0071 m /"
+    },
+    {
+      "offset_mm": [
+        25,
+        -25
+      ],
+      "xy_mm": [
+        295.0,
+        17.4
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 955,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        0
+      ],
+      "xy_mm": [
+        292.9,
+        42.3
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 902,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        0
+      ],
+      "xy_mm": [
+        292.9,
+        42.3
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 912,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        0
+      ],
+      "xy_mm": [
+        292.9,
+        42.3
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1090,
+      "min_edge_mm": 15.25
+    },
+    {
+      "offset_mm": [
+        25,
+        0
+      ],
+      "xy_mm": [
+        292.9,
+        42.3
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 981,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        25
+      ],
+      "xy_mm": [
+        290.7,
+        67.2
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 903,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        25
+      ],
+      "xy_mm": [
+        290.7,
+        67.2
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 907,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        25
+      ],
+      "xy_mm": [
+        290.7,
+        67.2
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1078,
+      "min_edge_mm": 15.3
+    },
+    {
+      "offset_mm": [
+        25,
+        25
+      ],
+      "xy_mm": [
+        290.7,
+        67.2
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1005,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        50
+      ],
+      "xy_mm": [
+        288.5,
+        92.1
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 903,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        50
+      ],
+      "xy_mm": [
+        288.5,
+        92.1
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 905,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        50
+      ],
+      "xy_mm": [
+        288.5,
+        92.1
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1066,
+      "min_edge_mm": 15.33
+    },
+    {
+      "offset_mm": [
+        25,
+        50
+      ],
+      "xy_mm": [
+        288.5,
+        92.1
+      ],
+      "axis": 135,
+      "status": "vertical",
+      "steps": 1029,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        75
+      ],
+      "xy_mm": [
+        286.3,
+        117.0
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 903,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        75
+      ],
+      "xy_mm": [
+        286.3,
+        117.0
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 903,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        75
+      ],
+      "xy_mm": [
+        286.3,
+        117.0
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1047,
+      "min_edge_mm": 15.36
+    },
+    {
+      "offset_mm": [
+        25,
+        75
+      ],
+      "xy_mm": [
+        286.3,
+        117.0
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1118,
+      "min_edge_mm": 15.61
+    },
+    {
+      "offset_mm": [
+        25,
+        100
+      ],
+      "xy_mm": [
+        284.1,
+        141.9
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 906,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        100
+      ],
+      "xy_mm": [
+        284.1,
+        141.9
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 901,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        25,
+        100
+      ],
+      "xy_mm": [
+        284.1,
+        141.9
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1035,
+      "min_edge_mm": 15.41
+    },
+    {
+      "offset_mm": [
+        25,
+        100
+      ],
+      "xy_mm": [
+        284.1,
+        141.9
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1140,
+      "min_edge_mm": 15.83
+    },
+    {
+      "offset_mm": [
+        25,
+        125
+      ],
+      "xy_mm": [
+        281.9,
+        166.8
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 976,
+      "min_edge_mm": 15.78
+    },
+    {
+      "offset_mm": [
+        25,
+        125
+      ],
+      "xy_mm": [
+        281.9,
+        166.8
+      ],
+      "axis": 45,
+      "status": "vertical",
+      "steps": 915,
+      "min_edge_mm": 13.29
+    },
+    {
+      "offset_mm": [
+        25,
+        125
+      ],
+      "xy_mm": [
+        281.9,
+        166.8
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1024,
+      "min_edge_mm": 15.51
+    },
+    {
+      "offset_mm": [
+        25,
+        125
+      ],
+      "xy_mm": [
+        281.9,
+        166.8
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1162,
+      "min_edge_mm": 16.1
+    },
+    {
+      "offset_mm": [
+        25,
+        150
+      ],
+      "xy_mm": [
+        279.7,
+        191.7
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 1000,
+      "min_edge_mm": 15.33
+    },
+    {
+      "offset_mm": [
+        25,
+        150
+      ],
+      "xy_mm": [
+        279.7,
+        191.7
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 987,
+      "min_edge_mm": 15.23
+    },
+    {
+      "offset_mm": [
+        25,
+        150
+      ],
+      "xy_mm": [
+        279.7,
+        191.7
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1020,
+      "min_edge_mm": 15.24
+    },
+    {
+      "offset_mm": [
+        25,
+        150
+      ],
+      "xy_mm": [
+        279.7,
+        191.7
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1182,
+      "min_edge_mm": 16.46
+    },
+    {
+      "offset_mm": [
+        50,
+        -150
+      ],
+      "xy_mm": [
+        330.9,
+        -104.9
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 1017,
+      "min_edge_mm": 12.75
+    },
+    {
+      "offset_mm": [
+        50,
+        -150
+      ],
+      "xy_mm": [
+        330.9,
+        -104.9
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 1055,
+      "min_edge_mm": 14.68
+    },
+    {
+      "offset_mm": [
+        50,
+        -150
+      ],
+      "xy_mm": [
+        330.9,
+        -104.9
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1161,
+      "min_edge_mm": 16.8
+    },
+    {
+      "offset_mm": [
+        50,
+        -150
+      ],
+      "xy_mm": [
+        330.9,
+        -104.9
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1025,
+      "min_edge_mm": 13.19
+    },
+    {
+      "offset_mm": [
+        50,
+        -125
+      ],
+      "xy_mm": [
+        328.7,
+        -80.0
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 983,
+      "min_edge_mm": 13.88
+    },
+    {
+      "offset_mm": [
+        50,
+        -125
+      ],
+      "xy_mm": [
+        328.7,
+        -80.0
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 1028,
+      "min_edge_mm": 14.81
+    },
+    {
+      "offset_mm": [
+        50,
+        -125
+      ],
+      "xy_mm": [
+        328.7,
+        -80.0
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1159,
+      "min_edge_mm": 17.13
+    },
+    {
+      "offset_mm": [
+        50,
+        -125
+      ],
+      "xy_mm": [
+        328.7,
+        -80.0
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 993,
+      "min_edge_mm": 14.24
+    },
+    {
+      "offset_mm": [
+        50,
+        -100
+      ],
+      "xy_mm": [
+        326.5,
+        -55.1
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 970,
+      "min_edge_mm": 14.79
+    },
+    {
+      "offset_mm": [
+        50,
+        -100
+      ],
+      "xy_mm": [
+        326.5,
+        -55.1
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 1018,
+      "min_edge_mm": 15.06
+    },
+    {
+      "offset_mm": [
+        50,
+        -100
+      ],
+      "xy_mm": [
+        326.5,
+        -55.1
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1181,
+      "min_edge_mm": 16.67
+    },
+    {
+      "offset_mm": [
+        50,
+        -100
+      ],
+      "xy_mm": [
+        326.5,
+        -55.1
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 982,
+      "min_edge_mm": 15.0
+    },
+    {
+      "offset_mm": [
+        50,
+        -75
+      ],
+      "xy_mm": [
+        324.3,
+        -30.2
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 961,
+      "min_edge_mm": 15.5
+    },
+    {
+      "offset_mm": [
+        50,
+        -75
+      ],
+      "xy_mm": [
+        324.3,
+        -30.2
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 1008,
+      "min_edge_mm": 15.36
+    },
+    {
+      "offset_mm": [
+        50,
+        -75
+      ],
+      "xy_mm": [
+        324.3,
+        -30.2
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1201,
+      "min_edge_mm": 16.33
+    },
+    {
+      "offset_mm": [
+        50,
+        -75
+      ],
+      "xy_mm": [
+        324.3,
+        -30.2
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 986,
+      "min_edge_mm": 15.54
+    },
+    {
+      "offset_mm": [
+        50,
+        -50
+      ],
+      "xy_mm": [
+        322.1,
+        -5.3
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 959,
+      "min_edge_mm": 15.7
+    },
+    {
+      "offset_mm": [
+        50,
+        -50
+      ],
+      "xy_mm": [
+        322.1,
+        -5.3
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 997,
+      "min_edge_mm": 15.61
+    },
+    {
+      "offset_mm": [
+        50,
+        -50
+      ],
+      "xy_mm": [
+        322.1,
+        -5.3
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1223,
+      "min_edge_mm": 16.08
+    },
+    {
+      "offset_mm": [
+        50,
+        -50
+      ],
+      "xy_mm": [
+        322.1,
+        -5.3
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 997,
+      "min_edge_mm": 15.89
+    },
+    {
+      "offset_mm": [
+        50,
+        -25
+      ],
+      "xy_mm": [
+        319.9,
+        19.6
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 910,
+      "min_edge_mm": 13.35
+    },
+    {
+      "offset_mm": [
+        50,
+        -25
+      ],
+      "xy_mm": [
+        319.9,
+        19.6
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 986,
+      "min_edge_mm": 15.6
+    },
+    {
+      "offset_mm": [
+        50,
+        -25
+      ],
+      "xy_mm": [
+        319.9,
+        19.6
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1102,
+      "min_edge_mm": 14.89
+    },
+    {
+      "offset_mm": [
+        50,
+        -25
+      ],
+      "xy_mm": [
+        319.9,
+        19.6
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1020,
+      "min_edge_mm": 15.92
+    },
+    {
+      "offset_mm": [
+        50,
+        0
+      ],
+      "xy_mm": [
+        317.8,
+        44.5
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 909,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        50,
+        0
+      ],
+      "xy_mm": [
+        317.8,
+        44.5
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 974,
+      "min_edge_mm": 15.59
+    },
+    {
+      "offset_mm": [
+        50,
+        0
+      ],
+      "xy_mm": [
+        317.8,
+        44.5
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1090,
+      "min_edge_mm": 15.07
+    },
+    {
+      "offset_mm": [
+        50,
+        0
+      ],
+      "xy_mm": [
+        317.8,
+        44.5
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1044,
+      "min_edge_mm": 15.93
+    },
+    {
+      "offset_mm": [
+        50,
+        25
+      ],
+      "xy_mm": [
+        315.6,
+        69.4
+      ],
+      "axis": 0,
+      "status": "vertical",
+      "steps": 910,
+      "min_edge_mm": 13.33
+    },
+    {
+      "offset_mm": [
+        50,
+        25
+      ],
+      "xy_mm": [
+        315.6,
+        69.4
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 965,
+      "min_edge_mm": 15.61
+    },
+    {
+      "offset_mm": [
+        50,
+        25
+      ],
+      "xy_mm": [
+        315.6,
+        69.4
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1079,
+      "min_edge_mm": 15.2
+    },
+    {
+      "offset_mm": [
+        50,
+        25
+      ],
+      "xy_mm": [
+        315.6,
+        69.4
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1066,
+      "min_edge_mm": 16.0
+    },
+    {
+      "offset_mm": [
+        50,
+        50
+      ],
+      "xy_mm": [
+        313.4,
+        94.3
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 959,
+      "min_edge_mm": 15.75
+    },
+    {
+      "offset_mm": [
+        50,
+        50
+      ],
+      "xy_mm": [
+        313.4,
+        94.3
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 965,
+      "min_edge_mm": 15.66
+    },
+    {
+      "offset_mm": [
+        50,
+        50
+      ],
+      "xy_mm": [
+        313.4,
+        94.3
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1061,
+      "min_edge_mm": 15.31
+    },
+    {
+      "offset_mm": [
+        50,
+        50
+      ],
+      "xy_mm": [
+        313.4,
+        94.3
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1090,
+      "min_edge_mm": 16.12
+    },
+    {
+      "offset_mm": [
+        50,
+        75
+      ],
+      "xy_mm": [
+        311.2,
+        119.2
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 962,
+      "min_edge_mm": 15.58
+    },
+    {
+      "offset_mm": [
+        50,
+        75
+      ],
+      "xy_mm": [
+        311.2,
+        119.2
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 969,
+      "min_edge_mm": 15.45
+    },
+    {
+      "offset_mm": [
+        50,
+        75
+      ],
+      "xy_mm": [
+        311.2,
+        119.2
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1050,
+      "min_edge_mm": 15.42
+    },
+    {
+      "offset_mm": [
+        50,
+        75
+      ],
+      "xy_mm": [
+        311.2,
+        119.2
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1112,
+      "min_edge_mm": 16.32
+    },
+    {
+      "offset_mm": [
+        50,
+        100
+      ],
+      "xy_mm": [
+        309.0,
+        144.1
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 972,
+      "min_edge_mm": 15.02
+    },
+    {
+      "offset_mm": [
+        50,
+        100
+      ],
+      "xy_mm": [
+        309.0,
+        144.1
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 977,
+      "min_edge_mm": 14.85
+    },
+    {
+      "offset_mm": [
+        50,
+        100
+      ],
+      "xy_mm": [
+        309.0,
+        144.1
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1039,
+      "min_edge_mm": 15.47
+    },
+    {
+      "offset_mm": [
+        50,
+        100
+      ],
+      "xy_mm": [
+        309.0,
+        144.1
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1132,
+      "min_edge_mm": 16.61
+    },
+    {
+      "offset_mm": [
+        50,
+        125
+      ],
+      "xy_mm": [
+        306.8,
+        169.0
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 996,
+      "min_edge_mm": 14.35
+    },
+    {
+      "offset_mm": [
+        50,
+        125
+      ],
+      "xy_mm": [
+        306.8,
+        169.0
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 987,
+      "min_edge_mm": 14.02
+    },
+    {
+      "offset_mm": [
+        50,
+        125
+      ],
+      "xy_mm": [
+        306.8,
+        169.0
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1028,
+      "min_edge_mm": 14.87
+    },
+    {
+      "offset_mm": [
+        50,
+        125
+      ],
+      "xy_mm": [
+        306.8,
+        169.0
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1154,
+      "min_edge_mm": 17.06
+    },
+    {
+      "offset_mm": [
+        50,
+        150
+      ],
+      "xy_mm": [
+        304.6,
+        193.9
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 1043,
+      "min_edge_mm": 13.59
+    },
+    {
+      "offset_mm": [
+        50,
+        150
+      ],
+      "xy_mm": [
+        304.6,
+        193.9
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 1031,
+      "min_edge_mm": 12.92
+    },
+    {
+      "offset_mm": [
+        50,
+        150
+      ],
+      "xy_mm": [
+        304.6,
+        193.9
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1042,
+      "min_edge_mm": 14.03
+    },
+    {
+      "offset_mm": [
+        50,
+        150
+      ],
+      "xy_mm": [
+        304.6,
+        193.9
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1174,
+      "min_edge_mm": 17.59
+    },
+    {
+      "offset_mm": [
+        75,
+        -150
+      ],
+      "xy_mm": [
+        355.8,
+        -102.7
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3418214931343503, -0.10173955779208355, 0.7979999999999999]: residual 0.0207 m / "
+    },
+    {
+      "offset_mm": [
+        75,
+        -150
+      ],
+      "xy_mm": [
+        355.8,
+        -102.7
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3473864642918059, -0.11517458663462796, 0.7979999999999999]: residual 0.0248 m / "
+    },
+    {
+      "offset_mm": [
+        75,
+        -150
+      ],
+      "xy_mm": [
+        355.8,
+        -102.7
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1147,
+      "min_edge_mm": 17.43
+    },
+    {
+      "offset_mm": [
+        75,
+        -150
+      ],
+      "xy_mm": [
+        355.8,
+        -102.7
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3473864642918059, -0.08830452894953914, 0.7979999999999999]: residual 0.0212 m / "
+    },
+    {
+      "offset_mm": [
+        75,
+        -125
+      ],
+      "xy_mm": [
+        353.6,
+        -77.8
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 1036,
+      "min_edge_mm": 13.09
+    },
+    {
+      "offset_mm": [
+        75,
+        -125
+      ],
+      "xy_mm": [
+        353.6,
+        -77.8
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 1030,
+      "min_edge_mm": 13.74
+    },
+    {
+      "offset_mm": [
+        75,
+        -125
+      ],
+      "xy_mm": [
+        353.6,
+        -77.8
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1168,
+      "min_edge_mm": 18.0
+    },
+    {
+      "offset_mm": [
+        75,
+        -125
+      ],
+      "xy_mm": [
+        353.6,
+        -77.8
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3451928357266981, -0.06340095503497133, 0.7979999999999999]: residual 0.0189 m / "
+    },
+    {
+      "offset_mm": [
+        75,
+        -100
+      ],
+      "xy_mm": [
+        351.4,
+        -52.9
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 1032,
+      "min_edge_mm": 14.04
+    },
+    {
+      "offset_mm": [
+        75,
+        -100
+      ],
+      "xy_mm": [
+        351.4,
+        -52.9
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 1053,
+      "min_edge_mm": 13.5
+    },
+    {
+      "offset_mm": [
+        75,
+        -100
+      ],
+      "xy_mm": [
+        351.4,
+        -52.9
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1189,
+      "min_edge_mm": 17.77
+    },
+    {
+      "offset_mm": [
+        75,
+        -100
+      ],
+      "xy_mm": [
+        351.4,
+        -52.9
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1037,
+      "min_edge_mm": 13.12
+    },
+    {
+      "offset_mm": [
+        75,
+        -75
+      ],
+      "xy_mm": [
+        349.2,
+        -28.0
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 1012,
+      "min_edge_mm": 13.01
+    },
+    {
+      "offset_mm": [
+        75,
+        -75
+      ],
+      "xy_mm": [
+        349.2,
+        -28.0
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 1036,
+      "min_edge_mm": 13.72
+    },
+    {
+      "offset_mm": [
+        75,
+        -75
+      ],
+      "xy_mm": [
+        349.2,
+        -28.0
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1209,
+      "min_edge_mm": 17.46
+    },
+    {
+      "offset_mm": [
+        75,
+        -75
+      ],
+      "xy_mm": [
+        349.2,
+        -28.0
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1040,
+      "min_edge_mm": 13.87
+    },
+    {
+      "offset_mm": [
+        75,
+        -50
+      ],
+      "xy_mm": [
+        347.0,
+        -3.1
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 987,
+      "min_edge_mm": 13.57
+    },
+    {
+      "offset_mm": [
+        75,
+        -50
+      ],
+      "xy_mm": [
+        347.0,
+        -3.1
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 1007,
+      "min_edge_mm": 13.91
+    },
+    {
+      "offset_mm": [
+        75,
+        -50
+      ],
+      "xy_mm": [
+        347.0,
+        -3.1
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1231,
+      "min_edge_mm": 16.97
+    },
+    {
+      "offset_mm": [
+        75,
+        -50
+      ],
+      "xy_mm": [
+        347.0,
+        -3.1
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1028,
+      "min_edge_mm": 14.41
+    },
+    {
+      "offset_mm": [
+        75,
+        -25
+      ],
+      "xy_mm": [
+        344.9,
+        21.8
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 982,
+      "min_edge_mm": 13.91
+    },
+    {
+      "offset_mm": [
+        75,
+        -25
+      ],
+      "xy_mm": [
+        344.9,
+        21.8
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 1000,
+      "min_edge_mm": 14.02
+    },
+    {
+      "offset_mm": [
+        75,
+        -25
+      ],
+      "xy_mm": [
+        344.9,
+        21.8
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1104,
+      "min_edge_mm": 14.79
+    },
+    {
+      "offset_mm": [
+        75,
+        -25
+      ],
+      "xy_mm": [
+        344.9,
+        21.8
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1037,
+      "min_edge_mm": 14.8
+    },
+    {
+      "offset_mm": [
+        75,
+        0
+      ],
+      "xy_mm": [
+        342.7,
+        46.7
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 981,
+      "min_edge_mm": 14.05
+    },
+    {
+      "offset_mm": [
+        75,
+        0
+      ],
+      "xy_mm": [
+        342.7,
+        46.7
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 996,
+      "min_edge_mm": 14.03
+    },
+    {
+      "offset_mm": [
+        75,
+        0
+      ],
+      "xy_mm": [
+        342.7,
+        46.7
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1092,
+      "min_edge_mm": 15.12
+    },
+    {
+      "offset_mm": [
+        75,
+        0
+      ],
+      "xy_mm": [
+        342.7,
+        46.7
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1049,
+      "min_edge_mm": 15.09
+    },
+    {
+      "offset_mm": [
+        75,
+        25
+      ],
+      "xy_mm": [
+        340.5,
+        71.6
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 983,
+      "min_edge_mm": 14.0
+    },
+    {
+      "offset_mm": [
+        75,
+        25
+      ],
+      "xy_mm": [
+        340.5,
+        71.6
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 995,
+      "min_edge_mm": 13.9
+    },
+    {
+      "offset_mm": [
+        75,
+        25
+      ],
+      "xy_mm": [
+        340.5,
+        71.6
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1081,
+      "min_edge_mm": 15.36
+    },
+    {
+      "offset_mm": [
+        75,
+        25
+      ],
+      "xy_mm": [
+        340.5,
+        71.6
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1063,
+      "min_edge_mm": 15.34
+    },
+    {
+      "offset_mm": [
+        75,
+        50
+      ],
+      "xy_mm": [
+        338.3,
+        96.5
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 988,
+      "min_edge_mm": 13.76
+    },
+    {
+      "offset_mm": [
+        75,
+        50
+      ],
+      "xy_mm": [
+        338.3,
+        96.5
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 998,
+      "min_edge_mm": 13.6
+    },
+    {
+      "offset_mm": [
+        75,
+        50
+      ],
+      "xy_mm": [
+        338.3,
+        96.5
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1063,
+      "min_edge_mm": 15.57
+    },
+    {
+      "offset_mm": [
+        75,
+        50
+      ],
+      "xy_mm": [
+        338.3,
+        96.5
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1084,
+      "min_edge_mm": 15.61
+    },
+    {
+      "offset_mm": [
+        75,
+        75
+      ],
+      "xy_mm": [
+        336.1,
+        121.4
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 1013,
+      "min_edge_mm": 13.36
+    },
+    {
+      "offset_mm": [
+        75,
+        75
+      ],
+      "xy_mm": [
+        336.1,
+        121.4
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 1021,
+      "min_edge_mm": 13.1
+    },
+    {
+      "offset_mm": [
+        75,
+        75
+      ],
+      "xy_mm": [
+        336.1,
+        121.4
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1055,
+      "min_edge_mm": 15.43
+    },
+    {
+      "offset_mm": [
+        75,
+        75
+      ],
+      "xy_mm": [
+        336.1,
+        121.4
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1123,
+      "min_edge_mm": 15.98
+    },
+    {
+      "offset_mm": [
+        75,
+        100
+      ],
+      "xy_mm": [
+        333.9,
+        146.3
+      ],
+      "axis": 0,
+      "status": "tilted",
+      "steps": 1034,
+      "min_edge_mm": 14.63
+    },
+    {
+      "offset_mm": [
+        75,
+        100
+      ],
+      "xy_mm": [
+        333.9,
+        146.3
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 1039,
+      "min_edge_mm": 14.18
+    },
+    {
+      "offset_mm": [
+        75,
+        100
+      ],
+      "xy_mm": [
+        333.9,
+        146.3
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1043,
+      "min_edge_mm": 14.82
+    },
+    {
+      "offset_mm": [
+        75,
+        100
+      ],
+      "xy_mm": [
+        333.9,
+        146.3
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1131,
+      "min_edge_mm": 16.56
+    },
+    {
+      "offset_mm": [
+        75,
+        125
+      ],
+      "xy_mm": [
+        331.7,
+        171.2
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.31769157891816446, 0.17219975526816253, 0.7979999999999999]: residual 0.0183 m / "
+    },
+    {
+      "offset_mm": [
+        75,
+        125
+      ],
+      "xy_mm": [
+        331.7,
+        171.2
+      ],
+      "axis": 45,
+      "status": "tilted",
+      "steps": 1041,
+      "min_edge_mm": 13.27
+    },
+    {
+      "offset_mm": [
+        75,
+        125
+      ],
+      "xy_mm": [
+        331.7,
+        171.2
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1056,
+      "min_edge_mm": 14.0
+    },
+    {
+      "offset_mm": [
+        75,
+        125
+      ],
+      "xy_mm": [
+        331.7,
+        171.2
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1145,
+      "min_edge_mm": 17.34
+    },
+    {
+      "offset_mm": [
+        75,
+        150
+      ],
+      "xy_mm": [
+        329.5,
+        196.1
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3154979503530566, 0.19710332918273035, 0.7979999999999999]: residual 0.0211 m / Н"
+    },
+    {
+      "offset_mm": [
+        75,
+        150
+      ],
+      "xy_mm": [
+        329.5,
+        196.1
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.32106292151051224, 0.18366830034018594, 0.7979999999999999]: residual 0.0201 m / "
+    },
+    {
+      "offset_mm": [
+        75,
+        150
+      ],
+      "xy_mm": [
+        329.5,
+        196.1
+      ],
+      "axis": 90,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.33449795035305663, 0.17810332918273036, 0.7979999999999999]: residual 0.0238 m / "
+    },
+    {
+      "offset_mm": [
+        75,
+        150
+      ],
+      "xy_mm": [
+        329.5,
+        196.1
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1166,
+      "min_edge_mm": 18.41
+    },
+    {
+      "offset_mm": [
+        100,
+        -150
+      ],
+      "xy_mm": [
+        380.7,
+        -100.5
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3667250670489181, -0.09954592922697575, 0.7979999999999999]: residual 0.0269 m / "
+    },
+    {
+      "offset_mm": [
+        100,
+        -150
+      ],
+      "xy_mm": [
+        380.7,
+        -100.5
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.37229003820637374, -0.11298095806952016, 0.7979999999999999]: residual 0.0308 m /"
+    },
+    {
+      "offset_mm": [
+        100,
+        -150
+      ],
+      "xy_mm": [
+        380.7,
+        -100.5
+      ],
+      "axis": 90,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3857250670489181, -0.08054592922697575, 0.7979999999999999]: residual 0.0325 m / "
+    },
+    {
+      "offset_mm": [
+        100,
+        -150
+      ],
+      "xy_mm": [
+        380.7,
+        -100.5
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.37229003820637374, -0.08611090038443134, 0.7979999999999999]: residual 0.0275 m /"
+    },
+    {
+      "offset_mm": [
+        100,
+        -125
+      ],
+      "xy_mm": [
+        378.5,
+        -75.6
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3645314384838103, -0.07464235531240791, 0.7979999999999999]: residual 0.0242 m / "
+    },
+    {
+      "offset_mm": [
+        100,
+        -125
+      ],
+      "xy_mm": [
+        378.5,
+        -75.6
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.37009640964126594, -0.08807738415495231, 0.7979999999999999]: residual 0.0278 m /"
+    },
+    {
+      "offset_mm": [
+        100,
+        -125
+      ],
+      "xy_mm": [
+        378.5,
+        -75.6
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1175,
+      "min_edge_mm": 19.32
+    },
+    {
+      "offset_mm": [
+        100,
+        -125
+      ],
+      "xy_mm": [
+        378.5,
+        -75.6
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.37009640964126594, -0.061207326469863516, 0.7979999999999999]: residual 0.0252 m "
+    },
+    {
+      "offset_mm": [
+        100,
+        -100
+      ],
+      "xy_mm": [
+        376.3,
+        -50.7
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3623378099187025, -0.04973878139784009, 0.7979999999999999]: residual 0.0220 m / "
+    },
+    {
+      "offset_mm": [
+        100,
+        -100
+      ],
+      "xy_mm": [
+        376.3,
+        -50.7
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.36790278107615815, -0.06317381024038449, 0.7979999999999999]: residual 0.0252 m /"
+    },
+    {
+      "offset_mm": [
+        100,
+        -100
+      ],
+      "xy_mm": [
+        376.3,
+        -50.7
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1197,
+      "min_edge_mm": 19.16
+    },
+    {
+      "offset_mm": [
+        100,
+        -100
+      ],
+      "xy_mm": [
+        376.3,
+        -50.7
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.36790278107615815, -0.036303752555295686, 0.7979999999999999]: residual 0.0234 m "
+    },
+    {
+      "offset_mm": [
+        100,
+        -75
+      ],
+      "xy_mm": [
+        374.1,
+        -25.8
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3601441813535947, -0.024835207483272254, 0.7979999999999999]: residual 0.0202 m /"
+    },
+    {
+      "offset_mm": [
+        100,
+        -75
+      ],
+      "xy_mm": [
+        374.1,
+        -25.8
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.36570915251105035, -0.038270236325816664, 0.7979999999999999]: residual 0.0232 m "
+    },
+    {
+      "offset_mm": [
+        100,
+        -75
+      ],
+      "xy_mm": [
+        374.1,
+        -25.8
+      ],
+      "axis": 90,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.37914418135359473, -0.005835207483272254, 0.7979999999999999]: residual 0.0279 m "
+    },
+    {
+      "offset_mm": [
+        100,
+        -75
+      ],
+      "xy_mm": [
+        374.1,
+        -25.8
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.36570915251105035, -0.011400178640727853, 0.7979999999999999]: residual 0.0221 m "
+    },
+    {
+      "offset_mm": [
+        100,
+        -50
+      ],
+      "xy_mm": [
+        372.0,
+        -0.9
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.35795055278848686, 6.836643129556097e-05, 0.7979999999999999]: residual 0.0190 m "
+    },
+    {
+      "offset_mm": [
+        100,
+        -50
+      ],
+      "xy_mm": [
+        372.0,
+        -0.9
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3635155239459425, -0.013366662411248842, 0.7979999999999999]: residual 0.0215 m /"
+    },
+    {
+      "offset_mm": [
+        100,
+        -50
+      ],
+      "xy_mm": [
+        372.0,
+        -0.9
+      ],
+      "axis": 90,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3769505527884869, 0.01906836643129556, 0.7979999999999999]: residual 0.0268 m / Н"
+    },
+    {
+      "offset_mm": [
+        100,
+        -50
+      ],
+      "xy_mm": [
+        372.0,
+        -0.9
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3635155239459425, 0.013503395273839966, 0.7979999999999999]: residual 0.0213 m / "
+    },
+    {
+      "offset_mm": [
+        100,
+        -25
+      ],
+      "xy_mm": [
+        369.8,
+        24.0
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.35575692422337907, 0.024971940345863388, 0.7979999999999999]: residual 0.0183 m /"
+    },
+    {
+      "offset_mm": [
+        100,
+        -25
+      ],
+      "xy_mm": [
+        369.8,
+        24.0
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3613218953808347, 0.011536911503318984, 0.7979999999999999]: residual 0.0204 m / "
+    },
+    {
+      "offset_mm": [
+        100,
+        -25
+      ],
+      "xy_mm": [
+        369.8,
+        24.0
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1106,
+      "min_edge_mm": 14.9
+    },
+    {
+      "offset_mm": [
+        100,
+        -25
+      ],
+      "xy_mm": [
+        369.8,
+        24.0
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3613218953808347, 0.03840696918840779, 0.7979999999999999]: residual 0.0210 m / Н"
+    },
+    {
+      "offset_mm": [
+        100,
+        0
+      ],
+      "xy_mm": [
+        367.6,
+        48.9
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.35356329565827127, 0.049875514260431214, 0.7979999999999999]: residual 0.0181 m /"
+    },
+    {
+      "offset_mm": [
+        100,
+        0
+      ],
+      "xy_mm": [
+        367.6,
+        48.9
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3591282668157269, 0.03644048541788681, 0.7979999999999999]: residual 0.0198 m / Н"
+    },
+    {
+      "offset_mm": [
+        100,
+        0
+      ],
+      "xy_mm": [
+        367.6,
+        48.9
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1095,
+      "min_edge_mm": 15.48
+    },
+    {
+      "offset_mm": [
+        100,
+        0
+      ],
+      "xy_mm": [
+        367.6,
+        48.9
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1092,
+      "min_edge_mm": 13.94
+    },
+    {
+      "offset_mm": [
+        100,
+        25
+      ],
+      "xy_mm": [
+        365.4,
+        73.8
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3513696670931635, 0.07477908817499904, 0.7979999999999999]: residual 0.0184 m / Г"
+    },
+    {
+      "offset_mm": [
+        100,
+        25
+      ],
+      "xy_mm": [
+        365.4,
+        73.8
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3569346382506191, 0.061344059332454626, 0.7979999999999999]: residual 0.0196 m / "
+    },
+    {
+      "offset_mm": [
+        100,
+        25
+      ],
+      "xy_mm": [
+        365.4,
+        73.8
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1083,
+      "min_edge_mm": 15.87
+    },
+    {
+      "offset_mm": [
+        100,
+        25
+      ],
+      "xy_mm": [
+        365.4,
+        73.8
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1108,
+      "min_edge_mm": 14.43
+    },
+    {
+      "offset_mm": [
+        100,
+        50
+      ],
+      "xy_mm": [
+        363.2,
+        98.7
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3491760385280557, 0.09968266208956686, 0.7979999999999999]: residual 0.0192 m / Р"
+    },
+    {
+      "offset_mm": [
+        100,
+        50
+      ],
+      "xy_mm": [
+        363.2,
+        98.7
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3547410096855113, 0.08624763324702246, 0.7979999999999999]: residual 0.0200 m / Н"
+    },
+    {
+      "offset_mm": [
+        100,
+        50
+      ],
+      "xy_mm": [
+        363.2,
+        98.7
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1065,
+      "min_edge_mm": 16.18
+    },
+    {
+      "offset_mm": [
+        100,
+        50
+      ],
+      "xy_mm": [
+        363.2,
+        98.7
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1100,
+      "min_edge_mm": 15.09
+    },
+    {
+      "offset_mm": [
+        100,
+        75
+      ],
+      "xy_mm": [
+        361.0,
+        123.6
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3469824099629479, 0.1245862360041347, 0.7979999999999999]: residual 0.0205 m / Не"
+    },
+    {
+      "offset_mm": [
+        100,
+        75
+      ],
+      "xy_mm": [
+        361.0,
+        123.6
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3525473811204035, 0.1111512071615903, 0.7979999999999999]: residual 0.0208 m / Не"
+    },
+    {
+      "offset_mm": [
+        100,
+        75
+      ],
+      "xy_mm": [
+        361.0,
+        123.6
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1059,
+      "min_edge_mm": 15.5
+    },
+    {
+      "offset_mm": [
+        100,
+        75
+      ],
+      "xy_mm": [
+        361.0,
+        123.6
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1122,
+      "min_edge_mm": 15.74
+    },
+    {
+      "offset_mm": [
+        100,
+        100
+      ],
+      "xy_mm": [
+        358.8,
+        148.5
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3447887813978401, 0.14948980991870253, 0.7979999999999999]: residual 0.0222 m / Н"
+    },
+    {
+      "offset_mm": [
+        100,
+        100
+      ],
+      "xy_mm": [
+        358.8,
+        148.5
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3503537525552957, 0.13605478107615812, 0.7979999999999999]: residual 0.0222 m / Н"
+    },
+    {
+      "offset_mm": [
+        100,
+        100
+      ],
+      "xy_mm": [
+        358.8,
+        148.5
+      ],
+      "axis": 90,
+      "status": "tilted",
+      "steps": 1043,
+      "min_edge_mm": 14.67
+    },
+    {
+      "offset_mm": [
+        100,
+        100
+      ],
+      "xy_mm": [
+        358.8,
+        148.5
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1120,
+      "min_edge_mm": 16.55
+    },
+    {
+      "offset_mm": [
+        100,
+        125
+      ],
+      "xy_mm": [
+        356.6,
+        173.4
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3425951528327323, 0.17439338383327035, 0.7979999999999999]: residual 0.0245 m / Н"
+    },
+    {
+      "offset_mm": [
+        100,
+        125
+      ],
+      "xy_mm": [
+        356.6,
+        173.4
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3481601239901879, 0.16095835499072594, 0.7979999999999999]: residual 0.0241 m / Н"
+    },
+    {
+      "offset_mm": [
+        100,
+        125
+      ],
+      "xy_mm": [
+        356.6,
+        173.4
+      ],
+      "axis": 90,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3615951528327323, 0.15539338383327037, 0.7979999999999999]: residual 0.0282 m / Н"
+    },
+    {
+      "offset_mm": [
+        100,
+        125
+      ],
+      "xy_mm": [
+        356.6,
+        173.4
+      ],
+      "axis": 135,
+      "status": "tilted",
+      "steps": 1135,
+      "min_edge_mm": 17.6
+    },
+    {
+      "offset_mm": [
+        100,
+        150
+      ],
+      "xy_mm": [
+        354.4,
+        198.3
+      ],
+      "axis": 0,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3404015242676245, 0.19929695774783815, 0.7979999999999999]: residual 0.0272 m / Н"
+    },
+    {
+      "offset_mm": [
+        100,
+        150
+      ],
+      "xy_mm": [
+        354.4,
+        198.3
+      ],
+      "axis": 45,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3459664954250801, 0.18586192890529374, 0.7979999999999999]: residual 0.0264 m / Н"
+    },
+    {
+      "offset_mm": [
+        100,
+        150
+      ],
+      "xy_mm": [
+        354.4,
+        198.3
+      ],
+      "axis": 90,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3594015242676245, 0.18029695774783816, 0.7979999999999999]: residual 0.0303 m / Н"
+    },
+    {
+      "offset_mm": [
+        100,
+        150
+      ],
+      "xy_mm": [
+        354.4,
+        198.3
+      ],
+      "axis": 135,
+      "status": "no_path",
+      "reason": "Не прошла проверка IK. Unreachable TCP target [0.3459664954250801, 0.21273198659038256, 0.7979999999999999]: residual 0.0323 m / Н"
+    }
+  ]
+}

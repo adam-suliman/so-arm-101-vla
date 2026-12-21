@@ -1,0 +1,43 @@
+{
+  "compared_png": 350,
+  "max_frame_mean_abs_rgb_255": 0.0,
+  "checkpoint": "models/real-baseline-step-007500/pretrained_model",
+  "model_sha256": "db224f6103276688fc2639587834a97f71d4386b9134bf6b9d8349e4d1732993",
+  "vlm_revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+  "seed": 42,
+  "precision": "autocast bfloat16",
+  "warmup": 5,
+  "iterations": 85,
+  "sample": "first selected rabbit per train episode, sorted by dataset and manifest order",
+  "input_sha256": "6e2d879351f184107f05706741cc44a588ac3347a3ab44e9857129086fcfeadf",
+  "output_shape": [
+    1,
+    50,
+    6
+  ],
+  "all_finite": true,
+  "denoising_steps": 10,
+  "peak_torch_reserved_mib": 952.0,
+  "p50_ms": 249.59,
+  "p95_ms": 270.082,
+  "p99_ms": 287.124,
+  "p100_ms": 333.717,
+  "over_five_periods": 85,
+  "over_ten_periods": 1,
+  "schema_version": 1,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "python": "3.12.12",
+  "os": "Windows-11-10.0.26300-SP0",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "versions": {
+    "lerobot": "0.6.2",
+    "torchvision": "0.26.0+cu128",
+    "transformers": "5.5.4",
+    "av": "15.1.0",
+    "datasets": "4.8.5",
+    "numpy": "2.2.6",
+    "pyarrow": "26.0.1",
+    "safetensors": "0.8.0"
+  }
+}

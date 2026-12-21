@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "protocol_sha256": "903071ed5541542fb9aa78813637f56ab47d2764ebb35fda390c27c587735f1a",
+  "variant": "rgb",
+  "weights": "models/rabbit-yolo26s-nms-v1/best.pt",
+  "sha256": "8f67ab26b9763494a98584e57d5078bfb8fe2c7524bc1857e12360a444bd0a8f",
+  "threshold": 0.67,
+  "input": "BGR uint8 640x480",
+  "class_id": 0,
+  "class_name": "flora_rabbit",
+  "predict": {
+    "device": 0,
+    "imgsz": 640,
+    "rect": true,
+    "quantize": 16,
+    "nms": null,
+    "iou": 0.7,
+    "batch": 1,
+    "conf": 0.67,
+    "save": false,
+    "verbose": false
+  }
+}

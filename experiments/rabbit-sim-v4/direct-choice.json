@@ -1,0 +1,85 @@
+{
+  "schema": "direct-choice-v1",
+  "criterion": [
+    "success",
+    "full",
+    "lift"
+  ],
+  "tie": "first listed candidate",
+  "protocol_sha256": "59977bf4273ef6b22bd36e36b1e9b50d738813884ac08495c67af4db3027face",
+  "case_list_sha256": "65294d21691e5d8e697c164472969a406c427857f85e529c752862091877cbe2",
+  "dev_seeds": [
+    53700000,
+    53700023
+  ],
+  "chosen": {
+    "run": "direct-dev-brisk",
+    "checkpoint": "direct-brisk",
+    "metrics": {
+      "success": 24,
+      "full": 19,
+      "lift": 24
+    },
+    "sha256": "0b98872729ad1aedfce58a806d6bced1b446a58bd49db8590cfae16802b33d92",
+    "dev_digest": "2a254fb748e0c50d295b8264fa285ec16745b5d940000db12ec5ddcf6c1f69eb",
+    "audit_sha256": "7e72a36af738b1c915b497763658c258c57d7481f6aef7901ff3371817c1d4ae",
+    "adapter_info_sha256": "e2cdf2c3ce8f8a3fe5127e123b159337d888f42ccd8c9861ce12ace31fa035e7",
+    "adapter_result_sha256": "a564c077ba391b9f0668ec46b64fdaf21dfb18fb2ae80e11ef0c2e51ef0bb807",
+    "weights": 13916512
+  },
+  "candidates": [
+    {
+      "run": "direct-dev-extra",
+      "checkpoint": "chunk-extra-raw",
+      "metrics": {
+        "success": 13,
+        "full": 4,
+        "lift": 19
+      },
+      "sha256": "aa5035dd3bea061ac30eab9365591f8abc717c0b91024b2e0d5fdcdf0c26f583",
+      "dev_digest": "2a254fb748e0c50d295b8264fa285ec16745b5d940000db12ec5ddcf6c1f69eb",
+      "audit_sha256": "f74a6ceb6411d94323d965153275c59d9693d2b5d450c28f0c4f997374c9e4c9",
+      "adapter_info_sha256": "cd50488a697e557142880a4fddfee0d895b2a26a14694b0fe03f876d491f39e6",
+      "adapter_result_sha256": "89df7d04091ffee4e7bfa78e2ee9018f627841f64221828f6d491be5791361ab",
+      "weights": 13916512
+    },
+    {
+      "run": "direct-dev-brisk",
+      "checkpoint": "direct-brisk",
+      "metrics": {
+        "success": 24,
+        "full": 19,
+        "lift": 24
+      },
+      "sha256": "0b98872729ad1aedfce58a806d6bced1b446a58bd49db8590cfae16802b33d92",
+      "dev_digest": "2a254fb748e0c50d295b8264fa285ec16745b5d940000db12ec5ddcf6c1f69eb",
+      "audit_sha256": "7e72a36af738b1c915b497763658c258c57d7481f6aef7901ff3371817c1d4ae",
+      "adapter_info_sha256": "e2cdf2c3ce8f8a3fe5127e123b159337d888f42ccd8c9861ce12ace31fa035e7",
+      "adapter_result_sha256": "a564c077ba391b9f0668ec46b64fdaf21dfb18fb2ae80e11ef0c2e51ef0bb807",
+      "weights": 13916512
+    }
+  ],
+  "runtime": {
+    "scripts/simv4_native.py": "a15d17dc60289f1f207e3f7cc0a54b3cdae03fc7dd71bb9301a6160b706289af",
+    "scripts/simv4_predict.py": "8f99e554d5ecfe407a57ef675cc3e4a091cb0dbb6ec8ca5405e97eddd570c920",
+    "scripts/simv4_client.py": "989c7d6dd0f5a421d138f842ebec1653bb819df0e53f7a76a31bd32e9e021f56",
+    "scripts/simv4_physx.py": "b78f76677e47d2a9ddad151a2634d282dcc2f2cac473ce9ceecc7dc81009d0e7",
+    "scripts/simv4_run.py": "de1b47d7de22e97615e684235d9ab442f5b7ea360bf2ed58e5387f9fd02246cb",
+    "src/simv4_cases.py": "be1a12bad84903dfdfc00aeb927bbb498ba74bfd7478ff33855e3a1bc4725c88",
+    "src/simv4_score.py": "da4d47a0c78aace3bb728448fda5f26c39080f42c3613cfd0d13b8b8f93371a3",
+    "src/simv4_render.py": "1c7be985e84f3765ed0e5524b7a4752c391753d7e29152a96f3e179985910a59",
+    "src/rabbit_sim.py": "347cc9bb6e82b37210c086b965d0c9ae301272f8774ab3cfe966b6bbaaba991c",
+    "src/simv4_action.py": "ecc62c9c94d3d323e9f74bb22fbf7c42291696c99330c99a41aa560a737d66ae",
+    "configs/rabbit_search.json": "76c37f66204ba1b0105c42bd2d56b2dc20e50cb63cd96b4c2506a17d5b31464d",
+    "configs/sim_rabbit_vla_smooth.json": "cb830c1b08a96aaa97866d8a6d664f71df23a47a7f61d49bf1c4688efe7ec77c",
+    "configs/sim_workcell.json": "cfa38255b5b2e6d8c4a1008bc59a498603fd0db68f8741804f596febd17473e8",
+    "scripts/simv4_direct_select.py": "e8c330fe05d9b1883dbdc31740608b76586170245cee704795dd13f1e9c1dca2"
+  },
+  "scope": "Visible wrist sector only. Same fixed 8 cm square. One RGB, q6 and constant instruction.",
+  "cmd": [
+    "--runs",
+    "direct-dev-extra",
+    "direct-dev-brisk",
+    "--seal"
+  ]
+}

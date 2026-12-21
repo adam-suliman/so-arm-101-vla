@@ -1,0 +1,250 @@
+{
+  "sync": {
+    "slots-live-pfs06ayc": {
+      "world": "recorded_inputs_virtual_bus",
+      "mode": "sync",
+      "raw_rgb": 13,
+      "mjpeg_rgb": 32,
+      "wall_s": 34.878,
+      "steps": 819,
+      "ticks": 450,
+      "queries": 45,
+      "ready_at_prefix_end": 0,
+      "refresh": 0,
+      "prefix_histogram": {
+        "0": 44,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "latency_ms": {
+        "p50": 89.185,
+        "p95": 95.251,
+        "max": 158.371
+      },
+      "wait_ms": {
+        "p50": 89.185,
+        "p95": 95.251,
+        "max": 158.371
+      },
+      "wait_total_ms": 3416.508,
+      "boundary_ms": {
+        "p50": 127.745,
+        "p95": 145.182,
+        "max": 202.402
+      },
+      "switch_ms": {
+        "p50": 127.745,
+        "p95": 145.182,
+        "max": 202.402
+      },
+      "all_ms": {
+        "p50": 37.981,
+        "p95": 59.88,
+        "max": 202.402
+      },
+      "gaps_gt_60ms": 41,
+      "max_step_deg": {
+        "p50": 0.466,
+        "p95": 0.733,
+        "max": 0.733
+      },
+      "second_difference_deg": {
+        "p50": 0.251,
+        "p95": 0.453,
+        "max": 0.731
+      },
+      "switch_second_difference_deg": {
+        "p50": 0.228,
+        "p95": 0.382,
+        "max": 0.505
+      }
+    },
+    "slots-live-9mdnspm0": {
+      "world": "recorded_inputs_virtual_bus",
+      "mode": "sync",
+      "raw_rgb": 8,
+      "mjpeg_rgb": 37,
+      "wall_s": 31.44,
+      "steps": 718,
+      "ticks": 450,
+      "queries": 45,
+      "ready_at_prefix_end": 0,
+      "refresh": 0,
+      "prefix_histogram": {
+        "0": 44,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "latency_ms": {
+        "p50": 89.427,
+        "p95": 92.967,
+        "max": 156.875
+      },
+      "wait_ms": {
+        "p50": 89.427,
+        "p95": 92.967,
+        "max": 156.875
+      },
+      "wait_total_ms": 3694.761,
+      "boundary_ms": {
+        "p50": 128.205,
+        "p95": 145.066,
+        "max": 194.358
+      },
+      "switch_ms": {
+        "p50": 128.205,
+        "p95": 145.066,
+        "max": 194.358
+      },
+      "all_ms": {
+        "p50": 37.899,
+        "p95": 104.24,
+        "max": 194.358
+      },
+      "gaps_gt_60ms": 43,
+      "max_step_deg": {
+        "p50": 0.401,
+        "p95": 0.733,
+        "max": 0.733
+      },
+      "second_difference_deg": {
+        "p50": 0.071,
+        "p95": 0.515,
+        "max": 0.733
+      },
+      "switch_second_difference_deg": {
+        "p50": 0.078,
+        "p95": 0.463,
+        "max": 0.485
+      }
+    }
+  },
+  "rtc": {
+    "slots-live-pfs06ayc": {
+      "world": "recorded_inputs_virtual_bus",
+      "mode": "rtc",
+      "raw_rgb": 13,
+      "mjpeg_rgb": 32,
+      "wall_s": 31.319,
+      "steps": 827,
+      "ticks": 450,
+      "queries": 45,
+      "ready_at_prefix_end": 44,
+      "refresh": 0,
+      "prefix_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 4,
+        "3": 22,
+        "4": 18
+      },
+      "latency_ms": {
+        "p50": 89.959,
+        "p95": 95.031,
+        "max": 101.852
+      },
+      "wait_ms": {
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "wait_total_ms": 0.0,
+      "boundary_ms": {
+        "p50": 44.742,
+        "p95": 49.408,
+        "max": 50.646
+      },
+      "switch_ms": {
+        "p50": 37.255,
+        "p95": 39.709,
+        "max": 41.646
+      },
+      "all_ms": {
+        "p50": 37.554,
+        "p95": 41.885,
+        "max": 50.646
+      },
+      "gaps_gt_60ms": 0,
+      "max_step_deg": {
+        "p50": 0.45,
+        "p95": 0.733,
+        "max": 0.733
+      },
+      "second_difference_deg": {
+        "p50": 0.269,
+        "p95": 0.493,
+        "max": 0.733
+      },
+      "switch_second_difference_deg": {
+        "p50": 0.256,
+        "p95": 0.411,
+        "max": 0.435
+      }
+    },
+    "slots-live-9mdnspm0": {
+      "world": "recorded_inputs_virtual_bus",
+      "mode": "rtc",
+      "raw_rgb": 8,
+      "mjpeg_rgb": 37,
+      "wall_s": 27.27,
+      "steps": 719,
+      "ticks": 450,
+      "queries": 45,
+      "ready_at_prefix_end": 44,
+      "refresh": 0,
+      "prefix_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 4,
+        "3": 11,
+        "4": 29
+      },
+      "latency_ms": {
+        "p50": 89.155,
+        "p95": 93.894,
+        "max": 98.03
+      },
+      "wait_ms": {
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "wait_total_ms": 0.0,
+      "boundary_ms": {
+        "p50": 44.093,
+        "p95": 48.025,
+        "max": 50.05
+      },
+      "switch_ms": {
+        "p50": 37.167,
+        "p95": 40.315,
+        "max": 41.818
+      },
+      "all_ms": {
+        "p50": 37.403,
+        "p95": 42.505,
+        "max": 50.05
+      },
+      "gaps_gt_60ms": 0,
+      "max_step_deg": {
+        "p50": 0.395,
+        "p95": 0.733,
+        "max": 0.733
+      },
+      "second_difference_deg": {
+        "p50": 0.068,
+        "p95": 0.517,
+        "max": 0.733
+      },
+      "switch_second_difference_deg": {
+        "p50": 0.074,
+        "p95": 0.489,
+        "max": 0.525
+      }
+    }
+  }
+}

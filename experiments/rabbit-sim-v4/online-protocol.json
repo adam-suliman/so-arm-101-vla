@@ -1,0 +1,74 @@
+{
+  "schema": "online-v2",
+  "groups": {
+    "regular": {
+      "split": "test_anywhere",
+      "begin": 90000,
+      "count": 256,
+      "hash": "0c48a975aa5fe1ff13089b1ccefd2f24106150b2a6cb4cd8bda5e36ec4be53a5",
+      "pulse": "none"
+    },
+    "edge": {
+      "split": "test_flush",
+      "begin": 90000,
+      "count": 192,
+      "hash": "f7d45405589208ccef415009fa49ba04e7119e61e7d551b0ecedc27057c9ca34",
+      "pulse": "none"
+    },
+    "lift": {
+      "split": "test_anywhere",
+      "begin": 91000,
+      "count": 48,
+      "hash": "e96bc51072ac9414f841f6f94dcf5843a53d7af53f130a425a8e4aae0138cc37",
+      "pulse": "lift"
+    },
+    "transfer": {
+      "split": "test_anywhere",
+      "begin": 91000,
+      "count": 48,
+      "hash": "e96bc51072ac9414f841f6f94dcf5843a53d7af53f130a425a8e4aae0138cc37",
+      "pulse": "transfer"
+    },
+    "late": {
+      "split": "test_anywhere",
+      "begin": 91000,
+      "count": 48,
+      "hash": "e96bc51072ac9414f841f6f94dcf5843a53d7af53f130a425a8e4aae0138cc37",
+      "pulse": "late"
+    },
+    "lower": {
+      "split": "test_anywhere",
+      "begin": 91000,
+      "count": 48,
+      "hash": "e96bc51072ac9414f841f6f94dcf5843a53d7af53f130a425a8e4aae0138cc37",
+      "pulse": "lower"
+    },
+    "release": {
+      "split": "test_anywhere",
+      "begin": 91000,
+      "count": 48,
+      "hash": "e96bc51072ac9414f841f6f94dcf5843a53d7af53f130a425a8e4aae0138cc37",
+      "pulse": "release"
+    }
+  },
+  "distinct": 496,
+  "paired": [
+    "lift",
+    "transfer",
+    "late",
+    "lower",
+    "release"
+  ],
+  "checkpoint": "key4",
+  "model_sha": "14e1d7f4b21e7c2a616115e965eb183faf9ba70ea47e8662b85846a2cb43d46c",
+  "graph": "graph4b",
+  "chosen_from": {
+    "live4bwide": 1.0,
+    "live4bquick": 0.72
+  },
+  "selection": "Use 0.72 only if >=98% completed, no fewer completed than 1.0 and at most one fewer full, and median simulated time decreases. Otherwise 1.0.",
+  "density": "All starts count, one repeat permitted, 75 s. Do not pool paired interventions.",
+  "score": "Bilateral lift, release, final second settled and overlapping, return within three degrees. Additional stricter measure with all vertices inside. Primary endpoint regular completed.",
+  "safety": "Simulation only",
+  "pulses": "One open pulse applied on first occurrence of the corresponding phase. Count verified separation and later reach of surface independently. Report on all injections plus subset with height at separation above 20mm."
+}

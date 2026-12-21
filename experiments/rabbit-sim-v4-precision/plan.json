@@ -1,0 +1,3520 @@
+{
+  "schema": "simv4-precision-1",
+  "checkpoint": "slots-4",
+  "models": "1748cfa2f91a46f6cf5bcd62d954e3aecafc3376efd3d135b6f1695741066adc",
+  "files": {
+    "src/simv4_action.py": "ecc62c9c94d3d323e9f74bb22fbf7c42291696c99330c99a41aa560a737d66ae",
+    "src/simv4_cases.py": "be1a12bad84903dfdfc00aeb927bbb498ba74bfd7478ff33855e3a1bc4725c88",
+    "src/simv4_features.py": "20fced035ea4639704c3eff0dd756ae4e2639c97bceb0e1331e830e2be9d8829",
+    "src/simv4_manifest.py": "0c882ed9f9d16962a50ad3e6e2a5a1a69fcd85c59994546059bfdb0aa9709c26",
+    "src/simv4_render.py": "1c7be985e84f3765ed0e5524b7a4752c391753d7e29152a96f3e179985910a59",
+    "src/simv4_rgb.py": "836f6d461f6aefb4a25c661b16eed10504d87051143c87d0ea38d02852ccdec8",
+    "src/simv4_score.py": "da4d47a0c78aace3bb728448fda5f26c39080f42c3613cfd0d13b8b8f93371a3",
+    "src/simv4_wrist.py": "d57e4791920dc6a2384e5d74f1f29e139ba1de71a6aedbd308d03d105a85b90f",
+    "scripts/simv4_run.py": "de1b47d7de22e97615e684235d9ab442f5b7ea360bf2ed58e5387f9fd02246cb",
+    "scripts/simv4_physx.py": "b78f76677e47d2a9ddad151a2634d282dcc2f2cac473ce9ceecc7dc81009d0e7",
+    "scripts/simv4_predict.py": "8f99e554d5ecfe407a57ef675cc3e4a091cb0dbb6ec8ca5405e97eddd570c920",
+    "scripts/simv4_client.py": "989c7d6dd0f5a421d138f842ebec1653bb819df0e53f7a76a31bd32e9e021f56",
+    "scripts/simv4_smol.py": "42dd1ea8b62f058a0544335a69084ff56bc9cec706fc171c49cac44050201036",
+    "scripts/simv4_budget.py": "29782f0665c28f40cc98bac879a43c92d5941961b2beb2995927b12fb401e2dc",
+    "scripts/so101_kinematics.py": "18ba9b2a321b60acfa5fe90120559bf3222fcde3868ad2beab0311ff49e3dcda",
+    "src/rabbit_placement.py": "56666c8bf46a2e95c02aa45f93be12e58308a5a40542c7ec8aec2389b7b45236",
+    "configs/sim_workcell.json": "cfa38255b5b2e6d8c4a1008bc59a498603fd0db68f8741804f596febd17473e8",
+    "configs/sim_rabbit_vla_smooth.json": "cb830c1b08a96aaa97866d8a6d664f71df23a47a7f61d49bf1c4688efe7ec77c",
+    "src/rabbit_sim.py": "347cc9bb6e82b37210c086b965d0c9ae301272f8774ab3cfe966b6bbaaba991c",
+    "experiments/rabbit-real-v3-sim-v1/setup.json": "1de9bcccb0b0cf338e5306b838242ea761dc3171793415e8361d3247c34abb02",
+    "sim/so101_pick_place.usda": "ef596ed2d59c4e4738a10539f0d09374e39821b8f76f9b5b8b90baaa358d9cb5",
+    "sim/workcell.usda": "fd36f0583a01e1191bf64d3660968d0625ca161458ab3989d1e638e845f8bb63",
+    "sim/robot.usda": "6e270ef208d9d5f73d0135454f6ae023d8138fd9f074b6dc5375a08f7edb914c",
+    ".cache/simv4-render/raster_fast.dll": "c289948de79cb70bed87b2d9798843b5257e5cd306e5be63ea997ef72f1ca27c",
+    ".cache/simv4-render/scene.npz": "f391395a51f4d64e93eb29d25425c07c6af9361433a3db1204af4a430ceddaa5",
+    "experiments/rabbit-sim-v4/hull.json": "90b5841438c0da7f2d50b783d787fdb52ecd43d307fb387706d23bcb32332114",
+    "experiments/rabbit-sim-v4/benchmark.json": "ba93fa045c3c4d228617c1ae2682b5df967d56ab725d1d57cc16cac06bcd70be",
+    "experiments/rabbit-sim-v4/wide.json": "c80f29f0db008cc5a9fe43fcc7e5805dc7104d492b707731690a6613506307b4",
+    "experiments/rabbit-sim-v4-wrist/shape.json": "47c3d322ef8f816f87409bb686072eaba7a9b679f5c8f42e911d16a8efd575bc",
+    "experiments/rabbit-sim-v4-rgb/weights.npz": "e45abafc14a640f4c7463d3852127bff3cdab51ca73ff91d29b090033a7f481c",
+    "src/simv4_multiface.py": "38e814c79e03588e30369465905e6ef7b8374ea2966bc29057dc991ae6fd35b0",
+    "experiments/rabbit-sim-v4-multiface/weights.npz": "f35701410af0c122f473010400909ecf806fb3a7290c6ca6ceae5f097d2a8ac4",
+    "src/simv4_aim.py": "3e659d0e3b68ed4d9860ce1d1895f83a35637b8acf4338cc4ced46990017139f",
+    "experiments/rabbit-sim-v4/aim.npz": "527c71e1368bfd6049be864de1610b0f4c8b0a1d828a2b9582371bb8f3286a79",
+    "src/simv4_yolo_retry.py": "f51fc38af43e4c1b5e5dd92d3f7db9b4b7e1d77dd53b37fd366354ebbec4f346",
+    "src/simv4_yolo_torch.py": "2796cb09300102c65426b2bba898b22fc2beacdee082c1dd700886e064ce31ae",
+    "src/simv4_yolo.py": "e724b7baedf5d2fefd03bcbab476d053a0572049c7bbdf07a2631bff030437fa",
+    "models/rabbit-yolo26s-nms-v1/inference.json": "95834a1f0859e45a6dd7e2a430ce17c012fa82b70673d5fb5e0dde3f9302a7f6",
+    "experiments/rabbit-sim-v4-yolo/torchscript.json": "9113581b9073d379b255df95c92cc89f4e461962641c7e8cdb0e93561bb67b6d",
+    "experiments/rabbit-sim-v4-yolo/rabbit-yolo26s.torchscript": "f03f63183db230df348514579423eecdb456d25e2a6527ce1bd157ad52d82d74",
+    "scripts/simv4_horizon_run.py": "e00db6ac36ffe373870624b7876fff9ab5d947449eb6b4368d7adc806ecbeffb",
+    "src/simv4_feedback.py": "5ef33d781f0a1267c5e5f8fd3fcfafcce1ba59eaea98a31613a7f4959fdc14ae",
+    "src/simv4_horizon.py": "8dcdb5defd479cfc11ed86b5750b6fac7971e0ede2e68810fbcdd901fcb52182",
+    "src/simv4_intent.py": "d7dae37c496aadc2a030c5298140556afd5e9add80f425c74d1e5b92917516af",
+    "src/simv4_inner.py": "d142caf3b0a224f8c3e9c3188106c9c81c3992d2861d736ad322798f17f4e198",
+    "experiments/rabbit-sim-v4/inner_train.json": "245cbdc81bcc8a264df993ea7a5669b69a378b44891e9831d8ad4884b44e0ef8",
+    "experiments/rabbit-sim-v4/inner_aim.json": "1efb3cca3409b4b10abe8b3c563b3a7a3d3503a6e626af76535a0797b5a21e64",
+    "scripts/simv4_pool.py": "98a6edbcdadd67f12bf9b43480bb190b633123382e75fba177f28f80e2791cf5",
+    "scripts/simv4_native.py": "a15d17dc60289f1f207e3f7cc0a54b3cdae03fc7dd71bb9301a6160b706289af",
+    "scripts/simv4_chunk_model.py": "500d4d0114d7fd71e86034f4b5a2c2f2f9f90fdc8959fefafe6b644f80c0ff78",
+    "scripts/simv4_horizon_model.py": "4138bd19bdc7bbfc980d439d3ac3d805eb605e015e17bab8cb58db7197178c0a",
+    "scripts/simv4_flow.py": "60d6d4d73a6eec35263d04ebc3790e7c6550871792819f30f610d30d333527fe",
+    "outputs/rabbit-sim-v4/slots-4/best.safetensors": "9b7ca20ebf3ffd753e610902e834a9476ea79c822d52f183ff947d98fc6a00ce",
+    "outputs/rabbit-sim-v4/slots-4/info.json": "e872b5e6db21ad21c2181606608f7b36df5d804f0d5687550b67d02594442328",
+    "outputs/rabbit-sim-v4/slots-4/result.json": "fc53c74f658834e0ee5ac765a0f77422f5e76d3cd28a28472da457349eb5596b",
+    "src/simv4_rgb6.py": "f5826e47b61f4c8ca0e0ada6b19db0d4f7478a86dd801c093eef83d5bf2a3f2c",
+    "outputs/rabbit-sim-v4-rgb6/first/weights.json": "d85a6e7c064221b2fc6c720021b570490f7e39f62ee44c696821f0fdb2c2b561",
+    "outputs/rabbit-sim-v4-rgb6/first/weights.npz": "e752678eafb366aee5aa099df125800fa20062cf59e3ccaf0cb40163ef999889",
+    "scripts/simv4_temporal_run.py": "f21a31a1b82d9159025d3cc09c0438a902b9c58486f3918fa9901e4ff49b2f94",
+    "src/simv4_temporal.py": "be013c5da21459768cf17a82fb549ca9157070eea98d6df62f410be240bfdc53",
+    "scripts/simv4_temporal_audit.py": "e607de099d0f19274a7959cd7c3fda435402304eb3b156ad23490c1a45de690c",
+    "scripts/simv4_slots_run.py": "fdff3e9216b889426a8fc31a59bfbcaad1fead32e134525bdb4d1387b7b20ad0",
+    "src/simv4_slot_clock.py": "a8fc0852fab719cd6b8a28c7bafcb1280ef47823e172d7d0d3e3f64ed9b6f1df",
+    "scripts/simv4_slots_model.py": "0685e9177fb515eccb6b3aa9d57547aff173f84df3591a8d44c72263eb2766b0",
+    "scripts/simv4_slots_audit.py": "ee23a42b899999aaab4ea95ba037cbb2ea047dc2036ba16e9e097f7326f22b99",
+    "scripts/simv4_slots_space.py": "4457a8d05139920fc5234c56ede25d92f4ec98693b3cbbc48a164338820414ad",
+    "scripts/simv4_slots_space_audit.py": "66ccfc3990084c25a28a72e7bb79daa7de98c2d6d5975e2bebca2d49581db264",
+    "scripts/simv4_horizon_audit.py": "ef6511e31a0e614c28ee51d83f47cd16952628bd96f8914912cd708e47219391",
+    "scripts/simv4_audit.py": "4f8a2586e1293fbe97d7b2867aca94468e4c263debf23b730d9391a2fc580948",
+    "scripts/simv4_adaptive.py": "b94d355a0117abdfdcffb8ecadc85f157e7692ddfaedd68e15c56d096cb2a2e8",
+    "scripts/simv4_tumble.py": "c43c053621317891d6257f64600babbd5cb48ff36de34ee56fbf486c2087f845",
+    "src/simv4_support.py": "e13ecbb7a55646930b4832960a2c8ab3f47a99a9c066df3168d5770ae439f0e0",
+    "experiments/rabbit-sim-v4/supports.json": "cbcf50753903f43932dd981c150152a5131076b47a188d15f2cb3847ec6c2054",
+    "src/simv4_square.py": "b66ddd6c6f4ee1e9c6a27984b3ed2a49b25570b46e735908366c1c29620adb15",
+    "experiments/rabbit-sim-v4-square/protocol.json": "a74e4346a9df58b1da10c446e63429797ee13cc4b8e72b770d4f1043836f4b0d",
+    "experiments/rabbit-sim-v4/slots-protocol.json": "7c6f6434821b31941397d2fb51b8cdbe57bc5277fba9eed4a2c1a6d8863f193a",
+    "scripts/simv4_slots_extended.py": "7b6be27a10b2ffd0a75cdfa89dbcb3e3ea6ebc2991539f8a1464f69b38bcc84d",
+    "scripts/simv4_horizon_join.py": "39aa4714354b3fb797ed6d93a72665f621465bfb42a612a37a4365d6d3af3d6f",
+    "scripts/simv4_slots_train.py": "c3bf09719690ad90ef56d5cecbcd01139337d0f9812f9decda2e38b77d9e78cb",
+    "scripts/simv4_slots_teacher.py": "78851996044685e5c3bc2bf0ee1b1db009806fcadb461a72aa243603cf3f9e64",
+    "experiments/rabbit-sim-v4-slots-teacher/protocol.json": "dc1777f6b32983cec7dbaf97840959d5d638ae0eaa40b9e1f67fd99ab3bd95fb",
+    "experiments/rabbit-sim-v4/slots-choice.json": "4fc0cbb0cdcc54974371076ae0b61e6981b3363f866a337379e2e2d4a1722009",
+    "experiments/rabbit-sim-v4/slots-space-v2-plan.json": "add2d0d65b198f534c459f0e427e1147ccc74cf380b47e3b6297a43d11bfff98",
+    "experiments/rabbit-sim-v4/slots-space-lock.json": "3ce958099c3a4a3ae1d553674cf10a0285422fb515829813a9e3f2cf37bf9980",
+    "scripts/simv4_precision.py": "40ce754196de89d7b6da2b2356422e912f189566111b0a7975b45a4c24a2ade8",
+    "scripts/simv4_precision_plan.py": "aac071542b07b9981bbe1c77ed79aa35affbd747a6f256abe884fc3dc8097b8d",
+    "scripts/simv4_precision_audit.py": "3d8a8c91d503ebc0d5196e32e83d551dca58997830e4df164b61611d4ad6f558",
+    "scripts/simv4_precision_local.py": "7839869441cfcc753f9437f29ab8579901cf45b045038ea94284db78b136bf41",
+    "scripts/simv4_precision_vision.py": "6a4c4309e4cb915b846c904a12d4b0ebbbe41b2a6d25fcdeffe462113e872fd0",
+    "scripts/simv4_precision_service.py": "27010ba42faeac47de5e979d1e79e3424d25fbab6eb3f81a1cda058f5477be63",
+    "scripts/simv4_clearance_goal.py": "5c71752cbe3ad5da2aa8e034c3b4d65c919b77005c435edfd8fa312bdc206a8b",
+    "scripts/simv4_clearance_target.py": "8de1589b0cee6d7ba1e5205d0432e790e7a22fb5a48ce32171435ef3ca7d3dcf",
+    "scripts/simv4_carry.py": "6821ccf6a5cefa90f70c9e8b99ec1d646587ec68af5960bbd5ad81f9fd1937b1",
+    "scripts/simv4_protocol.py": "1855c068e205ec2083a25788238ab9a93f64fa0c188d0a1b4791609a485f61cc",
+    "scripts/simv4_slots_slip_core.py": "45bbce1287047a54675c675eaa4b5d7f193cb77221da9059e36f4c068e7c2fa6",
+    "scripts/simv4_slots_slip_physical.py": "0f2168a59560195b0e8c9490e85c90cafba8c034ce22f759b892d73ef2843d85",
+    "experiments/rabbit-sim-v4/slots-extended-plan.json": "b34dadcd0e9d4916ebe4f52aa6f1a4937723f2d5bd8254c27e167fa49cfdcfad",
+    "experiments/rabbit-sim-v4/slots-extended-choice.json": "ed7880f2686e41a2d91d94f21fdb64940e54f66bdcb1a187e60e63da48ce5d3b",
+    "experiments/rabbit-sim-v4-precision/seeds.json": "9f0e6bf53d930d10a2d8c22d1e64161d9b6296aca37d320e643a91135dd88fd0",
+    "experiments/rabbit-sim-v4-precision/assignment.json": "eeb7f3022a3fd2f509fb212a07fd5ae1288c49e846f2c639eeca611d5a97a401"
+  },
+  "assignment": [
+    "field",
+    "near",
+    "edge",
+    "far"
+  ],
+  "scenes": {
+    "pilot": [
+      {
+        "id": "precision_pilot-000000",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 198000000,
+        "yaw": 1.97823792191,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.231341646709,
+          0.102629042752
+        ],
+        "goal": [
+          0.297909111402,
+          -0.16685719518
+        ]
+      },
+      {
+        "id": "precision_pilot-000001",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 198000001,
+        "yaw": 2.403823441448,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.107208535754,
+          -0.041158928883
+        ],
+        "goal": [
+          0.181256365253,
+          -0.041158928883
+        ]
+      },
+      {
+        "id": "precision_pilot-000002",
+        "seed": 198000002,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -1.27678012637,
+        "start": [
+          0.272623740451,
+          -0.180943715764
+        ],
+        "goal": [
+          0.1,
+          -0.17
+        ],
+        "target": "x-y-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_pilot-000003",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 198000003,
+        "yaw": -1.777958380186,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.32496061988,
+          0.186687457058
+        ],
+        "goal": [
+          0.165080943374,
+          -0.060875267347
+        ]
+      },
+      {
+        "id": "precision_pilot-000004",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 198000004,
+        "yaw": -1.71586560493,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.123079420179,
+          0.151517791757
+        ],
+        "goal": [
+          0.303106265305,
+          -0.087710200996
+        ]
+      },
+      {
+        "id": "precision_pilot-000005",
+        "seed": 198000005,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 2.623267149337,
+        "start": [
+          0.134249939029,
+          0.075575929207
+        ],
+        "goal": [
+          0.152376836455,
+          0.122979940915
+        ],
+        "target": "inside",
+        "group": "low",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_pilot-000006",
+        "seed": 198000006,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -2.397073846233,
+        "start": [
+          0.146405134578,
+          -0.155523308641
+        ],
+        "goal": [
+          0.1,
+          0.17
+        ],
+        "target": "x-y+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_pilot-000007",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 198000007,
+        "yaw": 1.817061856853,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.3238548542,
+          0.188030453315
+        ],
+        "goal": [
+          0.202882081043,
+          -0.132049805123
+        ]
+      }
+    ],
+    "test": [
+      {
+        "id": "precision_test-000000",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000000,
+        "yaw": -1.072399800394,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.144447785069,
+          -0.160316937129
+        ],
+        "goal": [
+          0.297021351943,
+          0.046947835508
+        ]
+      },
+      {
+        "id": "precision_test-000001",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000001,
+        "yaw": 0.784901608165,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.145408626561,
+          0.095714336791
+        ],
+        "goal": [
+          0.2161821032,
+          0.095714336791
+        ]
+      },
+      {
+        "id": "precision_test-000002",
+        "seed": 199000002,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 1.490802456886,
+        "start": [
+          0.227439680252,
+          0.023107558738
+        ],
+        "goal": [
+          0.1,
+          -0.17
+        ],
+        "target": "x-y-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000003",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000003,
+        "yaw": 0.809140330859,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.329048197138,
+          0.177618336582
+        ],
+        "goal": [
+          0.137908890451,
+          0.049553031705
+        ]
+      },
+      {
+        "id": "precision_test-000004",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000004,
+        "yaw": 1.143090565876,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.300504221219,
+          0.076274074842
+        ],
+        "goal": [
+          0.241697180736,
+          0.145116867621
+        ]
+      },
+      {
+        "id": "precision_test-000005",
+        "seed": 199000005,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -2.768228369784,
+        "start": [
+          0.173663366668,
+          -0.021535966047
+        ],
+        "goal": [
+          0.179729574637,
+          0.036350990019
+        ],
+        "target": "inside",
+        "group": "low",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000006",
+        "seed": 199000006,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 1.184535780125,
+        "start": [
+          0.234143008935,
+          -0.112975166229
+        ],
+        "goal": [
+          0.1,
+          0.17
+        ],
+        "target": "x-y+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000007",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000007,
+        "yaw": -2.642248289723,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.331984724181,
+          0.172168055639
+        ],
+        "goal": [
+          0.147026837867,
+          0.144941627038
+        ]
+      },
+      {
+        "id": "precision_test-000008",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000008,
+        "yaw": -0.805658559086,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.210386834918,
+          0.021428238678
+        ],
+        "goal": [
+          0.139823777108,
+          -0.169896620842
+        ]
+      },
+      {
+        "id": "precision_test-000009",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000009,
+        "yaw": 3.001803005447,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.306984455306,
+          0.090638553777
+        ],
+        "goal": [
+          0.242263601112,
+          0.090638553777
+        ]
+      },
+      {
+        "id": "precision_test-000010",
+        "seed": 199000010,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 1.291360108622,
+        "start": [
+          0.282955394912,
+          0.142392091715
+        ],
+        "goal": [
+          0.32,
+          -0.17
+        ],
+        "target": "x+y-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000011",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000011,
+        "yaw": 1.727967826531,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.324870368871,
+          0.192304097909
+        ],
+        "goal": [
+          0.250219420543,
+          -0.135108185264
+        ]
+      },
+      {
+        "id": "precision_test-000012",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000012,
+        "yaw": 1.800001315755,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.311061635078,
+          -0.134661656767
+        ],
+        "goal": [
+          0.193647764393,
+          0.064205257729
+        ]
+      },
+      {
+        "id": "precision_test-000013",
+        "seed": 199000013,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 1.845522769676,
+        "start": [
+          0.205185319582,
+          0.000337606887
+        ],
+        "goal": [
+          0.185314099256,
+          -0.027395640619
+        ],
+        "target": "inside",
+        "group": "high",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000014",
+        "seed": 199000014,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 2.69826500297,
+        "start": [
+          0.268532122317,
+          -0.102450546914
+        ],
+        "goal": [
+          0.32,
+          0.17
+        ],
+        "target": "x+y+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000015",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000015,
+        "yaw": 0.856841833051,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.326395558105,
+          0.176781035218
+        ],
+        "goal": [
+          0.174781038218,
+          0.139992738335
+        ]
+      },
+      {
+        "id": "precision_test-000016",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000016,
+        "yaw": -2.173377990559,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.150822279609,
+          0.017114889257
+        ],
+        "goal": [
+          0.246895024338,
+          -0.118578326807
+        ]
+      },
+      {
+        "id": "precision_test-000017",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000017,
+        "yaw": 2.337507539336,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.19646021259,
+          -0.162853464438
+        ],
+        "goal": [
+          0.19646021259,
+          -0.09106191606
+        ]
+      },
+      {
+        "id": "precision_test-000018",
+        "seed": 199000018,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -0.173085620251,
+        "start": [
+          0.260841848707,
+          -0.147619013437
+        ],
+        "goal": [
+          0.1,
+          0.123624760134
+        ],
+        "target": "x-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000019",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000019,
+        "yaw": 1.629142727597,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.324896913065,
+          0.192276173254
+        ],
+        "goal": [
+          0.185784690201,
+          0.113034211182
+        ]
+      },
+      {
+        "id": "precision_test-000020",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000020,
+        "yaw": 2.583522233503,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.215102114788,
+          0.156754786991
+        ],
+        "goal": [
+          0.157669017203,
+          0.063663275841
+        ]
+      },
+      {
+        "id": "precision_test-000021",
+        "seed": 199000021,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 2.393469715492,
+        "start": [
+          0.157973936051,
+          -0.169993198515
+        ],
+        "goal": [
+          0.1,
+          -0.17
+        ],
+        "target": "x-y-",
+        "group": "low",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000022",
+        "seed": 199000022,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -1.939978329905,
+        "start": [
+          0.127169899579,
+          -0.170396301319
+        ],
+        "goal": [
+          0.32,
+          0.034116972531
+        ],
+        "target": "x+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000023",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000023,
+        "yaw": -1.917793234522,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.322868131312,
+          0.182813260987
+        ],
+        "goal": [
+          0.212990825662,
+          -0.070736735035
+        ]
+      },
+      {
+        "id": "precision_test-000024",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000024,
+        "yaw": 0.074395381857,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.213489468786,
+          0.005623706448
+        ],
+        "goal": [
+          0.112811020533,
+          0.020234835624
+        ]
+      },
+      {
+        "id": "precision_test-000025",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000025,
+        "yaw": -1.857837806755,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.210395124749,
+          -0.019310545147
+        ],
+        "goal": [
+          0.210395124749,
+          -0.086998644968
+        ]
+      },
+      {
+        "id": "precision_test-000026",
+        "seed": 199000026,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 2.114700318848,
+        "start": [
+          0.100667480207,
+          0.100359469017
+        ],
+        "goal": [
+          0.310844516614,
+          -0.17
+        ],
+        "target": "y-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000027",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000027,
+        "yaw": -2.935773291586,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.341099576095,
+          0.174687753575
+        ],
+        "goal": [
+          0.292995247968,
+          0.060046778715
+        ]
+      },
+      {
+        "id": "precision_test-000028",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000028,
+        "yaw": 0.439316298507,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.182701508439,
+          0.173644618039
+        ],
+        "goal": [
+          0.278230856665,
+          -0.055865889034
+        ]
+      },
+      {
+        "id": "precision_test-000029",
+        "seed": 199000029,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -1.675091431302,
+        "start": [
+          0.110645442979,
+          0.137472122105
+        ],
+        "goal": [
+          0.1,
+          0.17
+        ],
+        "target": "x-y+",
+        "group": "high",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000030",
+        "seed": 199000030,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -2.459372328474,
+        "start": [
+          0.301260235079,
+          -0.090696656881
+        ],
+        "goal": [
+          0.218149938764,
+          0.17
+        ],
+        "target": "y+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000031",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000031,
+        "yaw": 1.121305139851,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.323189399205,
+          0.180895138757
+        ],
+        "goal": [
+          0.154365451931,
+          0.076426495149
+        ]
+      },
+      {
+        "id": "precision_test-000032",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000032,
+        "yaw": 2.776640334587,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.277152723843,
+          0.166667910308
+        ],
+        "goal": [
+          0.123133963862,
+          -0.15778103251
+        ]
+      },
+      {
+        "id": "precision_test-000033",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000033,
+        "yaw": 1.20090434384,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.111467621945,
+          -0.059165995965
+        ],
+        "goal": [
+          0.187393039058,
+          -0.059165995965
+        ]
+      },
+      {
+        "id": "precision_test-000034",
+        "seed": 199000034,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 2.64640465554,
+        "start": [
+          0.278437710076,
+          -0.100718459441
+        ],
+        "goal": [
+          0.1,
+          -0.17
+        ],
+        "target": "x-y-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000035",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000035,
+        "yaw": -2.658302562686,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.335163410269,
+          0.174937526294
+        ],
+        "goal": [
+          0.232447933776,
+          -0.114039532021
+        ]
+      },
+      {
+        "id": "precision_test-000036",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000036,
+        "yaw": 0.674630249153,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.135657636741,
+          0.068404178939
+        ],
+        "goal": [
+          0.249357946593,
+          0.056064012452
+        ]
+      },
+      {
+        "id": "precision_test-000037",
+        "seed": 199000037,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 1.857028275061,
+        "start": [
+          0.223788506303,
+          0.017040570698
+        ],
+        "goal": [
+          0.176404835955,
+          -0.014198811794
+        ],
+        "target": "inside",
+        "group": "low",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000038",
+        "seed": 199000038,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -2.161082143919,
+        "start": [
+          0.133310390632,
+          -0.164046081755
+        ],
+        "goal": [
+          0.1,
+          0.17
+        ],
+        "target": "x-y+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000039",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000039,
+        "yaw": 0.386571903143,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.335948916482,
+          0.17395447043
+        ],
+        "goal": [
+          0.236237470287,
+          -0.053217976481
+        ]
+      },
+      {
+        "id": "precision_test-000040",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000040,
+        "yaw": -3.036670108435,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.085299791761,
+          -0.083154141784
+        ],
+        "goal": [
+          0.160364024911,
+          -0.166876883046
+        ]
+      },
+      {
+        "id": "precision_test-000041",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000041,
+        "yaw": -1.818460716024,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.290286985507,
+          -0.073847513629
+        ],
+        "goal": [
+          0.21511706717,
+          -0.073847513629
+        ]
+      },
+      {
+        "id": "precision_test-000042",
+        "seed": 199000042,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 0.403092922727,
+        "start": [
+          0.132780419736,
+          -0.076848453061
+        ],
+        "goal": [
+          0.32,
+          -0.17
+        ],
+        "target": "x+y-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000043",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000043,
+        "yaw": 2.195432706764,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.325887965185,
+          0.182271108082
+        ],
+        "goal": [
+          0.138173071573,
+          0.017019634837
+        ]
+      },
+      {
+        "id": "precision_test-000044",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000044,
+        "yaw": -0.403330912128,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.231020010381,
+          -0.03541788678
+        ],
+        "goal": [
+          0.18573506198,
+          -0.113167147881
+        ]
+      },
+      {
+        "id": "precision_test-000045",
+        "seed": 199000045,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -1.700418953479,
+        "start": [
+          0.27731286578,
+          -0.147200431758
+        ],
+        "goal": [
+          0.295370114494,
+          -0.135920850527
+        ],
+        "target": "inside",
+        "group": "high",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000046",
+        "seed": 199000046,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -2.750521120699,
+        "start": [
+          0.281520226333,
+          -0.085692868331
+        ],
+        "goal": [
+          0.32,
+          0.17
+        ],
+        "target": "x+y+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000047",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000047,
+        "yaw": -2.055277363785,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.324672051777,
+          0.17862673886
+        ],
+        "goal": [
+          0.208098626278,
+          -0.059351337619
+        ]
+      },
+      {
+        "id": "precision_test-000048",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000048,
+        "yaw": 1.847086532877,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.187057498367,
+          0.1093841204
+        ],
+        "goal": [
+          0.276759896155,
+          0.06923875115
+        ]
+      },
+      {
+        "id": "precision_test-000049",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000049,
+        "yaw": -0.832472418272,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.247507330383,
+          -0.066303738244
+        ],
+        "goal": [
+          0.247507330383,
+          0.004357724609
+        ]
+      },
+      {
+        "id": "precision_test-000050",
+        "seed": 199000050,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 1.230350966488,
+        "start": [
+          0.299897604146,
+          0.045136139036
+        ],
+        "goal": [
+          0.1,
+          -0.034187395833
+        ],
+        "target": "x-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000051",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000051,
+        "yaw": -0.142637868786,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.338132338639,
+          0.174821591127
+        ],
+        "goal": [
+          0.28472204973,
+          -0.157446872705
+        ]
+      },
+      {
+        "id": "precision_test-000052",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000052,
+        "yaw": 0.996136917526,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.177967671677,
+          -0.134676418676
+        ],
+        "goal": [
+          0.26673552567,
+          -0.117781026075
+        ]
+      },
+      {
+        "id": "precision_test-000053",
+        "seed": 199000053,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 0.009999001344,
+        "start": [
+          0.275705624661,
+          -0.148157251048
+        ],
+        "goal": [
+          0.32,
+          -0.17
+        ],
+        "target": "x+y-",
+        "group": "low",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000054",
+        "seed": 199000054,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -1.463124669927,
+        "start": [
+          0.27592668253,
+          0.092763425606
+        ],
+        "goal": [
+          0.32,
+          -0.010845916518
+        ],
+        "target": "x+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000055",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000055,
+        "yaw": 1.543443471553,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.322094905716,
+          0.188464448445
+        ],
+        "goal": [
+          0.133134008297,
+          -0.124623482727
+        ]
+      },
+      {
+        "id": "precision_test-000056",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000056,
+        "yaw": 2.603669776543,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.183721538349,
+          0.129378857449
+        ],
+        "goal": [
+          0.286651545122,
+          0.036480284481
+        ]
+      },
+      {
+        "id": "precision_test-000057",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000057,
+        "yaw": -2.082206504658,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.193578847739,
+          0.007613886434
+        ],
+        "goal": [
+          0.193578847739,
+          -0.062555779561
+        ]
+      },
+      {
+        "id": "precision_test-000058",
+        "seed": 199000058,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 2.116957715331,
+        "start": [
+          0.31116135207,
+          0.050763984804
+        ],
+        "goal": [
+          0.28476903006,
+          -0.17
+        ],
+        "target": "y-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000059",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000059,
+        "yaw": 1.924494326386,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.324482582026,
+          0.187724021999
+        ],
+        "goal": [
+          0.277001228419,
+          -0.103802960323
+        ]
+      },
+      {
+        "id": "precision_test-000060",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000060,
+        "yaw": 2.228073647962,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.303076529321,
+          -0.02930055648
+        ],
+        "goal": [
+          0.105458860853,
+          -0.041713789913
+        ]
+      },
+      {
+        "id": "precision_test-000061",
+        "seed": 199000061,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -2.705440558962,
+        "start": [
+          0.313240952219,
+          0.147793835166
+        ],
+        "goal": [
+          0.32,
+          0.17
+        ],
+        "target": "x+y+",
+        "group": "high",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000062",
+        "seed": 199000062,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 0.138884775902,
+        "start": [
+          0.119882079565,
+          -0.014882617018
+        ],
+        "goal": [
+          0.24470990475,
+          0.17
+        ],
+        "target": "y+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000063",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000063,
+        "yaw": -2.970456259025,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.340386942051,
+          0.173326554365
+        ],
+        "goal": [
+          0.205262642036,
+          -0.029077122101
+        ]
+      },
+      {
+        "id": "precision_test-000064",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000064,
+        "yaw": -0.879086914656,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.15033159319,
+          0.022383023434
+        ],
+        "goal": [
+          0.277265823245,
+          0.006625160163
+        ]
+      },
+      {
+        "id": "precision_test-000065",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000065,
+        "yaw": 0.799504329561,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.152175284812,
+          -0.067889795515
+        ],
+        "goal": [
+          0.224834938368,
+          -0.067889795515
+        ]
+      },
+      {
+        "id": "precision_test-000066",
+        "seed": 199000066,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 0.188171065841,
+        "start": [
+          0.242214256213,
+          -0.069698213418
+        ],
+        "goal": [
+          0.1,
+          -0.17
+        ],
+        "target": "x-y-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000067",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000067,
+        "yaw": -2.959565046594,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.341683247184,
+          0.174770841898
+        ],
+        "goal": [
+          0.222252919285,
+          -0.10247826559
+        ]
+      },
+      {
+        "id": "precision_test-000068",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000068,
+        "yaw": -0.911748235585,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.23963814653,
+          -0.099015142845
+        ],
+        "goal": [
+          0.195464090964,
+          -0.010655872764
+        ]
+      },
+      {
+        "id": "precision_test-000069",
+        "seed": 199000069,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -0.163122178034,
+        "start": [
+          0.143348800875,
+          0.102497956436
+        ],
+        "goal": [
+          0.17119506298,
+          0.052883828944
+        ],
+        "target": "inside",
+        "group": "low",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000070",
+        "seed": 199000070,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 2.078472262915,
+        "start": [
+          0.276396118276,
+          -0.155250387338
+        ],
+        "goal": [
+          0.1,
+          0.17
+        ],
+        "target": "x-y+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000071",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000071,
+        "yaw": 0.104371014019,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.340611745123,
+          0.172051278925
+        ],
+        "goal": [
+          0.215634357879,
+          0.009910514912
+        ]
+      },
+      {
+        "id": "precision_test-000072",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000072,
+        "yaw": 1.296168890194,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.118820261231,
+          -0.064613509167
+        ],
+        "goal": [
+          0.258141209364,
+          -0.043445290959
+        ]
+      },
+      {
+        "id": "precision_test-000073",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000073,
+        "yaw": -2.296250129738,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.270130386291,
+          -0.005132569492
+        ],
+        "goal": [
+          0.196969058128,
+          -0.005132569492
+        ]
+      },
+      {
+        "id": "precision_test-000074",
+        "seed": 199000074,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -3.101698320864,
+        "start": [
+          0.090724209905,
+          0.113901712626
+        ],
+        "goal": [
+          0.32,
+          -0.17
+        ],
+        "target": "x+y-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000075",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000075,
+        "yaw": -0.784376862314,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.327344350639,
+          0.179422004849
+        ],
+        "goal": [
+          0.246556150935,
+          -0.028528585235
+        ]
+      },
+      {
+        "id": "precision_test-000076",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000076,
+        "yaw": 0.284283336275,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.307396004149,
+          0.061217251043
+        ],
+        "goal": [
+          0.243567577401,
+          0.154730415836
+        ]
+      },
+      {
+        "id": "precision_test-000077",
+        "seed": 199000077,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -2.44384860792,
+        "start": [
+          0.321945263508,
+          0.088789761809
+        ],
+        "goal": [
+          0.290101449396,
+          0.097162392666
+        ],
+        "target": "inside",
+        "group": "high",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000078",
+        "seed": 199000078,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 1.61226163136,
+        "start": [
+          0.142417250677,
+          -0.105290272174
+        ],
+        "goal": [
+          0.32,
+          0.17
+        ],
+        "target": "x+y+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000079",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000079,
+        "yaw": -0.050040640671,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.338199955622,
+          0.173410581325
+        ],
+        "goal": [
+          0.276996729821,
+          -0.04098125316
+        ]
+      },
+      {
+        "id": "precision_test-000080",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000080,
+        "yaw": -0.124361374618,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.09580937695,
+          0.096054213686
+        ],
+        "goal": [
+          0.109471382018,
+          -0.146952672022
+        ]
+      },
+      {
+        "id": "precision_test-000081",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000081,
+        "yaw": -0.891380847925,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.219545025136,
+          -0.003585062688
+        ],
+        "goal": [
+          0.219545025136,
+          0.067083246037
+        ]
+      },
+      {
+        "id": "precision_test-000082",
+        "seed": 199000082,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -1.589990841329,
+        "start": [
+          0.24543030845,
+          -0.006498674195
+        ],
+        "goal": [
+          0.1,
+          -0.024897706319
+        ],
+        "target": "x-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000083",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000083,
+        "yaw": -0.302673407711,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.334555715903,
+          0.175117846118
+        ],
+        "goal": [
+          0.179044815217,
+          0.074016504508
+        ]
+      },
+      {
+        "id": "precision_test-000084",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000084,
+        "yaw": -0.900260316417,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.096504623772,
+          -0.100118436357
+        ],
+        "goal": [
+          0.269716262469,
+          0.100162770706
+        ]
+      },
+      {
+        "id": "precision_test-000085",
+        "seed": 199000085,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 0.232880202988,
+        "start": [
+          0.138454309929,
+          0.095725608319
+        ],
+        "goal": [
+          0.1,
+          0.0472861775
+        ],
+        "target": "x-",
+        "group": "low",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000086",
+        "seed": 199000086,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -1.535637803396,
+        "start": [
+          0.139269873374,
+          -0.128821256599
+        ],
+        "goal": [
+          0.32,
+          -0.016652367339
+        ],
+        "target": "x+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000087",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000087,
+        "yaw": 0.858289900205,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.326923305564,
+          0.175987850245
+        ],
+        "goal": [
+          0.247243637019,
+          0.089502607474
+        ]
+      },
+      {
+        "id": "precision_test-000088",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000088,
+        "yaw": 0.259851771316,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.191966241025,
+          -0.062385377854
+        ],
+        "goal": [
+          0.279646774418,
+          0.07248877319
+        ]
+      },
+      {
+        "id": "precision_test-000089",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000089,
+        "yaw": -3.058351769684,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.198975368176,
+          0.146582160611
+        ],
+        "goal": [
+          0.198975368176,
+          0.070419571606
+        ]
+      },
+      {
+        "id": "precision_test-000090",
+        "seed": 199000090,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 1.447641751475,
+        "start": [
+          0.29359296604,
+          -0.097670976467
+        ],
+        "goal": [
+          0.244482540774,
+          -0.17
+        ],
+        "target": "y-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000091",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000091,
+        "yaw": -0.54166955379,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.330275191356,
+          0.176280413221
+        ],
+        "goal": [
+          0.255027053109,
+          -0.048270795761
+        ]
+      },
+      {
+        "id": "precision_test-000092",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000092,
+        "yaw": -1.669855293862,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.233360973346,
+          -0.054191599826
+        ],
+        "goal": [
+          0.113147681204,
+          -0.019301105438
+        ]
+      },
+      {
+        "id": "precision_test-000093",
+        "seed": 199000093,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -0.268808709157,
+        "start": [
+          0.333459543497,
+          -0.016330176404
+        ],
+        "goal": [
+          0.32,
+          -0.04243445502
+        ],
+        "target": "x+",
+        "group": "high",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000094",
+        "seed": 199000094,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 0.831778592031,
+        "start": [
+          0.292135047053,
+          -0.132062145453
+        ],
+        "goal": [
+          0.238187055094,
+          0.17
+        ],
+        "target": "y+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000095",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000095,
+        "yaw": -2.435005606326,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.328668829768,
+          0.174321817507
+        ],
+        "goal": [
+          0.285266459385,
+          -0.042624963707
+        ]
+      },
+      {
+        "id": "precision_test-000096",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000096,
+        "yaw": -0.404586534663,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.219213281454,
+          -0.031300920553
+        ],
+        "goal": [
+          0.202027698956,
+          0.102726267372
+        ]
+      },
+      {
+        "id": "precision_test-000097",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000097,
+        "yaw": 1.75240504092,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.156241291439,
+          0.020608280015
+        ],
+        "goal": [
+          0.233239536145,
+          0.020608280015
+        ]
+      },
+      {
+        "id": "precision_test-000098",
+        "seed": 199000098,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 2.41345090137,
+        "start": [
+          0.320159714588,
+          0.059267085829
+        ],
+        "goal": [
+          0.1,
+          -0.17
+        ],
+        "target": "x-y-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000099",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000099,
+        "yaw": 0.683841078299,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.331155143922,
+          0.17631908808
+        ],
+        "goal": [
+          0.217503058386,
+          -0.037353278128
+        ]
+      },
+      {
+        "id": "precision_test-000100",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000100,
+        "yaw": -1.477651657728,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.323356579666,
+          0.155119163523
+        ],
+        "goal": [
+          0.266881509376,
+          0.037983352642
+        ]
+      },
+      {
+        "id": "precision_test-000101",
+        "seed": 199000101,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 0.96214872719,
+        "start": [
+          0.109010732803,
+          -0.153394092883
+        ],
+        "goal": [
+          0.111043542502,
+          -0.095589746793
+        ],
+        "target": "inside",
+        "group": "low",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000102",
+        "seed": 199000102,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 1.953213738328,
+        "start": [
+          0.15722304451,
+          -0.095129450423
+        ],
+        "goal": [
+          0.1,
+          0.17
+        ],
+        "target": "x-y+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000103",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000103,
+        "yaw": 0.908426088021,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.327206534018,
+          0.176141445821
+        ],
+        "goal": [
+          0.198372469396,
+          -0.056404644881
+        ]
+      },
+      {
+        "id": "precision_test-000104",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000104,
+        "yaw": -1.089172580812,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.320270787887,
+          -0.17437146457
+        ],
+        "goal": [
+          0.231603606451,
+          -0.142064968384
+        ]
+      },
+      {
+        "id": "precision_test-000105",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000105,
+        "yaw": 1.977494747518,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.256096157778,
+          -0.025541829105
+        ],
+        "goal": [
+          0.17990872398,
+          -0.025541829105
+        ]
+      },
+      {
+        "id": "precision_test-000106",
+        "seed": 199000106,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 1.932321779456,
+        "start": [
+          0.238253421292,
+          0.180941939746
+        ],
+        "goal": [
+          0.32,
+          -0.17
+        ],
+        "target": "x+y-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000107",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000107,
+        "yaw": -1.861668040181,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.325111746522,
+          0.18480693657
+        ],
+        "goal": [
+          0.178708980418,
+          -0.013156344226
+        ]
+      },
+      {
+        "id": "precision_test-000108",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000108,
+        "yaw": -0.985207028272,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.096655596565,
+          0.059341198285
+        ],
+        "goal": [
+          0.288911971648,
+          -0.043318818942
+        ]
+      },
+      {
+        "id": "precision_test-000109",
+        "seed": 199000109,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 3.05631437658,
+        "start": [
+          0.217442872409,
+          0.104328479661
+        ],
+        "goal": [
+          0.23308186955,
+          0.087395108146
+        ],
+        "target": "inside",
+        "group": "high",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000110",
+        "seed": 199000110,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 2.758254695919,
+        "start": [
+          0.1944760653,
+          -0.093621737621
+        ],
+        "goal": [
+          0.32,
+          0.17
+        ],
+        "target": "x+y+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000111",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000111,
+        "yaw": 1.358730328532,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.322697463463,
+          0.184617191739
+        ],
+        "goal": [
+          0.190964462989,
+          0.060037884937
+        ]
+      },
+      {
+        "id": "precision_test-000112",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000112,
+        "yaw": 0.819418138188,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.158041728917,
+          -0.093867672637
+        ],
+        "goal": [
+          0.139964846504,
+          0.024350585184
+        ]
+      },
+      {
+        "id": "precision_test-000113",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000113,
+        "yaw": 2.310806078252,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.201152797504,
+          0.005359718788
+        ],
+        "goal": [
+          0.201152797504,
+          0.075545406004
+        ]
+      },
+      {
+        "id": "precision_test-000114",
+        "seed": 199000114,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -2.82454884349,
+        "start": [
+          0.271065665503,
+          -0.115820923103
+        ],
+        "goal": [
+          0.1,
+          0.160222026604
+        ],
+        "target": "x-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000115",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000115,
+        "yaw": -2.141907118141,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.326558772856,
+          0.179860853434
+        ],
+        "goal": [
+          0.302894863969,
+          -0.025540868263
+        ]
+      },
+      {
+        "id": "precision_test-000116",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000116,
+        "yaw": -1.630237434052,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.214813332237,
+          0.142038237258
+        ],
+        "goal": [
+          0.153132048268,
+          -0.005871733407
+        ]
+      },
+      {
+        "id": "precision_test-000117",
+        "seed": 199000117,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 2.530780353171,
+        "start": [
+          0.270919639537,
+          -0.124512381747
+        ],
+        "goal": [
+          0.295497099796,
+          -0.17
+        ],
+        "target": "y-",
+        "group": "low",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000118",
+        "seed": 199000118,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -1.193399324694,
+        "start": [
+          0.135283654135,
+          -0.031514136397
+        ],
+        "goal": [
+          0.32,
+          -0.163297020403
+        ],
+        "target": "x+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000119",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000119,
+        "yaw": 0.820036150765,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.328596842669,
+          0.177158736534
+        ],
+        "goal": [
+          0.115497364788,
+          -0.061500595059
+        ]
+      },
+      {
+        "id": "precision_test-000120",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000120,
+        "yaw": 2.283249369646,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.227112340651,
+          0.047773797722
+        ],
+        "goal": [
+          0.132090945299,
+          -0.072075837945
+        ]
+      },
+      {
+        "id": "precision_test-000121",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000121,
+        "yaw": 0.091189600995,
+        "stratum": "near",
+        "group": "gap",
+        "start": [
+          0.199722286753,
+          0.102133830466
+        ],
+        "goal": [
+          0.199722286753,
+          0.026261083919
+        ]
+      },
+      {
+        "id": "precision_test-000122",
+        "seed": 199000122,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": -1.739472199647,
+        "start": [
+          0.148143410907,
+          0.015343787531
+        ],
+        "goal": [
+          0.282639975384,
+          -0.17
+        ],
+        "target": "y-",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000123",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000123,
+        "yaw": -2.98375641111,
+        "stratum": "far",
+        "group": "corner",
+        "start": [
+          0.342287350102,
+          0.174867424409
+        ],
+        "goal": [
+          0.178004929128,
+          0.112254758291
+        ]
+      },
+      {
+        "id": "precision_test-000124",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000124,
+        "yaw": -0.668945557399,
+        "stratum": "field",
+        "group": "uniform",
+        "start": [
+          0.209213958417,
+          0.035416216022
+        ],
+        "goal": [
+          0.24868411842,
+          0.124697559244
+        ]
+      },
+      {
+        "id": "precision_test-000125",
+        "seed": 199000125,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 2.714251842632,
+        "start": [
+          0.199857838168,
+          0.147654597464
+        ],
+        "goal": [
+          0.182540065386,
+          0.17
+        ],
+        "target": "y+",
+        "group": "high",
+        "figure_edge": null,
+        "stratum": "near"
+      },
+      {
+        "id": "precision_test-000126",
+        "seed": 199000126,
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "source": "sim",
+        "yaw": 1.782469958048,
+        "start": [
+          0.142069218936,
+          0.101801354802
+        ],
+        "goal": [
+          0.206111478064,
+          0.17
+        ],
+        "target": "y+",
+        "group": "interior",
+        "figure_edge": null,
+        "stratum": "edge"
+      },
+      {
+        "id": "precision_test-000127",
+        "source": "sim",
+        "task": "Pick up the rabbit figure and place it on the white square.",
+        "seed": 199000127,
+        "yaw": -0.585944100926,
+        "stratum": "far",
+        "group": "inset",
+        "start": [
+          0.326902942912,
+          0.175568254249
+        ],
+        "goal": [
+          0.180119095108,
+          -0.100447301678
+        ]
+      }
+    ]
+  },
+  "geometry": {
+    "precision_pilot-000000": {
+      "figure_min_mm": 83.985112,
+      "square_min_mm": 3.142805,
+      "center_mm": 277.58613039991087,
+      "body_pct": 0.0,
+      "distance_mm": 210.352955485983
+    },
+    "precision_pilot-000001": {
+      "figure_min_mm": 15.13294,
+      "square_min_mm": 81.256365,
+      "center_mm": 74.04782949900002,
+      "body_pct": 0.0,
+      "distance_mm": 1.9722334252643137
+    },
+    "precision_pilot-000002": {
+      "figure_min_mm": 8.08804,
+      "square_min_mm": 0.0,
+      "center_mm": 172.97028843711118,
+      "body_pct": 0.0,
+      "distance_mm": 97.09703963683953
+    },
+    "precision_pilot-000003": {
+      "figure_min_mm": 0.0,
+      "square_min_mm": 65.080943,
+      "center_mm": 294.70122747367236,
+      "body_pct": 0.0,
+      "distance_mm": 218.2596678177056
+    },
+    "precision_pilot-000004": {
+      "figure_min_mm": 27.903597,
+      "square_min_mm": 16.893735,
+      "center_mm": 299.3988935895559,
+      "body_pct": 0.0,
+      "distance_mm": 213.49187369670219
+    },
+    "precision_pilot-000005": {
+      "figure_min_mm": 44.871991,
+      "square_min_mm": 47.020059,
+      "center_mm": 50.751598362070574,
+      "body_pct": 34.60734367117659,
+      "distance_mm": 0.0
+    },
+    "precision_pilot-000006": {
+      "figure_min_mm": 21.360078,
+      "square_min_mm": 0.0,
+      "center_mm": 328.8143260014472,
+      "body_pct": 0.0,
+      "distance_mm": 252.4071061076223
+    },
+    "precision_pilot-000007": {
+      "figure_min_mm": 0.70213,
+      "square_min_mm": 37.950195,
+      "center_mm": 342.17800000443026,
+      "body_pct": 0.0,
+      "distance_mm": 267.80829452191466
+    },
+    "precision_test-000000": {
+      "figure_min_mm": 24.574337,
+      "square_min_mm": 22.978648,
+      "center_mm": 257.3662357126945,
+      "body_pct": 0.0,
+      "distance_mm": 166.69853746995332
+    },
+    "precision_test-000001": {
+      "figure_min_mm": 54.856168,
+      "square_min_mm": 74.285663,
+      "center_mm": 70.773476639,
+      "body_pct": 0.0,
+      "distance_mm": 0.22101818551167884
+    },
+    "precision_test-000002": {
+      "figure_min_mm": 97.387005,
+      "square_min_mm": 0.0,
+      "center_mm": 231.36854009238618,
+      "body_pct": 0.0,
+      "distance_mm": 154.8112037905075
+    },
+    "precision_test-000003": {
+      "figure_min_mm": -0.0,
+      "square_min_mm": 37.90889,
+      "center_mm": 230.07598065427425,
+      "body_pct": 0.0,
+      "distance_mm": 156.03592768824143
+    },
+    "precision_test-000004": {
+      "figure_min_mm": 24.976052,
+      "square_min_mm": 24.883132,
+      "center_mm": 90.54058829045424,
+      "body_pct": 0.0,
+      "distance_mm": 1.7595658763235884
+    },
+    "precision_test-000005": {
+      "figure_min_mm": 90.973621,
+      "square_min_mm": 79.729575,
+      "center_mm": 58.2039394002689,
+      "body_pct": 20.92052509898779,
+      "distance_mm": 0.0
+    },
+    "precision_test-000006": {
+      "figure_min_mm": 69.904645,
+      "square_min_mm": 0.0,
+      "center_mm": 313.1601691602329,
+      "body_pct": 0.0,
+      "distance_mm": 229.25484482416877
+    },
+    "precision_test-000007": {
+      "figure_min_mm": 2.867028,
+      "square_min_mm": 25.058373,
+      "center_mm": 186.95105809839083,
+      "body_pct": 0.0,
+      "distance_mm": 120.14844049924204
+    },
+    "precision_test-000008": {
+      "figure_min_mm": 116.716171,
+      "square_min_mm": 0.103379,
+      "center_mm": 203.92240435480633,
+      "body_pct": 0.0,
+      "distance_mm": 122.2591276763599
+    },
+    "precision_test-000009": {
+      "figure_min_mm": 31.200813,
+      "square_min_mm": 77.736399,
+      "center_mm": 64.72085419400001,
+      "body_pct": 0.0,
+      "distance_mm": 2.906122263433508
+    },
+    "precision_test-000010": {
+      "figure_min_mm": 42.155077,
+      "square_min_mm": 0.0,
+      "center_mm": 314.5808667611539,
+      "body_pct": 0.0,
+      "distance_mm": 247.4458013045974
+    },
+    "precision_test-000011": {
+      "figure_min_mm": 0.0,
+      "square_min_mm": 34.891815,
+      "center_mm": 335.81478117978435,
+      "body_pct": 0.0,
+      "distance_mm": 270.1886955721442
+    },
+    "precision_test-000012": {
+      "figure_min_mm": 13.544855,
+      "square_min_mm": 93.647764,
+      "center_mm": 230.94169547830313,
+      "body_pct": 0.0,
+      "distance_mm": 155.73758673026137
+    },
+    "precision_test-000013": {
+      "figure_min_mm": 109.682681,
+      "square_min_mm": 85.314099,
+      "center_mm": 34.11742098215352,
+      "body_pct": 71.6881746063084,
+      "distance_mm": 0.0
+    },
+    "precision_test-000014": {
+      "figure_min_mm": 63.311628,
+      "square_min_mm": 0.0,
+      "center_mm": 277.2692607321085,
+      "body_pct": 0.0,
+      "distance_mm": 198.24840234695523
+    },
+    "precision_test-000015": {
+      "figure_min_mm": 1.44619,
+      "square_min_mm": 30.007262,
+      "center_mm": 156.01391421317925,
+      "body_pct": 0.0,
+      "distance_mm": 81.16208533379913
+    },
+    "precision_test-000016": {
+      "figure_min_mm": 57.710646,
+      "square_min_mm": 51.421673,
+      "center_mm": 166.26070240906293,
+      "body_pct": 0.0,
+      "distance_mm": 74.66063637415682
+    },
+    "precision_test-000017": {
+      "figure_min_mm": 16.883584,
+      "square_min_mm": 78.938084,
+      "center_mm": 71.79154837800003,
+      "body_pct": 0.0,
+      "distance_mm": 1.5285963400022973
+    },
+    "precision_test-000018": {
+      "figure_min_mm": 27.249961,
+      "square_min_mm": 0.0,
+      "center_mm": 315.34629377324444,
+      "body_pct": 0.0,
+      "distance_mm": 230.77713399711723
+    },
+    "precision_test-000019": {
+      "figure_min_mm": -0.0,
+      "square_min_mm": 56.965789,
+      "center_mm": 160.09840443671976,
+      "body_pct": 0.0,
+      "distance_mm": 73.39961654271119
+    },
+    "precision_test-000020": {
+      "figure_min_mm": 19.677102,
+      "square_min_mm": 57.669017,
+      "center_mm": 109.38276896476297,
+      "body_pct": 0.0,
+      "distance_mm": 19.921295293621018
+    },
+    "precision_test-000021": {
+      "figure_min_mm": 8.839931,
+      "square_min_mm": 0.0,
+      "center_mm": 57.97393644997406,
+      "body_pct": 19.384654539754543,
+      "distance_mm": 0.0
+    },
+    "precision_test-000022": {
+      "figure_min_mm": 12.810901,
+      "square_min_mm": 0.0,
+      "center_mm": 281.08562184718386,
+      "body_pct": 0.0,
+      "distance_mm": 204.12705002897823
+    },
+    "precision_test-000023": {
+      "figure_min_mm": 0.830877,
+      "square_min_mm": 99.263265,
+      "center_mm": 276.33425914942165,
+      "body_pct": 0.0,
+      "distance_mm": 203.91623276092616
+    },
+    "precision_test-000024": {
+      "figure_min_mm": 129.150784,
+      "square_min_mm": 12.811021,
+      "center_mm": 101.73315604280522,
+      "body_pct": 0.0,
+      "distance_mm": 43.32097126133135
+    },
+    "precision_test-000025": {
+      "figure_min_mm": 114.715687,
+      "square_min_mm": 83.001355,
+      "center_mm": 67.68809982100001,
+      "body_pct": 0.0,
+      "distance_mm": 2.5773258230613396
+    },
+    "precision_test-000026": {
+      "figure_min_mm": 6.020472,
+      "square_min_mm": -0.0,
+      "center_mm": 342.44507460318886,
+      "body_pct": 0.0,
+      "distance_mm": 266.09033975869824
+    },
+    "precision_test-000027": {
+      "figure_min_mm": -0.0,
+      "square_min_mm": 27.004752,
+      "center_mm": 124.32449276550956,
+      "body_pct": 0.0,
+      "distance_mm": 41.08231445393603
+    },
+    "precision_test-000028": {
+      "figure_min_mm": 1.072034,
+      "square_min_mm": 41.769143,
+      "center_mm": 248.59792684049071,
+      "body_pct": 0.0,
+      "distance_mm": 165.17490954034773
+    },
+    "precision_test-000029": {
+      "figure_min_mm": 15.453757,
+      "square_min_mm": 0.0,
+      "center_mm": 34.22555034723576,
+      "body_pct": 68.21666086515488,
+      "distance_mm": 0.0
+    },
+    "precision_test-000030": {
+      "figure_min_mm": 29.92413,
+      "square_min_mm": -0.0,
+      "center_mm": 273.623954109462,
+      "body_pct": 0.0,
+      "distance_mm": 191.10919341282758
+    },
+    "precision_test-000031": {
+      "figure_min_mm": 0.84214,
+      "square_min_mm": 54.365452,
+      "center_mm": 198.53267406265815,
+      "body_pct": 0.0,
+      "distance_mm": 119.13238622799182
+    },
+    "precision_test-000032": {
+      "figure_min_mm": 8.562541,
+      "square_min_mm": 12.218967,
+      "center_mm": 359.15024004141037,
+      "body_pct": 0.0,
+      "distance_mm": 268.6986048499977
+    },
+    "precision_test-000033": {
+      "figure_min_mm": 16.712785,
+      "square_min_mm": 87.393039,
+      "center_mm": 75.92541711300002,
+      "body_pct": 0.0,
+      "distance_mm": 1.1705797996743872
+    },
+    "precision_test-000034": {
+      "figure_min_mm": 52.543931,
+      "square_min_mm": 0.0,
+      "center_mm": 191.41564261939246,
+      "body_pct": 0.0,
+      "distance_mm": 110.45166623908946
+    },
+    "precision_test-000035": {
+      "figure_min_mm": 0.0,
+      "square_min_mm": 55.960468,
+      "center_mm": 306.68910861583413,
+      "body_pct": 0.0,
+      "distance_mm": 225.52241685675776
+    },
+    "precision_test-000036": {
+      "figure_min_mm": 46.979853,
+      "square_min_mm": 70.642053,
+      "center_mm": 114.36800325863736,
+      "body_pct": 0.0,
+      "distance_mm": 45.022526500643394
+    },
+    "precision_test-000037": {
+      "figure_min_mm": 100.692913,
+      "square_min_mm": 76.404836,
+      "center_mm": 56.754834456012745,
+      "body_pct": 32.940174982639334,
+      "distance_mm": 0.0
+    },
+    "precision_test-000038": {
+      "figure_min_mm": 15.55894,
+      "square_min_mm": 0.0,
+      "center_mm": 335.7027954306078,
+      "body_pct": 0.0,
+      "distance_mm": 263.6511032379569
+    },
+    "precision_test-000039": {
+      "figure_min_mm": 0.587263,
+      "square_min_mm": 83.76253,
+      "center_mm": 248.092106157833,
+      "body_pct": 0.0,
+      "distance_mm": 160.80605156125975
+    },
+    "precision_test-000040": {
+      "figure_min_mm": 7.831026,
+      "square_min_mm": 3.123117,
+      "center_mm": 112.44614934634869,
+      "body_pct": 0.0,
+      "distance_mm": 26.300325599563916
+    },
+    "precision_test-000041": {
+      "figure_min_mm": 34.835466,
+      "square_min_mm": 96.152486,
+      "center_mm": 75.16991833699998,
+      "body_pct": 0.0,
+      "distance_mm": 0.2923694042908931
+    },
+    "precision_test-000042": {
+      "figure_min_mm": 49.48191,
+      "square_min_mm": 0.0,
+      "center_mm": 209.11332317993768,
+      "body_pct": 0.0,
+      "distance_mm": 127.14763953051836
+    },
+    "precision_test-000043": {
+      "figure_min_mm": -0.0,
+      "square_min_mm": 38.173072,
+      "center_mm": 250.08984524247967,
+      "body_pct": 0.0,
+      "distance_mm": 155.35131091421275
+    },
+    "precision_test-000044": {
+      "figure_min_mm": 101.540472,
+      "square_min_mm": 56.832852,
+      "center_mm": 89.97596430954604,
+      "body_pct": 0.0,
+      "distance_mm": 4.546511065136716
+    },
+    "precision_test-000045": {
+      "figure_min_mm": 41.175214,
+      "square_min_mm": 24.629886,
+      "center_mm": 21.29068302957852,
+      "body_pct": 83.7950361943909,
+      "distance_mm": 0.0
+    },
+    "precision_test-000046": {
+      "figure_min_mm": 55.424981,
+      "square_min_mm": 0.0,
+      "center_mm": 258.5721096653652,
+      "body_pct": 0.0,
+      "distance_mm": 180.24568132246907
+    },
+    "precision_test-000047": {
+      "figure_min_mm": 1.151374,
+      "square_min_mm": 108.098626,
+      "center_mm": 264.99609132441117,
+      "body_pct": 0.0,
+      "distance_mm": 190.35229684032876
+    },
+    "precision_test-000048": {
+      "figure_min_mm": 80.050641,
+      "square_min_mm": 43.240104,
+      "center_mm": 98.27599320859309,
+      "body_pct": 0.0,
+      "distance_mm": 14.197316476847465
+    },
+    "precision_test-000049": {
+      "figure_min_mm": 79.312819,
+      "square_min_mm": 72.49267,
+      "center_mm": 70.661462853,
+      "body_pct": 0.0,
+      "distance_mm": 0.8685750133445025
+    },
+    "precision_test-000050": {
+      "figure_min_mm": 25.272413,
+      "square_min_mm": 0.0,
+      "center_mm": 215.0610967316599,
+      "body_pct": 0.0,
+      "distance_mm": 132.8910834611909
+    },
+    "precision_test-000051": {
+      "figure_min_mm": -0.0,
+      "square_min_mm": 12.553127,
+      "center_mm": 336.5337888215981,
+      "body_pct": 0.0,
+      "distance_mm": 257.96225733432084
+    },
+    "precision_test-000052": {
+      "figure_min_mm": 45.136251,
+      "square_min_mm": 52.218974,
+      "center_mm": 90.36141982983936,
+      "body_pct": 0.0,
+      "distance_mm": 15.362140510882138
+    },
+    "precision_test-000053": {
+      "figure_min_mm": 26.669116,
+      "square_min_mm": 0.0,
+      "center_mm": 49.387218675000376,
+      "body_pct": 28.636138013023725,
+      "distance_mm": 0.0
+    },
+    "precision_test-000054": {
+      "figure_min_mm": 49.126743,
+      "square_min_mm": 0.0,
+      "center_mm": 112.59375243848783,
+      "body_pct": 0.0,
+      "distance_mm": 46.13090259288417
+    },
+    "precision_test-000055": {
+      "figure_min_mm": 1.947105,
+      "square_min_mm": 33.134008,
+      "center_mm": 365.69150030997,
+      "body_pct": 0.0,
+      "distance_mm": 288.4558941070266
+    },
+    "precision_test-000056": {
+      "figure_min_mm": 46.868223,
+      "square_min_mm": 33.348455,
+      "center_mm": 138.65327675096842,
+      "body_pct": 0.0,
+      "distance_mm": 66.87416894112458
+    },
+    "precision_test-000057": {
+      "figure_min_mm": 99.603623,
+      "square_min_mm": 93.578848,
+      "center_mm": 70.169665995,
+      "body_pct": 0.0,
+      "distance_mm": 0.8975526647951246
+    },
+    "precision_test-000058": {
+      "figure_min_mm": 14.209581,
+      "square_min_mm": -0.0,
+      "center_mm": 222.33598819718833,
+      "body_pct": 0.0,
+      "distance_mm": 154.6633395611477
+    },
+    "precision_test-000059": {
+      "figure_min_mm": 0.0,
+      "square_min_mm": 42.998772,
+      "center_mm": 295.36834691978197,
+      "body_pct": 0.0,
+      "distance_mm": 229.25100432119768
+    },
+    "precision_test-000060": {
+      "figure_min_mm": 23.034427,
+      "square_min_mm": 5.458861,
+      "center_mm": 198.00714950473503,
+      "body_pct": 0.0,
+      "distance_mm": 123.72862443549829
+    },
+    "precision_test-000061": {
+      "figure_min_mm": 22.807775,
+      "square_min_mm": 0.0,
+      "center_mm": 23.212033162577956,
+      "body_pct": 78.49628192488989,
+      "distance_mm": 0.0
+    },
+    "precision_test-000062": {
+      "figure_min_mm": 42.303089,
+      "square_min_mm": -0.0,
+      "center_mm": 223.07749329737726,
+      "body_pct": 0.0,
+      "distance_mm": 137.87304382126518
+    },
+    "precision_test-000063": {
+      "figure_min_mm": 1.485222,
+      "square_min_mm": 105.262642,
+      "center_mm": 243.36356486026605,
+      "body_pct": 0.0,
+      "distance_mm": 158.3097982913853
+    },
+    "precision_test-000064": {
+      "figure_min_mm": 56.7169,
+      "square_min_mm": 42.734177,
+      "center_mm": 127.90859632770268,
+      "body_pct": 0.0,
+      "distance_mm": 53.319537284512634
+    },
+    "precision_test-000065": {
+      "figure_min_mm": 61.380075,
+      "square_min_mm": 95.165062,
+      "center_mm": 72.65965355600001,
+      "body_pct": 0.0,
+      "distance_mm": 1.864443682767225
+    },
+    "precision_test-000066": {
+      "figure_min_mm": 99.31727,
+      "square_min_mm": 0.0,
+      "center_mm": 174.02684580764512,
+      "body_pct": 0.0,
+      "distance_mm": 93.29704093828128
+    },
+    "precision_test-000067": {
+      "figure_min_mm": 0.0,
+      "square_min_mm": 67.521734,
+      "center_mm": 301.87856966826126,
+      "body_pct": 0.0,
+      "distance_mm": 218.10748365243154
+    },
+    "precision_test-000068": {
+      "figure_min_mm": 82.595246,
+      "square_min_mm": 95.464091,
+      "center_mm": 98.78617208088974,
+      "body_pct": 0.0,
+      "distance_mm": 26.31047465252923
+    },
+    "precision_test-000069": {
+      "figure_min_mm": 61.090342,
+      "square_min_mm": 71.195063,
+      "center_mm": 56.89442819831123,
+      "body_pct": 27.409032285397213,
+      "distance_mm": 0.0
+    },
+    "precision_test-000070": {
+      "figure_min_mm": 29.476559,
+      "square_min_mm": 0.0,
+      "center_mm": 370.00460133133436,
+      "body_pct": 0.0,
+      "distance_mm": 298.72490121486305
+    },
+    "precision_test-000071": {
+      "figure_min_mm": 1.921445,
+      "square_min_mm": 104.365642,
+      "center_mm": 204.71681581408032,
+      "body_pct": 0.0,
+      "distance_mm": 111.64275980441899
+    },
+    "precision_test-000072": {
+      "figure_min_mm": 23.931559,
+      "square_min_mm": 61.858791,
+      "center_mm": 140.91990650997315,
+      "body_pct": 0.0,
+      "distance_mm": 64.43224622508012
+    },
+    "precision_test-000073": {
+      "figure_min_mm": 58.355293,
+      "square_min_mm": 96.969058,
+      "center_mm": 73.161328163,
+      "body_pct": 0.0,
+      "distance_mm": 1.647007153120994
+    },
+    "precision_test-000074": {
+      "figure_min_mm": 12.587435,
+      "square_min_mm": 0.0,
+      "center_mm": 364.92132077430387,
+      "body_pct": 0.0,
+      "distance_mm": 277.8559668518714
+    },
+    "precision_test-000075": {
+      "figure_min_mm": 0.0,
+      "square_min_mm": 73.443849,
+      "center_mm": 223.09231525917068,
+      "body_pct": 0.0,
+      "distance_mm": 140.16721144460377
+    },
+    "precision_test-000076": {
+      "figure_min_mm": 31.856224,
+      "square_min_mm": 15.269584,
+      "center_mm": 113.22005145170876,
+      "body_pct": 0.0,
+      "distance_mm": 24.046926360935988
+    },
+    "precision_test-000077": {
+      "figure_min_mm": 8.962337,
+      "square_min_mm": 29.898551,
+      "center_mm": 32.926121008512354,
+      "body_pct": 67.91825404488782,
+      "distance_mm": 0.0
+    },
+    "precision_test-000078": {
+      "figure_min_mm": 47.280198,
+      "square_min_mm": 0.0,
+      "center_mm": 327.5978736358807,
+      "body_pct": 0.0,
+      "distance_mm": 245.4287110672176
+    },
+    "precision_test-000079": {
+      "figure_min_mm": 1.442605,
+      "square_min_mm": 43.00327,
+      "center_mm": 222.9567077759533,
+      "body_pct": 0.0,
+      "distance_mm": 141.2671620824671
+    },
+    "precision_test-000080": {
+      "figure_min_mm": 14.284418,
+      "square_min_mm": 9.471382,
+      "center_mm": 243.3906261218353,
+      "body_pct": 0.0,
+      "distance_mm": 167.81569548658337
+    },
+    "precision_test-000081": {
+      "figure_min_mm": 106.737734,
+      "square_min_mm": 100.454975,
+      "center_mm": 70.66830872499999,
+      "body_pct": 0.0,
+      "distance_mm": 1.9034228317465867
+    },
+    "precision_test-000082": {
+      "figure_min_mm": 79.393262,
+      "square_min_mm": 0.0,
+      "center_mm": 146.5895596519825,
+      "body_pct": 0.0,
+      "distance_mm": 70.25387914226
+    },
+    "precision_test-000083": {
+      "figure_min_mm": -0.0,
+      "square_min_mm": 79.044815,
+      "center_mm": 185.48617605501724,
+      "body_pct": 0.0,
+      "distance_mm": 97.59731005880214
+    },
+    "precision_test-000084": {
+      "figure_min_mm": 2.716484,
+      "square_min_mm": 50.283738,
+      "center_mm": 264.79205743887474,
+      "body_pct": 0.0,
+      "distance_mm": 171.4187688429214
+    },
+    "precision_test-000085": {
+      "figure_min_mm": 58.903038,
+      "square_min_mm": 0.0,
+      "center_mm": 61.84749316006491,
+      "body_pct": 18.30052729012321,
+      "distance_mm": 0.0
+    },
+    "precision_test-000086": {
+      "figure_min_mm": 44.1227,
+      "square_min_mm": 0.0,
+      "center_mm": 212.70928138676067,
+      "body_pct": 0.0,
+      "distance_mm": 125.58272564878078
+    },
+    "precision_test-000087": {
+      "figure_min_mm": 1.371183,
+      "square_min_mm": 72.756363,
+      "center_mm": 117.5948417091493,
+      "body_pct": 0.0,
+      "distance_mm": 45.59018237527082
+    },
+    "precision_test-000088": {
+      "figure_min_mm": 111.780514,
+      "square_min_mm": 40.353226,
+      "center_mm": 160.86924055244594,
+      "body_pct": 0.0,
+      "distance_mm": 76.84846673332889
+    },
+    "precision_test-000089": {
+      "figure_min_mm": 28.383091,
+      "square_min_mm": 98.975368,
+      "center_mm": 76.16258900499999,
+      "body_pct": 0.0,
+      "distance_mm": 1.1278404884382671
+    },
+    "precision_test-000090": {
+      "figure_min_mm": 31.215413,
+      "square_min_mm": -0.0,
+      "center_mm": 87.42609172921229,
+      "body_pct": 0.0,
+      "distance_mm": 18.096367679037694
+    },
+    "precision_test-000091": {
+      "figure_min_mm": 0.0,
+      "square_min_mm": 64.972947,
+      "center_mm": 236.82383276376018,
+      "body_pct": 0.0,
+      "distance_mm": 153.83011131230887
+    },
+    "precision_test-000092": {
+      "figure_min_mm": 91.449543,
+      "square_min_mm": 13.147681,
+      "center_mm": 125.17420743211,
+      "body_pct": 0.0,
+      "distance_mm": 45.143288744665966
+    },
+    "precision_test-000093": {
+      "figure_min_mm": 1.826428,
+      "square_min_mm": 0.0,
+      "center_mm": 29.36992804229166,
+      "body_pct": 72.99334250128034,
+      "distance_mm": 0.0
+    },
+    "precision_test-000094": {
+      "figure_min_mm": 36.556592,
+      "square_min_mm": -0.0,
+      "center_mm": 306.84185756196575,
+      "body_pct": 0.0,
+      "distance_mm": 229.97009690785853
+    },
+    "precision_test-000095": {
+      "figure_min_mm": 2.084244,
+      "square_min_mm": 34.733541,
+      "center_mm": 221.24572681518234,
+      "body_pct": 0.0,
+      "distance_mm": 144.45578518754863
+    },
+    "precision_test-000096": {
+      "figure_min_mm": 113.324027,
+      "square_min_mm": 67.273733,
+      "center_mm": 135.12450314017377,
+      "body_pct": 0.0,
+      "distance_mm": 59.399549417698886
+    },
+    "precision_test-000097": {
+      "figure_min_mm": 61.01363,
+      "square_min_mm": 86.760464,
+      "center_mm": 76.99824470600001,
+      "body_pct": 0.0,
+      "distance_mm": 1.7705837536667046
+    },
+    "precision_test-000098": {
+      "figure_min_mm": 7.893233,
+      "square_min_mm": 0.0,
+      "center_mm": 317.85798176542886,
+      "body_pct": 0.0,
+      "distance_mm": 222.0498830351106
+    },
+    "precision_test-000099": {
+      "figure_min_mm": 0.0,
+      "square_min_mm": 102.496942,
+      "center_mm": 242.0179262525979,
+      "body_pct": 0.0,
+      "distance_mm": 159.97104472799415
+    },
+    "precision_test-000100": {
+      "figure_min_mm": 1.641899,
+      "square_min_mm": 53.118491,
+      "center_mm": 130.03934694933622,
+      "body_pct": 0.0,
+      "distance_mm": 61.344249834130565
+    },
+    "precision_test-000101": {
+      "figure_min_mm": 15.966407,
+      "square_min_mm": 11.043543,
+      "center_mm": 57.8400790297251,
+      "body_pct": 16.637111455856356,
+      "distance_mm": 0.0
+    },
+    "precision_test-000102": {
+      "figure_min_mm": 61.755186,
+      "square_min_mm": 0.0,
+      "center_mm": 271.23440472144284,
+      "body_pct": 0.0,
+      "distance_mm": 206.68413694324377
+    },
+    "precision_test-000103": {
+      "figure_min_mm": 0.398025,
+      "square_min_mm": 98.372469,
+      "center_mm": 265.8493944093318,
+      "body_pct": 0.0,
+      "distance_mm": 190.11474467326204
+    },
+    "precision_test-000104": {
+      "figure_min_mm": 4.65713,
+      "square_min_mm": 27.935032,
+      "center_mm": 94.36937405546652,
+      "body_pct": 0.0,
+      "distance_mm": 13.595099066676664
+    },
+    "precision_test-000105": {
+      "figure_min_mm": 68.500706,
+      "square_min_mm": 79.908724,
+      "center_mm": 76.187433798,
+      "body_pct": 0.0,
+      "distance_mm": 0.7842978388961086
+    },
+    "precision_test-000106": {
+      "figure_min_mm": 6.616356,
+      "square_min_mm": 0.0,
+      "center_mm": 360.3369925543981,
+      "body_pct": 0.0,
+      "distance_mm": 294.2552104688739
+    },
+    "precision_test-000107": {
+      "figure_min_mm": -0.0,
+      "square_min_mm": 78.70898,
+      "center_mm": 246.217851640409,
+      "body_pct": 0.0,
+      "distance_mm": 169.91650786806338
+    },
+    "precision_test-000108": {
+      "figure_min_mm": 2.324563,
+      "square_min_mm": 31.088028,
+      "center_mm": 217.94860150297617,
+      "body_pct": 0.0,
+      "distance_mm": 136.0053628648154
+    },
+    "precision_test-000109": {
+      "figure_min_mm": 70.492443,
+      "square_min_mm": 82.604892,
+      "center_mm": 23.050321091933164,
+      "body_pct": 84.69433596026022,
+      "distance_mm": 0.0
+    },
+    "precision_test-000110": {
+      "figure_min_mm": 81.667764,
+      "square_min_mm": 0.0,
+      "center_mm": 291.98061361824216,
+      "body_pct": 0.0,
+      "distance_mm": 206.81431805795526
+    },
+    "precision_test-000111": {
+      "figure_min_mm": 1.955463,
+      "square_min_mm": 90.964463,
+      "center_mm": 181.31074732941156,
+      "body_pct": 0.0,
+      "distance_mm": 101.12821496066911
+    },
+    "precision_test-000112": {
+      "figure_min_mm": 66.926071,
+      "square_min_mm": 39.964847,
+      "center_mm": 119.59234992258433,
+      "body_pct": 0.0,
+      "distance_mm": 45.966031975828216
+    },
+    "precision_test-000113": {
+      "figure_min_mm": 107.99003,
+      "square_min_mm": 94.454594,
+      "center_mm": 70.185687216,
+      "body_pct": 0.0,
+      "distance_mm": 0.3642092331430022
+    },
+    "precision_test-000114": {
+      "figure_min_mm": 58.640961,
+      "square_min_mm": 0.0,
+      "center_mm": 324.75093840807546,
+      "body_pct": 0.0,
+      "distance_mm": 234.9780415067633
+    },
+    "precision_test-000115": {
+      "figure_min_mm": 0.0,
+      "square_min_mm": 17.105136,
+      "center_mm": 206.76036336760504,
+      "body_pct": 0.0,
+      "distance_mm": 135.26257513092554
+    },
+    "precision_test-000116": {
+      "figure_min_mm": 47.711443,
+      "square_min_mm": 53.132048,
+      "center_mm": 160.2558585955146,
+      "body_pct": 0.0,
+      "distance_mm": 92.34187390085157
+    },
+    "precision_test-000117": {
+      "figure_min_mm": 52.467607,
+      "square_min_mm": -0.0,
+      "center_mm": 51.70275589476236,
+      "body_pct": 24.01052922774914,
+      "distance_mm": 0.0
+    },
+    "precision_test-000118": {
+      "figure_min_mm": 39.805021,
+      "square_min_mm": 0.0,
+      "center_mm": 226.9071549040646,
+      "body_pct": 0.0,
+      "distance_mm": 143.5547015632791
+    },
+    "precision_test-000119": {
+      "figure_min_mm": 0.277751,
+      "square_min_mm": 15.497365,
+      "center_mm": 319.952596535131,
+      "body_pct": 0.0,
+      "distance_mm": 246.41006434143063
+    },
+    "precision_test-000120": {
+      "figure_min_mm": 99.457507,
+      "square_min_mm": 32.090945,
+      "center_mm": 152.9477059133406,
+      "body_pct": 0.0,
+      "distance_mm": 60.19127922198457
+    },
+    "precision_test-000121": {
+      "figure_min_mm": 72.857816,
+      "square_min_mm": 99.722287,
+      "center_mm": 75.87274654699999,
+      "body_pct": 0.0,
+      "distance_mm": 0.8643935061518893
+    },
+    "precision_test-000122": {
+      "figure_min_mm": 53.003504,
+      "square_min_mm": -0.0,
+      "center_mm": 229.00140923682605,
+      "body_pct": 0.0,
+      "distance_mm": 143.21225224375354
+    },
+    "precision_test-000123": {
+      "figure_min_mm": -0.0,
+      "square_min_mm": 57.745242,
+      "center_mm": 175.80972612310936,
+      "body_pct": 0.0,
+      "distance_mm": 107.12455685469544
+    },
+    "precision_test-000124": {
+      "figure_min_mm": 117.887408,
+      "square_min_mm": 45.302441,
+      "center_mm": 97.61686216113989,
+      "body_pct": 0.0,
+      "distance_mm": 16.971782595904607
+    },
+    "precision_test-000125": {
+      "figure_min_mm": 27.823829,
+      "square_min_mm": -0.0,
+      "center_mm": 28.270519426159392,
+      "body_pct": 78.84350733061855,
+      "distance_mm": 0.0
+    },
+    "precision_test-000126": {
+      "figure_min_mm": 46.735948,
+      "square_min_mm": -0.0,
+      "center_mm": 93.5546159259958,
+      "body_pct": 0.0,
+      "distance_mm": 9.156228930238154
+    },
+    "precision_test-000127": {
+      "figure_min_mm": 1.14176,
+      "square_min_mm": 69.552698,
+      "center_mm": 312.6181138223419,
+      "body_pct": 0.0,
+      "distance_mm": 226.19778895937228
+    }
+  },
+  "comparison": "Paired complete cycles, then full cycles, with return. Count all misses. Also report bilateral lift and carried to deliberate release, first-pass completions, fixed paired discordances and final distance. No assertion of population equivalence.",
+  "recipe": {
+    "confirm": 0.25,
+    "primary": "simv4_rgb6.localizer",
+    "extra": [
+      "prec-0-135-205-day-n",
+      "prec-0-90-175-bright-n",
+      "prec-0--45-218-light-m",
+      "prec-0--90-210-day-n",
+      "prec-0-45-157-day-m",
+      "prec-0-180-174-sharp-n",
+      "prec-0-0-140-bright-n",
+      "prec-0-120-120-soft-m",
+      "prec-0--135-260-light-n",
+      "prec-1-135-215-bright-n",
+      "prec-2--90-190-light-n",
+      "prec-1-90-178-day-m"
+    ],
+    "fallback_after": [
+      "yolo_missing",
+      "yolo_unmatched"
+    ],
+    "target": "edge consensus plus feasible projection"
+  },
+  "controls": {
+    "attempts": 2,
+    "windows": 1,
+    "growth": 0.0,
+    "forecasts": 50,
+    "stride": 10,
+    "scans": 9
+  },
+  "holdout": "pilot and control are disjoint and fixed. No diagnostic starts are paired in test."
+}

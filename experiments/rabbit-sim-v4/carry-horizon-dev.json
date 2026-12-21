@@ -1,0 +1,266 @@
+{
+  "schema": "contact-support-v1",
+  "hz": 30,
+  "csv": "df82c735fa2712147202194e19a6bc46acc52c4fa0f25ad71615b8e4d295182c",
+  "source": "6821ccf6a5cefa90f70c9e8b99ec1d646587ec68af5960bbd5ad81f9fd1937b1",
+  "groups": {
+    "horizon-dev1": {
+      "n": 48,
+      "verified_by": "a6261a3eab965c82719cc57df0bc9132ef96169f1c7e6079dcfcbc60bc279666",
+      "logs": "f81b068a6c8bcc072ccf08434fbb74830b89a6e32a97e53781c6a184076ed063",
+      "accepted": 36,
+      "full": 11,
+      "controlled": 36,
+      "sustained": 36,
+      "sustained_full": 11,
+      "off_early": 0,
+      "with_home": 48,
+      "accepted_without_sustained": [],
+      "sustained_only": {
+        "arrival_mm": {
+          "n": 36,
+          "p05_p50_p95": [
+            5.00652,
+            15.07728,
+            42.52512
+          ]
+        },
+        "start_distance_mm": {
+          "n": 36,
+          "p05_p50_p95": [
+            107.73014,
+            197.79313,
+            291.11543
+          ]
+        },
+        "carried_mm": {
+          "n": 36,
+          "p05_p50_p95": [
+            107.55847,
+            201.50379,
+            294.02406
+          ]
+        },
+        "progress_fraction": {
+          "n": 36,
+          "p05_p50_p95": [
+            0.70882,
+            0.91971,
+            0.97946
+          ]
+        },
+        "bilateral_fraction": {
+          "n": 36,
+          "p05_p50_p95": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "contact_gap_ticks": {
+          "n": 36,
+          "p05_p50_p95": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "horizon-dev2": {
+      "n": 48,
+      "verified_by": "2c00d42cf81a8c5cf222b4d4a50dccb9c40c47eb5e1e65f737f6f7be3b9ef7a8",
+      "logs": "6eb6f1513d204aecaed4abdc71f9a43e68d8e8ec167c96a1ed195958a9af0907",
+      "accepted": 34,
+      "full": 6,
+      "controlled": 33,
+      "sustained": 33,
+      "sustained_full": 6,
+      "off_early": 0,
+      "with_home": 48,
+      "accepted_without_sustained": [
+        "dev_anywhere-450031"
+      ],
+      "sustained_only": {
+        "arrival_mm": {
+          "n": 33,
+          "p05_p50_p95": [
+            5.36141,
+            19.43212,
+            37.78532
+          ]
+        },
+        "start_distance_mm": {
+          "n": 33,
+          "p05_p50_p95": [
+            107.12127,
+            197.5751,
+            292.70028
+          ]
+        },
+        "carried_mm": {
+          "n": 33,
+          "p05_p50_p95": [
+            113.04205,
+            198.28789,
+            302.45701
+          ]
+        },
+        "progress_fraction": {
+          "n": 33,
+          "p05_p50_p95": [
+            0.73765,
+            0.90145,
+            0.97835
+          ]
+        },
+        "bilateral_fraction": {
+          "n": 33,
+          "p05_p50_p95": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "contact_gap_ticks": {
+          "n": 33,
+          "p05_p50_p95": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "horizon-dev3": {
+      "n": 48,
+      "verified_by": "af825bb3ddf123c166d4a75d02675c73e7da78ca8bffd7b659997ae7e3b5fc7d",
+      "logs": "b6de3d187e18668de68497aab19cc0c6ff54d0b42401cab651be52b40f04cd8f",
+      "accepted": 35,
+      "full": 4,
+      "controlled": 33,
+      "sustained": 33,
+      "sustained_full": 4,
+      "off_early": 0,
+      "with_home": 48,
+      "accepted_without_sustained": [
+        "dev_anywhere-450008",
+        "dev_anywhere-450031"
+      ],
+      "sustained_only": {
+        "arrival_mm": {
+          "n": 33,
+          "p05_p50_p95": [
+            6.20492,
+            17.21903,
+            42.9358
+          ]
+        },
+        "start_distance_mm": {
+          "n": 33,
+          "p05_p50_p95": [
+            105.90491,
+            197.5751,
+            292.70028
+          ]
+        },
+        "carried_mm": {
+          "n": 33,
+          "p05_p50_p95": [
+            115.16026,
+            187.84696,
+            304.01343
+          ]
+        },
+        "progress_fraction": {
+          "n": 33,
+          "p05_p50_p95": [
+            0.74214,
+            0.90522,
+            0.97378
+          ]
+        },
+        "bilateral_fraction": {
+          "n": 33,
+          "p05_p50_p95": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "contact_gap_ticks": {
+          "n": 33,
+          "p05_p50_p95": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "tempo-pilot": {
+      "n": 4,
+      "verified_by": "8abb3b85da92d781f1e46fa34b2cdd219b1ecc125562cf324f603076e1ba29e3",
+      "logs": "79b51cf862b6f037b028f5d4e9b9357449229adb4fdd64bf301a096c5863519e",
+      "accepted": 4,
+      "full": 2,
+      "controlled": 4,
+      "sustained": 4,
+      "sustained_full": 2,
+      "off_early": 0,
+      "with_home": 4,
+      "accepted_without_sustained": [],
+      "sustained_only": {
+        "arrival_mm": {
+          "n": 4,
+          "p05_p50_p95": [
+            3.07696,
+            8.54228,
+            35.97597
+          ]
+        },
+        "start_distance_mm": {
+          "n": 4,
+          "p05_p50_p95": [
+            114.01722,
+            177.21955,
+            230.96341
+          ]
+        },
+        "carried_mm": {
+          "n": 4,
+          "p05_p50_p95": [
+            117.41884,
+            157.81795,
+            235.80541
+          ]
+        },
+        "progress_fraction": {
+          "n": 4,
+          "p05_p50_p95": [
+            0.82324,
+            0.9418,
+            0.98194
+          ]
+        },
+        "bilateral_fraction": {
+          "n": 4,
+          "p05_p50_p95": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "contact_gap_ticks": {
+          "n": 4,
+          "p05_p50_p95": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "rule": "Keep every start in the denominator. Inspect the last executed approach. Require original success and, for cycles, home. Require at least one two-finger contact in the five ticks before scheduled opening, after a verified lift. First fully free frame must be within the opening interval. Sustained adds no three consecutive frames with both fingertip forces <0.005 N before opening. Distance is horizontal displacement between the start of the first 6-tick verified lift and the final bilateral contact before opening. Progress is fractional reduction in center distance to the goal by that last contact, only for starts 85 mm or further. It is descriptive and does not change acceptance."
+}

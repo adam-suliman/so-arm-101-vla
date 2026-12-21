@@ -1,0 +1,14 @@
+{
+  "purpose": "dev-only demonstration candidate after failures; no validation or test conclusion",
+  "scope": ["rgbwide:52", "rgbflush:19", "rgbflush:40", "rgbflush:52"],
+  "controls": ["rgbflush:4", "rgbflush:33", "rgbflush:64", "rgbflush:76"],
+  "baseline_params": "local6.json",
+  "input": "spatial(labels(initial[6:13]), goal); simulator teacher uses pre-scan pose only",
+  "suggested_gate": "before changes, radius f[0,0] < 0.070 m about PIVOT",
+  "features": {"radius_delta_m": 0.003, "overwrite_relative_angle_deg": -130},
+  "teacher_parameter_override": {"minimum": 0.087, "raised": 0.079},
+  "replace_key_indices": [0, 1, 2, 3],
+  "remaining_keys": "unchanged original learned key2 from RGB",
+  "evidence": "outputs/rabbit-sim-v4/inner_probe/summary.json",
+  "limitations": "Post-selection on four failures. Trial variation at contact. Validate in new scenes with actual RGB estimate before use."
+}

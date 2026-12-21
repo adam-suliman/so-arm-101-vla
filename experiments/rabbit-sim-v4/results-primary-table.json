@@ -1,0 +1,12 @@
+{
+  "count": 1760,
+  "inputs": [
+    "13e1440752eaf1fa9f226e43edef56a23887a12ca91a6c8947ad921c6d6e01dd",
+    "71b2083e21d179f817fdb3a266fd3520d21e41f17b24dc9b3092f4cc56ba92bf"
+  ],
+  "csv_sha256": "dc11117b50749e4dc835047398a3a6b13b9c0c4412f7ee407d3ca74d53f48fc0",
+  "script_sha256": "6c022ee741a71056f55c02cf80d0355a9b1cafcc10b716781a480b910302610e",
+  "unit": "mm",
+  "source": "sim",
+  "total_including_failures": true
+}

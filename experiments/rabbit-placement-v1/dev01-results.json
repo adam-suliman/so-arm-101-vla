@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "source": "outputs/sim/vla-3_bezb_v",
+  "seed": 140335504,
+  "models": {
+    "yolo": "8f67ab26b9763494a98584e57d5078bfb8fe2c7524bc1857e12360a444bd0a8f",
+    "policy": "aea58dc2448b7139711b36f5bbb57d2e7867e77cb4670399152579252d1ae007"
+  },
+  "outcomes": {
+    "overlap": 4,
+    "placed": 1
+  },
+  "attempts": 5,
+  "intersection": 5,
+  "fully_inside": 1,
+  "episodes": [
+    {
+      "id": "episode-01",
+      "outcome": "overlap",
+      "wall_s": 27.9,
+      "duration_s": 21.6,
+      "handoff_frame": 168,
+      "initial_xy_mm": [
+        202.4,
+        138.2
+      ],
+      "peak_mm": 56.609,
+      "final_distance_mm": 12.736,
+      "final_overlap_mm2": 2020.25,
+      "station": 7,
+      "vla_ms": 2088.34,
+      "completed": true,
+      "junction_accel_excess_deg_per_tick2": 0.19671,
+      "replayed_steps": 480,
+      "max_command_error_rad": 0.0,
+      "withdraw_height_mm": 77.4,
+      "min_overlap_mm2": 2020.23
+    },
+    {
+      "id": "episode-02",
+      "outcome": "overlap",
+      "wall_s": 19.36,
+      "duration_s": 18.13,
+      "handoff_frame": 138,
+      "initial_xy_mm": [
+        213.4,
+        118.4
+      ],
+      "peak_mm": 54.59,
+      "final_distance_mm": 6.235,
+      "final_overlap_mm2": 2133.63,
+      "station": 6,
+      "vla_ms": 268.68,
+      "completed": true,
+      "junction_accel_excess_deg_per_tick2": 0.06874,
+      "replayed_steps": 406,
+      "max_command_error_rad": 0.0,
+      "withdraw_height_mm": 77.4,
+      "min_overlap_mm2": 2133.58
+    },
+    {
+      "id": "episode-03",
+      "outcome": "overlap",
+      "wall_s": 13.09,
+      "duration_s": 15.1,
+      "handoff_frame": 34,
+      "initial_xy_mm": [
+        235.8,
+        -7.7
+      ],
+      "peak_mm": 55.849,
+      "final_distance_mm": 9.639,
+      "final_overlap_mm2": 2082.38,
+      "station": 2,
+      "vla_ms": 251.21,
+      "completed": true,
+      "junction_accel_excess_deg_per_tick2": 0.0,
+      "replayed_steps": 419,
+      "max_command_error_rad": 0.0,
+      "withdraw_height_mm": 77.4,
+      "min_overlap_mm2": 2082.37
+    },
+    {
+      "id": "episode-04",
+      "outcome": "overlap",
+      "wall_s": 16.29,
+      "duration_s": 17.27,
+      "handoff_frame": 112,
+      "initial_xy_mm": [
+        205.9,
+        60.0
+      ],
+      "peak_mm": 56.644,
+      "final_distance_mm": 6.485,
+      "final_overlap_mm2": 2132.34,
+      "station": 5,
+      "vla_ms": 240.09,
+      "completed": true,
+      "junction_accel_excess_deg_per_tick2": 0.0,
+      "replayed_steps": 406,
+      "max_command_error_rad": 0.0,
+      "withdraw_height_mm": 77.4,
+      "min_overlap_mm2": 2132.3
+    },
+    {
+      "id": "episode-05",
+      "outcome": "placed",
+      "wall_s": 16.3,
+      "duration_s": 17.27,
+      "handoff_frame": 112,
+      "initial_xy_mm": [
+        215.8,
+        82.7
+      ],
+      "peak_mm": 54.892,
+      "final_distance_mm": 0.714,
+      "final_overlap_mm2": 2137.79,
+      "station": 5,
+      "vla_ms": 239.58,
+      "completed": true,
+      "junction_accel_excess_deg_per_tick2": 0.0,
+      "replayed_steps": 406,
+      "max_command_error_rad": 0.0,
+      "withdraw_height_mm": 77.4,
+      "min_overlap_mm2": 2137.79
+    }
+  ]
+}

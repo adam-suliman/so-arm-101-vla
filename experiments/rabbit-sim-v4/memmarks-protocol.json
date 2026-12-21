@@ -1,0 +1,76 @@
+{
+  "schema": "memmarks-paired-1",
+  "reference": "7c6f6434821b31941397d2fb51b8cdbe57bc5277fba9eed4a2c1a6d8863f193a",
+  "cases": {
+    "selection": {
+      "split": "dev_anywhere",
+      "begin": 450000,
+      "count": 48,
+      "hash": "b745ea4739f6f8656c7ecc4e45f3914ad0766c2dd47a478fbefd3087c94946fb",
+      "first": 59450000,
+      "last": 59450047
+    },
+    "field": {
+      "split": "test_anywhere",
+      "begin": 535000,
+      "count": 256,
+      "hash": "39fc2a78b565a2a100738caf08c7fe40ada36e31cbeeb9396d1c0b82a64bf249",
+      "first": 63535000,
+      "last": 63535255
+    },
+    "edge": {
+      "split": "test_flush",
+      "begin": 535000,
+      "count": 96,
+      "hash": "41cf16c9502b788d82850badd55e5161cda5bd430569d1dcbf398bad27ffe5bd",
+      "first": 62535000,
+      "last": 62535095
+    }
+  },
+  "labels": {
+    "train": "c0fa949bee0cc497c7a238ebdb4ff3930c770a94e7ee0561e38794efa669ff52",
+    "val": "f18fe94c46afb817a14721b2de339e58f6a43008c18e1b9fe54daf4860b75e83"
+  },
+  "files": {
+    "scripts/simv4_temporal_run.py": "f21a31a1b82d9159025d3cc09c0438a902b9c58486f3918fa9901e4ff49b2f94",
+    "src/simv4_temporal.py": "be013c5da21459768cf17a82fb549ca9157070eea98d6df62f410be240bfdc53",
+    "scripts/simv4_temporal_audit.py": "e607de099d0f19274a7959cd7c3fda435402304eb3b156ad23490c1a45de690c",
+    "scripts/simv4_slots_run.py": "fdff3e9216b889426a8fc31a59bfbcaad1fead32e134525bdb4d1387b7b20ad0",
+    "src/simv4_slot_clock.py": "a8fc0852fab719cd6b8a28c7bafcb1280ef47823e172d7d0d3e3f64ed9b6f1df",
+    "scripts/simv4_slots_model.py": "0685e9177fb515eccb6b3aa9d57547aff173f84df3591a8d44c72263eb2766b0",
+    "scripts/simv4_slots_audit.py": "ee23a42b899999aaab4ea95ba037cbb2ea047dc2036ba16e9e097f7326f22b99",
+    "scripts/simv4_memmarks.py": "a7e4fe60d0144f6bd91997ffaf8c811e9baee2c38b53903b131ee9e2bfe30333",
+    "src/simv4_marks.py": "d1c87417b2d8fb0882e7206c135af9c5b8410cd5e2b926e371d07381305d099b",
+    "scripts/simv4_marks_net.py": "09813987e22aa8d1b29e0b456adeec9bc92a3b267e0775882ba59582d3f19854",
+    "outputs/rabbit-sim-v4/marks1/index.json": "e23d8722c7b0da49ca35ba566fd643e22f69bc7e53c83f5cc6af933c5470f588",
+    "outputs/rabbit-sim-v4/marksselect/choice.json": "f001249efd6fb36667c23724e6285d359259fb5b58da7fac052d0ea3b5752f0f",
+    "outputs/rabbit-sim-v4/marksnet2/best.safetensors": "279ba8516319db13bd82a5d7b9ea5f26a3092ef610a1e8938f0ddd099482566e",
+    "outputs/rabbit-sim-v4/marksnet2/mapping.npz": "3c432082ad177f5df44ff0ae12adf51df9eb563b80cf295722ad5155311315a2",
+    "scripts/simv4_horizon_run.py": "e00db6ac36ffe373870624b7876fff9ab5d947449eb6b4368d7adc806ecbeffb"
+  },
+  "choice": "f001249efd6fb36667c23724e6285d359259fb5b58da7fac052d0ea3b5752f0f",
+  "settings": {
+    "network": "marksnet2",
+    "miss": 1,
+    "threshold": 0.12,
+    "objective": 1.1301295789953865,
+    "p50_p95_max": [
+      [
+        0.3869,
+        0.3438,
+        0.1621
+      ],
+      [
+        1.0075,
+        1.1613,
+        1.0237
+      ],
+      [
+        1.7747,
+        3.2212,
+        3.9691
+      ]
+    ]
+  },
+  "difference": "Use the same chosen 50x6 slot model, time code, weights, retry logic, fusion and physical simulator. Change only the visual estimator at each nine-frame search to learned marks and projection. No analytical camera calibration in the detector. Both controllers retain the same polar observation encoding and learned grip drift correction. All cases counted, outcomes paired by initial scene."
+}

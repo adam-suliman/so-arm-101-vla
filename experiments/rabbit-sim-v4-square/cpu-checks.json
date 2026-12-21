@@ -1,0 +1,58 @@
+{
+  "schema": "square-checks-cpu-v1",
+  "protocol_sha256": "a74e4346a9df58b1da10c446e63429797ee13cc4b8e72b770d4f1043836f4b0d",
+  "tests": {
+    "script": "tests/test_simv4_square.py",
+    "passed": 10,
+    "failed": 0,
+    "time_s": 0.776,
+    "peak_process_commit_mib": 112.555,
+    "preload_free_commit_mib": 2996,
+    "threads": 1,
+    "checks": [
+      "test_bad_goal_name",
+      "test_disjoint_and_balanced",
+      "test_extra_design_on_independent_dev",
+      "test_pilot",
+      "test_reset_integrity",
+      "test_bilateral_and_release",
+      "test_missing_counted_on_full_start",
+      "test_one_sided_cannot_score",
+      "test_static_retry_is_failure",
+      "test_unstable_retained"
+    ]
+  },
+  "freeze": {
+    "peak_process_commit_mib": 85.93,
+    "preload_free_commit_mib": 3009,
+    "checked": "Pilot fingerprint matches re-generation. Computed and sealed cases digests for edge and near."
+  },
+  "data": {
+    "pilot_nominal_footprint_overlap_pct": [
+      0,
+      0,
+      0,
+      0,
+      100,
+      78.11,
+      26.45,
+      0
+    ],
+    "pilot_clear_last_gap_mm": 3.37129,
+    "synthetic_geometry_seeds": [
+      [
+        175000000,
+        175000047
+      ],
+      [
+        175100000,
+        175100063
+      ]
+    ],
+    "policy_rollouts": 0,
+    "kit": false,
+    "gpu": false,
+    "physical_robot": false
+  },
+  "note": "Synthetic test signals check score accounting on a full initial overlap. Actual PhysX outcomes require the independent pilot and the two blind runs."
+}

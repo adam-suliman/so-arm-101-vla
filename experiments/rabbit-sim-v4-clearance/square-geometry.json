@@ -1,0 +1,3924 @@
+{
+  "schema": "mat-target-geometry-1",
+  "sets": {
+    "train": {
+      "summary": {
+        "n": 384,
+        "detected": 384,
+        "hash_check": 7,
+        "changes": 64,
+        "large_changes": 5,
+        "degraded": 0,
+        "original_mm": {
+          "median": 0.17592737637202338,
+          "p95": 0.32300598353757015,
+          "maximum": 6.353969793905755,
+          "above1": 5
+        },
+        "edge_mm": {
+          "median": 0.17592737637202338,
+          "p95": 0.32300598353757015,
+          "maximum": 6.353969793905755,
+          "above1": 5
+        },
+        "projection_only_mm": {
+          "median": 0.16572416649783916,
+          "p95": 0.3172250730615632,
+          "maximum": 0.3752862020408231,
+          "above1": 0
+        },
+        "both_mm": {
+          "median": 0.16572416649783916,
+          "p95": 0.3172250730615632,
+          "maximum": 0.3752862020408231,
+          "above1": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "extreme_train-000000",
+          "original_mm": 0.026017017771786922,
+          "edge_mm": 0.026017017771786922,
+          "projection_only_mm": 0.025697122077367185,
+          "both_mm": 0.025697122077367185,
+          "displacement_mm": 0.004067324756981683
+        },
+        {
+          "id": "extreme_train-000001",
+          "original_mm": 0.03180565120836051,
+          "edge_mm": 0.03180565120836051,
+          "projection_only_mm": 0.03180565120836082,
+          "both_mm": 0.03180565120836082,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000003",
+          "original_mm": 0.1057719217190493,
+          "edge_mm": 0.1057719217190493,
+          "projection_only_mm": 0.10577192171905035,
+          "both_mm": 0.10577192171905035,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000005",
+          "original_mm": 0.09622917237712067,
+          "edge_mm": 0.09622917237712067,
+          "projection_only_mm": 0.09622917237709648,
+          "both_mm": 0.09622917237709648,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000006",
+          "original_mm": 0.128364758880235,
+          "edge_mm": 0.128364758880235,
+          "projection_only_mm": 0.12836475888022944,
+          "both_mm": 0.12836475888022944,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000010",
+          "original_mm": 0.13641062310237279,
+          "edge_mm": 0.13641062310237279,
+          "projection_only_mm": 0.13641062310235888,
+          "both_mm": 0.13641062310235888,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000012",
+          "original_mm": 0.18054557041363808,
+          "edge_mm": 0.18054557041363808,
+          "projection_only_mm": 0.18054557041366165,
+          "both_mm": 0.18054557041366165,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000017",
+          "original_mm": 0.05677572217258699,
+          "edge_mm": 0.05677572217258699,
+          "projection_only_mm": 0.05677572217259297,
+          "both_mm": 0.05677572217259297,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000019",
+          "original_mm": 0.04077146046462917,
+          "edge_mm": 0.04077146046462917,
+          "projection_only_mm": 0.04077146046461541,
+          "both_mm": 0.04077146046461541,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000020",
+          "original_mm": 0.12961689512541755,
+          "edge_mm": 0.12961689512541755,
+          "projection_only_mm": 0.1296168951253852,
+          "both_mm": 0.1296168951253852,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000031",
+          "original_mm": 0.22176881562940431,
+          "edge_mm": 0.22176881562940431,
+          "projection_only_mm": 0.22176881562942816,
+          "both_mm": 0.22176881562942816,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000034",
+          "original_mm": 0.3033528337695114,
+          "edge_mm": 0.3033528337695114,
+          "projection_only_mm": 0.3033528337695144,
+          "both_mm": 0.3033528337695144,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000035",
+          "original_mm": 0.07181272295013681,
+          "edge_mm": 0.07181272295013681,
+          "projection_only_mm": 0.07181272295013716,
+          "both_mm": 0.07181272295013716,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000038",
+          "original_mm": 0.12108317210257978,
+          "edge_mm": 0.12108317210257978,
+          "projection_only_mm": 0.1210831721025848,
+          "both_mm": 0.1210831721025848,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000039",
+          "original_mm": 0.25714931670479335,
+          "edge_mm": 0.25714931670479335,
+          "projection_only_mm": 0.25714931670477376,
+          "both_mm": 0.25714931670477376,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000040",
+          "original_mm": 0.0762642697560407,
+          "edge_mm": 0.0762642697560407,
+          "projection_only_mm": 0.0762642697560479,
+          "both_mm": 0.0762642697560479,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000041",
+          "original_mm": 0.2965047227999018,
+          "edge_mm": 0.2965047227999018,
+          "projection_only_mm": 0.29650472279991924,
+          "both_mm": 0.29650472279991924,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000043",
+          "original_mm": 0.057333165727528904,
+          "edge_mm": 0.057333165727528904,
+          "projection_only_mm": 0.0024570894828213063,
+          "both_mm": 0.0024570894828213063,
+          "displacement_mm": 0.05728049060206575
+        },
+        {
+          "id": "extreme_train-000047",
+          "original_mm": 0.22924987261121157,
+          "edge_mm": 0.22924987261121157,
+          "projection_only_mm": 0.2269548344643879,
+          "both_mm": 0.2269548344643879,
+          "displacement_mm": 0.0323574907170332
+        },
+        {
+          "id": "extreme_train-000048",
+          "original_mm": 0.015602526162934201,
+          "edge_mm": 0.015602526162934201,
+          "projection_only_mm": 0.015602526162950188,
+          "both_mm": 0.015602526162950188,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000052",
+          "original_mm": 0.04302444869217243,
+          "edge_mm": 0.04302444869217243,
+          "projection_only_mm": 0.04302444869216709,
+          "both_mm": 0.04302444869216709,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000055",
+          "original_mm": 0.015602526162934201,
+          "edge_mm": 0.015602526162934201,
+          "projection_only_mm": 0.015602526162950188,
+          "both_mm": 0.015602526162950188,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000062",
+          "original_mm": 0.09064865702837462,
+          "edge_mm": 0.09064865702837462,
+          "projection_only_mm": 0.09064865702838348,
+          "both_mm": 0.09064865702838348,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000064",
+          "original_mm": 0.29405558689575434,
+          "edge_mm": 0.29405558689575434,
+          "projection_only_mm": 0.2940555868957425,
+          "both_mm": 0.2940555868957425,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000068",
+          "original_mm": 0.0528487490280832,
+          "edge_mm": 0.0528487490280832,
+          "projection_only_mm": 0.052848749028077,
+          "both_mm": 0.052848749028077,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000075",
+          "original_mm": 0.01781968295006842,
+          "edge_mm": 0.01781968295006842,
+          "projection_only_mm": 0.013729670847839603,
+          "both_mm": 0.013729670847839603,
+          "displacement_mm": 0.01135945592233012
+        },
+        {
+          "id": "extreme_train-000077",
+          "original_mm": 0.34078729271855,
+          "edge_mm": 0.34078729271855,
+          "projection_only_mm": 0.3407872927185522,
+          "both_mm": 0.3407872927185522,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000081",
+          "original_mm": 0.01740402710613723,
+          "edge_mm": 0.01740402710613723,
+          "projection_only_mm": 0.017404027106127574,
+          "both_mm": 0.017404027106127574,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000083",
+          "original_mm": 0.14788799242014614,
+          "edge_mm": 0.14788799242014614,
+          "projection_only_mm": 0.08965022116835808,
+          "both_mm": 0.08965022116835808,
+          "displacement_mm": 0.11761673412624685
+        },
+        {
+          "id": "extreme_train-000091",
+          "original_mm": 0.015602526162934201,
+          "edge_mm": 0.015602526162934201,
+          "projection_only_mm": 0.015602526162950188,
+          "both_mm": 0.015602526162950188,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000098",
+          "original_mm": 0.053683056351807874,
+          "edge_mm": 0.053683056351807874,
+          "projection_only_mm": 0.05368305635181164,
+          "both_mm": 0.05368305635181164,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000099",
+          "original_mm": 0.09392319687764815,
+          "edge_mm": 0.09392319687764815,
+          "projection_only_mm": 0.09392319687763591,
+          "both_mm": 0.09392319687763591,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000104",
+          "original_mm": 0.24942669121014938,
+          "edge_mm": 0.24942669121014938,
+          "projection_only_mm": 0.24942669121017408,
+          "both_mm": 0.24942669121017408,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000106",
+          "original_mm": 0.2790753933017365,
+          "edge_mm": 0.2790753933017365,
+          "projection_only_mm": 0.279075393301713,
+          "both_mm": 0.279075393301713,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000108",
+          "original_mm": 0.1342032933818834,
+          "edge_mm": 0.1342032933818834,
+          "projection_only_mm": 0.13420329338187229,
+          "both_mm": 0.13420329338187229,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000113",
+          "original_mm": 0.21142981420124254,
+          "edge_mm": 0.21142981420124254,
+          "projection_only_mm": 0.21142981420124077,
+          "both_mm": 0.21142981420124077,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000114",
+          "original_mm": 0.24759125843417953,
+          "edge_mm": 0.24759125843417953,
+          "projection_only_mm": 0.24759125843419996,
+          "both_mm": 0.24759125843419996,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000117",
+          "original_mm": 0.3077364137958537,
+          "edge_mm": 0.3077364137958537,
+          "projection_only_mm": 0.3077364137958671,
+          "both_mm": 0.3077364137958671,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000118",
+          "original_mm": 0.28865756375917967,
+          "edge_mm": 0.28865756375917967,
+          "projection_only_mm": 0.28865756375919077,
+          "both_mm": 0.28865756375919077,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000119",
+          "original_mm": 0.00992163055474933,
+          "edge_mm": 0.00992163055474933,
+          "projection_only_mm": 0.00992163055475593,
+          "both_mm": 0.00992163055475593,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000125",
+          "original_mm": 0.2821811302292696,
+          "edge_mm": 0.2821811302292696,
+          "projection_only_mm": 0.2821811302292945,
+          "both_mm": 0.2821811302292945,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000127",
+          "original_mm": 0.3752862020408284,
+          "edge_mm": 0.3752862020408284,
+          "projection_only_mm": 0.3752862020408231,
+          "both_mm": 0.3752862020408231,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000128",
+          "original_mm": 0.013880234946703603,
+          "edge_mm": 0.013880234946703603,
+          "projection_only_mm": 0.013875554453604555,
+          "both_mm": 0.013875554453604555,
+          "displacement_mm": 0.0003604313814353777
+        },
+        {
+          "id": "extreme_train-000130",
+          "original_mm": 0.12209119247571543,
+          "edge_mm": 0.12209119247571543,
+          "projection_only_mm": 0.12209119247570463,
+          "both_mm": 0.12209119247570463,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000132",
+          "original_mm": 0.3106277536685452,
+          "edge_mm": 0.3106277536685452,
+          "projection_only_mm": 0.31062775366855183,
+          "both_mm": 0.31062775366855183,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000133",
+          "original_mm": 0.16444889174130872,
+          "edge_mm": 0.16444889174130872,
+          "projection_only_mm": 0.1644488917413227,
+          "both_mm": 0.1644488917413227,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000135",
+          "original_mm": 0.22287577332079292,
+          "edge_mm": 0.22287577332079292,
+          "projection_only_mm": 0.22287577332081554,
+          "both_mm": 0.22287577332081554,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000138",
+          "original_mm": 0.003668572488268954,
+          "edge_mm": 0.003668572488268954,
+          "projection_only_mm": 0.003668572488268763,
+          "both_mm": 0.003668572488268763,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000139",
+          "original_mm": 0.047455105852661314,
+          "edge_mm": 0.047455105852661314,
+          "projection_only_mm": 0.04745510585267097,
+          "both_mm": 0.04745510585267097,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000140",
+          "original_mm": 0.27152481651279475,
+          "edge_mm": 0.27152481651279475,
+          "projection_only_mm": 0.2715248165128193,
+          "both_mm": 0.2715248165128193,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000148",
+          "original_mm": 0.08842172837658546,
+          "edge_mm": 0.08842172837658546,
+          "projection_only_mm": 0.0884217283765772,
+          "both_mm": 0.0884217283765772,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000151",
+          "original_mm": 0.16177530461407894,
+          "edge_mm": 0.16177530461407894,
+          "projection_only_mm": 0.16175377856447737,
+          "both_mm": 0.16175377856447737,
+          "displacement_mm": 0.002638996607254307
+        },
+        {
+          "id": "extreme_train-000152",
+          "original_mm": 0.015602526162934201,
+          "edge_mm": 0.015602526162934201,
+          "projection_only_mm": 0.015602526162950188,
+          "both_mm": 0.015602526162950188,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000154",
+          "original_mm": 0.1644376084277302,
+          "edge_mm": 0.1644376084277302,
+          "projection_only_mm": 0.16443760842774602,
+          "both_mm": 0.16443760842774602,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000156",
+          "original_mm": 0.23174637435903406,
+          "edge_mm": 0.23174637435903406,
+          "projection_only_mm": 0.23174637435902715,
+          "both_mm": 0.23174637435902715,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000164",
+          "original_mm": 0.22089396853317467,
+          "edge_mm": 0.22089396853317467,
+          "projection_only_mm": 0.22089034505559657,
+          "both_mm": 0.22089034505559657,
+          "displacement_mm": 0.0012652254985645595
+        },
+        {
+          "id": "extreme_train-000167",
+          "original_mm": 0.147667308408486,
+          "edge_mm": 0.147667308408486,
+          "projection_only_mm": 0.1476673084084995,
+          "both_mm": 0.1476673084084995,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000169",
+          "original_mm": 0.3241990280229195,
+          "edge_mm": 0.3241990280229195,
+          "projection_only_mm": 0.3241990280228972,
+          "both_mm": 0.3241990280228972,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000170",
+          "original_mm": 0.07533301463509777,
+          "edge_mm": 0.07533301463509777,
+          "projection_only_mm": 0.0753330146350874,
+          "both_mm": 0.0753330146350874,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000172",
+          "original_mm": 0.049092671838391326,
+          "edge_mm": 0.049092671838391326,
+          "projection_only_mm": 0.013729670847839603,
+          "both_mm": 0.013729670847839603,
+          "displacement_mm": 0.04713370945133577
+        },
+        {
+          "id": "extreme_train-000173",
+          "original_mm": 0.3090070090232718,
+          "edge_mm": 0.3090070090232718,
+          "projection_only_mm": 0.3090070090232551,
+          "both_mm": 0.3090070090232551,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000180",
+          "original_mm": 0.22218590448900233,
+          "edge_mm": 0.22218590448900233,
+          "projection_only_mm": 0.22218590448902717,
+          "both_mm": 0.22218590448902717,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000181",
+          "original_mm": 0.2754196858406788,
+          "edge_mm": 0.2754196858406788,
+          "projection_only_mm": 0.27541968584070564,
+          "both_mm": 0.27541968584070564,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000182",
+          "original_mm": 0.22259108824244905,
+          "edge_mm": 0.22259108824244905,
+          "projection_only_mm": 0.2225910882424444,
+          "both_mm": 0.2225910882424444,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000187",
+          "original_mm": 0.2897125365990913,
+          "edge_mm": 0.2897125365990913,
+          "projection_only_mm": 0.2897125365990772,
+          "both_mm": 0.2897125365990772,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000189",
+          "original_mm": 0.11557710723436446,
+          "edge_mm": 0.11557710723436446,
+          "projection_only_mm": 0.11557710723437416,
+          "both_mm": 0.11557710723437416,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000190",
+          "original_mm": 0.06209983837518295,
+          "edge_mm": 0.06209983837518295,
+          "projection_only_mm": 0.06209983837518112,
+          "both_mm": 0.06209983837518112,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000207",
+          "original_mm": 0.2073832251970749,
+          "edge_mm": 0.2073832251970749,
+          "projection_only_mm": 0.20738322519709626,
+          "both_mm": 0.20738322519709626,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000211",
+          "original_mm": 0.09767950183647173,
+          "edge_mm": 0.09767950183647173,
+          "projection_only_mm": 0.09767950183646948,
+          "both_mm": 0.09767950183646948,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000212",
+          "original_mm": 0.13069686054077542,
+          "edge_mm": 0.13069686054077542,
+          "projection_only_mm": 0.13069686054078078,
+          "both_mm": 0.13069686054078078,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000216",
+          "original_mm": 0.3155191585729007,
+          "edge_mm": 0.3155191585729007,
+          "projection_only_mm": 0.3155191585728915,
+          "both_mm": 0.3155191585728915,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000218",
+          "original_mm": 0.03039157716599336,
+          "edge_mm": 0.03039157716599336,
+          "projection_only_mm": 0.017066584699854115,
+          "both_mm": 0.017066584699854115,
+          "displacement_mm": 0.02514715986587368
+        },
+        {
+          "id": "extreme_train-000224",
+          "original_mm": 0.042883174610427274,
+          "edge_mm": 0.042883174610427274,
+          "projection_only_mm": 0.04288317461043236,
+          "both_mm": 0.04288317461043236,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000227",
+          "original_mm": 0.2377851399495933,
+          "edge_mm": 0.2377851399495933,
+          "projection_only_mm": 0.237785139949584,
+          "both_mm": 0.237785139949584,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000231",
+          "original_mm": 0.24864218726776927,
+          "edge_mm": 0.24864218726776927,
+          "projection_only_mm": 0.24864218726776605,
+          "both_mm": 0.24864218726776605,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000235",
+          "original_mm": 0.018185415429530522,
+          "edge_mm": 0.018185415429530522,
+          "projection_only_mm": 0.018185415429519305,
+          "both_mm": 0.018185415429519305,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000236",
+          "original_mm": 0.015143401506557227,
+          "edge_mm": 0.015143401506557227,
+          "projection_only_mm": 0.0,
+          "both_mm": 0.0,
+          "displacement_mm": 0.015143401506562784
+        },
+        {
+          "id": "extreme_train-000237",
+          "original_mm": 0.15221741816835346,
+          "edge_mm": 0.15221741816835346,
+          "projection_only_mm": 0.1522174181683499,
+          "both_mm": 0.1522174181683499,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000243",
+          "original_mm": 0.12406207952204323,
+          "edge_mm": 0.12406207952204323,
+          "projection_only_mm": 0.12406207952203512,
+          "both_mm": 0.12406207952203512,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000249",
+          "original_mm": 0.02352655656357545,
+          "edge_mm": 0.02352655656357545,
+          "projection_only_mm": 0.014174817241835447,
+          "both_mm": 0.014174817241835447,
+          "displacement_mm": 0.01877693851243256
+        },
+        {
+          "id": "extreme_train-000253",
+          "original_mm": 0.31412459901813755,
+          "edge_mm": 0.31412459901813755,
+          "projection_only_mm": 0.31412459901814405,
+          "both_mm": 0.31412459901814405,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000254",
+          "original_mm": 0.013126815049697742,
+          "edge_mm": 0.013126815049697742,
+          "projection_only_mm": 0.0131268150496961,
+          "both_mm": 0.0131268150496961,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000256",
+          "original_mm": 0.11606357301885031,
+          "edge_mm": 0.11606357301885031,
+          "projection_only_mm": 0.11606357301884093,
+          "both_mm": 0.11606357301884093,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000262",
+          "original_mm": 0.18191127229121504,
+          "edge_mm": 0.18191127229121504,
+          "projection_only_mm": 0.18191127229122098,
+          "both_mm": 0.18191127229122098,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000263",
+          "original_mm": 0.3146069045898666,
+          "edge_mm": 0.3146069045898666,
+          "projection_only_mm": 0.31460690458985285,
+          "both_mm": 0.31460690458985285,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000266",
+          "original_mm": 0.20713151291154439,
+          "edge_mm": 0.20713151291154439,
+          "projection_only_mm": 0.2071315129115946,
+          "both_mm": 0.2071315129115946,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000270",
+          "original_mm": 0.015199475109376954,
+          "edge_mm": 0.015199475109376954,
+          "projection_only_mm": 0.0,
+          "both_mm": 0.0,
+          "displacement_mm": 0.0151994751093826
+        },
+        {
+          "id": "extreme_train-000271",
+          "original_mm": 0.2194157287942909,
+          "edge_mm": 0.2194157287942909,
+          "projection_only_mm": 0.21941572879428967,
+          "both_mm": 0.21941572879428967,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000275",
+          "original_mm": 0.2420268651842124,
+          "edge_mm": 0.2420268651842124,
+          "projection_only_mm": 0.17232859010823942,
+          "both_mm": 0.17232859010823942,
+          "displacement_mm": 0.16994075585979873
+        },
+        {
+          "id": "extreme_train-000278",
+          "original_mm": 0.020164013617615398,
+          "edge_mm": 0.020164013617615398,
+          "projection_only_mm": 0.013729670847839603,
+          "both_mm": 0.013729670847839603,
+          "displacement_mm": 0.014767653286215654
+        },
+        {
+          "id": "extreme_train-000281",
+          "original_mm": 0.2290120156656897,
+          "edge_mm": 0.2290120156656897,
+          "projection_only_mm": 0.22901201566571103,
+          "both_mm": 0.22901201566571103,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000285",
+          "original_mm": 0.010882742122562914,
+          "edge_mm": 0.010882742122562914,
+          "projection_only_mm": 0.0,
+          "both_mm": 0.0,
+          "displacement_mm": 0.01088274212256461
+        },
+        {
+          "id": "extreme_train-000297",
+          "original_mm": 0.2033460145162968,
+          "edge_mm": 0.2033460145162968,
+          "projection_only_mm": 0.20334601451629797,
+          "both_mm": 0.20334601451629797,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000298",
+          "original_mm": 0.062436698031218645,
+          "edge_mm": 0.062436698031218645,
+          "projection_only_mm": 0.04909887780266131,
+          "both_mm": 0.04909887780266131,
+          "displacement_mm": 0.03856995540003905
+        },
+        {
+          "id": "extreme_train-000300",
+          "original_mm": 0.04673367168242745,
+          "edge_mm": 0.04673367168242745,
+          "projection_only_mm": 0.013729670847839603,
+          "both_mm": 0.013729670847839603,
+          "displacement_mm": 0.0446713801816323
+        },
+        {
+          "id": "extreme_train-000305",
+          "original_mm": 0.08811657545943298,
+          "edge_mm": 0.08811657545943298,
+          "projection_only_mm": 0.08811657545944312,
+          "both_mm": 0.08811657545944312,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000306",
+          "original_mm": 0.11127128544407187,
+          "edge_mm": 0.11127128544407187,
+          "projection_only_mm": 0.11127128544407093,
+          "both_mm": 0.11127128544407093,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000307",
+          "original_mm": 0.14811276265415424,
+          "edge_mm": 0.14811276265415424,
+          "projection_only_mm": 0.1344824151597035,
+          "both_mm": 0.1344824151597035,
+          "displacement_mm": 0.06206343910762635
+        },
+        {
+          "id": "extreme_train-000308",
+          "original_mm": 0.30434402740924305,
+          "edge_mm": 0.30434402740924305,
+          "projection_only_mm": 0.30434402740924943,
+          "both_mm": 0.30434402740924943,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000310",
+          "original_mm": 0.28842045059846877,
+          "edge_mm": 0.28842045059846877,
+          "projection_only_mm": 0.2884204505984875,
+          "both_mm": 0.2884204505984875,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000311",
+          "original_mm": 0.04669308464518511,
+          "edge_mm": 0.04669308464518511,
+          "projection_only_mm": 0.04669308464516512,
+          "both_mm": 0.04669308464516512,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000313",
+          "original_mm": 0.12476923669899247,
+          "edge_mm": 0.12476923669899247,
+          "projection_only_mm": 0.032362189150050846,
+          "both_mm": 0.032362189150050846,
+          "displacement_mm": 0.12049917485139339
+        },
+        {
+          "id": "extreme_train-000316",
+          "original_mm": 0.32649349093957253,
+          "edge_mm": 0.32649349093957253,
+          "projection_only_mm": 0.3264934909395748,
+          "both_mm": 0.3264934909395748,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000319",
+          "original_mm": 0.10515333516351982,
+          "edge_mm": 0.10515333516351982,
+          "projection_only_mm": 0.10515333516351656,
+          "both_mm": 0.10515333516351656,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000326",
+          "original_mm": 0.014256670381790876,
+          "edge_mm": 0.014256670381790876,
+          "projection_only_mm": 0.014256670381791221,
+          "both_mm": 0.014256670381791221,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000331",
+          "original_mm": 0.21114987618094375,
+          "edge_mm": 0.21114987618094375,
+          "projection_only_mm": 0.21114987618096312,
+          "both_mm": 0.21114987618096312,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000334",
+          "original_mm": 0.29116126811395426,
+          "edge_mm": 0.29116126811395426,
+          "projection_only_mm": 0.29116126811393284,
+          "both_mm": 0.29116126811393284,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000335",
+          "original_mm": 0.052882525093745934,
+          "edge_mm": 0.052882525093745934,
+          "projection_only_mm": 0.05288252509375407,
+          "both_mm": 0.05288252509375407,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000342",
+          "original_mm": 0.2515969295176015,
+          "edge_mm": 0.2515969295176015,
+          "projection_only_mm": 0.25159692951761753,
+          "both_mm": 0.25159692951761753,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000343",
+          "original_mm": 0.09160098353758898,
+          "edge_mm": 0.09160098353758898,
+          "projection_only_mm": 0.09007204300565119,
+          "both_mm": 0.09007204300565119,
+          "displacement_mm": 0.016666350945618302
+        },
+        {
+          "id": "extreme_train-000346",
+          "original_mm": 0.016540577468127347,
+          "edge_mm": 0.016540577468127347,
+          "projection_only_mm": 0.013729670847839603,
+          "both_mm": 0.013729670847839603,
+          "displacement_mm": 0.009224252890599471
+        },
+        {
+          "id": "extreme_train-000347",
+          "original_mm": 0.3204090508747072,
+          "edge_mm": 0.3204090508747072,
+          "projection_only_mm": 0.32040905087469806,
+          "both_mm": 0.32040905087469806,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000349",
+          "original_mm": 0.20278293409218692,
+          "edge_mm": 0.20278293409218692,
+          "projection_only_mm": 0.20248200227018787,
+          "both_mm": 0.20248200227018787,
+          "displacement_mm": 0.011043419565162638
+        },
+        {
+          "id": "extreme_train-000353",
+          "original_mm": 0.04766655871087901,
+          "edge_mm": 0.04766655871087901,
+          "projection_only_mm": 0.04766655871086244,
+          "both_mm": 0.04766655871086244,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000355",
+          "original_mm": 0.16464682125190855,
+          "edge_mm": 0.16464682125190855,
+          "projection_only_mm": 0.16464682125192298,
+          "both_mm": 0.16464682125192298,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000362",
+          "original_mm": 0.13603323903221223,
+          "edge_mm": 0.13603323903221223,
+          "projection_only_mm": 0.00475002117672485,
+          "both_mm": 0.00475002117672485,
+          "displacement_mm": 0.13595028289933864
+        },
+        {
+          "id": "extreme_train-000368",
+          "original_mm": 0.04820368084053363,
+          "edge_mm": 0.04820368084053363,
+          "projection_only_mm": 0.03229924794875827,
+          "both_mm": 0.03229924794875827,
+          "displacement_mm": 0.03578202661283503
+        },
+        {
+          "id": "extreme_train-000370",
+          "original_mm": 0.3525674385325518,
+          "edge_mm": 0.3525674385325518,
+          "projection_only_mm": 0.35256743853255107,
+          "both_mm": 0.35256743853255107,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000372",
+          "original_mm": 0.1976960817410559,
+          "edge_mm": 0.1976960817410559,
+          "projection_only_mm": 0.19769608174103298,
+          "both_mm": 0.19769608174103298,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000373",
+          "original_mm": 0.222404558336629,
+          "edge_mm": 0.222404558336629,
+          "projection_only_mm": 0.22240455833662673,
+          "both_mm": 0.22240455833662673,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000374",
+          "original_mm": 0.048237717635679245,
+          "edge_mm": 0.048237717635679245,
+          "projection_only_mm": 0.048237717635679835,
+          "both_mm": 0.048237717635679835,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000381",
+          "original_mm": 0.22378428915404258,
+          "edge_mm": 0.22378428915404258,
+          "projection_only_mm": 0.2237842891540522,
+          "both_mm": 0.2237842891540522,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000382",
+          "original_mm": 0.06930732754243087,
+          "edge_mm": 0.06930732754243087,
+          "projection_only_mm": 0.0693073275424438,
+          "both_mm": 0.0693073275424438,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000383",
+          "original_mm": 0.2449908288906195,
+          "edge_mm": 0.2449908288906195,
+          "projection_only_mm": 0.24499082889059484,
+          "both_mm": 0.24499082889059484,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000384",
+          "original_mm": 0.022677350989040185,
+          "edge_mm": 0.022677350989040185,
+          "projection_only_mm": 0.022677350989036813,
+          "both_mm": 0.022677350989036813,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000388",
+          "original_mm": 0.31691625771463827,
+          "edge_mm": 0.31691625771463827,
+          "projection_only_mm": 0.31691625771466153,
+          "both_mm": 0.31691625771466153,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000390",
+          "original_mm": 0.2986033224655109,
+          "edge_mm": 0.2986033224655109,
+          "projection_only_mm": 0.2986033224655128,
+          "both_mm": 0.2986033224655128,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000395",
+          "original_mm": 0.2006584277018152,
+          "edge_mm": 0.2006584277018152,
+          "projection_only_mm": 0.20065842770182726,
+          "both_mm": 0.20065842770182726,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000397",
+          "original_mm": 0.07393093683734399,
+          "edge_mm": 0.07393093683734399,
+          "projection_only_mm": 0.07393093683733701,
+          "both_mm": 0.07393093683733701,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000405",
+          "original_mm": 0.13743680003558842,
+          "edge_mm": 0.13743680003558842,
+          "projection_only_mm": 0.1374368000356019,
+          "both_mm": 0.1374368000356019,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000408",
+          "original_mm": 0.05236443162939273,
+          "edge_mm": 0.05236443162939273,
+          "projection_only_mm": 0.03758296236500147,
+          "both_mm": 0.03758296236500147,
+          "displacement_mm": 0.036463058562641315
+        },
+        {
+          "id": "extreme_train-000410",
+          "original_mm": 0.23291721726542244,
+          "edge_mm": 0.23291721726542244,
+          "projection_only_mm": 0.23291721726543932,
+          "both_mm": 0.23291721726543932,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000413",
+          "original_mm": 0.15474363538042016,
+          "edge_mm": 0.15474363538042016,
+          "projection_only_mm": 0.15474363538043,
+          "both_mm": 0.15474363538043,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000415",
+          "original_mm": 0.04897273368491313,
+          "edge_mm": 0.04897273368491313,
+          "projection_only_mm": 0.04897273368491347,
+          "both_mm": 0.04897273368491347,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000416",
+          "original_mm": 0.022965192277402513,
+          "edge_mm": 0.022965192277402513,
+          "projection_only_mm": 0.02296519227740655,
+          "both_mm": 0.02296519227740655,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000419",
+          "original_mm": 0.1804070705538509,
+          "edge_mm": 0.1804070705538509,
+          "projection_only_mm": 0.18040707055385266,
+          "both_mm": 0.18040707055385266,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000420",
+          "original_mm": 0.10742524886614697,
+          "edge_mm": 0.10742524886614697,
+          "projection_only_mm": 0.10742524886614549,
+          "both_mm": 0.10742524886614549,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000422",
+          "original_mm": 0.20200653303608565,
+          "edge_mm": 0.20200653303608565,
+          "projection_only_mm": 0.2020065330360952,
+          "both_mm": 0.2020065330360952,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000423",
+          "original_mm": 0.13556312481590171,
+          "edge_mm": 0.13556312481590171,
+          "projection_only_mm": 0.13556312481589544,
+          "both_mm": 0.13556312481589544,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000426",
+          "original_mm": 0.24228004405811102,
+          "edge_mm": 0.24228004405811102,
+          "projection_only_mm": 0.24228004405810924,
+          "both_mm": 0.24228004405810924,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000427",
+          "original_mm": 0.07394078254859769,
+          "edge_mm": 0.07394078254859769,
+          "projection_only_mm": 0.07394078254859737,
+          "both_mm": 0.07394078254859737,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000430",
+          "original_mm": 0.1229424630896705,
+          "edge_mm": 0.1229424630896705,
+          "projection_only_mm": 0.12294246308967925,
+          "both_mm": 0.12294246308967925,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000440",
+          "original_mm": 0.13910638615233348,
+          "edge_mm": 0.13910638615233348,
+          "projection_only_mm": 0.1391063861523136,
+          "both_mm": 0.1391063861523136,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000441",
+          "original_mm": 0.14619449075351704,
+          "edge_mm": 0.14619449075351704,
+          "projection_only_mm": 0.14619449075352337,
+          "both_mm": 0.14619449075352337,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000445",
+          "original_mm": 0.27240248540105416,
+          "edge_mm": 0.27240248540105416,
+          "projection_only_mm": 0.27164801090612256,
+          "both_mm": 0.27164801090612256,
+          "displacement_mm": 0.020260114101861015
+        },
+        {
+          "id": "extreme_train-000454",
+          "original_mm": 0.257276979826816,
+          "edge_mm": 0.257276979826816,
+          "projection_only_mm": 0.2572769798268123,
+          "both_mm": 0.2572769798268123,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000460",
+          "original_mm": 0.2113806654660062,
+          "edge_mm": 0.2113806654660062,
+          "projection_only_mm": 0.21138066546602116,
+          "both_mm": 0.21138066546602116,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000464",
+          "original_mm": 0.32741436733197277,
+          "edge_mm": 0.32741436733197277,
+          "projection_only_mm": 0.32741436733199447,
+          "both_mm": 0.32741436733199447,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000467",
+          "original_mm": 0.20013677699294427,
+          "edge_mm": 0.20013677699294427,
+          "projection_only_mm": 0.2001367769929486,
+          "both_mm": 0.2001367769929486,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000468",
+          "original_mm": 0.30769066691772007,
+          "edge_mm": 0.30769066691772007,
+          "projection_only_mm": 0.30769066691772257,
+          "both_mm": 0.30769066691772257,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000470",
+          "original_mm": 0.2700206011314683,
+          "edge_mm": 0.2700206011314683,
+          "projection_only_mm": 0.27002060113149884,
+          "both_mm": 0.27002060113149884,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000471",
+          "original_mm": 0.03699195813861562,
+          "edge_mm": 0.03699195813861562,
+          "projection_only_mm": 0.036991958138631056,
+          "both_mm": 0.036991958138631056,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000476",
+          "original_mm": 0.15146956644543255,
+          "edge_mm": 0.15146956644543255,
+          "projection_only_mm": 0.14272989197294805,
+          "both_mm": 0.14272989197294805,
+          "displacement_mm": 0.050707075409217595
+        },
+        {
+          "id": "extreme_train-000477",
+          "original_mm": 0.029568024009195126,
+          "edge_mm": 0.029568024009195126,
+          "projection_only_mm": 0.0295680240092142,
+          "both_mm": 0.0295680240092142,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000481",
+          "original_mm": 0.17224862858389295,
+          "edge_mm": 0.17224862858389295,
+          "projection_only_mm": 0.1668293100512419,
+          "both_mm": 0.1668293100512419,
+          "displacement_mm": 0.04286690281390948
+        },
+        {
+          "id": "extreme_train-000482",
+          "original_mm": 0.28978524890418383,
+          "edge_mm": 0.28978524890418383,
+          "projection_only_mm": 0.28978524890418733,
+          "both_mm": 0.28978524890418733,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000484",
+          "original_mm": 0.218955475636553,
+          "edge_mm": 0.218955475636553,
+          "projection_only_mm": 0.21895547563656778,
+          "both_mm": 0.21895547563656778,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000486",
+          "original_mm": 0.015602526162934201,
+          "edge_mm": 0.015602526162934201,
+          "projection_only_mm": 0.015602526162950188,
+          "both_mm": 0.015602526162950188,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000489",
+          "original_mm": 0.28527457817332263,
+          "edge_mm": 0.28527457817332263,
+          "projection_only_mm": 0.28527457817335694,
+          "both_mm": 0.28527457817335694,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000494",
+          "original_mm": 0.015332497881445953,
+          "edge_mm": 0.015332497881445953,
+          "projection_only_mm": 0.015332497881451492,
+          "both_mm": 0.015332497881451492,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000498",
+          "original_mm": 0.1250632486589165,
+          "edge_mm": 0.1250632486589165,
+          "projection_only_mm": 0.12506324865891763,
+          "both_mm": 0.12506324865891763,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000501",
+          "original_mm": 0.09012881352234828,
+          "edge_mm": 0.09012881352234828,
+          "projection_only_mm": 0.09012881352232596,
+          "both_mm": 0.09012881352232596,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000502",
+          "original_mm": 0.024305298576338178,
+          "edge_mm": 0.024305298576338178,
+          "projection_only_mm": 0.02072001144853841,
+          "both_mm": 0.02072001144853841,
+          "displacement_mm": 0.01270545805777401
+        },
+        {
+          "id": "extreme_train-000503",
+          "original_mm": 6.353969793905755,
+          "edge_mm": 6.353969793905755,
+          "projection_only_mm": 0.013729670847839603,
+          "both_mm": 0.013729670847839603,
+          "displacement_mm": 6.353954960338109
+        },
+        {
+          "id": "extreme_train-000504",
+          "original_mm": 0.31945054586133864,
+          "edge_mm": 0.31945054586133864,
+          "projection_only_mm": 0.31844511765588557,
+          "both_mm": 0.31844511765588557,
+          "displacement_mm": 0.025325052660285507
+        },
+        {
+          "id": "extreme_train-000506",
+          "original_mm": 0.3185598532132993,
+          "edge_mm": 0.3185598532132993,
+          "projection_only_mm": 0.31855985321332575,
+          "both_mm": 0.31855985321332575,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000507",
+          "original_mm": 0.015602526162934201,
+          "edge_mm": 0.015602526162934201,
+          "projection_only_mm": 0.015602526162950188,
+          "both_mm": 0.015602526162950188,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000508",
+          "original_mm": 0.1662107789486762,
+          "edge_mm": 0.1662107789486762,
+          "projection_only_mm": 0.16621077894866731,
+          "both_mm": 0.16621077894866731,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000518",
+          "original_mm": 0.1963435921784669,
+          "edge_mm": 0.1963435921784669,
+          "projection_only_mm": 0.19242414190467905,
+          "both_mm": 0.19242414190467905,
+          "displacement_mm": 0.039035314803065324
+        },
+        {
+          "id": "extreme_train-000519",
+          "original_mm": 0.077838787499705,
+          "edge_mm": 0.077838787499705,
+          "projection_only_mm": 0.0778387874997004,
+          "both_mm": 0.0778387874997004,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000522",
+          "original_mm": 0.052801109642905596,
+          "edge_mm": 0.052801109642905596,
+          "projection_only_mm": 0.049169756523893826,
+          "both_mm": 0.049169756523893826,
+          "displacement_mm": 0.019242978535116695
+        },
+        {
+          "id": "extreme_train-000523",
+          "original_mm": 0.015602526162934201,
+          "edge_mm": 0.015602526162934201,
+          "projection_only_mm": 0.015602526162950188,
+          "both_mm": 0.015602526162950188,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000525",
+          "original_mm": 0.1856515478155288,
+          "edge_mm": 0.1856515478155288,
+          "projection_only_mm": 0.1856515478155054,
+          "both_mm": 0.1856515478155054,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000527",
+          "original_mm": 0.04876431347333364,
+          "edge_mm": 0.04876431347333364,
+          "projection_only_mm": 0.048764313473339954,
+          "both_mm": 0.048764313473339954,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000538",
+          "original_mm": 0.2699640037127096,
+          "edge_mm": 0.2699640037127096,
+          "projection_only_mm": 0.26996400371271534,
+          "both_mm": 0.26996400371271534,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000543",
+          "original_mm": 0.29836261799771413,
+          "edge_mm": 0.29836261799771413,
+          "projection_only_mm": 0.29836261799774166,
+          "both_mm": 0.29836261799774166,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000546",
+          "original_mm": 0.3244512458271988,
+          "edge_mm": 0.3244512458271988,
+          "projection_only_mm": 0.32445124582720597,
+          "both_mm": 0.32445124582720597,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000547",
+          "original_mm": 0.13347338161417568,
+          "edge_mm": 0.13347338161417568,
+          "projection_only_mm": 0.13347338161422206,
+          "both_mm": 0.13347338161422206,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000552",
+          "original_mm": 0.21536291852494302,
+          "edge_mm": 0.21536291852494302,
+          "projection_only_mm": 0.21536291852492848,
+          "both_mm": 0.21536291852492848,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000553",
+          "original_mm": 0.19732329608452223,
+          "edge_mm": 0.19732329608452223,
+          "projection_only_mm": 0.1933939272670826,
+          "both_mm": 0.1933939272670826,
+          "displacement_mm": 0.03918254807780408
+        },
+        {
+          "id": "extreme_train-000559",
+          "original_mm": 0.2977827871847002,
+          "edge_mm": 0.2977827871847002,
+          "projection_only_mm": 0.29778278718470946,
+          "both_mm": 0.29778278718470946,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000561",
+          "original_mm": 0.19801251249481433,
+          "edge_mm": 0.19801251249481433,
+          "projection_only_mm": 0.19801251249481783,
+          "both_mm": 0.19801251249481783,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000565",
+          "original_mm": 0.16898232807742927,
+          "edge_mm": 0.16898232807742927,
+          "projection_only_mm": 0.0,
+          "both_mm": 0.0,
+          "displacement_mm": 0.16898232807741925
+        },
+        {
+          "id": "extreme_train-000571",
+          "original_mm": 0.29618848884862387,
+          "edge_mm": 0.29618848884862387,
+          "projection_only_mm": 0.29618848884864646,
+          "both_mm": 0.29618848884864646,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000572",
+          "original_mm": 0.13778941699745176,
+          "edge_mm": 0.13778941699745176,
+          "projection_only_mm": 0.1377894169974481,
+          "both_mm": 0.1377894169974481,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000581",
+          "original_mm": 0.11329266343304589,
+          "edge_mm": 0.11329266343304589,
+          "projection_only_mm": 0.11329266343303207,
+          "both_mm": 0.11329266343303207,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000584",
+          "original_mm": 0.016062826570895746,
+          "edge_mm": 0.016062826570895746,
+          "projection_only_mm": 0.0,
+          "both_mm": 0.0,
+          "displacement_mm": 0.016062826570891475
+        },
+        {
+          "id": "extreme_train-000598",
+          "original_mm": 0.11420262835777019,
+          "edge_mm": 0.11420262835777019,
+          "projection_only_mm": 0.11420262835776197,
+          "both_mm": 0.11420262835776197,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000604",
+          "original_mm": 5.670334308956099,
+          "edge_mm": 5.670334308956099,
+          "projection_only_mm": 0.013729670847839603,
+          "both_mm": 0.013729670847839603,
+          "displacement_mm": 5.6703176869963015
+        },
+        {
+          "id": "extreme_train-000607",
+          "original_mm": 0.15789684927061037,
+          "edge_mm": 0.15789684927061037,
+          "projection_only_mm": 0.15789684927060607,
+          "both_mm": 0.15789684927060607,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000611",
+          "original_mm": 0.044926240166632506,
+          "edge_mm": 0.044926240166632506,
+          "projection_only_mm": 0.04492624016663578,
+          "both_mm": 0.04492624016663578,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000612",
+          "original_mm": 0.27825598992539013,
+          "edge_mm": 0.27825598992539013,
+          "projection_only_mm": 0.2782559899253686,
+          "both_mm": 0.2782559899253686,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000615",
+          "original_mm": 0.17264940045115226,
+          "edge_mm": 0.17264940045115226,
+          "projection_only_mm": 0.17264940045117336,
+          "both_mm": 0.17264940045117336,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000617",
+          "original_mm": 0.24370249192156998,
+          "edge_mm": 0.24370249192156998,
+          "projection_only_mm": 0.2276879771226925,
+          "both_mm": 0.2276879771226925,
+          "displacement_mm": 0.08688549730859196
+        },
+        {
+          "id": "extreme_train-000625",
+          "original_mm": 0.07510966967065161,
+          "edge_mm": 0.07510966967065161,
+          "projection_only_mm": 0.07510966967064486,
+          "both_mm": 0.07510966967064486,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000627",
+          "original_mm": 0.03381647219581854,
+          "edge_mm": 0.03381647219581854,
+          "projection_only_mm": 0.006760789113324783,
+          "both_mm": 0.006760789113324783,
+          "displacement_mm": 0.03313375201113855
+        },
+        {
+          "id": "extreme_train-000630",
+          "original_mm": 0.054463983741723995,
+          "edge_mm": 0.054463983741723995,
+          "projection_only_mm": 0.05446398374172436,
+          "both_mm": 0.05446398374172436,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000631",
+          "original_mm": 0.05455073781171011,
+          "edge_mm": 0.05455073781171011,
+          "projection_only_mm": 0.054550737811711984,
+          "both_mm": 0.054550737811711984,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000633",
+          "original_mm": 0.12143931832347918,
+          "edge_mm": 0.12143931832347918,
+          "projection_only_mm": 0.12143931832347059,
+          "both_mm": 0.12143931832347059,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000637",
+          "original_mm": 0.3134845891666263,
+          "edge_mm": 0.3134845891666263,
+          "projection_only_mm": 0.3134845891666397,
+          "both_mm": 0.3134845891666397,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000638",
+          "original_mm": 0.1862456999694241,
+          "edge_mm": 0.1862456999694241,
+          "projection_only_mm": 0.18624569996942217,
+          "both_mm": 0.18624569996942217,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000641",
+          "original_mm": 0.30679765855736113,
+          "edge_mm": 0.30679765855736113,
+          "projection_only_mm": 0.30679765855736013,
+          "both_mm": 0.30679765855736013,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000643",
+          "original_mm": 0.10727668650862979,
+          "edge_mm": 0.10727668650862979,
+          "projection_only_mm": 0.10727668650863577,
+          "both_mm": 0.10727668650863577,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000648",
+          "original_mm": 0.24209647096641265,
+          "edge_mm": 0.24209647096641265,
+          "projection_only_mm": 0.2420964709663949,
+          "both_mm": 0.2420964709663949,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000649",
+          "original_mm": 0.2947207387600719,
+          "edge_mm": 0.2947207387600719,
+          "projection_only_mm": 0.2947207387600814,
+          "both_mm": 0.2947207387600814,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000650",
+          "original_mm": 0.09468254403113462,
+          "edge_mm": 0.09468254403113462,
+          "projection_only_mm": 0.09468254403113358,
+          "both_mm": 0.09468254403113358,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000653",
+          "original_mm": 0.10189187701881498,
+          "edge_mm": 0.10189187701881498,
+          "projection_only_mm": 0.10189187701880553,
+          "both_mm": 0.10189187701880553,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000658",
+          "original_mm": 0.23373068693457752,
+          "edge_mm": 0.23373068693457752,
+          "projection_only_mm": 0.233730686934582,
+          "both_mm": 0.233730686934582,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000659",
+          "original_mm": 0.07501121438744353,
+          "edge_mm": 0.07501121438744353,
+          "projection_only_mm": 0.0750112143874391,
+          "both_mm": 0.0750112143874391,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000664",
+          "original_mm": 0.2092681332461389,
+          "edge_mm": 0.2092681332461389,
+          "projection_only_mm": 0.20926813324616,
+          "both_mm": 0.20926813324616,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000668",
+          "original_mm": 0.11792134814240837,
+          "edge_mm": 0.11792134814240837,
+          "projection_only_mm": 0.11792134814239634,
+          "both_mm": 0.11792134814239634,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000673",
+          "original_mm": 0.2774916211145273,
+          "edge_mm": 0.2774916211145273,
+          "projection_only_mm": 0.27540825924987633,
+          "both_mm": 0.27540825924987633,
+          "displacement_mm": 0.03393951274999196
+        },
+        {
+          "id": "extreme_train-000674",
+          "original_mm": 0.09200177845884676,
+          "edge_mm": 0.09200177845884676,
+          "projection_only_mm": 0.09200177845884634,
+          "both_mm": 0.09200177845884634,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000677",
+          "original_mm": 0.19227212197217997,
+          "edge_mm": 0.19227212197217997,
+          "projection_only_mm": 0.19227212197220425,
+          "both_mm": 0.19227212197220425,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000683",
+          "original_mm": 0.1284689464356856,
+          "edge_mm": 0.1284689464356856,
+          "projection_only_mm": 0.12846894643569873,
+          "both_mm": 0.12846894643569873,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000686",
+          "original_mm": 0.12143216460859022,
+          "edge_mm": 0.12143216460859022,
+          "projection_only_mm": 0.12143216460860348,
+          "both_mm": 0.12143216460860348,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000691",
+          "original_mm": 0.2764839869020374,
+          "edge_mm": 0.2764839869020374,
+          "projection_only_mm": 0.27648398690205295,
+          "both_mm": 0.27648398690205295,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000695",
+          "original_mm": 0.31570615390776974,
+          "edge_mm": 0.31570615390776974,
+          "projection_only_mm": 0.31570615390778695,
+          "both_mm": 0.31570615390778695,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000697",
+          "original_mm": 0.008616572723469135,
+          "edge_mm": 0.008616572723469135,
+          "projection_only_mm": 0.008616572723466491,
+          "both_mm": 0.008616572723466491,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000699",
+          "original_mm": 0.2355774113798747,
+          "edge_mm": 0.2355774113798747,
+          "projection_only_mm": 0.2355774113798906,
+          "both_mm": 0.2355774113798906,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000708",
+          "original_mm": 0.2990312891879257,
+          "edge_mm": 0.2990312891879257,
+          "projection_only_mm": 0.2990312891879172,
+          "both_mm": 0.2990312891879172,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000712",
+          "original_mm": 0.2073832251970749,
+          "edge_mm": 0.2073832251970749,
+          "projection_only_mm": 0.20738322519709626,
+          "both_mm": 0.20738322519709626,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000713",
+          "original_mm": 0.20362633503487088,
+          "edge_mm": 0.20362633503487088,
+          "projection_only_mm": 0.2036263350348841,
+          "both_mm": 0.2036263350348841,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000717",
+          "original_mm": 0.09073362121182184,
+          "edge_mm": 0.09073362121182184,
+          "projection_only_mm": 0.09073362121182563,
+          "both_mm": 0.09073362121182563,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000722",
+          "original_mm": 0.2090960092297865,
+          "edge_mm": 0.2090960092297865,
+          "projection_only_mm": 0.20909600922979807,
+          "both_mm": 0.20909600922979807,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000728",
+          "original_mm": 0.07734229974551222,
+          "edge_mm": 0.07734229974551222,
+          "projection_only_mm": 0.07734229974551914,
+          "both_mm": 0.07734229974551914,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000729",
+          "original_mm": 0.2813766660930657,
+          "edge_mm": 0.2813766660930657,
+          "projection_only_mm": 0.2813766660930688,
+          "both_mm": 0.2813766660930688,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000733",
+          "original_mm": 0.13029203450572444,
+          "edge_mm": 0.13029203450572444,
+          "projection_only_mm": 0.12851846967518177,
+          "both_mm": 0.12851846967518177,
+          "displacement_mm": 0.02142468688194621
+        },
+        {
+          "id": "extreme_train-000735",
+          "original_mm": 0.3159486590087285,
+          "edge_mm": 0.3159486590087285,
+          "projection_only_mm": 0.013729670847839603,
+          "both_mm": 0.013729670847839603,
+          "displacement_mm": 0.31565020397240906
+        },
+        {
+          "id": "extreme_train-000738",
+          "original_mm": 0.2201054796776807,
+          "edge_mm": 0.2201054796776807,
+          "projection_only_mm": 0.22010547967767535,
+          "both_mm": 0.22010547967767535,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000743",
+          "original_mm": 0.3321701831919065,
+          "edge_mm": 0.3321701831919065,
+          "projection_only_mm": 0.23758918970864795,
+          "both_mm": 0.23758918970864795,
+          "displacement_mm": 0.2321387678422826
+        },
+        {
+          "id": "extreme_train-000744",
+          "original_mm": 0.3083281361341004,
+          "edge_mm": 0.3083281361341004,
+          "projection_only_mm": 0.30832813613412025,
+          "both_mm": 0.30832813613412025,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000747",
+          "original_mm": 0.24871890039758082,
+          "edge_mm": 0.24871890039758082,
+          "projection_only_mm": 0.2487189003975913,
+          "both_mm": 0.2487189003975913,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000750",
+          "original_mm": 0.3092051710259552,
+          "edge_mm": 0.3092051710259552,
+          "projection_only_mm": 0.30920517102594747,
+          "both_mm": 0.30920517102594747,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000751",
+          "original_mm": 0.2073832251970749,
+          "edge_mm": 0.2073832251970749,
+          "projection_only_mm": 0.20738322519709626,
+          "both_mm": 0.20738322519709626,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000755",
+          "original_mm": 0.31046271187844016,
+          "edge_mm": 0.31046271187844016,
+          "projection_only_mm": 0.3104627118784327,
+          "both_mm": 0.3104627118784327,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000756",
+          "original_mm": 0.255205275052479,
+          "edge_mm": 0.255205275052479,
+          "projection_only_mm": 0.25520527505247437,
+          "both_mm": 0.25520527505247437,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000761",
+          "original_mm": 0.03684553816225813,
+          "edge_mm": 0.03684553816225813,
+          "projection_only_mm": 0.0222721561616724,
+          "both_mm": 0.0222721561616724,
+          "displacement_mm": 0.029352082419761838
+        },
+        {
+          "id": "extreme_train-000765",
+          "original_mm": 0.08273678942546264,
+          "edge_mm": 0.08273678942546264,
+          "projection_only_mm": 0.0827367894254779,
+          "both_mm": 0.0827367894254779,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000767",
+          "original_mm": 0.04512876075153258,
+          "edge_mm": 0.04512876075153258,
+          "projection_only_mm": 0.04512876075152766,
+          "both_mm": 0.04512876075152766,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000770",
+          "original_mm": 0.2971919670904983,
+          "edge_mm": 0.2971919670904983,
+          "projection_only_mm": 0.2971919670905062,
+          "both_mm": 0.2971919670905062,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000771",
+          "original_mm": 0.32207435852167554,
+          "edge_mm": 0.32207435852167554,
+          "projection_only_mm": 0.3220743585217074,
+          "both_mm": 0.3220743585217074,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000772",
+          "original_mm": 0.18547769530734143,
+          "edge_mm": 0.18547769530734143,
+          "projection_only_mm": 0.18547769530733701,
+          "both_mm": 0.18547769530733701,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000775",
+          "original_mm": 0.2073832251970749,
+          "edge_mm": 0.2073832251970749,
+          "projection_only_mm": 0.20738322519709626,
+          "both_mm": 0.20738322519709626,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000776",
+          "original_mm": 0.2277453710604392,
+          "edge_mm": 0.2277453710604392,
+          "projection_only_mm": 0.22774537106043388,
+          "both_mm": 0.22774537106043388,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000777",
+          "original_mm": 0.290732970833014,
+          "edge_mm": 0.290732970833014,
+          "projection_only_mm": 0.29073297083300276,
+          "both_mm": 0.29073297083300276,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000779",
+          "original_mm": 0.03251845535246715,
+          "edge_mm": 0.03251845535246715,
+          "projection_only_mm": 0.03251845535246482,
+          "both_mm": 0.03251845535246482,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000786",
+          "original_mm": 0.072429127815207,
+          "edge_mm": 0.072429127815207,
+          "projection_only_mm": 0.07242912781520475,
+          "both_mm": 0.07242912781520475,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000791",
+          "original_mm": 0.27689555694756846,
+          "edge_mm": 0.27689555694756846,
+          "projection_only_mm": 0.2768955569475645,
+          "both_mm": 0.2768955569475645,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000792",
+          "original_mm": 0.20721538497546607,
+          "edge_mm": 0.20721538497546607,
+          "projection_only_mm": 0.2072153849754754,
+          "both_mm": 0.2072153849754754,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000797",
+          "original_mm": 0.24936449457345486,
+          "edge_mm": 0.24936449457345486,
+          "projection_only_mm": 0.24936449457348075,
+          "both_mm": 0.24936449457348075,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000798",
+          "original_mm": 0.02722919154352766,
+          "edge_mm": 0.02722919154352766,
+          "projection_only_mm": 0.0,
+          "both_mm": 0.0,
+          "displacement_mm": 0.02722919154353188
+        },
+        {
+          "id": "extreme_train-000799",
+          "original_mm": 0.24572565184316794,
+          "edge_mm": 0.24572565184316794,
+          "projection_only_mm": 0.2457256518431916,
+          "both_mm": 0.2457256518431916,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000800",
+          "original_mm": 0.07235117974764105,
+          "edge_mm": 0.07235117974764105,
+          "projection_only_mm": 0.07235117974763546,
+          "both_mm": 0.07235117974763546,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000805",
+          "original_mm": 1.6897174203000704,
+          "edge_mm": 1.6897174203000704,
+          "projection_only_mm": 0.013729670847839603,
+          "both_mm": 0.013729670847839603,
+          "displacement_mm": 1.6896616396793602
+        },
+        {
+          "id": "extreme_train-000806",
+          "original_mm": 0.16865529105064697,
+          "edge_mm": 0.16865529105064697,
+          "projection_only_mm": 0.16863286043133918,
+          "both_mm": 0.16863286043133918,
+          "displacement_mm": 0.0027505603294453174
+        },
+        {
+          "id": "extreme_train-000807",
+          "original_mm": 0.1644010381582391,
+          "edge_mm": 0.1644010381582391,
+          "projection_only_mm": 0.1644010381582635,
+          "both_mm": 0.1644010381582635,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000808",
+          "original_mm": 0.2760185636301304,
+          "edge_mm": 0.2760185636301304,
+          "projection_only_mm": 0.27601856363011257,
+          "both_mm": 0.27601856363011257,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000809",
+          "original_mm": 0.04094885784455044,
+          "edge_mm": 0.04094885784455044,
+          "projection_only_mm": 0.0409488578445511,
+          "both_mm": 0.0409488578445511,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000816",
+          "original_mm": 2.3475678019983195,
+          "edge_mm": 2.3475678019983195,
+          "projection_only_mm": 0.11496078713213453,
+          "both_mm": 0.11496078713213453,
+          "displacement_mm": 2.3447512879623544
+        },
+        {
+          "id": "extreme_train-000817",
+          "original_mm": 0.05917250865564482,
+          "edge_mm": 0.05917250865564482,
+          "projection_only_mm": 0.0591725086556479,
+          "both_mm": 0.0591725086556479,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000821",
+          "original_mm": 0.01570283155960037,
+          "edge_mm": 0.01570283155960037,
+          "projection_only_mm": 0.015702831559613228,
+          "both_mm": 0.015702831559613228,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000822",
+          "original_mm": 0.21053885871977623,
+          "edge_mm": 0.21053885871977623,
+          "projection_only_mm": 0.21053885871978617,
+          "both_mm": 0.21053885871978617,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000823",
+          "original_mm": 0.015602526162934201,
+          "edge_mm": 0.015602526162934201,
+          "projection_only_mm": 0.015602526162950188,
+          "both_mm": 0.015602526162950188,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000824",
+          "original_mm": 0.056234043514409054,
+          "edge_mm": 0.056234043514409054,
+          "projection_only_mm": 0.056234043514406855,
+          "both_mm": 0.056234043514406855,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000825",
+          "original_mm": 0.17893758504750323,
+          "edge_mm": 0.17893758504750323,
+          "projection_only_mm": 0.17893758504751192,
+          "both_mm": 0.17893758504751192,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000829",
+          "original_mm": 0.11478737139937169,
+          "edge_mm": 0.11478737139937169,
+          "projection_only_mm": 0.11478737139937244,
+          "both_mm": 0.11478737139937244,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000830",
+          "original_mm": 0.005635272991464308,
+          "edge_mm": 0.005635272991464308,
+          "projection_only_mm": 0.0032135160655533124,
+          "both_mm": 0.0032135160655533124,
+          "displacement_mm": 0.0046292133440567484
+        },
+        {
+          "id": "extreme_train-000836",
+          "original_mm": 0.024117721418732495,
+          "edge_mm": 0.024117721418732495,
+          "projection_only_mm": 0.024117721418728835,
+          "both_mm": 0.024117721418728835,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000837",
+          "original_mm": 0.21512811921097325,
+          "edge_mm": 0.21512811921097325,
+          "projection_only_mm": 0.21512811921099173,
+          "both_mm": 0.21512811921099173,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000841",
+          "original_mm": 0.3008026843537713,
+          "edge_mm": 0.3008026843537713,
+          "projection_only_mm": 0.30080268435377405,
+          "both_mm": 0.30080268435377405,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000842",
+          "original_mm": 0.1987588825616134,
+          "edge_mm": 0.1987588825616134,
+          "projection_only_mm": 0.19875422955772937,
+          "both_mm": 0.19875422955772937,
+          "displacement_mm": 0.0013600110506245544
+        },
+        {
+          "id": "extreme_train-000843",
+          "original_mm": 0.06699287840595883,
+          "edge_mm": 0.06699287840595883,
+          "projection_only_mm": 0.06699287840595079,
+          "both_mm": 0.06699287840595079,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000844",
+          "original_mm": 0.2227035905535,
+          "edge_mm": 0.2227035905535,
+          "projection_only_mm": 0.2227035905535066,
+          "both_mm": 0.2227035905535066,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000845",
+          "original_mm": 0.2960322424062913,
+          "edge_mm": 0.2960322424062913,
+          "projection_only_mm": 0.2960322424062922,
+          "both_mm": 0.2960322424062922,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000846",
+          "original_mm": 0.21243543249065389,
+          "edge_mm": 0.21243543249065389,
+          "projection_only_mm": 0.21243543249066274,
+          "both_mm": 0.21243543249066274,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000849",
+          "original_mm": 0.037376572498681794,
+          "edge_mm": 0.037376572498681794,
+          "projection_only_mm": 0.037376572498689385,
+          "both_mm": 0.037376572498689385,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000850",
+          "original_mm": 0.015602526162934201,
+          "edge_mm": 0.015602526162934201,
+          "projection_only_mm": 0.015602526162950188,
+          "both_mm": 0.015602526162950188,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000851",
+          "original_mm": 0.3153131131335687,
+          "edge_mm": 0.3153131131335687,
+          "projection_only_mm": 0.3153131131335916,
+          "both_mm": 0.3153131131335916,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000854",
+          "original_mm": 0.17585242157895856,
+          "edge_mm": 0.17585242157895856,
+          "projection_only_mm": 0.17585242157896958,
+          "both_mm": 0.17585242157896958,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000861",
+          "original_mm": 0.015602526162934201,
+          "edge_mm": 0.015602526162934201,
+          "projection_only_mm": 0.015602526162950188,
+          "both_mm": 0.015602526162950188,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000862",
+          "original_mm": 0.3154958901853223,
+          "edge_mm": 0.3154958901853223,
+          "projection_only_mm": 0.3154958901853143,
+          "both_mm": 0.3154958901853143,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000863",
+          "original_mm": 0.017462587387541757,
+          "edge_mm": 0.017462587387541757,
+          "projection_only_mm": 0.013729670847839603,
+          "both_mm": 0.013729670847839603,
+          "displacement_mm": 0.010790648575412232
+        },
+        {
+          "id": "extreme_train-000864",
+          "original_mm": 0.25725787483115803,
+          "edge_mm": 0.25725787483115803,
+          "projection_only_mm": 0.2572578748311753,
+          "both_mm": 0.2572578748311753,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000865",
+          "original_mm": 0.016118130489712765,
+          "edge_mm": 0.016118130489712765,
+          "projection_only_mm": 0.016118130489723503,
+          "both_mm": 0.016118130489723503,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000867",
+          "original_mm": 0.26849782451289683,
+          "edge_mm": 0.26849782451289683,
+          "projection_only_mm": 0.2684978245129036,
+          "both_mm": 0.2684978245129036,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000874",
+          "original_mm": 0.2866801669441725,
+          "edge_mm": 0.2866801669441725,
+          "projection_only_mm": 0.28668016694418524,
+          "both_mm": 0.28668016694418524,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000878",
+          "original_mm": 0.2525845827388961,
+          "edge_mm": 0.2525845827388961,
+          "projection_only_mm": 0.2525845827389114,
+          "both_mm": 0.2525845827389114,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000880",
+          "original_mm": 0.2553452379010017,
+          "edge_mm": 0.2553452379010017,
+          "projection_only_mm": 0.25534523790102437,
+          "both_mm": 0.25534523790102437,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000882",
+          "original_mm": 0.0631683764362235,
+          "edge_mm": 0.0631683764362235,
+          "projection_only_mm": 0.06316837643620847,
+          "both_mm": 0.06316837643620847,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000891",
+          "original_mm": 0.12737573898701277,
+          "edge_mm": 0.12737573898701277,
+          "projection_only_mm": 0.1273757389869874,
+          "both_mm": 0.1273757389869874,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000899",
+          "original_mm": 0.2709725417780131,
+          "edge_mm": 0.2709725417780131,
+          "projection_only_mm": 0.2709725417780011,
+          "both_mm": 0.2709725417780011,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000907",
+          "original_mm": 0.20894136748617922,
+          "edge_mm": 0.20894136748617922,
+          "projection_only_mm": 0.20894136748618058,
+          "both_mm": 0.20894136748618058,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000908",
+          "original_mm": 0.22819201805124756,
+          "edge_mm": 0.22819201805124756,
+          "projection_only_mm": 0.228192018051262,
+          "both_mm": 0.228192018051262,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000911",
+          "original_mm": 0.2286931262020449,
+          "edge_mm": 0.2286931262020449,
+          "projection_only_mm": 0.22869312620201837,
+          "both_mm": 0.22869312620201837,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000913",
+          "original_mm": 0.01330818207594057,
+          "edge_mm": 0.01330818207594057,
+          "projection_only_mm": 0.0046123788528529275,
+          "both_mm": 0.0046123788528529275,
+          "displacement_mm": 0.012483335751489744
+        },
+        {
+          "id": "extreme_train-000916",
+          "original_mm": 0.2325677189088616,
+          "edge_mm": 0.2325677189088616,
+          "projection_only_mm": 0.2325677189088758,
+          "both_mm": 0.2325677189088758,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000922",
+          "original_mm": 0.024978816303254422,
+          "edge_mm": 0.024978816303254422,
+          "projection_only_mm": 0.024978816303253427,
+          "both_mm": 0.024978816303253427,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000923",
+          "original_mm": 0.30562960254011773,
+          "edge_mm": 0.30562960254011773,
+          "projection_only_mm": 0.3056296025401307,
+          "both_mm": 0.3056296025401307,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000933",
+          "original_mm": 0.1640881124521462,
+          "edge_mm": 0.1640881124521462,
+          "projection_only_mm": 0.16408811245214008,
+          "both_mm": 0.16408811245214008,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000937",
+          "original_mm": 0.015602526162934201,
+          "edge_mm": 0.015602526162934201,
+          "projection_only_mm": 0.015602526162950188,
+          "both_mm": 0.015602526162950188,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000943",
+          "original_mm": 0.20608357360982665,
+          "edge_mm": 0.20608357360982665,
+          "projection_only_mm": 0.18767875965614023,
+          "both_mm": 0.18767875965614023,
+          "displacement_mm": 0.08513003280705145
+        },
+        {
+          "id": "extreme_train-000950",
+          "original_mm": 0.21652611535854602,
+          "edge_mm": 0.21652611535854602,
+          "projection_only_mm": 0.2165261153585609,
+          "both_mm": 0.2165261153585609,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000953",
+          "original_mm": 0.3231703879521398,
+          "edge_mm": 0.3231703879521398,
+          "projection_only_mm": 0.3231703879521433,
+          "both_mm": 0.3231703879521433,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000955",
+          "original_mm": 0.2902573619189304,
+          "edge_mm": 0.2902573619189304,
+          "projection_only_mm": 0.290257361918955,
+          "both_mm": 0.290257361918955,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000957",
+          "original_mm": 0.2165473568472937,
+          "edge_mm": 0.2165473568472937,
+          "projection_only_mm": 0.21654735684727905,
+          "both_mm": 0.21654735684727905,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000960",
+          "original_mm": 0.2375352992087404,
+          "edge_mm": 0.2375352992087404,
+          "projection_only_mm": 0.23753529920877134,
+          "both_mm": 0.23753529920877134,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000962",
+          "original_mm": 1.8639343029185065,
+          "edge_mm": 1.8639343029185065,
+          "projection_only_mm": 0.21260462465230723,
+          "both_mm": 0.21260462465230723,
+          "displacement_mm": 1.8517695210724106
+        },
+        {
+          "id": "extreme_train-000965",
+          "original_mm": 0.31972052600449685,
+          "edge_mm": 0.31972052600449685,
+          "projection_only_mm": 0.3197205260044935,
+          "both_mm": 0.3197205260044935,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000968",
+          "original_mm": 0.16523755404700388,
+          "edge_mm": 0.16523755404700388,
+          "projection_only_mm": 0.16523755404701104,
+          "both_mm": 0.16523755404701104,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000969",
+          "original_mm": 0.22827057184403965,
+          "edge_mm": 0.22827057184403965,
+          "projection_only_mm": 0.22827057184405136,
+          "both_mm": 0.22827057184405136,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000977",
+          "original_mm": 0.029621493247791217,
+          "edge_mm": 0.029621493247791217,
+          "projection_only_mm": 0.009375079411858,
+          "both_mm": 0.009375079411858,
+          "displacement_mm": 0.028098767735448837
+        },
+        {
+          "id": "extreme_train-000979",
+          "original_mm": 0.32829972683447006,
+          "edge_mm": 0.32829972683447006,
+          "projection_only_mm": 0.32829972683448877,
+          "both_mm": 0.32829972683448877,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000980",
+          "original_mm": 0.2012627332617987,
+          "edge_mm": 0.2012627332617987,
+          "projection_only_mm": 0.20126273326177616,
+          "both_mm": 0.20126273326177616,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000982",
+          "original_mm": 0.27825598992539013,
+          "edge_mm": 0.27825598992539013,
+          "projection_only_mm": 0.2782559899253686,
+          "both_mm": 0.2782559899253686,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000983",
+          "original_mm": 0.14983675204271274,
+          "edge_mm": 0.14983675204271274,
+          "projection_only_mm": 0.14983675204271654,
+          "both_mm": 0.14983675204271654,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000984",
+          "original_mm": 0.015602526162934201,
+          "edge_mm": 0.015602526162934201,
+          "projection_only_mm": 0.015602526162950188,
+          "both_mm": 0.015602526162950188,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000985",
+          "original_mm": 0.3084007787348705,
+          "edge_mm": 0.3084007787348705,
+          "projection_only_mm": 0.30840077873488203,
+          "both_mm": 0.30840077873488203,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000986",
+          "original_mm": 0.23518722544947107,
+          "edge_mm": 0.23518722544947107,
+          "projection_only_mm": 0.2351872254494862,
+          "both_mm": 0.2351872254494862,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000987",
+          "original_mm": 0.3472546447094386,
+          "edge_mm": 0.3472546447094386,
+          "projection_only_mm": 0.3472546447094328,
+          "both_mm": 0.3472546447094328,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000994",
+          "original_mm": 0.07918655175964799,
+          "edge_mm": 0.07918655175964799,
+          "projection_only_mm": 0.07918655175963518,
+          "both_mm": 0.07918655175963518,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-000996",
+          "original_mm": 0.28235520880894743,
+          "edge_mm": 0.28235520880894743,
+          "projection_only_mm": 0.27540825924987633,
+          "both_mm": 0.27540825924987633,
+          "displacement_mm": 0.062247527488901166
+        },
+        {
+          "id": "extreme_train-000998",
+          "original_mm": 0.06086527202373131,
+          "edge_mm": 0.06086527202373131,
+          "projection_only_mm": 0.060865272023735255,
+          "both_mm": 0.060865272023735255,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001000",
+          "original_mm": 0.24863253192000953,
+          "edge_mm": 0.24863253192000953,
+          "projection_only_mm": 0.24863253191998483,
+          "both_mm": 0.24863253191998483,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001001",
+          "original_mm": 0.20805071774204698,
+          "edge_mm": 0.20805071774204698,
+          "projection_only_mm": 0.20805071774204884,
+          "both_mm": 0.20805071774204884,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001006",
+          "original_mm": 0.14882664381494196,
+          "edge_mm": 0.14882664381494196,
+          "projection_only_mm": 0.14882664381494942,
+          "both_mm": 0.14882664381494942,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001010",
+          "original_mm": 0.17334825854695676,
+          "edge_mm": 0.17334825854695676,
+          "projection_only_mm": 0.15451842055980158,
+          "both_mm": 0.15451842055980158,
+          "displacement_mm": 0.07857274622261046
+        },
+        {
+          "id": "extreme_train-001013",
+          "original_mm": 0.2674928004481155,
+          "edge_mm": 0.2674928004481155,
+          "projection_only_mm": 0.2674928004481382,
+          "both_mm": 0.2674928004481382,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001015",
+          "original_mm": 0.01757724873635575,
+          "edge_mm": 0.01757724873635575,
+          "projection_only_mm": 0.01757724873636636,
+          "both_mm": 0.01757724873636636,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001017",
+          "original_mm": 0.180861927800888,
+          "edge_mm": 0.180861927800888,
+          "projection_only_mm": 0.18086192780090032,
+          "both_mm": 0.18086192780090032,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001020",
+          "original_mm": 0.05064108731427476,
+          "edge_mm": 0.05064108731427476,
+          "projection_only_mm": 0.05064108731429031,
+          "both_mm": 0.05064108731429031,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001021",
+          "original_mm": 0.034123255512804936,
+          "edge_mm": 0.034123255512804936,
+          "projection_only_mm": 0.034123255512807336,
+          "both_mm": 0.034123255512807336,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001025",
+          "original_mm": 0.3313279661821861,
+          "edge_mm": 0.3313279661821861,
+          "projection_only_mm": 0.33132796618218424,
+          "both_mm": 0.33132796618218424,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001028",
+          "original_mm": 0.09936652359422474,
+          "edge_mm": 0.09936652359422474,
+          "projection_only_mm": 0.08002575500454245,
+          "both_mm": 0.08002575500454245,
+          "displacement_mm": 0.0589031794316075
+        },
+        {
+          "id": "extreme_train-001029",
+          "original_mm": 0.10016869564636183,
+          "edge_mm": 0.10016869564636183,
+          "projection_only_mm": 0.1001686956463868,
+          "both_mm": 0.1001686956463868,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001031",
+          "original_mm": 0.20946408545888456,
+          "edge_mm": 0.20946408545888456,
+          "projection_only_mm": 0.20946408545888123,
+          "both_mm": 0.20946408545888123,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001032",
+          "original_mm": 0.04341624677454829,
+          "edge_mm": 0.04341624677454829,
+          "projection_only_mm": 0.04340174351516457,
+          "both_mm": 0.04340174351516457,
+          "displacement_mm": 0.0011221157834029327
+        },
+        {
+          "id": "extreme_train-001036",
+          "original_mm": 0.09574257986757957,
+          "edge_mm": 0.09574257986757957,
+          "projection_only_mm": 0.09574257986757397,
+          "both_mm": 0.09574257986757397,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001037",
+          "original_mm": 0.18200959762148552,
+          "edge_mm": 0.18200959762148552,
+          "projection_only_mm": 0.18200959762145694,
+          "both_mm": 0.18200959762145694,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001043",
+          "original_mm": 0.11497871450044626,
+          "edge_mm": 0.11497871450044626,
+          "projection_only_mm": 0.11497871450047113,
+          "both_mm": 0.11497871450047113,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001046",
+          "original_mm": 0.16087967179383908,
+          "edge_mm": 0.16087967179383908,
+          "projection_only_mm": 0.16087967179383614,
+          "both_mm": 0.16087967179383614,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001048",
+          "original_mm": 0.20956020646710705,
+          "edge_mm": 0.20956020646710705,
+          "projection_only_mm": 0.20956020646712276,
+          "both_mm": 0.20956020646712276,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001051",
+          "original_mm": 0.11528846943598256,
+          "edge_mm": 0.11528846943598256,
+          "projection_only_mm": 0.11528846943598392,
+          "both_mm": 0.11528846943598392,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001053",
+          "original_mm": 0.041265336233877355,
+          "edge_mm": 0.041265336233877355,
+          "projection_only_mm": 0.04126533623387678,
+          "both_mm": 0.04126533623387678,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001056",
+          "original_mm": 0.14054621357147573,
+          "edge_mm": 0.14054621357147573,
+          "projection_only_mm": 0.14054621357148891,
+          "both_mm": 0.14054621357148891,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001063",
+          "original_mm": 0.20349476103771413,
+          "edge_mm": 0.20349476103771413,
+          "projection_only_mm": 0.20349476103774092,
+          "both_mm": 0.20349476103774092,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001067",
+          "original_mm": 0.22006342521682548,
+          "edge_mm": 0.22006342521682548,
+          "projection_only_mm": 0.2200634252168387,
+          "both_mm": 0.2200634252168387,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001068",
+          "original_mm": 0.34673966920900157,
+          "edge_mm": 0.34673966920900157,
+          "projection_only_mm": 0.34673966920901494,
+          "both_mm": 0.34673966920901494,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001070",
+          "original_mm": 0.2242425965069049,
+          "edge_mm": 0.2242425965069049,
+          "projection_only_mm": 0.22424259650692505,
+          "both_mm": 0.22424259650692505,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001071",
+          "original_mm": 0.06484376116978675,
+          "edge_mm": 0.06484376116978675,
+          "projection_only_mm": 0.064843761169789,
+          "both_mm": 0.064843761169789,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001074",
+          "original_mm": 0.22687909535041587,
+          "edge_mm": 0.22687909535041587,
+          "projection_only_mm": 0.22687909535043088,
+          "both_mm": 0.22687909535043088,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001075",
+          "original_mm": 0.06712530726296316,
+          "edge_mm": 0.06712530726296316,
+          "projection_only_mm": 0.06712530726296911,
+          "both_mm": 0.06712530726296911,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001076",
+          "original_mm": 0.13258612701554107,
+          "edge_mm": 0.13258612701554107,
+          "projection_only_mm": 0.13258612701556172,
+          "both_mm": 0.13258612701556172,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001079",
+          "original_mm": 0.2974441012655345,
+          "edge_mm": 0.2974441012655345,
+          "projection_only_mm": 0.29744410126553655,
+          "both_mm": 0.29744410126553655,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001081",
+          "original_mm": 0.19646555890394182,
+          "edge_mm": 0.19646555890394182,
+          "projection_only_mm": 0.19646555890394057,
+          "both_mm": 0.19646555890394057,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001086",
+          "original_mm": 0.284517628714738,
+          "edge_mm": 0.284517628714738,
+          "projection_only_mm": 0.28451762871475544,
+          "both_mm": 0.28451762871475544,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001091",
+          "original_mm": 0.005138500859400527,
+          "edge_mm": 0.005138500859400527,
+          "projection_only_mm": 0.0,
+          "both_mm": 0.0,
+          "displacement_mm": 0.005138500859388887
+        },
+        {
+          "id": "extreme_train-001092",
+          "original_mm": 0.1046917298805327,
+          "edge_mm": 0.1046917298805327,
+          "projection_only_mm": 0.10469172988052229,
+          "both_mm": 0.10469172988052229,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001093",
+          "original_mm": 0.1185859127967652,
+          "edge_mm": 0.1185859127967652,
+          "projection_only_mm": 0.11858591279678418,
+          "both_mm": 0.11858591279678418,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001095",
+          "original_mm": 0.35957683332931584,
+          "edge_mm": 0.35957683332931584,
+          "projection_only_mm": 0.3595768333293393,
+          "both_mm": 0.3595768333293393,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001098",
+          "original_mm": 0.27302781113233227,
+          "edge_mm": 0.27302781113233227,
+          "projection_only_mm": 0.2730278111323375,
+          "both_mm": 0.2730278111323375,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001102",
+          "original_mm": 0.24342852032550732,
+          "edge_mm": 0.24342852032550732,
+          "projection_only_mm": 0.2434285203255105,
+          "both_mm": 0.2434285203255105,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001105",
+          "original_mm": 0.3172795698874865,
+          "edge_mm": 0.3172795698874865,
+          "projection_only_mm": 0.31727956988748707,
+          "both_mm": 0.31727956988748707,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001110",
+          "original_mm": 0.29090817797731117,
+          "edge_mm": 0.29090817797731117,
+          "projection_only_mm": 0.2909081779773146,
+          "both_mm": 0.2909081779773146,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001113",
+          "original_mm": 0.27825598992539013,
+          "edge_mm": 0.27825598992539013,
+          "projection_only_mm": 0.2782559899253686,
+          "both_mm": 0.2782559899253686,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001115",
+          "original_mm": 0.17600233116508823,
+          "edge_mm": 0.17600233116508823,
+          "projection_only_mm": 0.16852874102657456,
+          "both_mm": 0.16852874102657456,
+          "displacement_mm": 0.05074331506264851
+        },
+        {
+          "id": "extreme_train-001124",
+          "original_mm": 0.05657562357347427,
+          "edge_mm": 0.05657562357347427,
+          "projection_only_mm": 0.05657562357347397,
+          "both_mm": 0.05657562357347397,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001125",
+          "original_mm": 0.10897238189500102,
+          "edge_mm": 0.10897238189500102,
+          "projection_only_mm": 0.10897238189499743,
+          "both_mm": 0.10897238189499743,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001126",
+          "original_mm": 0.0749846101588966,
+          "edge_mm": 0.0749846101588966,
+          "projection_only_mm": 0.07498461015889607,
+          "both_mm": 0.07498461015889607,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001127",
+          "original_mm": 0.020698591065707282,
+          "edge_mm": 0.020698591065707282,
+          "projection_only_mm": 0.020356078528405153,
+          "both_mm": 0.020356078528405153,
+          "displacement_mm": 0.0037498985387129924
+        },
+        {
+          "id": "extreme_train-001129",
+          "original_mm": 0.32468960129258095,
+          "edge_mm": 0.32468960129258095,
+          "projection_only_mm": 0.3246896012925957,
+          "both_mm": 0.3246896012925957,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001135",
+          "original_mm": 0.28999400604584447,
+          "edge_mm": 0.28999400604584447,
+          "projection_only_mm": 0.2899940060458651,
+          "both_mm": 0.2899940060458651,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001136",
+          "original_mm": 0.029643843200596317,
+          "edge_mm": 0.029643843200596317,
+          "projection_only_mm": 0.02964384320059713,
+          "both_mm": 0.02964384320059713,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001137",
+          "original_mm": 0.315727759755777,
+          "edge_mm": 0.315727759755777,
+          "projection_only_mm": 0.31572775975576634,
+          "both_mm": 0.31572775975576634,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001140",
+          "original_mm": 0.31182989112965287,
+          "edge_mm": 0.31182989112965287,
+          "projection_only_mm": 0.31182989112966686,
+          "both_mm": 0.31182989112966686,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001141",
+          "original_mm": 0.27483138484014297,
+          "edge_mm": 0.27483138484014297,
+          "projection_only_mm": 0.27483138484015146,
+          "both_mm": 0.27483138484015146,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001142",
+          "original_mm": 0.136017248296602,
+          "edge_mm": 0.136017248296602,
+          "projection_only_mm": 0.13601724829661707,
+          "both_mm": 0.13601724829661707,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001143",
+          "original_mm": 0.2122712551516268,
+          "edge_mm": 0.2122712551516268,
+          "projection_only_mm": 0.21227125515164808,
+          "both_mm": 0.21227125515164808,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001144",
+          "original_mm": 0.23125912552797925,
+          "edge_mm": 0.23125912552797925,
+          "projection_only_mm": 0.23125912552800165,
+          "both_mm": 0.23125912552800165,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001146",
+          "original_mm": 0.041537396949380884,
+          "edge_mm": 0.041537396949380884,
+          "projection_only_mm": 0.04153739694938102,
+          "both_mm": 0.04153739694938102,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001147",
+          "original_mm": 0.1228916138508173,
+          "edge_mm": 0.1228916138508173,
+          "projection_only_mm": 0.12099349141367344,
+          "both_mm": 0.12099349141367344,
+          "displacement_mm": 0.0215156638380537
+        },
+        {
+          "id": "extreme_train-001149",
+          "original_mm": 0.029325317336910718,
+          "edge_mm": 0.029325317336910718,
+          "projection_only_mm": 0.029325317336915666,
+          "both_mm": 0.029325317336915666,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001150",
+          "original_mm": 0.05898898834863593,
+          "edge_mm": 0.05898898834863593,
+          "projection_only_mm": 0.058988988348626877,
+          "both_mm": 0.058988988348626877,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extreme_train-001151",
+          "original_mm": 0.19795594500652353,
+          "edge_mm": 0.19795594500652353,
+          "projection_only_mm": 0.19795594500654293,
+          "both_mm": 0.19795594500654293,
+          "displacement_mm": 0.0
+        }
+      ]
+    },
+    "dev": {
+      "summary": {
+        "n": 96,
+        "detected": 96,
+        "hash_check": 96,
+        "changes": 3,
+        "large_changes": 1,
+        "degraded": 0,
+        "original_mm": {
+          "median": 0.08342442026932204,
+          "p95": 0.2789921182857246,
+          "maximum": 15.00374145873756,
+          "above1": 1
+        },
+        "edge_mm": {
+          "median": 0.08342442026932204,
+          "p95": 0.2789921182857246,
+          "maximum": 0.31528258966803424,
+          "above1": 0
+        },
+        "projection_only_mm": {
+          "median": 0.0834244202693217,
+          "p95": 0.2782559899253686,
+          "maximum": 15.003741458737565,
+          "above1": 1
+        },
+        "both_mm": {
+          "median": 0.0834244202693217,
+          "p95": 0.2782559899253686,
+          "maximum": 0.3152825896680476,
+          "above1": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "dev_anywhere-861000",
+          "original_mm": 0.018011119218243443,
+          "edge_mm": 0.018011119218243443,
+          "projection_only_mm": 0.018011119218253893,
+          "both_mm": 0.018011119218253893,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861000",
+          "original_mm": 0.058044924044480584,
+          "edge_mm": 0.058044924044480584,
+          "projection_only_mm": 0.05804492404446171,
+          "both_mm": 0.05804492404446171,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000000",
+          "original_mm": 0.10070740038618795,
+          "edge_mm": 0.10070740038618795,
+          "projection_only_mm": 0.10070740038619022,
+          "both_mm": 0.10070740038619022,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-edge-dev-000000",
+          "original_mm": 0.2073832251970749,
+          "edge_mm": 0.2073832251970749,
+          "projection_only_mm": 0.20738322519709626,
+          "both_mm": 0.20738322519709626,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000000",
+          "original_mm": 0.03994722534330927,
+          "edge_mm": 0.03994722534330927,
+          "projection_only_mm": 0.039947225343305144,
+          "both_mm": 0.039947225343305144,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861000",
+          "original_mm": 0.05102574443521428,
+          "edge_mm": 0.05102574443521428,
+          "projection_only_mm": 0.05102574443521404,
+          "both_mm": 0.05102574443521404,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_anywhere-861001",
+          "original_mm": 0.09888668921560258,
+          "edge_mm": 0.09888668921560258,
+          "projection_only_mm": 0.09888668921561147,
+          "both_mm": 0.09888668921561147,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861001",
+          "original_mm": 0.07122985127859859,
+          "edge_mm": 0.07122985127859859,
+          "projection_only_mm": 0.07122985127861872,
+          "both_mm": 0.07122985127861872,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000001",
+          "original_mm": 0.0734857983922938,
+          "edge_mm": 0.0734857983922938,
+          "projection_only_mm": 0.07348579839230698,
+          "both_mm": 0.07348579839230698,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-edge-dev-000001",
+          "original_mm": 0.015602526162934201,
+          "edge_mm": 0.015602526162934201,
+          "projection_only_mm": 0.015602526162950188,
+          "both_mm": 0.015602526162950188,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000001",
+          "original_mm": 0.12344872231365116,
+          "edge_mm": 0.12344872231365116,
+          "projection_only_mm": 0.12344872231364945,
+          "both_mm": 0.12344872231364945,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861001",
+          "original_mm": 0.05847198592032886,
+          "edge_mm": 0.05847198592032886,
+          "projection_only_mm": 0.058471985920321164,
+          "both_mm": 0.058471985920321164,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_anywhere-861002",
+          "original_mm": 0.08962847041889793,
+          "edge_mm": 0.08962847041889793,
+          "projection_only_mm": 0.08962847041891535,
+          "both_mm": 0.08962847041891535,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861002",
+          "original_mm": 0.058610611518354554,
+          "edge_mm": 0.058610611518354554,
+          "projection_only_mm": 0.05861061151836578,
+          "both_mm": 0.05861061151836578,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000002",
+          "original_mm": 0.10428080840207261,
+          "edge_mm": 0.10428080840207261,
+          "projection_only_mm": 0.10428080840209521,
+          "both_mm": 0.10428080840209521,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-edge-dev-000002",
+          "original_mm": 0.31528258966803424,
+          "edge_mm": 0.31528258966803424,
+          "projection_only_mm": 0.3152825896680476,
+          "both_mm": 0.3152825896680476,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000002",
+          "original_mm": 0.05584330984056039,
+          "edge_mm": 0.05584330984056039,
+          "projection_only_mm": 0.055843309840566804,
+          "both_mm": 0.055843309840566804,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861002",
+          "original_mm": 0.057267983352418804,
+          "edge_mm": 0.057267983352418804,
+          "projection_only_mm": 0.057267983352438045,
+          "both_mm": 0.057267983352438045,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_anywhere-861003",
+          "original_mm": 0.06827589994077223,
+          "edge_mm": 0.06827589994077223,
+          "projection_only_mm": 0.06827589994076773,
+          "both_mm": 0.06827589994076773,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861003",
+          "original_mm": 0.1246529579413114,
+          "edge_mm": 0.1246529579413114,
+          "projection_only_mm": 0.12465295794132378,
+          "both_mm": 0.12465295794132378,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000003",
+          "original_mm": 0.04681838548515388,
+          "edge_mm": 0.04681838548515388,
+          "projection_only_mm": 0.04681838548515541,
+          "both_mm": 0.04681838548515541,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-edge-dev-000003",
+          "original_mm": 0.27825598992539013,
+          "edge_mm": 0.27825598992539013,
+          "projection_only_mm": 0.2782559899253686,
+          "both_mm": 0.2782559899253686,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000003",
+          "original_mm": 0.022568340969448968,
+          "edge_mm": 0.022568340969448968,
+          "projection_only_mm": 0.022568340969447202,
+          "both_mm": 0.022568340969447202,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861003",
+          "original_mm": 0.11959270511644196,
+          "edge_mm": 0.11959270511644196,
+          "projection_only_mm": 0.11959270511642985,
+          "both_mm": 0.11959270511642985,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_anywhere-861004",
+          "original_mm": 0.07558039339621812,
+          "edge_mm": 0.07558039339621812,
+          "projection_only_mm": 0.07558039339621538,
+          "both_mm": 0.07558039339621538,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861004",
+          "original_mm": 0.11409982811928081,
+          "edge_mm": 0.11409982811928081,
+          "projection_only_mm": 0.11409982811928487,
+          "both_mm": 0.11409982811928487,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000004",
+          "original_mm": 0.23941401240640903,
+          "edge_mm": 0.23941401240640903,
+          "projection_only_mm": 0.23941401240640833,
+          "both_mm": 0.23941401240640833,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-edge-dev-000004",
+          "original_mm": 0.06657588999655817,
+          "edge_mm": 0.06657588999655817,
+          "projection_only_mm": 0.06657588999656035,
+          "both_mm": 0.06657588999656035,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000004",
+          "original_mm": 0.11883851476032738,
+          "edge_mm": 0.11883851476032738,
+          "projection_only_mm": 0.11883851476033544,
+          "both_mm": 0.11883851476033544,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861004",
+          "original_mm": 0.0972042398283568,
+          "edge_mm": 0.0972042398283568,
+          "projection_only_mm": 0.09720423982835734,
+          "both_mm": 0.09720423982835734,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_anywhere-861005",
+          "original_mm": 0.13120383139369368,
+          "edge_mm": 0.13120383139369368,
+          "projection_only_mm": 0.1312038313936839,
+          "both_mm": 0.1312038313936839,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861005",
+          "original_mm": 0.12013886537257651,
+          "edge_mm": 0.12013886537257651,
+          "projection_only_mm": 0.12013886537255451,
+          "both_mm": 0.12013886537255451,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000005",
+          "original_mm": 0.0211660869642451,
+          "edge_mm": 0.0211660869642451,
+          "projection_only_mm": 0.02116608696426061,
+          "both_mm": 0.02116608696426061,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-edge-dev-000005",
+          "original_mm": 0.2679268177695613,
+          "edge_mm": 0.2679268177695613,
+          "projection_only_mm": 0.26792681776956667,
+          "both_mm": 0.26792681776956667,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000005",
+          "original_mm": 0.06285118757602698,
+          "edge_mm": 0.06285118757602698,
+          "projection_only_mm": 0.06285118757603364,
+          "both_mm": 0.06285118757603364,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861005",
+          "original_mm": 0.06080216066347036,
+          "edge_mm": 0.06080216066347036,
+          "projection_only_mm": 0.0608021606634589,
+          "both_mm": 0.0608021606634589,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_anywhere-861006",
+          "original_mm": 0.11113139926559057,
+          "edge_mm": 0.11113139926559057,
+          "projection_only_mm": 0.11113139926561479,
+          "both_mm": 0.11113139926561479,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861006",
+          "original_mm": 0.051152303163785204,
+          "edge_mm": 0.051152303163785204,
+          "projection_only_mm": 0.05115230316378514,
+          "both_mm": 0.05115230316378514,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000006",
+          "original_mm": 0.28120050336672814,
+          "edge_mm": 0.28120050336672814,
+          "projection_only_mm": 0.2812005033667572,
+          "both_mm": 0.2812005033667572,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-edge-dev-000006",
+          "original_mm": 0.23839785758143694,
+          "edge_mm": 0.23839785758143694,
+          "projection_only_mm": 0.2383978575814469,
+          "both_mm": 0.2383978575814469,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000006",
+          "original_mm": 0.13212108135448464,
+          "edge_mm": 0.13212108135448464,
+          "projection_only_mm": 0.13212108135448505,
+          "both_mm": 0.13212108135448505,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861006",
+          "original_mm": 0.09704273282675994,
+          "edge_mm": 0.09704273282675994,
+          "projection_only_mm": 0.09704273282675606,
+          "both_mm": 0.09704273282675606,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_anywhere-861007",
+          "original_mm": 0.12152063901876882,
+          "edge_mm": 0.12152063901876882,
+          "projection_only_mm": 0.1215206390187624,
+          "both_mm": 0.1215206390187624,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861007",
+          "original_mm": 0.11057076546534145,
+          "edge_mm": 0.11057076546534145,
+          "projection_only_mm": 0.1105707654653561,
+          "both_mm": 0.1105707654653561,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000007",
+          "original_mm": 0.27825598992539013,
+          "edge_mm": 0.27825598992539013,
+          "projection_only_mm": 0.2782559899253686,
+          "both_mm": 0.2782559899253686,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-edge-dev-000007",
+          "original_mm": 0.16321231625819596,
+          "edge_mm": 0.16321231625819596,
+          "projection_only_mm": 0.1632123162582189,
+          "both_mm": 0.1632123162582189,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000007",
+          "original_mm": 0.12105469411568687,
+          "edge_mm": 0.12105469411568687,
+          "projection_only_mm": 0.12105469411569025,
+          "both_mm": 0.12105469411569025,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861007",
+          "original_mm": 0.07631758937202457,
+          "edge_mm": 0.07631758937202457,
+          "projection_only_mm": 0.07631758937201594,
+          "both_mm": 0.07631758937201594,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_anywhere-861008",
+          "original_mm": 0.03306411419794042,
+          "edge_mm": 0.03306411419794042,
+          "projection_only_mm": 0.03306411419794077,
+          "both_mm": 0.03306411419794077,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861008",
+          "original_mm": 0.10668471451716885,
+          "edge_mm": 0.10668471451716885,
+          "projection_only_mm": 0.10668471451716777,
+          "both_mm": 0.10668471451716777,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000008",
+          "original_mm": 0.04660025786945658,
+          "edge_mm": 0.04660025786945658,
+          "projection_only_mm": 0.04660025786945749,
+          "both_mm": 0.04660025786945749,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-edge-dev-000008",
+          "original_mm": 0.20808439930875125,
+          "edge_mm": 0.20808439930875125,
+          "projection_only_mm": 0.20808439930876424,
+          "both_mm": 0.20808439930876424,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000008",
+          "original_mm": 0.1203572483778053,
+          "edge_mm": 0.1203572483778053,
+          "projection_only_mm": 0.12035724837783553,
+          "both_mm": 0.12035724837783553,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861008",
+          "original_mm": 0.11046514950532152,
+          "edge_mm": 0.11046514950532152,
+          "projection_only_mm": 0.11046514950529503,
+          "both_mm": 0.11046514950529503,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_anywhere-861009",
+          "original_mm": 0.022589830529035678,
+          "edge_mm": 0.022589830529035678,
+          "projection_only_mm": 0.02258983052903566,
+          "both_mm": 0.02258983052903566,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861009",
+          "original_mm": 0.018796071109703324,
+          "edge_mm": 0.018796071109703324,
+          "projection_only_mm": 0.018796071109715866,
+          "both_mm": 0.018796071109715866,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000009",
+          "original_mm": 0.05425375649823645,
+          "edge_mm": 0.05425375649823645,
+          "projection_only_mm": 0.0542537564982419,
+          "both_mm": 0.0542537564982419,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-edge-dev-000009",
+          "original_mm": 0.015602526162934201,
+          "edge_mm": 0.015602526162934201,
+          "projection_only_mm": 0.015602526162950188,
+          "both_mm": 0.015602526162950188,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000009",
+          "original_mm": 0.08135055103478615,
+          "edge_mm": 0.08135055103478615,
+          "projection_only_mm": 0.08135055103479108,
+          "both_mm": 0.08135055103479108,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861009",
+          "original_mm": 0.028636315249930676,
+          "edge_mm": 0.028636315249930676,
+          "projection_only_mm": 0.028636315249931352,
+          "both_mm": 0.028636315249931352,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_anywhere-861010",
+          "original_mm": 0.12233546413838657,
+          "edge_mm": 0.12233546413838657,
+          "projection_only_mm": 0.12233546413837067,
+          "both_mm": 0.12233546413837067,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861010",
+          "original_mm": 0.05681074670665395,
+          "edge_mm": 0.05681074670665395,
+          "projection_only_mm": 0.05681074670664996,
+          "both_mm": 0.05681074670664996,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000010",
+          "original_mm": 0.009507430177864542,
+          "edge_mm": 0.009507430177864542,
+          "projection_only_mm": 0.00950743017788016,
+          "both_mm": 0.00950743017788016,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-edge-dev-000010",
+          "original_mm": 0.31528258966803424,
+          "edge_mm": 0.31528258966803424,
+          "projection_only_mm": 0.3152825896680476,
+          "both_mm": 0.3152825896680476,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000010",
+          "original_mm": 0.10249304026392776,
+          "edge_mm": 0.10249304026392776,
+          "projection_only_mm": 0.10249304026392347,
+          "both_mm": 0.10249304026392347,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861010",
+          "original_mm": 0.04532666882608245,
+          "edge_mm": 0.04532666882608245,
+          "projection_only_mm": 0.04532666882608694,
+          "both_mm": 0.04532666882608694,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_anywhere-861011",
+          "original_mm": 0.05564817985921339,
+          "edge_mm": 0.05564817985921339,
+          "projection_only_mm": 0.055648179859213116,
+          "both_mm": 0.055648179859213116,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861011",
+          "original_mm": 0.0947184468345083,
+          "edge_mm": 0.0947184468345083,
+          "projection_only_mm": 0.09471844683451769,
+          "both_mm": 0.09471844683451769,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000011",
+          "original_mm": 0.0771629196207864,
+          "edge_mm": 0.0771629196207864,
+          "projection_only_mm": 0.0771629196207773,
+          "both_mm": 0.0771629196207773,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-edge-dev-000011",
+          "original_mm": 0.27825598992539013,
+          "edge_mm": 0.27825598992539013,
+          "projection_only_mm": 0.2782559899253686,
+          "both_mm": 0.2782559899253686,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000011",
+          "original_mm": 0.04373661752815832,
+          "edge_mm": 0.04373661752815832,
+          "projection_only_mm": 0.04373661752816248,
+          "both_mm": 0.04373661752816248,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861011",
+          "original_mm": 0.07739757885395672,
+          "edge_mm": 0.07739757885395672,
+          "projection_only_mm": 0.07739757885395622,
+          "both_mm": 0.07739757885395622,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_anywhere-861012",
+          "original_mm": 0.062122532518584794,
+          "edge_mm": 0.062122532518584794,
+          "projection_only_mm": 0.062122532518589714,
+          "both_mm": 0.062122532518589714,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861012",
+          "original_mm": 0.14959641297925924,
+          "edge_mm": 0.14959641297925924,
+          "projection_only_mm": 0.14959641297927204,
+          "both_mm": 0.14959641297927204,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000012",
+          "original_mm": 0.021687195930903843,
+          "edge_mm": 0.021687195930903843,
+          "projection_only_mm": 0.013729670847839603,
+          "both_mm": 0.013729670847839603,
+          "displacement_mm": 0.016787811225882354
+        },
+        {
+          "id": "extended-edge-dev-000012",
+          "original_mm": 0.03716199230021975,
+          "edge_mm": 0.03716199230021975,
+          "projection_only_mm": 0.03716199230022122,
+          "both_mm": 0.03716199230022122,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000012",
+          "original_mm": 0.10668043296633851,
+          "edge_mm": 0.10668043296633851,
+          "projection_only_mm": 0.10668043296633571,
+          "both_mm": 0.10668043296633571,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861012",
+          "original_mm": 0.06215244269607404,
+          "edge_mm": 0.06215244269607404,
+          "projection_only_mm": 0.06215244269607618,
+          "both_mm": 0.06215244269607618,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_anywhere-861013",
+          "original_mm": 0.11931400932758829,
+          "edge_mm": 0.11931400932758829,
+          "projection_only_mm": 0.11931400932757813,
+          "both_mm": 0.11931400932757813,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861013",
+          "original_mm": 0.11328872876306055,
+          "edge_mm": 0.11328872876306055,
+          "projection_only_mm": 0.11328872876306403,
+          "both_mm": 0.11328872876306403,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000013",
+          "original_mm": 15.00374145873756,
+          "edge_mm": 0.2908867097129787,
+          "projection_only_mm": 15.003741458737565,
+          "both_mm": 0.29088670971297254,
+          "displacement_mm": 14.820515885578144
+        },
+        {
+          "id": "extended-edge-dev-000013",
+          "original_mm": 0.21207939804980788,
+          "edge_mm": 0.21207939804980788,
+          "projection_only_mm": 0.21207939804981296,
+          "both_mm": 0.21207939804981296,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000013",
+          "original_mm": 0.0854982895038579,
+          "edge_mm": 0.0854982895038579,
+          "projection_only_mm": 0.08549828950385234,
+          "both_mm": 0.08549828950385234,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861013",
+          "original_mm": 0.07716651971730784,
+          "edge_mm": 0.07716651971730784,
+          "projection_only_mm": 0.07716651971731056,
+          "both_mm": 0.07716651971731056,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_anywhere-861014",
+          "original_mm": 0.06786618490921721,
+          "edge_mm": 0.06786618490921721,
+          "projection_only_mm": 0.06786618490922354,
+          "both_mm": 0.06786618490922354,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861014",
+          "original_mm": 0.056361123989948324,
+          "edge_mm": 0.056361123989948324,
+          "projection_only_mm": 0.05636112398994633,
+          "both_mm": 0.05636112398994633,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000014",
+          "original_mm": 0.28992196112202134,
+          "edge_mm": 0.28992196112202134,
+          "projection_only_mm": 0.2750154320789733,
+          "both_mm": 0.2750154320789733,
+          "displacement_mm": 0.09176739976290982
+        },
+        {
+          "id": "extended-edge-dev-000014",
+          "original_mm": 0.2142077218922002,
+          "edge_mm": 0.2142077218922002,
+          "projection_only_mm": 0.21420772189221537,
+          "both_mm": 0.21420772189221537,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000014",
+          "original_mm": 0.11720958226604633,
+          "edge_mm": 0.11720958226604633,
+          "projection_only_mm": 0.11720958226602185,
+          "both_mm": 0.11720958226602185,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861014",
+          "original_mm": 0.14049437158370534,
+          "edge_mm": 0.14049437158370534,
+          "projection_only_mm": 0.14049437158370626,
+          "both_mm": 0.14049437158370626,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_anywhere-861015",
+          "original_mm": 0.05889944700179117,
+          "edge_mm": 0.05889944700179117,
+          "projection_only_mm": 0.058899447001794863,
+          "both_mm": 0.058899447001794863,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "dev_flush-861015",
+          "original_mm": 0.10985773356213414,
+          "edge_mm": 0.10985773356213414,
+          "projection_only_mm": 0.10985773356213258,
+          "both_mm": 0.10985773356213258,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-near-dev-000015",
+          "original_mm": 0.015561695396082575,
+          "edge_mm": 0.015561695396082575,
+          "projection_only_mm": 0.015561695396081196,
+          "both_mm": 0.015561695396081196,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-edge-dev-000015",
+          "original_mm": 0.061751606544319486,
+          "edge_mm": 0.061751606544319486,
+          "projection_only_mm": 0.06175160654432999,
+          "both_mm": 0.06175160654432999,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "extended-right-184000015",
+          "original_mm": 0.050523307626585544,
+          "edge_mm": 0.050523307626585544,
+          "projection_only_mm": 0.05052330762656503,
+          "both_mm": 0.05052330762656503,
+          "displacement_mm": 0.0
+        },
+        {
+          "id": "sides_dev-861015",
+          "original_mm": 0.05739768238470531,
+          "edge_mm": 0.05739768238470531,
+          "projection_only_mm": 0.05739768238471603,
+          "both_mm": 0.05739768238471603,
+          "displacement_mm": 0.0
+        }
+      ]
+    }
+  },
+  "files": {
+    "scripts/simv4_clearance_goal.py": "5c71752cbe3ad5da2aa8e034c3b4d65c919b77005c435edfd8fa312bdc206a8b",
+    "scripts/simv4_clearance_target.py": "8de1589b0cee6d7ba1e5205d0432e790e7a22fb5a48ce32171435ef3ca7d3dcf",
+    "configs/sim_workcell.json": "cfa38255b5b2e6d8c4a1008bc59a498603fd0db68f8741804f596febd17473e8",
+    "experiments/rabbit-sim-v4-clearance/square-edges-train.json": "91f48283849f3f7f19f2868a353eb732e80849d39f31aa359a089330b8434fc7",
+    "experiments/rabbit-sim-v4-clearance/square-edges-dev.json": "1d5a8efbc6e0c811b0901a61069d6b06303f87e62b885615e6f6be6f2526a945"
+  }
+}

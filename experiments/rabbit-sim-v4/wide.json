@@ -1,0 +1,10 @@
+{
+  "test_flush": {
+    "n": 192,
+    "sha256": "4e6c60377ecc05b7bb8f6a8f41cb1a57814d4ee9a97b884381233d7dcc137d21"
+  },
+  "test_anywhere": {
+    "n": 384,
+    "sha256": "adc57fe7edb43deb4665ce435d4cfb639f7ea878ee7278a27b82de0d92e8107f"
+  }
+}

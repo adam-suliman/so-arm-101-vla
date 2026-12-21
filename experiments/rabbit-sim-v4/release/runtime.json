@@ -1,0 +1,13 @@
+{
+  "outputs/rabbit-real-v3/extended/best-012500/pretrained_model/config.json": "93d03ef2c7da2a9f7dfd6857027f6fd3359debb8b4eae83e65466fc1a44af999",
+  "outputs/rabbit-real-v3/extended/best-012500/pretrained_model/model.safetensors": "aea58dc2448b7139711b36f5bbb57d2e7867e77cb4670399152579252d1ae007",
+  "outputs/rabbit-sim-v4/slots-1/best.safetensors": "449dbd945c80fe8c0c624be098403e07eade0f86304e867037bda48db26efdef",
+  "outputs/rabbit-sim-v4/slots-1/info.json": "9f84dfd8c03ce9d961b746f3699a98cc793720b680571f1b894ecf9178fa8437",
+  "outputs/rabbit-sim-v4/slots-1/result.json": "708e9dae25f49b22969ba4bb68e5b28c3ff1fb0c8f2766e2fe232a97524d4359",
+  "scripts/simv4_slots_model.py": "48c42dea17142068d2b613231a9e159901c2aca56b5e92c110910daf1cb34297",
+  "scripts/simv4_slots_run.py": "29837775ee49e11a376a2402f0ed46e9cae4052e1fd6b50181d2a12144f10603",
+  "sim/vendor/flora_rabbit/source/flora_rabbit_family.usd": "bc9545237adefe549b74ad074cf5c8f4a304f233f6ad74eac315e80c46838f64",
+  "sim/vendor/leisaac/assets/robots/so101_follower.usd": "64a877c3b82cdc4a48ab8a1f321a2dd3ef7c55d4b10bce222b58c530d978ae58",
+  "sim/vendor/leisaac/assets/scenes/table_with_cube/scene.usd": "654443f27a55bdf8ce07bd8fb1c60dec14bd7de230304056c185b4f90fb05cbc",
+  "src/simv4_slot_clock.py": "c549ac5694ea4c87d734f9dd0bb28abd33f46866e4cf42598e310f2c32af3fca"
+}

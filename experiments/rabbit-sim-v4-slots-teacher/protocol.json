@@ -1,0 +1,195 @@
+{
+  "schema": "slots-teacher-1",
+  "parts": {
+    "train": {
+      "first": 181000000,
+      "n": 1152,
+      "mix": {
+        "target": 512,
+        "near": 384,
+        "rabbit": 0,
+        "field": 256
+      },
+      "sha": "8c24536e22fd4b54908a5cfd30e74d4391cd2dd7ac456b7d65e184d9ea6cf79f",
+      "stamps": 19,
+      "target": {
+        "x-y+": 112,
+        "x-y-": 112,
+        "x-": 88,
+        "inside": 352,
+        "x+": 88,
+        "x+y+": 112,
+        "y-": 88,
+        "y+": 88,
+        "x+y-": 112
+      },
+      "group": {
+        "full": 96,
+        "flush": 256,
+        "high": 96,
+        "interior": 512,
+        "clear": 96,
+        "low": 96
+      }
+    },
+    "edges": {
+      "first": 181001152,
+      "n": 384,
+      "mix": {
+        "target": 0,
+        "near": 0,
+        "rabbit": 384,
+        "field": 0
+      },
+      "sha": "b83af2ef1466010ed40530c99abe1009229a86f47c98dcd7c944af4c31023b6e",
+      "stamps": 7,
+      "target": {
+        "inside": 192,
+        "y+": 32,
+        "y-": 32,
+        "x+y-": 40,
+        "x+y+": 40,
+        "x+": 16,
+        "x-": 16,
+        "x-y+": 8,
+        "x-y-": 8
+      },
+      "group": {
+        "flush": 384
+      }
+    },
+    "val": {
+      "first": 182000000,
+      "n": 96,
+      "mix": {
+        "target": 32,
+        "near": 24,
+        "rabbit": 24,
+        "field": 16
+      },
+      "sha": "35e77f8aab6b7b9df8e2d5147929ed8ff801144e4b25f4c47db0738ee4519910",
+      "stamps": 3,
+      "target": {
+        "inside": 32,
+        "x-y+": 8,
+        "x-": 6,
+        "x+": 8,
+        "x+y+": 9,
+        "x+y-": 10,
+        "y+": 10,
+        "x-y-": 7,
+        "y-": 6
+      },
+      "group": {
+        "interior": 32,
+        "flush": 40,
+        "full": 6,
+        "high": 6,
+        "low": 6,
+        "clear": 6
+      }
+    },
+    "pilot": {
+      "first": 183000000,
+      "n": 16,
+      "mix": {
+        "target": 4,
+        "near": 4,
+        "rabbit": 4,
+        "field": 4
+      },
+      "sha": "6ae16e7d6ee8f4bbdc3f6fc33f1165d7125c8c4848845c60e07fa9f95df36abe",
+      "stamps": 16,
+      "target": {
+        "x-y-": 2,
+        "x+y+": 4,
+        "inside": 4,
+        "x-y+": 1,
+        "x-": 2,
+        "x+y-": 2,
+        "x+": 1
+      },
+      "group": {
+        "interior": 6,
+        "full": 1,
+        "flush": 6,
+        "high": 1,
+        "low": 1,
+        "clear": 1
+      }
+    }
+  },
+  "files": {
+    "scripts/simv4_teacher.py": "2b386dcd1bd1c67befe389cce7985677040fdd28456ccf0dc9b646076c362601",
+    "scripts/simv4_inner_train.py": "3b121365ca3e5d2e7896ff8ed289146d37bb3eed356dc70835c3037c52232d53",
+    "scripts/simv4_direct_profile.py": "d5b8466537d9abadaba5c9a5044fcd4e1bd7077059e23add7bd2cdd31f0d12b5",
+    "scripts/simv4_physx.py": "b78f76677e47d2a9ddad151a2634d282dcc2f2cac473ce9ceecc7dc81009d0e7",
+    "scripts/simv4_budget.py": "29782f0665c28f40cc98bac879a43c92d5941961b2beb2995927b12fb401e2dc",
+    "scripts/simv4_audit.py": "4f8a2586e1293fbe97d7b2867aca94468e4c263debf23b730d9391a2fc580948",
+    "scripts/simv4_horizon_collect.py": "e4916b996d4edfd7ec61f1ba001309b11d3ea4a127be0d70c7fdeadb4b5563a5",
+    "scripts/simv4_horizon_cache.py": "64d4cb03512870d20502083a7fde1931ba3b87636992c3bb6ba73af63b4e1a2b",
+    "src/simv4_action.py": "ecc62c9c94d3d323e9f74bb22fbf7c42291696c99330c99a41aa560a737d66ae",
+    "src/simv4_cases.py": "be1a12bad84903dfdfc00aeb927bbb498ba74bfd7478ff33855e3a1bc4725c88",
+    "src/simv4_features.py": "20fced035ea4639704c3eff0dd756ae4e2639c97bceb0e1331e830e2be9d8829",
+    "src/simv4_feedback.py": "5ef33d781f0a1267c5e5f8fd3fcfafcce1ba59eaea98a31613a7f4959fdc14ae",
+    "src/simv4_horizon.py": "8dcdb5defd479cfc11ed86b5750b6fac7971e0ede2e68810fbcdd901fcb52182",
+    "src/simv4_inner.py": "d142caf3b0a224f8c3e9c3188106c9c81c3992d2861d736ad322798f17f4e198",
+    "src/simv4_intent.py": "d7dae37c496aadc2a030c5298140556afd5e9add80f425c74d1e5b92917516af",
+    "src/simv4_manifest.py": "0c882ed9f9d16962a50ad3e6e2a5a1a69fcd85c59994546059bfdb0aa9709c26",
+    "src/simv4_render.py": "1c7be985e84f3765ed0e5524b7a4752c391753d7e29152a96f3e179985910a59",
+    "src/simv4_score.py": "da4d47a0c78aace3bb728448fda5f26c39080f42c3613cfd0d13b8b8f93371a3",
+    "src/simv4_square.py": "b66ddd6c6f4ee1e9c6a27984b3ed2a49b25570b46e735908366c1c29620adb15",
+    "src/simv4_wrist.py": "d57e4791920dc6a2384e5d74f1f29e139ba1de71a6aedbd308d03d105a85b90f",
+    "scripts/simv4_slots_teacher.py": "78851996044685e5c3bc2bf0ee1b1db009806fcadb461a72aa243603cf3f9e64",
+    "experiments/rabbit-sim-v4/inner_train.json": "245cbdc81bcc8a264df993ea7a5669b69a378b44891e9831d8ad4884b44e0ef8",
+    "experiments/rabbit-sim-v4/local7.json": "4db35d4af13821104fcaf7d19faf91a28a3ef473b7c6782e48f098bdd4f9ae7a",
+    "experiments/rabbit-sim-v4/teacher_reference.py": "3fc41d20f6d510e92757943cf48b6bba2f27a7d382c49cfa42f4e1a55723d5ca",
+    "experiments/rabbit-sim-v4/hull.json": "90b5841438c0da7f2d50b783d787fdb52ecd43d307fb387706d23bcb32332114",
+    "src/rabbit_sim.py": "347cc9bb6e82b37210c086b965d0c9ae301272f8774ab3cfe966b6bbaaba991c",
+    "src/rabbit_placement.py": "56666c8bf46a2e95c02aa45f93be12e58308a5a40542c7ec8aec2389b7b45236",
+    "scripts/so101_kinematics.py": "18ba9b2a321b60acfa5fe90120559bf3222fcde3868ad2beab0311ff49e3dcda",
+    "sim/so101_pick_place.usda": "ef596ed2d59c4e4738a10539f0d09374e39821b8f76f9b5b8b90baaa358d9cb5",
+    "sim/robot.usda": "6e270ef208d9d5f73d0135454f6ae023d8138fd9f074b6dc5375a08f7edb914c",
+    "sim/workcell.usda": "fd36f0583a01e1191bf64d3660968d0625ca161458ab3989d1e638e845f8bb63",
+    "configs/sim_workcell.json": "cfa38255b5b2e6d8c4a1008bc59a498603fd0db68f8741804f596febd17473e8",
+    "configs/sim_rabbit_vla_smooth.json": "cb830c1b08a96aaa97866d8a6d664f71df23a47a7f61d49bf1c4688efe7ec77c",
+    ".cache/simv4-render/raster_fast.dll": "c289948de79cb70bed87b2d9798843b5257e5cd306e5be63ea997ef72f1ca27c",
+    ".cache/simv4-render/scene.npz": "f391395a51f4d64e93eb29d25425c07c6af9361433a3db1204af4a430ceddaa5"
+  },
+  "api": {
+    "simulation": [
+      "sim",
+      "case",
+      "scan",
+      "pilot"
+    ],
+    "samples": [
+      "d",
+      "validation",
+      "pilot"
+    ],
+    "load": [
+      "d",
+      "row"
+    ]
+  },
+  "original_sha256": "fd5b3836d379218fc7ad59e95f74ca937751bf5ff84e73cd534829c3d4df2be6",
+  "original_seeds": 1248,
+  "square_reserved": {
+    "pilot": [
+      176000000,
+      8
+    ],
+    "edge": [
+      177000000,
+      256
+    ],
+    "near": [
+      178000000,
+      128
+    ]
+  },
+  "steps": 450,
+  "stride": 10,
+  "horizon": 50
+}

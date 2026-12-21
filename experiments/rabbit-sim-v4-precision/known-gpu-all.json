@@ -1,0 +1,1503 @@
+{
+  "schema": "precision-known-probe-1",
+  "kind": "gpu",
+  "files": {
+    "scripts/simv4_precision_probe.py": "c89c0955f11d91cfa6acab52d1b44310590c7dac28501449c2d83239269ecc70",
+    "scripts/simv4_precision_vision.py": "6a4c4309e4cb915b846c904a12d4b0ebbbe41b2a6d25fcdeffe462113e872fd0",
+    "scripts/simv4_clearance_goal.py": "5c71752cbe3ad5da2aa8e034c3b4d65c919b77005c435edfd8fa312bdc206a8b",
+    "scripts/simv4_clearance_target.py": "8de1589b0cee6d7ba1e5205d0432e790e7a22fb5a48ce32171435ef3ca7d3dcf",
+    "scripts/simv4_clearance_rgb_check.py": "906de4dadda7851559b3ca48bb4e0ef87f8ec123617e21668b1ac7869782162f",
+    "src/simv4_rgb6.py": "f5826e47b61f4c8ca0e0ada6b19db0d4f7478a86dd801c093eef83d5bf2a3f2c",
+    "src/simv4_yolo.py": "e724b7baedf5d2fefd03bcbab476d053a0572049c7bbdf07a2631bff030437fa",
+    "src/simv4_yolo_torch.py": "2796cb09300102c65426b2bba898b22fc2beacdee082c1dd700886e064ce31ae",
+    "src/simv4_yolo_retry.py": "f51fc38af43e4c1b5e5dd92d3f7db9b4b7e1d77dd53b37fd366354ebbec4f346",
+    "experiments/rabbit-sim-v4-yolo/torchscript.json": "9113581b9073d379b255df95c92cc89f4e461962641c7e8cdb0e93561bb67b6d"
+  },
+  "variants": [
+    [
+      0,
+      135.0,
+      205.0,
+      "day",
+      false
+    ],
+    [
+      0,
+      90.0,
+      175.0,
+      "bright",
+      false
+    ],
+    [
+      0,
+      -45.0,
+      218.0,
+      "light",
+      true
+    ],
+    [
+      0,
+      -90.0,
+      210.0,
+      "day",
+      false
+    ],
+    [
+      0,
+      45.0,
+      157.0,
+      "day",
+      true
+    ],
+    [
+      0,
+      180.0,
+      174.0,
+      "sharp",
+      false
+    ],
+    [
+      0,
+      0.0,
+      140.0,
+      "bright",
+      false
+    ],
+    [
+      0,
+      120.0,
+      120.0,
+      "soft",
+      true
+    ],
+    [
+      0,
+      -135.0,
+      260.0,
+      "light",
+      false
+    ],
+    [
+      1,
+      135.0,
+      215.0,
+      "bright",
+      false
+    ],
+    [
+      2,
+      -90.0,
+      190.0,
+      "light",
+      false
+    ],
+    [
+      1,
+      90.0,
+      178.0,
+      "day",
+      true
+    ],
+    [
+      0,
+      0.0,
+      154.0,
+      "day",
+      false
+    ],
+    [
+      0,
+      0.0,
+      212.0,
+      "bright",
+      true
+    ],
+    [
+      0,
+      0.0,
+      184.0,
+      "plain",
+      false
+    ],
+    [
+      0,
+      0.0,
+      258.0,
+      "soft",
+      true
+    ],
+    [
+      0,
+      0.0,
+      208.0,
+      "sharp",
+      false
+    ],
+    [
+      0,
+      0.0,
+      138.0,
+      "light",
+      true
+    ],
+    [
+      0,
+      45.0,
+      154.0,
+      "day",
+      false
+    ],
+    [
+      0,
+      45.0,
+      212.0,
+      "bright",
+      true
+    ],
+    [
+      0,
+      45.0,
+      184.0,
+      "plain",
+      false
+    ],
+    [
+      0,
+      45.0,
+      258.0,
+      "soft",
+      true
+    ],
+    [
+      0,
+      45.0,
+      208.0,
+      "sharp",
+      false
+    ],
+    [
+      0,
+      45.0,
+      138.0,
+      "light",
+      true
+    ],
+    [
+      0,
+      90.0,
+      154.0,
+      "day",
+      false
+    ],
+    [
+      0,
+      90.0,
+      212.0,
+      "bright",
+      true
+    ],
+    [
+      0,
+      90.0,
+      184.0,
+      "plain",
+      false
+    ],
+    [
+      0,
+      90.0,
+      258.0,
+      "soft",
+      true
+    ],
+    [
+      0,
+      90.0,
+      208.0,
+      "sharp",
+      false
+    ],
+    [
+      0,
+      90.0,
+      138.0,
+      "light",
+      true
+    ],
+    [
+      0,
+      135.0,
+      154.0,
+      "day",
+      false
+    ],
+    [
+      0,
+      135.0,
+      212.0,
+      "bright",
+      true
+    ],
+    [
+      0,
+      135.0,
+      184.0,
+      "plain",
+      false
+    ],
+    [
+      0,
+      135.0,
+      258.0,
+      "soft",
+      true
+    ],
+    [
+      0,
+      135.0,
+      208.0,
+      "sharp",
+      false
+    ],
+    [
+      0,
+      135.0,
+      138.0,
+      "light",
+      true
+    ],
+    [
+      0,
+      180.0,
+      154.0,
+      "day",
+      false
+    ],
+    [
+      0,
+      180.0,
+      212.0,
+      "bright",
+      true
+    ],
+    [
+      0,
+      180.0,
+      184.0,
+      "plain",
+      false
+    ],
+    [
+      0,
+      180.0,
+      258.0,
+      "soft",
+      true
+    ],
+    [
+      0,
+      180.0,
+      208.0,
+      "sharp",
+      false
+    ],
+    [
+      0,
+      180.0,
+      138.0,
+      "light",
+      true
+    ],
+    [
+      0,
+      -135.0,
+      154.0,
+      "day",
+      false
+    ],
+    [
+      0,
+      -135.0,
+      212.0,
+      "bright",
+      true
+    ],
+    [
+      0,
+      -135.0,
+      184.0,
+      "plain",
+      false
+    ],
+    [
+      0,
+      -135.0,
+      258.0,
+      "soft",
+      true
+    ],
+    [
+      0,
+      -135.0,
+      208.0,
+      "sharp",
+      false
+    ],
+    [
+      0,
+      -135.0,
+      138.0,
+      "light",
+      true
+    ],
+    [
+      0,
+      -90.0,
+      154.0,
+      "day",
+      false
+    ],
+    [
+      0,
+      -90.0,
+      212.0,
+      "bright",
+      true
+    ],
+    [
+      0,
+      -90.0,
+      184.0,
+      "plain",
+      false
+    ],
+    [
+      0,
+      -90.0,
+      258.0,
+      "soft",
+      true
+    ],
+    [
+      0,
+      -90.0,
+      208.0,
+      "sharp",
+      false
+    ],
+    [
+      0,
+      -90.0,
+      138.0,
+      "light",
+      true
+    ],
+    [
+      0,
+      -45.0,
+      154.0,
+      "day",
+      false
+    ],
+    [
+      0,
+      -45.0,
+      212.0,
+      "bright",
+      true
+    ],
+    [
+      0,
+      -45.0,
+      184.0,
+      "plain",
+      false
+    ],
+    [
+      0,
+      -45.0,
+      258.0,
+      "soft",
+      true
+    ],
+    [
+      0,
+      -45.0,
+      208.0,
+      "sharp",
+      false
+    ],
+    [
+      0,
+      -45.0,
+      138.0,
+      "light",
+      true
+    ]
+  ],
+  "threshold": 0.25,
+  "observations": [
+    {
+      "id": "test_flush-861012",
+      "source_track_sha": "1ac796b7e7a55d5a62afdca4dfdb81c0bc0534035e56c8c1c27bc6ee62e16bb6",
+      "blank": false,
+      "sha256": "aa61df78806b344f00af5e8953b96dce7d45a58ee1cfc097a7f858faa9d04a70",
+      "initial": "yolo_missing",
+      "tests": [
+        {
+          "name": "prec-0-135-205-day-n",
+          "frame": 7,
+          "peak": 0.524574875831604,
+          "matched": true,
+          "score": 0.524574875831604
+        },
+        {
+          "name": "prec-0-90-175-bright-n",
+          "frame": 7,
+          "peak": 0.6501107215881348,
+          "matched": true,
+          "score": 0.6501107215881348
+        },
+        {
+          "name": "prec-0--45-218-light-m",
+          "frame": 7,
+          "peak": 0.4451436698436737,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--90-210-day-n",
+          "frame": 7,
+          "peak": 0.5498062372207642,
+          "matched": true,
+          "score": 0.5498062372207642
+        },
+        {
+          "name": "prec-0-45-157-day-m",
+          "frame": 7,
+          "peak": 0.7290116548538208,
+          "matched": true,
+          "score": 0.7290116548538208
+        },
+        {
+          "name": "prec-0-180-174-sharp-n",
+          "frame": 7,
+          "peak": 0.5804365873336792,
+          "matched": true,
+          "score": 0.5804365873336792
+        },
+        {
+          "name": "prec-0-0-140-bright-n",
+          "frame": 7,
+          "peak": 0.5505102276802063,
+          "matched": true,
+          "score": 0.5505102276802063
+        },
+        {
+          "name": "prec-0-120-120-soft-m",
+          "frame": 7,
+          "peak": 0.019815977662801743,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--135-260-light-n",
+          "frame": 7,
+          "peak": 0.7749636769294739,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-1-135-215-bright-n",
+          "frame": 7,
+          "peak": 0.7855165004730225,
+          "matched": true,
+          "score": 0.7855165004730225
+        },
+        {
+          "name": "prec-2--90-190-light-n",
+          "frame": 7,
+          "peak": 0.4454423487186432,
+          "matched": true,
+          "score": 0.4404951333999634
+        },
+        {
+          "name": "prec-1-90-178-day-m",
+          "frame": 7,
+          "peak": 0.48628562688827515,
+          "matched": true,
+          "score": 0.48628562688827515
+        },
+        {
+          "name": "prec-0-0-154-day-n",
+          "frame": 7,
+          "peak": 0.3347916007041931,
+          "matched": true,
+          "score": 0.3347916007041931
+        },
+        {
+          "name": "prec-0-0-212-bright-m",
+          "frame": 7,
+          "peak": 0.8388149738311768,
+          "matched": true,
+          "score": 0.8388149738311768
+        },
+        {
+          "name": "prec-0-0-184-plain-n",
+          "frame": 7,
+          "peak": 0.05548384413123131,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0-0-258-soft-m",
+          "frame": 7,
+          "peak": 0.700117290019989,
+          "matched": true,
+          "score": 0.6715993285179138
+        },
+        {
+          "name": "prec-0-0-208-sharp-n",
+          "frame": 7,
+          "peak": 0.6465628743171692,
+          "matched": true,
+          "score": 0.6465628743171692
+        },
+        {
+          "name": "prec-0-0-138-light-m",
+          "frame": 7,
+          "peak": 0.7564276456832886,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0-45-154-day-n",
+          "frame": 7,
+          "peak": 0.43514585494995117,
+          "matched": true,
+          "score": 0.43514585494995117
+        },
+        {
+          "name": "prec-0-45-212-bright-m",
+          "frame": 7,
+          "peak": 0.6256107687950134,
+          "matched": true,
+          "score": 0.6256107687950134
+        },
+        {
+          "name": "prec-0-45-184-plain-n",
+          "frame": 7,
+          "peak": 0.6878804564476013,
+          "matched": true,
+          "score": 0.6878804564476013
+        },
+        {
+          "name": "prec-0-45-258-soft-m",
+          "frame": 7,
+          "peak": 0.5298680663108826,
+          "matched": true,
+          "score": 0.5298680663108826
+        },
+        {
+          "name": "prec-0-45-208-sharp-n",
+          "frame": 7,
+          "peak": 0.6275010108947754,
+          "matched": true,
+          "score": 0.6275010108947754
+        },
+        {
+          "name": "prec-0-45-138-light-m",
+          "frame": 7,
+          "peak": 0.8001434803009033,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0-90-154-day-n",
+          "frame": 7,
+          "peak": 0.7389187812805176,
+          "matched": true,
+          "score": 0.7389187812805176
+        },
+        {
+          "name": "prec-0-90-212-bright-m",
+          "frame": 7,
+          "peak": 0.5293726921081543,
+          "matched": true,
+          "score": 0.5293726921081543
+        },
+        {
+          "name": "prec-0-90-184-plain-n",
+          "frame": 7,
+          "peak": 0.07704418897628784,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0-90-258-soft-m",
+          "frame": 7,
+          "peak": 0.49651893973350525,
+          "matched": true,
+          "score": 0.49651893973350525
+        },
+        {
+          "name": "prec-0-90-208-sharp-n",
+          "frame": 7,
+          "peak": 0.7160336971282959,
+          "matched": true,
+          "score": 0.7160336971282959
+        },
+        {
+          "name": "prec-0-90-138-light-m",
+          "frame": 7,
+          "peak": 0.6069631576538086,
+          "matched": true,
+          "score": 0.6069631576538086
+        },
+        {
+          "name": "prec-0-135-154-day-n",
+          "frame": 7,
+          "peak": 0.44503581523895264,
+          "matched": true,
+          "score": 0.44503581523895264
+        },
+        {
+          "name": "prec-0-135-212-bright-m",
+          "frame": 7,
+          "peak": 0.563640296459198,
+          "matched": true,
+          "score": 0.563640296459198
+        },
+        {
+          "name": "prec-0-135-184-plain-n",
+          "frame": 7,
+          "peak": 0.11364874243736267,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0-135-258-soft-m",
+          "frame": 7,
+          "peak": 0.5708304643630981,
+          "matched": true,
+          "score": 0.5708304643630981
+        },
+        {
+          "name": "prec-0-135-208-sharp-n",
+          "frame": 7,
+          "peak": 0.826836109161377,
+          "matched": true,
+          "score": 0.826836109161377
+        },
+        {
+          "name": "prec-0-135-138-light-m",
+          "frame": 7,
+          "peak": 0.6602543592453003,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0-180-154-day-n",
+          "frame": 7,
+          "peak": 0.4496454894542694,
+          "matched": true,
+          "score": 0.4496454894542694
+        },
+        {
+          "name": "prec-0-180-212-bright-m",
+          "frame": 7,
+          "peak": 0.3734631836414337,
+          "matched": true,
+          "score": 0.3734631836414337
+        },
+        {
+          "name": "prec-0-180-184-plain-n",
+          "frame": 7,
+          "peak": 0.0966547355055809,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0-180-258-soft-m",
+          "frame": 7,
+          "peak": 0.8180195689201355,
+          "matched": true,
+          "score": 0.8180195689201355
+        },
+        {
+          "name": "prec-0-180-208-sharp-n",
+          "frame": 7,
+          "peak": 0.4291148781776428,
+          "matched": true,
+          "score": 0.4291148781776428
+        },
+        {
+          "name": "prec-0-180-138-light-m",
+          "frame": 7,
+          "peak": 0.8308067917823792,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--135-154-day-n",
+          "frame": 7,
+          "peak": 0.10192489624023438,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--135-212-bright-m",
+          "frame": 7,
+          "peak": 0.6812314987182617,
+          "matched": true,
+          "score": 0.6812314987182617
+        },
+        {
+          "name": "prec-0--135-184-plain-n",
+          "frame": 7,
+          "peak": 0.025545457378029823,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--135-258-soft-m",
+          "frame": 7,
+          "peak": 0.7040050029754639,
+          "matched": true,
+          "score": 0.7040050029754639
+        },
+        {
+          "name": "prec-0--135-208-sharp-n",
+          "frame": 7,
+          "peak": 0.6657589077949524,
+          "matched": true,
+          "score": 0.6657589077949524
+        },
+        {
+          "name": "prec-0--135-138-light-m",
+          "frame": 7,
+          "peak": 0.6638136506080627,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--90-154-day-n",
+          "frame": 7,
+          "peak": 0.5319024920463562,
+          "matched": true,
+          "score": 0.5319024920463562
+        },
+        {
+          "name": "prec-0--90-212-bright-m",
+          "frame": 7,
+          "peak": 0.6751168370246887,
+          "matched": true,
+          "score": 0.6751168370246887
+        },
+        {
+          "name": "prec-0--90-184-plain-n",
+          "frame": 7,
+          "peak": 0.0025173116009682417,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--90-258-soft-m",
+          "frame": 7,
+          "peak": 0.7292689681053162,
+          "matched": true,
+          "score": 0.7292689681053162
+        },
+        {
+          "name": "prec-0--90-208-sharp-n",
+          "frame": 7,
+          "peak": 0.7252316474914551,
+          "matched": true,
+          "score": 0.7252316474914551
+        },
+        {
+          "name": "prec-0--90-138-light-m",
+          "frame": 7,
+          "peak": 0.7448163628578186,
+          "matched": true,
+          "score": 0.7448163628578186
+        },
+        {
+          "name": "prec-0--45-154-day-n",
+          "frame": 7,
+          "peak": 0.1765880435705185,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--45-212-bright-m",
+          "frame": 7,
+          "peak": 0.5109153985977173,
+          "matched": true,
+          "score": 0.5109153985977173
+        },
+        {
+          "name": "prec-0--45-184-plain-n",
+          "frame": 7,
+          "peak": 0.1695246398448944,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--45-258-soft-m",
+          "frame": 7,
+          "peak": 0.17036332190036774,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--45-208-sharp-n",
+          "frame": 7,
+          "peak": 0.6680268049240112,
+          "matched": true,
+          "score": 0.6680268049240112
+        },
+        {
+          "name": "prec-0--45-138-light-m",
+          "frame": 7,
+          "peak": 0.6964079141616821,
+          "matched": false,
+          "score": null
+        }
+      ],
+      "estimate": {
+        "xy": [
+          0.33700830078125,
+          0.1739773406982422
+        ],
+        "angle": -2.8419687747955322,
+        "yaw": -2.7796085365116596,
+        "frame": 7,
+        "views": 1,
+        "inliers": 1,
+        "residuals": 1,
+        "side": 0,
+        "side_score": 0.990148717867645,
+        "goal": [
+          0.12834500452085232,
+          0.15078106299950564
+        ],
+        "goal_frame": 8,
+        "white_mm2": 6400.0,
+        "yolo_frame": 7,
+        "yolo_conf": 0.524574875831604,
+        "yolo_bbox": [
+          132.63501581906974,
+          0.0,
+          263.20246641299195,
+          111.49420214529832
+        ],
+        "yolo_attempted": 16,
+        "yolo_accepted": 1,
+        "yolo_strategy": "confirm",
+        "yolo_threshold": 0.25,
+        "yolo_retry": true,
+        "yolo_initial_error": "yolo_missing",
+        "yolo_variant": "prec-0-135-205-day-n",
+        "yolo_retry_box": [
+          233.43016052246094,
+          142.933349609375,
+          429.3870849609375,
+          289.5113525390625
+        ],
+        "yolo_retry_poly": [
+          [
+            200.34005047656157,
+            111.49420214529832
+          ],
+          [
+            132.63501581906974,
+            27.45481394607316
+          ],
+          [
+            195.49743175550012,
+            -23.189320201358953
+          ],
+          [
+            263.20246641299195,
+            60.85006799786618
+          ]
+        ],
+        "yolo_retry_affine": [
+          [
+            -1.1391548775959042,
+            -1.4139846388326114,
+            619.2995953529955
+          ],
+          [
+            1.4139846388326114,
+            -1.1391548775959042,
+            -13.335240109952707
+          ]
+        ],
+        "yolo_extra": 1,
+        "yolo_probe_sha": "7c4058b54284ca6e00f50f09f2ea537c3f68ab83c0e6b188a86ff1c47129b602",
+        "pose_model": "rgb6-1",
+        "approach_mode": 0,
+        "predicted_drift_mm": [
+          -0.13485807889086113,
+          -0.3469335183509149
+        ],
+        "aim_features": [
+          [
+            0.34931435253473,
+            0.45396750645932443,
+            -0.15434362766506338
+          ],
+          [
+            0.1676247272734199,
+            0.8907648439316798,
+            -0.10536668053423148
+          ]
+        ]
+      },
+      "axis_deg": 0.2927183532938426,
+      "xy_mm": 0.14847143663410922
+    },
+    {
+      "id": "test_flush-861012",
+      "source_track_sha": "1ac796b7e7a55d5a62afdca4dfdb81c0bc0534035e56c8c1c27bc6ee62e16bb6",
+      "blank": true,
+      "sha256": "1c6afa6454c2b952d35df5d5ed41d0cc69e6f311f2604d45505967b71847ea62",
+      "initial": "yolo_missing",
+      "tests": [],
+      "error": "yolo_missing"
+    },
+    {
+      "id": "test_anywhere-861040",
+      "source_track_sha": "9806067ac896e90c22e49f9c975718446b3298e7fb5ebc97fe21c2fbbe8f4049",
+      "blank": false,
+      "sha256": "ce612bbd1ca78ca90d52a2a338d358a79125a2a858370f350900a16650a7c2a4",
+      "initial": "yolo_missing",
+      "tests": [
+        {
+          "name": "prec-0-135-205-day-n",
+          "frame": 7,
+          "peak": 0.7946822047233582,
+          "matched": true,
+          "score": 0.7946822047233582
+        },
+        {
+          "name": "prec-0-90-175-bright-n",
+          "frame": 7,
+          "peak": 0.8029903173446655,
+          "matched": true,
+          "score": 0.8029903173446655
+        },
+        {
+          "name": "prec-0--45-218-light-m",
+          "frame": 7,
+          "peak": 0.5317512154579163,
+          "matched": true,
+          "score": 0.5317512154579163
+        },
+        {
+          "name": "prec-0--90-210-day-n",
+          "frame": 7,
+          "peak": 0.7837569117546082,
+          "matched": true,
+          "score": 0.7837569117546082
+        },
+        {
+          "name": "prec-0-45-157-day-m",
+          "frame": 7,
+          "peak": 0.6230120658874512,
+          "matched": true,
+          "score": 0.6230120658874512
+        },
+        {
+          "name": "prec-0-180-174-sharp-n",
+          "frame": 7,
+          "peak": 0.6770218014717102,
+          "matched": true,
+          "score": 0.6770218014717102
+        },
+        {
+          "name": "prec-0-0-140-bright-n",
+          "frame": 7,
+          "peak": 0.756524384021759,
+          "matched": true,
+          "score": 0.756524384021759
+        },
+        {
+          "name": "prec-0-120-120-soft-m",
+          "frame": 7,
+          "peak": 0.22985853254795074,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--135-260-light-n",
+          "frame": 7,
+          "peak": 0.6951545476913452,
+          "matched": true,
+          "score": 0.2872190475463867
+        },
+        {
+          "name": "prec-1-135-215-bright-n",
+          "frame": 6,
+          "peak": 0.009259260259568691,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-2--90-190-light-n",
+          "frame": 6,
+          "peak": 0.7993494272232056,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-1-90-178-day-m",
+          "frame": 6,
+          "peak": 0.6992635130882263,
+          "matched": true,
+          "score": 0.6992635130882263
+        },
+        {
+          "name": "prec-0-0-154-day-n",
+          "frame": 7,
+          "peak": 0.680232048034668,
+          "matched": true,
+          "score": 0.680232048034668
+        },
+        {
+          "name": "prec-0-0-212-bright-m",
+          "frame": 7,
+          "peak": 0.8717195987701416,
+          "matched": true,
+          "score": 0.8717195987701416
+        },
+        {
+          "name": "prec-0-0-184-plain-n",
+          "frame": 7,
+          "peak": 0.08290334045886993,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0-0-258-soft-m",
+          "frame": 7,
+          "peak": 0.7459743618965149,
+          "matched": true,
+          "score": 0.7459743618965149
+        },
+        {
+          "name": "prec-0-0-208-sharp-n",
+          "frame": 7,
+          "peak": 0.7640271782875061,
+          "matched": true,
+          "score": 0.7640271782875061
+        },
+        {
+          "name": "prec-0-0-138-light-m",
+          "frame": 7,
+          "peak": 0.5588318705558777,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0-45-154-day-n",
+          "frame": 7,
+          "peak": 0.7901849150657654,
+          "matched": true,
+          "score": 0.7901849150657654
+        },
+        {
+          "name": "prec-0-45-212-bright-m",
+          "frame": 7,
+          "peak": 0.7618016600608826,
+          "matched": true,
+          "score": 0.7618016600608826
+        },
+        {
+          "name": "prec-0-45-184-plain-n",
+          "frame": 7,
+          "peak": 0.2596699595451355,
+          "matched": true,
+          "score": 0.2596699595451355
+        },
+        {
+          "name": "prec-0-45-258-soft-m",
+          "frame": 7,
+          "peak": 0.5339281558990479,
+          "matched": true,
+          "score": 0.5339281558990479
+        },
+        {
+          "name": "prec-0-45-208-sharp-n",
+          "frame": 7,
+          "peak": 0.7591474056243896,
+          "matched": true,
+          "score": 0.7591474056243896
+        },
+        {
+          "name": "prec-0-45-138-light-m",
+          "frame": 7,
+          "peak": 0.7737370729446411,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0-90-154-day-n",
+          "frame": 7,
+          "peak": 0.6265640258789062,
+          "matched": true,
+          "score": 0.6265640258789062
+        },
+        {
+          "name": "prec-0-90-212-bright-m",
+          "frame": 7,
+          "peak": 0.6990103721618652,
+          "matched": true,
+          "score": 0.6990103721618652
+        },
+        {
+          "name": "prec-0-90-184-plain-n",
+          "frame": 7,
+          "peak": 0.1457701325416565,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0-90-258-soft-m",
+          "frame": 7,
+          "peak": 0.287829726934433,
+          "matched": true,
+          "score": 0.287829726934433
+        },
+        {
+          "name": "prec-0-90-208-sharp-n",
+          "frame": 7,
+          "peak": 0.8076555728912354,
+          "matched": true,
+          "score": 0.8076555728912354
+        },
+        {
+          "name": "prec-0-90-138-light-m",
+          "frame": 7,
+          "peak": 0.5302077531814575,
+          "matched": true,
+          "score": 0.5302077531814575
+        },
+        {
+          "name": "prec-0-135-154-day-n",
+          "frame": 7,
+          "peak": 0.7058446407318115,
+          "matched": true,
+          "score": 0.7058446407318115
+        },
+        {
+          "name": "prec-0-135-212-bright-m",
+          "frame": 7,
+          "peak": 0.688887894153595,
+          "matched": true,
+          "score": 0.688887894153595
+        },
+        {
+          "name": "prec-0-135-184-plain-n",
+          "frame": 7,
+          "peak": 0.35280120372772217,
+          "matched": true,
+          "score": 0.35280120372772217
+        },
+        {
+          "name": "prec-0-135-258-soft-m",
+          "frame": 7,
+          "peak": 0.10266198962926865,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0-135-208-sharp-n",
+          "frame": 7,
+          "peak": 0.8191288113594055,
+          "matched": true,
+          "score": 0.8191288113594055
+        },
+        {
+          "name": "prec-0-135-138-light-m",
+          "frame": 7,
+          "peak": 0.5488517880439758,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0-180-154-day-n",
+          "frame": 7,
+          "peak": 0.0617966391146183,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0-180-212-bright-m",
+          "frame": 7,
+          "peak": 0.6358433961868286,
+          "matched": true,
+          "score": 0.6358433961868286
+        },
+        {
+          "name": "prec-0-180-184-plain-n",
+          "frame": 7,
+          "peak": 0.04286535084247589,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0-180-258-soft-m",
+          "frame": 7,
+          "peak": 0.7750458717346191,
+          "matched": true,
+          "score": 0.7750458717346191
+        },
+        {
+          "name": "prec-0-180-208-sharp-n",
+          "frame": 7,
+          "peak": 0.6181015372276306,
+          "matched": true,
+          "score": 0.6181015372276306
+        },
+        {
+          "name": "prec-0-180-138-light-m",
+          "frame": 7,
+          "peak": 0.7793881297111511,
+          "matched": true,
+          "score": 0.2818435728549957
+        },
+        {
+          "name": "prec-0--135-154-day-n",
+          "frame": 7,
+          "peak": 0.07641883939504623,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--135-212-bright-m",
+          "frame": 7,
+          "peak": 0.7670714855194092,
+          "matched": true,
+          "score": 0.7670714855194092
+        },
+        {
+          "name": "prec-0--135-184-plain-n",
+          "frame": 7,
+          "peak": 0.033849213272333145,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--135-258-soft-m",
+          "frame": 7,
+          "peak": 0.7395554184913635,
+          "matched": true,
+          "score": 0.7395554184913635
+        },
+        {
+          "name": "prec-0--135-208-sharp-n",
+          "frame": 7,
+          "peak": 0.7463517189025879,
+          "matched": true,
+          "score": 0.7463517189025879
+        },
+        {
+          "name": "prec-0--135-138-light-m",
+          "frame": 7,
+          "peak": 0.39721834659576416,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--90-154-day-n",
+          "frame": 7,
+          "peak": 0.45624688267707825,
+          "matched": true,
+          "score": 0.45624688267707825
+        },
+        {
+          "name": "prec-0--90-212-bright-m",
+          "frame": 7,
+          "peak": 0.7069064974784851,
+          "matched": true,
+          "score": 0.7069064974784851
+        },
+        {
+          "name": "prec-0--90-184-plain-n",
+          "frame": 7,
+          "peak": 0.025079375132918358,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--90-258-soft-m",
+          "frame": 7,
+          "peak": 0.7660421133041382,
+          "matched": true,
+          "score": 0.7660421133041382
+        },
+        {
+          "name": "prec-0--90-208-sharp-n",
+          "frame": 7,
+          "peak": 0.764342188835144,
+          "matched": true,
+          "score": 0.764342188835144
+        },
+        {
+          "name": "prec-0--90-138-light-m",
+          "frame": 7,
+          "peak": 0.7281778454780579,
+          "matched": true,
+          "score": 0.7281778454780579
+        },
+        {
+          "name": "prec-0--45-154-day-n",
+          "frame": 7,
+          "peak": 0.7919356226921082,
+          "matched": true,
+          "score": 0.7919356226921082
+        },
+        {
+          "name": "prec-0--45-212-bright-m",
+          "frame": 7,
+          "peak": 0.6825187802314758,
+          "matched": true,
+          "score": 0.6825187802314758
+        },
+        {
+          "name": "prec-0--45-184-plain-n",
+          "frame": 7,
+          "peak": 0.38539522886276245,
+          "matched": true,
+          "score": 0.38539522886276245
+        },
+        {
+          "name": "prec-0--45-258-soft-m",
+          "frame": 7,
+          "peak": 0.21602551639080048,
+          "matched": false,
+          "score": null
+        },
+        {
+          "name": "prec-0--45-208-sharp-n",
+          "frame": 7,
+          "peak": 0.7984697222709656,
+          "matched": true,
+          "score": 0.7984697222709656
+        },
+        {
+          "name": "prec-0--45-138-light-m",
+          "frame": 7,
+          "peak": 0.6481547355651855,
+          "matched": false,
+          "score": null
+        }
+      ],
+      "estimate": {
+        "xy": [
+          0.32151220703125,
+          0.1611845703125
+        ],
+        "angle": -2.9525911808013916,
+        "yaw": -2.890230942517519,
+        "frame": 7,
+        "views": 2,
+        "inliers": 1,
+        "residuals": 2,
+        "side": 0,
+        "side_score": 0.9914419722118215,
+        "goal": [
+          0.10185012065985802,
+          0.16887797290683804
+        ],
+        "goal_frame": 8,
+        "white_mm2": 6107.0,
+        "yolo_frame": 7,
+        "yolo_conf": 0.7946822047233582,
+        "yolo_bbox": [
+          140.51547029094462,
+          0.0,
+          292.94219443712234,
+          143.21977978871968
+        ],
+        "yolo_attempted": 16,
+        "yolo_accepted": 1,
+        "yolo_strategy": "confirm",
+        "yolo_threshold": 0.25,
+        "yolo_retry": true,
+        "yolo_initial_error": "yolo_missing",
+        "yolo_variant": "prec-0-135-205-day-n",
+        "yolo_retry_box": [
+          219.1753387451172,
+          141.84837341308594,
+          435.46234130859375,
+          319.700439453125
+        ],
+        "yolo_retry_poly": [
+          [
+            210.87028654927136,
+            143.21977978871968
+          ],
+          [
+            140.51547029094462,
+            43.411622667099266
+          ],
+          [
+            222.58737817879555,
+            -14.44090327808999
+          ],
+          [
+            292.94219443712234,
+            85.36725384353042
+          ]
+        ],
+        "yolo_retry_affine": [
+          [
+            -1.0204784611075666,
+            -1.4476915725495743,
+            641.7019924787645
+          ],
+          [
+            1.4476915725495743,
+            -1.0204784611075666,
+            -17.274062846450818
+          ]
+        ],
+        "yolo_extra": 1,
+        "yolo_probe_sha": "f1ba3a0417b85e42923ea2e1b20d867c9bed92af6cc1f4c07055f3f328e565c8",
+        "pose_model": "rgb6-1",
+        "approach_mode": 0,
+        "predicted_drift_mm": [
+          0.5909677123497598,
+          0.13754252994081695
+        ],
+        "aim_features": [
+          [
+            0.3298112303149866,
+            0.4397119850380864,
+            -0.2507105122496851
+          ],
+          [
+            0.16733769299015314,
+            1.084644786646745,
+            -0.29924662324929674
+          ]
+        ]
+      },
+      "axis_deg": 0.5105707997899219,
+      "xy_mm": 0.2545963190707979
+    },
+    {
+      "id": "test_anywhere-861040",
+      "source_track_sha": "9806067ac896e90c22e49f9c975718446b3298e7fb5ebc97fe21c2fbbe8f4049",
+      "blank": true,
+      "sha256": "c20a320ed5329675f0db4eb33e46cf7dcfb5e2e58975c963fbd17c444bc46a26",
+      "initial": "yolo_missing",
+      "tests": [],
+      "error": "yolo_missing"
+    }
+  ]
+}

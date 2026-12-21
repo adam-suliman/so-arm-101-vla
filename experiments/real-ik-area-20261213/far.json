@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "offline_only": true,
+  "release_reference": "pick-nk9kl_i6",
+  "wrist_deg": 89,
+  "grasp_height_mm": 29,
+  "opening_rad": 0.55,
+  "results": [
+    {
+      "series": "area-4t1xryiq",
+      "trial": 1,
+      "xy_mm": [
+        332.68,
+        57.27
+      ],
+      "vertical": "Unreachable TCP target [0.31873858394759996, 0.05974421843409956, 0.7979999999999999]: residual 0.0088 m",
+      "approach_tilt_deg": [
+        13.42,
+        6.05
+      ],
+      "steps": 970,
+      "empty_recovery_steps": 328,
+      "min_edge_z_mm": 14.94,
+      "max_edge_x_mm": 363.3,
+      "min_nominal_margin_mm": 3.99
+    },
+    {
+      "series": "area-4t1xryiq",
+      "trial": 2,
+      "xy_mm": [
+        333.27,
+        56.47
+      ],
+      "vertical": "Unreachable TCP target [0.31932343816081166, 0.05884115085846074, 0.7979999999999999]: residual 0.0089 m",
+      "approach_tilt_deg": [
+        13.51,
+        6.18
+      ],
+      "steps": 970,
+      "empty_recovery_steps": 329,
+      "min_edge_z_mm": 14.89,
+      "max_edge_x_mm": 363.88,
+      "min_nominal_margin_mm": 3.25
+    },
+    {
+      "series": "area-4t1xryiq",
+      "trial": 3,
+      "xy_mm": [
+        332.56,
+        56.71
+      ],
+      "vertical": "Unreachable TCP target [0.3186053441773561, 0.059016783323373366, 0.7979999999999999]: residual 0.0087 m",
+      "approach_tilt_deg": [
+        13.35,
+        5.98
+      ],
+      "steps": 969,
+      "empty_recovery_steps": 328,
+      "min_edge_z_mm": 14.96,
+      "max_edge_x_mm": 363.17,
+      "min_nominal_margin_mm": 3.9
+    },
+    {
+      "series": "area-x79rvpsz",
+      "trial": 1,
+      "xy_mm": [
+        332.31,
+        56.8
+      ],
+      "vertical": "Unreachable TCP target [0.31834928331161916, 0.059092210106719834, 0.7979999999999999]: residual 0.0087 m",
+      "approach_tilt_deg": [
+        13.3,
+        5.91
+      ],
+      "steps": 969,
+      "empty_recovery_steps": 327,
+      "min_edge_z_mm": 14.98,
+      "max_edge_x_mm": 362.92,
+      "min_nominal_margin_mm": 4.11
+    },
+    {
+      "series": "area-x79rvpsz",
+      "trial": 2,
+      "xy_mm": [
+        333.13,
+        56.63
+      ],
+      "vertical": "Unreachable TCP target [0.31918710978947634, 0.05904443502196602, 0.7979999999999999]: residual 0.0088 m",
+      "approach_tilt_deg": [
+        13.49,
+        6.15
+      ],
+      "steps": 970,
+      "empty_recovery_steps": 329,
+      "min_edge_z_mm": 14.9,
+      "max_edge_x_mm": 363.74,
+      "min_nominal_margin_mm": 3.86
+    }
+  ]
+}

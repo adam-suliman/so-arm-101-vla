@@ -1,0 +1,41 @@
+{
+  "args": {
+    "name": "netA",
+    "data": [
+      "trainA"
+    ],
+    "color": "color",
+    "seed": 7213,
+    "width": 96,
+    "batch": 192,
+    "epochs": 120,
+    "warmup": 24,
+    "lr": 0.003
+  },
+  "training": [
+    {
+      "name": "trainA",
+      "sha256": "e56e20079efa0c0f8a2f4cad21ad4a126f79453f3037b0932ea7ad2e63606cbe",
+      "n": 2048,
+      "begin": 100128
+    }
+  ],
+  "color_sha256": "ec72aa24547981a386abc226d4bff184786dc92547ae58274efdeb7180220069",
+  "numpy": "2.2.6",
+  "source_sha256": "7d2dce10f444539f009449a52348124849021feafac37c4e055cbd9edc022960",
+  "views": 9722,
+  "used": 7561,
+  "weights_sha256": "e45abafc14a640f4c7463d3852127bff3cdab51ca73ff91d29b090033a7f481c",
+  "trainable": 10806,
+  "seconds": 1.6824546999996528,
+  "final_train_single_view": [
+    [
+      0.117,
+      0.154
+    ],
+    [
+      0.476,
+      0.498
+    ]
+  ]
+}

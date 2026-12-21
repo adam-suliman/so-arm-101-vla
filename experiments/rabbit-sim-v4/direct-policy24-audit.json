@@ -1,0 +1,1297 @@
+{
+  "name": "direct-policy24",
+  "schema": "direct-audit-v1",
+  "split": "comparison",
+  "script_sha256": "38b104462d393f80d14bbacecb97db8d7ee5b95b112681d39d1aefcd08779fb5",
+  "selection_sha256": "cc51eea1961531fbece74c8be36ae3b9719688e1cdc49e870af85ffe01b41f1b",
+  "model": "direct-brisk",
+  "model_sha256": "0b98872729ad1aedfce58a806d6bced1b446a58bd49db8590cfae16802b33d92",
+  "cases_digest": "f10d3bc143791449625ffbc0d61a6b447a61cf2c016ff83a6451a8b1b7a7f083",
+  "run_sha256": "aeb22b22f82e4b3848376732c0b8636f08a1fb583d6145d2751eda2be8190817",
+  "log_sha256": "f82891a281ccaa5f5a0d7c7f1f33044294c0aeaa1ce1f16ff61dca5239972014",
+  "result_sha256": "b449565e974e723787ea8ed2aa6cfe00759ba37d28826ebba1164786467dcc93",
+  "handoff_sha256": "3027f7e7dfccf42d11c6d778531566a7ec0b9f18edb6ef845ffdf14bc29c2ff2",
+  "reset_sha256": "f4c84ab1cad8d3f9d4c3b82e2cf8771a1593b0437f944d7a48b6893be69d6835",
+  "total": {
+    "n": 24,
+    "contact": 24,
+    "lift": 21,
+    "release": 21,
+    "settled": 21,
+    "success": 21,
+    "full": 14,
+    "outcomes": {
+      "full": 14,
+      "no_lift": 3,
+      "partial": 7
+    }
+  },
+  "subsets": {
+    "inner": {
+      "n": 9,
+      "contact": 9,
+      "lift": 8,
+      "release": 8,
+      "settled": 8,
+      "success": 8,
+      "full": 5,
+      "outcomes": {
+        "full": 5,
+        "no_lift": 1,
+        "partial": 3
+      }
+    },
+    "outer": {
+      "n": 15,
+      "contact": 15,
+      "lift": 13,
+      "release": 13,
+      "settled": 13,
+      "success": 13,
+      "full": 9,
+      "outcomes": {
+        "full": 9,
+        "partial": 4,
+        "no_lift": 2
+      }
+    },
+    "yaw_below_zero": {
+      "n": 13,
+      "contact": 13,
+      "lift": 10,
+      "release": 10,
+      "settled": 10,
+      "success": 10,
+      "full": 6,
+      "outcomes": {
+        "no_lift": 3,
+        "full": 6,
+        "partial": 4
+      }
+    },
+    "yaw_above_zero": {
+      "n": 11,
+      "contact": 11,
+      "lift": 11,
+      "release": 11,
+      "settled": 11,
+      "success": 11,
+      "full": 8,
+      "outcomes": {
+        "full": 8,
+        "partial": 3
+      }
+    },
+    "near_left": {
+      "n": 12,
+      "contact": 12,
+      "lift": 10,
+      "release": 10,
+      "settled": 10,
+      "success": 10,
+      "full": 8,
+      "outcomes": {
+        "full": 8,
+        "no_lift": 2,
+        "partial": 2
+      }
+    },
+    "near_right": {
+      "n": 12,
+      "contact": 12,
+      "lift": 11,
+      "release": 11,
+      "settled": 11,
+      "success": 11,
+      "full": 6,
+      "outcomes": {
+        "full": 6,
+        "partial": 5,
+        "no_lift": 1
+      }
+    }
+  },
+  "first_rgb_max_mae": 0.0,
+  "blocks": 1440,
+  "ticks": 14400,
+  "wilson95": {
+    "success": [
+      68.996,
+      95.656
+    ],
+    "full": [
+      38.835,
+      75.532
+    ],
+    "lift": [
+      68.996,
+      95.656
+    ],
+    "release": [
+      68.996,
+      95.656
+    ]
+  },
+  "median_inference_ms": {
+    "min": 39.40715,
+    "p50": 39.71338,
+    "p90": 40.71237,
+    "p95": 40.96691,
+    "p99": 41.89816,
+    "max": 42.1687
+  },
+  "final_distance_mm": {
+    "min": 2.345,
+    "p50": 7.55,
+    "p90": 154.0541,
+    "p95": 211.454,
+    "p99": 261.74141,
+    "max": 276.722
+  },
+  "overlap_mm2": {
+    "min": 0.0,
+    "p50": 2137.75,
+    "p90": 2137.885,
+    "p95": 2137.9085,
+    "p99": 2137.9331,
+    "max": 2137.94
+  },
+  "raw_error_max_rad": 5.10702591327572e-15,
+  "actor_wall_s": 85.11543620000884,
+  "timing_unit": "zero-based track index except first_touch_tick",
+  "timings": {
+    "contact_at": {
+      "min": 81.0,
+      "p50": 91.0,
+      "p90": 100.1,
+      "p95": 101.85,
+      "p99": 117.4,
+      "max": 122.0
+    },
+    "lift_confirmed": {
+      "min": 110.0,
+      "p50": 124.0,
+      "p90": 142.0,
+      "p95": 152.0,
+      "p99": 162.4,
+      "max": 165.0
+    },
+    "free_open_at": {
+      "min": 208.0,
+      "p50": 239.0,
+      "p90": 303.0,
+      "p95": 305.0,
+      "p99": 314.6,
+      "max": 317.0
+    }
+  },
+  "phases": {
+    "full": 14,
+    "no_lift": 3,
+    "partial": 7
+  },
+  "failures": [
+    "sector-000001",
+    "sector-000009",
+    "sector-000017"
+  ],
+  "episodes": [
+    {
+      "id": "sector-000000",
+      "seed": 53000000,
+      "track_sha256": "81649244d237fe7a0ed76b5913461ae0025303947f5e08c0133018ba9e2e32d1",
+      "outcome": "full",
+      "raw_error_rad": 4.440892098500626e-15,
+      "margin_mm": 2.066,
+      "distance_mm": 7.703,
+      "offset_mm": [
+        -7.014,
+        -3.183
+      ],
+      "height_mm": 58.404,
+      "overlap_mm2": 2137.83,
+      "first_touch_tick": 85,
+      "max_lift_ticks": 105,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        5.940371036529541,
+        5.634501934051514
+      ],
+      "timing": {
+        "contact_at": 85,
+        "lift_confirmed": 110,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 235,
+        "first10_open_at": 236,
+        "command_open_at": 236,
+        "actual_open_at": 238,
+        "free_open_at": 238,
+        "phase": "full",
+        "earliest_open_window_index": 0,
+        "forecast_count": 41,
+        "in_motionplan_count": 38,
+        "in_prefix_count": 37,
+        "open_jaw_max_rad": 1.16506
+      }
+    },
+    {
+      "id": "sector-000001",
+      "seed": 53000001,
+      "track_sha256": "ff0d3e8ff178f3fbb7411c9ea5316311b98f30b68bad67bc7a6825f8b366d5b5",
+      "outcome": "no_lift",
+      "raw_error_rad": 3.774758283725532e-15,
+      "margin_mm": -269.036,
+      "distance_mm": 276.722,
+      "offset_mm": [
+        -22.177,
+        275.832
+      ],
+      "height_mm": 7.293,
+      "overlap_mm2": 0.0,
+      "first_touch_tick": 92,
+      "max_lift_ticks": 0,
+      "last_force_n": [
+        5.295073986053467,
+        5.223804950714111
+      ],
+      "peak_force_n": [
+        7.263363838195801,
+        5.478469371795654
+      ],
+      "timing": {
+        "contact_at": 93,
+        "lift_confirmed": null,
+        "terminal_any_force": true,
+        "terminal_pair": true,
+        "forecast_open_at": null,
+        "first10_open_at": null,
+        "command_open_at": null,
+        "actual_open_at": null,
+        "free_open_at": null,
+        "phase": "no_lift"
+      }
+    },
+    {
+      "id": "sector-000002",
+      "seed": 53000002,
+      "track_sha256": "9a2e114b8f2829f024a18a96287be357b79ecb2754b855f2c8f8a4467567c426",
+      "outcome": "full",
+      "raw_error_rad": 4.440892098500626e-15,
+      "margin_mm": 3.365,
+      "distance_mm": 5.43,
+      "offset_mm": [
+        4.446,
+        -3.117
+      ],
+      "height_mm": 52.318,
+      "overlap_mm2": 2137.81,
+      "first_touch_tick": 81,
+      "max_lift_ticks": 77,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        11.033385276794434,
+        5.574692726135254
+      ],
+      "timing": {
+        "contact_at": 83,
+        "lift_confirmed": 122,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 224,
+        "first10_open_at": 231,
+        "command_open_at": 231,
+        "actual_open_at": 233,
+        "free_open_at": 233,
+        "phase": "full",
+        "earliest_open_window_index": 0,
+        "forecast_count": 42,
+        "in_motionplan_count": 39,
+        "in_prefix_count": 37,
+        "open_jaw_max_rad": 1.16358
+      }
+    },
+    {
+      "id": "sector-000003",
+      "seed": 53000003,
+      "track_sha256": "d218930335e755a53c8bb6c29852621f5114f4ac672279f2c5e867293e09a3d4",
+      "outcome": "full",
+      "raw_error_rad": 3.9968028886505635e-15,
+      "margin_mm": 4.282,
+      "distance_mm": 3.839,
+      "offset_mm": [
+        0.674,
+        3.779
+      ],
+      "height_mm": 61.176,
+      "overlap_mm2": 2137.94,
+      "first_touch_tick": 90,
+      "max_lift_ticks": 150,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        5.696650505065918,
+        5.888070106506348
+      ],
+      "timing": {
+        "contact_at": 90,
+        "lift_confirmed": 141,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 308,
+        "first10_open_at": 315,
+        "command_open_at": 315,
+        "actual_open_at": 316,
+        "free_open_at": 316,
+        "phase": "full",
+        "earliest_open_window_index": 0,
+        "forecast_count": 33,
+        "in_motionplan_count": 31,
+        "in_prefix_count": 29,
+        "open_jaw_max_rad": 1.1684
+      }
+    },
+    {
+      "id": "sector-000004",
+      "seed": 53000004,
+      "track_sha256": "7c2c425109ae614db3028b23661319749037e6fbb5389c48770b735cb3ac20d8",
+      "outcome": "partial",
+      "raw_error_rad": 4.440892098500626e-15,
+      "margin_mm": -4.732,
+      "distance_mm": 14.485,
+      "offset_mm": [
+        11.449,
+        8.874
+      ],
+      "height_mm": 60.919,
+      "overlap_mm2": 2051.76,
+      "first_touch_tick": 91,
+      "max_lift_ticks": 119,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        5.400323867797852,
+        5.297570705413818
+      ],
+      "timing": {
+        "contact_at": 91,
+        "lift_confirmed": 122,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 256,
+        "first10_open_at": 256,
+        "command_open_at": 256,
+        "actual_open_at": 258,
+        "free_open_at": 258,
+        "phase": "partial",
+        "earliest_open_window_index": 0,
+        "forecast_count": 38,
+        "in_motionplan_count": 36,
+        "in_prefix_count": 35,
+        "open_jaw_max_rad": 1.16637
+      }
+    },
+    {
+      "id": "sector-000005",
+      "seed": 53000005,
+      "track_sha256": "53e23f00d06a53c6176078b3bcd61ab4c82cad9567b115ce7f6fcb6bcd8c0560",
+      "outcome": "full",
+      "raw_error_rad": 3.9968028886505635e-15,
+      "margin_mm": 3.838,
+      "distance_mm": 6.626,
+      "offset_mm": [
+        2.51,
+        6.132
+      ],
+      "height_mm": 57.477,
+      "overlap_mm2": 2137.85,
+      "first_touch_tick": 71,
+      "max_lift_ticks": 93,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        7.55956506729126,
+        5.884496688842773
+      ],
+      "timing": {
+        "contact_at": 92,
+        "lift_confirmed": 151,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 266,
+        "first10_open_at": 268,
+        "command_open_at": 268,
+        "actual_open_at": 270,
+        "free_open_at": 270,
+        "phase": "full",
+        "earliest_open_window_index": 0,
+        "forecast_count": 38,
+        "in_motionplan_count": 35,
+        "in_prefix_count": 34,
+        "open_jaw_max_rad": 1.16795
+      }
+    },
+    {
+      "id": "sector-000006",
+      "seed": 53000006,
+      "track_sha256": "d15d085c45e5e0c0024fa239f9f345efb21c96b8a46ba67dfd2b806c93c03e26",
+      "outcome": "full",
+      "raw_error_rad": 5.10702591327572e-15,
+      "margin_mm": 2.025,
+      "distance_mm": 6.152,
+      "offset_mm": [
+        -5.319,
+        -3.092
+      ],
+      "height_mm": 63.258,
+      "overlap_mm2": 2137.83,
+      "first_touch_tick": 81,
+      "max_lift_ticks": 92,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        6.8290629386901855,
+        5.62998628616333
+      ],
+      "timing": {
+        "contact_at": 83,
+        "lift_confirmed": 109,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 217,
+        "first10_open_at": 220,
+        "command_open_at": 221,
+        "actual_open_at": 222,
+        "free_open_at": 222,
+        "phase": "full",
+        "earliest_open_window_index": 0,
+        "forecast_count": 42,
+        "in_motionplan_count": 40,
+        "in_prefix_count": 38,
+        "open_jaw_max_rad": 1.17062
+      }
+    },
+    {
+      "id": "sector-000007",
+      "seed": 53000007,
+      "track_sha256": "05a96e532dbb7275c3fd4d0ccff722ad92d2933a3edd91b0bb175e9d56cfdfbd",
+      "outcome": "full",
+      "raw_error_rad": 3.9968028886505635e-15,
+      "margin_mm": 0.541,
+      "distance_mm": 10.348,
+      "offset_mm": [
+        7.956,
+        6.617
+      ],
+      "height_mm": 63.389,
+      "overlap_mm2": 2137.8,
+      "first_touch_tick": 84,
+      "max_lift_ticks": 108,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        5.769468307495117,
+        5.8323798179626465
+      ],
+      "timing": {
+        "contact_at": 91,
+        "lift_confirmed": 140,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 265,
+        "first10_open_at": 265,
+        "command_open_at": 265,
+        "actual_open_at": 267,
+        "free_open_at": 267,
+        "phase": "full",
+        "earliest_open_window_index": 0,
+        "forecast_count": 37,
+        "in_motionplan_count": 35,
+        "in_prefix_count": 34,
+        "open_jaw_max_rad": 1.17004
+      }
+    },
+    {
+      "id": "sector-000008",
+      "seed": 53000008,
+      "track_sha256": "33a9740cb4edb65be83eaa8f1946ee4cfc2839658e6cd9e6118998a9c02c3cf9",
+      "outcome": "full",
+      "raw_error_rad": 4.6629367034256575e-15,
+      "margin_mm": 0.665,
+      "distance_mm": 7.397,
+      "offset_mm": [
+        -3.798,
+        -6.347
+      ],
+      "height_mm": 54.982,
+      "overlap_mm2": 2137.91,
+      "first_touch_tick": 78,
+      "max_lift_ticks": 94,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        5.375874042510986,
+        4.789979457855225
+      ],
+      "timing": {
+        "contact_at": 82,
+        "lift_confirmed": 117,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 231,
+        "first10_open_at": 239,
+        "command_open_at": 239,
+        "actual_open_at": 240,
+        "free_open_at": 240,
+        "phase": "full",
+        "earliest_open_window_index": 0,
+        "forecast_count": 41,
+        "in_motionplan_count": 39,
+        "in_prefix_count": 37,
+        "open_jaw_max_rad": 1.1654
+      }
+    },
+    {
+      "id": "sector-000009",
+      "seed": 53000009,
+      "track_sha256": "e8163c24b12975c7663a2cc68d94a1c57fec2e4f721fdf7602f222c72b10fcff",
+      "outcome": "no_lift",
+      "raw_error_rad": 4.218847493575595e-15,
+      "margin_mm": -200.904,
+      "distance_mm": 210.689,
+      "offset_mm": [
+        16.98,
+        210.004
+      ],
+      "height_mm": 6.053,
+      "overlap_mm2": 0.0,
+      "first_touch_tick": 100,
+      "max_lift_ticks": 0,
+      "last_force_n": [
+        5.2459001541137695,
+        5.298756122589111
+      ],
+      "peak_force_n": [
+        8.29428482055664,
+        5.880274772644043
+      ],
+      "timing": {
+        "contact_at": 101,
+        "lift_confirmed": null,
+        "terminal_any_force": true,
+        "terminal_pair": true,
+        "forecast_open_at": null,
+        "first10_open_at": null,
+        "command_open_at": null,
+        "actual_open_at": null,
+        "free_open_at": null,
+        "phase": "no_lift"
+      }
+    },
+    {
+      "id": "sector-000010",
+      "seed": 53000010,
+      "track_sha256": "fc29de1fa2167ad922bcde11aff8510354f749e7a78066e6ac4bb353098c03b8",
+      "outcome": "full",
+      "raw_error_rad": 3.9968028886505635e-15,
+      "margin_mm": 4.482,
+      "distance_mm": 4.719,
+      "offset_mm": [
+        2.89,
+        3.731
+      ],
+      "height_mm": 56.109,
+      "overlap_mm2": 2137.84,
+      "first_touch_tick": 88,
+      "max_lift_ticks": 76,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        6.824563503265381,
+        5.437033653259277
+      ],
+      "timing": {
+        "contact_at": 90,
+        "lift_confirmed": 136,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 234,
+        "first10_open_at": 234,
+        "command_open_at": 234,
+        "actual_open_at": 236,
+        "free_open_at": 236,
+        "phase": "full",
+        "earliest_open_window_index": 0,
+        "forecast_count": 41,
+        "in_motionplan_count": 38,
+        "in_prefix_count": 37,
+        "open_jaw_max_rad": 1.16314
+      }
+    },
+    {
+      "id": "sector-000011",
+      "seed": 53000011,
+      "track_sha256": "1654c11cdd082f74cee2864c236b05ab82536bc2b44975785a5bf94698dd2a7e",
+      "outcome": "partial",
+      "raw_error_rad": 3.774758283725532e-15,
+      "margin_mm": -5.686,
+      "distance_mm": 15.033,
+      "offset_mm": [
+        13.019,
+        7.516
+      ],
+      "height_mm": 55.477,
+      "overlap_mm2": 2023.67,
+      "first_touch_tick": 78,
+      "max_lift_ticks": 106,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        5.353100299835205,
+        5.157195091247559
+      ],
+      "timing": {
+        "contact_at": 80,
+        "lift_confirmed": 109,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 237,
+        "first10_open_at": 237,
+        "command_open_at": 237,
+        "actual_open_at": 238,
+        "free_open_at": 238,
+        "phase": "partial",
+        "earliest_open_window_index": 0,
+        "forecast_count": 40,
+        "in_motionplan_count": 38,
+        "in_prefix_count": 37,
+        "open_jaw_max_rad": 1.16769
+      }
+    },
+    {
+      "id": "sector-000012",
+      "seed": 53000012,
+      "track_sha256": "c3bcb502273b98f5b1be229f4261e7ca04491665fc05a3a9e1da04b85c47c188",
+      "outcome": "full",
+      "raw_error_rad": 4.440892098500626e-15,
+      "margin_mm": 5.491,
+      "distance_mm": 3.501,
+      "offset_mm": [
+        2.932,
+        1.914
+      ],
+      "height_mm": 57.596,
+      "overlap_mm2": 2137.68,
+      "first_touch_tick": 86,
+      "max_lift_ticks": 86,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        7.500018119812012,
+        5.530592441558838
+      ],
+      "timing": {
+        "contact_at": 86,
+        "lift_confirmed": 110,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 215,
+        "first10_open_at": 216,
+        "command_open_at": 216,
+        "actual_open_at": 217,
+        "free_open_at": 217,
+        "phase": "full",
+        "earliest_open_window_index": 0,
+        "forecast_count": 43,
+        "in_motionplan_count": 40,
+        "in_prefix_count": 39,
+        "open_jaw_max_rad": 1.16779
+      }
+    },
+    {
+      "id": "sector-000013",
+      "seed": 53000013,
+      "track_sha256": "09132bf2a2cdcc4adb1e17720e0a33f6f54b1b9c898ef5f2e10bc79bb2bb4503",
+      "outcome": "partial",
+      "raw_error_rad": 3.9968028886505635e-15,
+      "margin_mm": -1.766,
+      "distance_mm": 11.351,
+      "offset_mm": [
+        9.645,
+        5.984
+      ],
+      "height_mm": 61.89,
+      "overlap_mm2": 2114.24,
+      "first_touch_tick": 69,
+      "max_lift_ticks": 137,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        5.37626314163208,
+        5.9069504737854
+      ],
+      "timing": {
+        "contact_at": 100,
+        "lift_confirmed": 126,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 283,
+        "first10_open_at": 284,
+        "command_open_at": 284,
+        "actual_open_at": 286,
+        "free_open_at": 286,
+        "phase": "partial",
+        "earliest_open_window_index": 0,
+        "forecast_count": 36,
+        "in_motionplan_count": 33,
+        "in_prefix_count": 32,
+        "open_jaw_max_rad": 1.16775
+      }
+    },
+    {
+      "id": "sector-000014",
+      "seed": 53000014,
+      "track_sha256": "147bf74df0aec6ef5837b9d0ca0e0c3748bbb98dd380b5b8f78d45bf4d91df39",
+      "outcome": "partial",
+      "raw_error_rad": 3.552713678800501e-15,
+      "margin_mm": -4.089,
+      "distance_mm": 11.381,
+      "offset_mm": [
+        10.902,
+        3.268
+      ],
+      "height_mm": 51.667,
+      "overlap_mm2": 2067.0,
+      "first_touch_tick": 66,
+      "max_lift_ticks": 109,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        20.665189743041992,
+        4.5773115158081055
+      ],
+      "timing": {
+        "contact_at": 121,
+        "lift_confirmed": 139,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 277,
+        "first10_open_at": 300,
+        "command_open_at": 300,
+        "actual_open_at": 302,
+        "free_open_at": 302,
+        "phase": "partial",
+        "earliest_open_window_index": 0,
+        "forecast_count": 37,
+        "in_motionplan_count": 34,
+        "in_prefix_count": 30,
+        "open_jaw_max_rad": 1.16845
+      }
+    },
+    {
+      "id": "sector-000015",
+      "seed": 53000015,
+      "track_sha256": "ada9947264e15f1a91a70e9410c7d07326261dee29823f2f79e45febf80ca93f",
+      "outcome": "full",
+      "raw_error_rad": 4.218847493575595e-15,
+      "margin_mm": 6.232,
+      "distance_mm": 2.345,
+      "offset_mm": [
+        -1.795,
+        1.509
+      ],
+      "height_mm": 58.845,
+      "overlap_mm2": 2137.81,
+      "first_touch_tick": 91,
+      "max_lift_ticks": 116,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        6.246133804321289,
+        5.55388069152832
+      ],
+      "timing": {
+        "contact_at": 93,
+        "lift_confirmed": 123,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 256,
+        "first10_open_at": 259,
+        "command_open_at": 260,
+        "actual_open_at": 261,
+        "free_open_at": 261,
+        "phase": "full",
+        "earliest_open_window_index": 0,
+        "forecast_count": 39,
+        "in_motionplan_count": 36,
+        "in_prefix_count": 35,
+        "open_jaw_max_rad": 1.16446
+      }
+    },
+    {
+      "id": "sector-000016",
+      "seed": 53000016,
+      "track_sha256": "6eb476d3666cfc6591abb781723840ee9045b2fb5d18e02795c4d5110293e645",
+      "outcome": "full",
+      "raw_error_rad": 4.440892098500626e-15,
+      "margin_mm": 1.779,
+      "distance_mm": 5.927,
+      "offset_mm": [
+        3.405,
+        4.851
+      ],
+      "height_mm": 63.977,
+      "overlap_mm2": 2137.9,
+      "first_touch_tick": 86,
+      "max_lift_ticks": 142,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        7.661248683929443,
+        5.741608142852783
+      ],
+      "timing": {
+        "contact_at": 87,
+        "lift_confirmed": 136,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 298,
+        "first10_open_at": 302,
+        "command_open_at": 302,
+        "actual_open_at": 304,
+        "free_open_at": 304,
+        "phase": "full",
+        "earliest_open_window_index": 0,
+        "forecast_count": 34,
+        "in_motionplan_count": 32,
+        "in_prefix_count": 30,
+        "open_jaw_max_rad": 1.16676
+      }
+    },
+    {
+      "id": "sector-000017",
+      "seed": 53000017,
+      "track_sha256": "426bc96c15afb73882a0c02e7ca5bc97c8d90e060153fc96867a7db538ed253f",
+      "outcome": "no_lift",
+      "raw_error_rad": 4.884981308350689e-15,
+      "margin_mm": -206.465,
+      "distance_mm": 211.589,
+      "offset_mm": [
+        1.071,
+        211.587
+      ],
+      "height_mm": 12.248,
+      "overlap_mm2": 0.0,
+      "first_touch_tick": 91,
+      "max_lift_ticks": 0,
+      "last_force_n": [
+        5.164331436157227,
+        5.303015232086182
+      ],
+      "peak_force_n": [
+        8.196364402770996,
+        5.814294815063477
+      ],
+      "timing": {
+        "contact_at": 92,
+        "lift_confirmed": null,
+        "terminal_any_force": true,
+        "terminal_pair": true,
+        "forecast_open_at": null,
+        "first10_open_at": null,
+        "command_open_at": null,
+        "actual_open_at": null,
+        "free_open_at": null,
+        "phase": "no_lift"
+      }
+    },
+    {
+      "id": "sector-000018",
+      "seed": 53000018,
+      "track_sha256": "7bc273c2b069e6f235700c3bebfdd51812f40e5028d1357a17963bf93343706a",
+      "outcome": "full",
+      "raw_error_rad": 4.218847493575595e-15,
+      "margin_mm": 0.804,
+      "distance_mm": 6.03,
+      "offset_mm": [
+        5.723,
+        1.901
+      ],
+      "height_mm": 56.403,
+      "overlap_mm2": 2137.71,
+      "first_touch_tick": 87,
+      "max_lift_ticks": 73,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        5.73279333114624,
+        5.350738525390625
+      ],
+      "timing": {
+        "contact_at": 88,
+        "lift_confirmed": 136,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 232,
+        "first10_open_at": 236,
+        "command_open_at": 236,
+        "actual_open_at": 238,
+        "free_open_at": 238,
+        "phase": "full",
+        "earliest_open_window_index": 0,
+        "forecast_count": 41,
+        "in_motionplan_count": 39,
+        "in_prefix_count": 37,
+        "open_jaw_max_rad": 1.17318
+      }
+    },
+    {
+      "id": "sector-000019",
+      "seed": 53000019,
+      "track_sha256": "5139b754d1c490db905a4226ed9ca19394232cede3571f75f46f7cf3ee06684b",
+      "outcome": "full",
+      "raw_error_rad": 4.218847493575595e-15,
+      "margin_mm": 1.703,
+      "distance_mm": 4.721,
+      "offset_mm": [
+        2.088,
+        -4.235
+      ],
+      "height_mm": 55.92,
+      "overlap_mm2": 2137.79,
+      "first_touch_tick": 83,
+      "max_lift_ticks": 82,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        7.355736255645752,
+        5.99456262588501
+      ],
+      "timing": {
+        "contact_at": 82,
+        "lift_confirmed": 115,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 216,
+        "first10_open_at": 220,
+        "command_open_at": 220,
+        "actual_open_at": 221,
+        "free_open_at": 221,
+        "phase": "full",
+        "earliest_open_window_index": 0,
+        "forecast_count": 43,
+        "in_motionplan_count": 40,
+        "in_prefix_count": 38,
+        "open_jaw_max_rad": 1.16249
+      }
+    },
+    {
+      "id": "sector-000020",
+      "seed": 53000020,
+      "track_sha256": "91129add2b0885d8f0e72c33e96a883a68936f03139ec3d05d80b04f0b8b025c",
+      "outcome": "full",
+      "raw_error_rad": 3.9968028886505635e-15,
+      "margin_mm": 3.577,
+      "distance_mm": 4.057,
+      "offset_mm": [
+        0.327,
+        -4.044
+      ],
+      "height_mm": 55.17,
+      "overlap_mm2": 2137.84,
+      "first_touch_tick": 84,
+      "max_lift_ticks": 74,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        7.3873114585876465,
+        5.659536361694336
+      ],
+      "timing": {
+        "contact_at": 85,
+        "lift_confirmed": 110,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 205,
+        "first10_open_at": 205,
+        "command_open_at": 205,
+        "actual_open_at": 207,
+        "free_open_at": 207,
+        "phase": "full",
+        "earliest_open_window_index": 0,
+        "forecast_count": 44,
+        "in_motionplan_count": 41,
+        "in_prefix_count": 40,
+        "open_jaw_max_rad": 1.16351
+      }
+    },
+    {
+      "id": "sector-000021",
+      "seed": 53000021,
+      "track_sha256": "22c3bd879e5c7289852ae3eb8beb76cafa5a5e36b443831b06a759932ff8e9a1",
+      "outcome": "partial",
+      "raw_error_rad": 3.774758283725532e-15,
+      "margin_mm": -6.151,
+      "distance_mm": 15.502,
+      "offset_mm": [
+        8.766,
+        12.786
+      ],
+      "height_mm": 60.679,
+      "overlap_mm2": 2044.53,
+      "first_touch_tick": 79,
+      "max_lift_ticks": 89,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        6.621906280517578,
+        5.723639488220215
+      ],
+      "timing": {
+        "contact_at": 81,
+        "lift_confirmed": 115,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 226,
+        "first10_open_at": 229,
+        "command_open_at": 229,
+        "actual_open_at": 230,
+        "free_open_at": 230,
+        "phase": "partial",
+        "earliest_open_window_index": 0,
+        "forecast_count": 42,
+        "in_motionplan_count": 39,
+        "in_prefix_count": 38,
+        "open_jaw_max_rad": 1.16236
+      }
+    },
+    {
+      "id": "sector-000022",
+      "seed": 53000022,
+      "track_sha256": "748d422a4a71643ff9ba74d334d4b5b49af3855a97a1b9fa6f3019c41fefd053",
+      "outcome": "partial",
+      "raw_error_rad": 4.440892098500626e-15,
+      "margin_mm": -4.697,
+      "distance_mm": 10.707,
+      "offset_mm": [
+        10.308,
+        2.893
+      ],
+      "height_mm": 55.085,
+      "overlap_mm2": 2053.35,
+      "first_touch_tick": 91,
+      "max_lift_ticks": 114,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        5.433630466461182,
+        5.069899082183838
+      ],
+      "timing": {
+        "contact_at": 90,
+        "lift_confirmed": 164,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 293,
+        "first10_open_at": 297,
+        "command_open_at": 296,
+        "actual_open_at": 298,
+        "free_open_at": 298,
+        "phase": "partial",
+        "earliest_open_window_index": 0,
+        "forecast_count": 34,
+        "in_motionplan_count": 32,
+        "in_prefix_count": 31,
+        "open_jaw_max_rad": 1.17637
+      }
+    },
+    {
+      "id": "sector-000023",
+      "seed": 53000023,
+      "track_sha256": "594bb13f30ebcac9e1c04cc20374bd92a0fff1654a1cb9f8bd704273881a3274",
+      "outcome": "partial",
+      "raw_error_rad": 5.10702591327572e-15,
+      "margin_mm": -8.101,
+      "distance_mm": 21.906,
+      "offset_mm": [
+        15.665,
+        15.313
+      ],
+      "height_mm": 52.149,
+      "overlap_mm2": 1870.85,
+      "first_touch_tick": 88,
+      "max_lift_ticks": 77,
+      "last_force_n": [
+        0.0,
+        0.0
+      ],
+      "peak_force_n": [
+        5.742700576782227,
+        5.872640609741211
+      ],
+      "timing": {
+        "contact_at": 97,
+        "lift_confirmed": 126,
+        "terminal_any_force": false,
+        "terminal_pair": false,
+        "forecast_open_at": 222,
+        "first10_open_at": 227,
+        "command_open_at": 227,
+        "actual_open_at": 228,
+        "free_open_at": 228,
+        "phase": "partial",
+        "earliest_open_window_index": 0,
+        "forecast_count": 42,
+        "in_motionplan_count": 40,
+        "in_prefix_count": 38,
+        "open_jaw_max_rad": 1.17521
+      }
+    }
+  ],
+  "comparison": {
+    "run": "chunkextra24",
+    "episodes_sha256": "66e1361e17cfade176d5f6a249b474dd5c83a9f60a60c8cc36a4e82a46048a21",
+    "baseline": {
+      "n": 24,
+      "contact": 21,
+      "lift": 20,
+      "release": 15,
+      "settled": 18,
+      "success": 15,
+      "full": 8,
+      "outcomes": {
+        "not_released": 5,
+        "full": 8,
+        "partial": 7,
+        "no_lift": 1,
+        "no_contact": 3
+      }
+    },
+    "changed": {
+      "contact": {
+        "gained": [
+          "sector-000015",
+          "sector-000020",
+          "sector-000023"
+        ],
+        "lost": [],
+        "exact_two_sided_p": 0.25
+      },
+      "lift": {
+        "gained": [
+          "sector-000008",
+          "sector-000015",
+          "sector-000020",
+          "sector-000023"
+        ],
+        "lost": [
+          "sector-000001",
+          "sector-000009",
+          "sector-000017"
+        ],
+        "exact_two_sided_p": 1.0
+      },
+      "release": {
+        "gained": [
+          "sector-000000",
+          "sector-000002",
+          "sector-000004",
+          "sector-000008",
+          "sector-000010",
+          "sector-000013",
+          "sector-000015",
+          "sector-000020",
+          "sector-000023"
+        ],
+        "lost": [
+          "sector-000001",
+          "sector-000009",
+          "sector-000017"
+        ],
+        "exact_two_sided_p": 0.14599609375
+      },
+      "success": {
+        "gained": [
+          "sector-000000",
+          "sector-000002",
+          "sector-000004",
+          "sector-000008",
+          "sector-000010",
+          "sector-000013",
+          "sector-000015",
+          "sector-000020",
+          "sector-000023"
+        ],
+        "lost": [
+          "sector-000001",
+          "sector-000009",
+          "sector-000017"
+        ],
+        "exact_two_sided_p": 0.14599609375
+      },
+      "full": {
+        "gained": [
+          "sector-000000",
+          "sector-000002",
+          "sector-000003",
+          "sector-000007",
+          "sector-000008",
+          "sector-000010",
+          "sector-000012",
+          "sector-000015",
+          "sector-000018",
+          "sector-000020"
+        ],
+        "lost": [
+          "sector-000001",
+          "sector-000011",
+          "sector-000017",
+          "sector-000022"
+        ],
+        "exact_two_sided_p": 0.1795654296875
+      }
+    }
+  }
+}

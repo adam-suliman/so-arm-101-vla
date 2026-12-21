@@ -1,0 +1,25 @@
+{
+  "overview": {
+    "camera_name": "overview",
+    "camera_eye_xyz_m": [0.65, -0.58, 1.31],
+    "camera_look_at_xyz_m": [0.16, 0.00, 0.835],
+    "camera_resolution": [800, 600],
+    "camera_horizontal_fov_deg": 45.0,
+    "camera_calibration_status": "simulation_preview_only"
+  },
+  "wrist": {
+    "position": [0.013, 0.1, -0.04],
+    "rotation_opengl_wxyz": [0.6484593973531609, -0.28195817062886364, -0.28195817062886364, -0.6484593973531608],
+    "horizontal_fov_deg": 65
+  },
+  "light_intensity": 1850,
+  "reset_xy_yaw": [[0.22, 0.065, 0], [0.238, 0.108, 0.27], [0.202, 0.033, -0.31]],
+  "scan_pan_deg": [16, 8, 0, -8, -16, -24, -32, -40],
+  "scan_remaining_deg": [2, 1.5, 82, 0, 30],
+  "scan_return_deg": [-15, 20, 82, 0, 30],
+  "sim_zero_deg": [0, 0, -5, 0, 0],
+  "gripper_deg": [-10, 100],
+  "max_delta_deg": [3, 3, 3, 3, 4, 4],
+  "policy_steps": 600,
+  "stable_placement_steps": 15
+}

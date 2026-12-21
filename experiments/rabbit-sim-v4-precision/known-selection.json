@@ -1,0 +1,33 @@
+{
+  "schema": "precision-known-selection-1",
+  "plan": "75218517eb3859a70428d6ac99c0279ed405b0e8770ac5f74061a0aef461e9fc",
+  "probe": "69e6a80a948e0e26433089a1805ce845fc5527e191dc0e91a32e44b9f99882dd",
+  "geometry": "007bdee923117fd8b61064786fb816395cfa4e3d669fa0c420cde0608e90e79b",
+  "scope": "Two old detector misses and their two empty counterparts. No control cases, VLA action or success-rate estimate.",
+  "count": 12,
+  "blank": 2,
+  "known": [
+    {
+      "id": "test_flush-861012",
+      "confidence": 0.524574875831604,
+      "variant": "prec-0-135-205-day-n",
+      "verified": true,
+      "center_mm": 0.14847143663410922,
+      "angle_deg": 0.2927183532938426,
+      "accepted_in_12": 9,
+      "accepted_in_60": 41,
+      "scan_sha": "aa61df78806b344f00af5e8953b96dce7d45a58ee1cfc097a7f858faa9d04a70"
+    },
+    {
+      "id": "test_anywhere-861040",
+      "confidence": 0.7946822047233582,
+      "variant": "prec-0-135-205-day-n",
+      "verified": true,
+      "center_mm": 0.2545963190707979,
+      "angle_deg": 0.5105707997899219,
+      "accepted_in_12": 9,
+      "accepted_in_60": 43,
+      "scan_sha": "ce612bbd1ca78ca90d52a2a338d358a79125a2a858370f350900a16650a7c2a4"
+    }
+  ]
+}

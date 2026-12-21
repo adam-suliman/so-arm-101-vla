@@ -1,0 +1,79 @@
+{
+  "plan": "b34dadcd0e9d4916ebe4f52aa6f1a4937723f2d5bd8254c27e167fa49cfdcfad",
+  "base": "slots-1",
+  "challenger": "slots-4",
+  "all": {
+    "slots-1": {
+      "model": "slots-1",
+      "sources": "685c8f56ce0a044f572b9890156b5700d3be7fdaba2cc5a322d520898f9c4602",
+      "model_sha": "449dbd945c80fe8c0c624be098403e07eade0f86304e867037bda48db26efdef",
+      "audit": "3bfe0be3973868225c814c153352e411bc5a4dbcae1254444a28fd358ef36351",
+      "completed": 93,
+      "full": 87,
+      "rank": [
+        93,
+        87,
+        93,
+        -3.573
+      ]
+    },
+    "slots-3": {
+      "model": "slots-3",
+      "sources": "4ffa53161d2e24f9e5293517d51ef6fbcdb13fef224e0275f6e35ec57a8d116a",
+      "model_sha": "1e9da6859e9867a1cdb73c9eeba539cfb71fe309727377b74dfe9cfdc029fd77",
+      "audit": "fe8400544d8dc9aa7a21d9ed869aa190fb5c1c203b5a4bad5f1de0594e7ae89c",
+      "completed": 95,
+      "full": 93,
+      "rank": [
+        95,
+        93,
+        94,
+        -2.877
+      ]
+    },
+    "slots-4": {
+      "model": "slots-4",
+      "sources": "d67b09bd53fc72556250f46084d53ba3ad837f9d05a2441d3c9c2381f3ed6853",
+      "model_sha": "9b7ca20ebf3ffd753e610902e834a9476ea79c822d52f183ff947d98fc6a00ce",
+      "audit": "169bba5031e4f5a8d623e39747b34023825fbefd8a4ca81bf85c5a674aef7bd6",
+      "completed": 96,
+      "full": 95,
+      "rank": [
+        96,
+        95,
+        96,
+        -2.716
+      ]
+    }
+  },
+  "models": {
+    "slots-1": {
+      "model": "slots-1",
+      "sources": "685c8f56ce0a044f572b9890156b5700d3be7fdaba2cc5a322d520898f9c4602",
+      "model_sha": "449dbd945c80fe8c0c624be098403e07eade0f86304e867037bda48db26efdef",
+      "audit": "3bfe0be3973868225c814c153352e411bc5a4dbcae1254444a28fd358ef36351",
+      "completed": 93,
+      "full": 87,
+      "rank": [
+        93,
+        87,
+        93,
+        -3.573
+      ]
+    },
+    "slots-4": {
+      "model": "slots-4",
+      "sources": "d67b09bd53fc72556250f46084d53ba3ad837f9d05a2441d3c9c2381f3ed6853",
+      "model_sha": "9b7ca20ebf3ffd753e610902e834a9476ea79c822d52f183ff947d98fc6a00ce",
+      "audit": "169bba5031e4f5a8d623e39747b34023825fbefd8a4ca81bf85c5a674aef7bd6",
+      "completed": 96,
+      "full": 95,
+      "rank": [
+        96,
+        95,
+        96,
+        -2.716
+      ]
+    }
+  }
+}

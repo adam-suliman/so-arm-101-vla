@@ -1,0 +1,119 @@
+{
+  "splits": {
+    "test": {
+      "count": 256,
+      "sha256": "669ec269400e8a647cd69931d45510bc1027ea3a5754f8c44b3d35e5c90cd451"
+    },
+    "fixed_test": {
+      "count": 128,
+      "sha256": "d57de3875429cde1fca52e87990551422659c141087eab5158f2e970af12e2a4"
+    },
+    "edge": {
+      "count": 48,
+      "sha256": "be13d476a84195aa1240ac83e763f10826979b13e80818c18f00997f45269b27"
+    },
+    "near": {
+      "count": 48,
+      "sha256": "04f726de9a57adac97c19e359f5af84d2882f951936c79deb6e46badecbed337"
+    },
+    "rtx_test": {
+      "count": 100,
+      "sha256": "90668755daf84236993bbbbb723861808776c92c3b43101ea35d49ed27926415"
+    }
+  },
+  "seeds": {
+    "train": 41000000,
+    "dev": 42000000,
+    "fixed_dev": 43000000,
+    "test": 44000000,
+    "fixed_test": 45000000,
+    "edge": 46000000,
+    "near": 47000000,
+    "replay": 48000000,
+    "vision": 49000000,
+    "rtx_dev": 50000000,
+    "rtx_test": 51000000,
+    "audit": 52000000
+  },
+  "hz": 30,
+  "scene": {
+    "task_instruction": "Pick up the rabbit figure and place it on the white square.",
+    "table_center_xy_m": [
+      0.2,
+      0.0
+    ],
+    "table_size_xyz_m": [
+      0.8,
+      0.7,
+      0.72
+    ],
+    "table_surface_z_m": 0.72,
+    "robot_base_xyz_m": [
+      0.0,
+      0.0,
+      0.68991855326
+    ],
+    "robot_yaw_deg": 90.0,
+    "mat_center_xy_m": [
+      0.21,
+      0.0
+    ],
+    "mat_size_xy_m": [
+      0.3,
+      0.42
+    ],
+    "mat_alignment_status": "estimated_base_60mm_from_near_edge_centered",
+    "figure_center_xyz_m": [
+      0.22,
+      0.08,
+      0.759
+    ],
+    "figure_size_xyz_m": [
+      0.042908,
+      0.046666,
+      0.07
+    ],
+    "figure_asset": "vendor/flora_rabbit/source/flora_rabbit_family.usd",
+    "figure_height_m": 0.07,
+    "figure_scale_status": "height_assumed_from_team_request",
+    "figure_mass_kg": 0.02,
+    "goal_center_xy_m": [
+      0.22,
+      -0.13
+    ],
+    "goal_size_xy_m": [
+      0.08,
+      0.08
+    ],
+    "camera_eye_xyz_m": [
+      0.22,
+      0.0,
+      1.35
+    ],
+    "camera_look_at_xyz_m": [
+      0.22,
+      0.0,
+      0.72
+    ],
+    "camera_resolution": [
+      256,
+      256
+    ],
+    "camera_fps": 10,
+    "camera_horizontal_fov_deg": 60.405943,
+    "camera_calibration_status": "course_baseline_unmeasured",
+    "real_joint_alignment_status": "pending_physical_reference_pose",
+    "physics_hz": 120,
+    "control_hz": 10
+  },
+  "minimum_lift_m": 0.02,
+  "min_lift_steps": 6,
+  "settled_steps": 30,
+  "contact_threshold_n": 0.005,
+  "stable_linear": 0.025,
+  "stable_angular": 0.5,
+  "height_epsilon": 0.008,
+  "open_rad": 0.8,
+  "timeout_seconds": 75,
+  "objective": "overlap_and_full_separately"
+}

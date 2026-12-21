@@ -1,0 +1,82 @@
+{
+  "schema": "direct-holdout-v1",
+  "registered_utc": "2026-12-20T00:10:31Z",
+  "purpose": "Независимая проверка прямой политики SmolVLA на видимом в запястной камере зайце. Положение белого квадрата фиксировано.",
+  "generator": "src.simv4_cases.cases",
+  "selection": {
+    "split": "sector",
+    "begin": 700000,
+    "count": 24,
+    "handoff": "direct-dev24",
+    "seed_first": 53700000,
+    "seed_last": 53700023,
+    "rank_descending": [
+      "success",
+      "full",
+      "lift"
+    ],
+    "tie": "first listed candidate",
+    "freeze": "direct-choice.json"
+  },
+  "test": {
+    "split": "sector",
+    "begin": 900000,
+    "count": 128,
+    "handoff": "direct-final128",
+    "seed_first": 53900000,
+    "seed_last": 53900127,
+    "reads_before_freeze": "Only the predeclared procedural case list and its SHA. No rendered observations or outcomes."
+  },
+  "comparison": {
+    "split": "sector",
+    "begin": 0,
+    "count": 24,
+    "handoff": "sector24",
+    "seed_first": 53000000,
+    "seed_last": 53000023,
+    "history": "Previously used comparator. Cannot be treated as a new unseen test."
+  },
+  "evaluation": {
+    "mode": "native",
+    "hz": 30,
+    "steps": 600,
+    "chunk_size": 50,
+    "executed": 10,
+    "denoise": 10,
+    "inputs": [
+      "wrist_rgb_640x480",
+      "measured_q6",
+      "constant_instruction"
+    ],
+    "teacher": false,
+    "geometric_features": false,
+    "role_input": false,
+    "enabled_retries": false,
+    "seed": "case.seed at first query only",
+    "score": "src.simv4_score.score",
+    "primary": "success",
+    "conditional_goal": "Один подтверждённый подъём и отпускание, худшее пересечение за 30 последних стабильных тактов свыше 1 мм².",
+    "target_percent": 90,
+    "secondary": [
+      "full",
+      "lift",
+      "contact",
+      "release",
+      "settled"
+    ],
+    "interval": "two-sided 95% Wilson",
+    "repetitions_per_case": 1
+  },
+  "no_selection_by_test": true,
+  "no_training_from_dev_or_test": true,
+  "required_before_model_selection": "direct-case-list.json",
+  "video": {
+    "selection": "first three consecutive cases in test, regardless of outcome",
+    "ids": ["sector-900000", "sector-900001", "sector-900002"],
+    "frames_per_case": 601,
+    "hz": 30,
+    "sources": ["initial stop after reset", "all 600 observed physical states"],
+    "views": ["native wrist", "external elevated side"],
+    "registered_utc": "2026-12-20T00:11:27Z"
+  }
+}

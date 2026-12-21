@@ -1,0 +1,32 @@
+[
+  {
+    "variant": "rgb",
+    "split": "val",
+    "threshold": 0.7,
+    "matched": 49,
+    "fp_on_background": 0,
+    "median_iou": 0.9464628696579305,
+    "center_error_px_median": 2.4280666820538515,
+    "center_error_px_p95": 7.787410178997728
+  },
+  {
+    "variant": "clahe",
+    "split": "val",
+    "threshold": 0.56,
+    "matched": 49,
+    "fp_on_background": 0,
+    "median_iou": 0.9452054794520548,
+    "center_error_px_median": 2.6100766272276377,
+    "center_error_px_p95": 14.979920757331211
+  },
+  {
+    "variant": "rgb",
+    "split": "test",
+    "threshold": 0.7,
+    "matched": 40,
+    "fp_on_background": 0,
+    "median_iou": 0.9513718734451937,
+    "center_error_px_median": 2.873632340768583,
+    "center_error_px_p95": 11.39424741350289
+  }
+]

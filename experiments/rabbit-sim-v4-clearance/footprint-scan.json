@@ -1,0 +1,5309 @@
+{
+  "schema": "clearance-measured-rays-1",
+  "phase": "scan",
+  "interpretation": "First scan only. Measured joints and a fixed finger exclusion mask. Projected hull pixels approximate visibility, not YOLO recall. Unresolved samples are conservative across all measured station variations.",
+  "files": {
+    "scripts/simv4_clearance_footprint.py": "e774e7d58f440a924349a2360e46dc7b928028a077a5f37e5635016a520a1608",
+    "scripts/simv4_clearance_visibility.py": "956be43e0c8ccc1590b0c077dd622c670d5429afdc20aa0c6674d9d02b9aa93f",
+    "scripts/simv4_clearance_rgb_check.py": "906de4dadda7851559b3ca48bb4e0ef87f8ec123617e21668b1ac7869782162f",
+    "scripts/simv4_clearance_wide_plan.py": "29bf6095520384e23237f670709469b80eb4f1d7258ca3916c18f183aef7ed6b",
+    "experiments/rabbit-sim-v4-rgb/weights.npz": "e45abafc14a640f4c7463d3852127bff3cdab51ca73ff91d29b090033a7f481c",
+    "experiments/rabbit-sim-v4-clearance/pilot/test_flush-535001.npz": "4b5614b96ca27fec900f7d11c8a50fcbbf88d70900ed574cb0d8c8af3a472d6d"
+  },
+  "profiles": {
+    "original": {
+      "physical": "f9b29da0cd2c646994b8fd15b7e229a3f1ced7705fd06ecb915907e947554043",
+      "rows": "51ba2047eabedeb7f2c7b62c7cb48bcc9017f7c3f76b561c3d54da798266705f",
+      "stats": {
+        "n": 256,
+        "unique_sequences": 138,
+        "prior_max_deg_by_station": [
+          0.5509845301557587,
+          0.5419891710188518,
+          0.6841561434980822,
+          0.6907131251012945,
+          0.6948146536978871,
+          0.6179886859135837,
+          0.6159464593517499,
+          0.5647405311441643,
+          0.7073207300681804
+        ],
+        "prior_max_deg": 0.7073207300681804,
+        "command_max_deg": 2.25756729321561,
+        "max_abs_jaw_error_deg": 0.00015709435091029327,
+        "best_fraction": {
+          "minimum": 0.8965197502627187,
+          "p05": 0.9377927401339589,
+          "median": 1.0,
+          "p95": 1.0,
+          "maximum": 1.0
+        },
+        "complete_in_one_view": 156,
+        "below_half": 0,
+        "groups": {
+          "field": {
+            "minimum": 0.9488682847013907,
+            "p05": 1.0,
+            "median": 1.0,
+            "p95": 1.0,
+            "maximum": 1.0
+          },
+          "shoulder": {
+            "minimum": 0.899035280186675,
+            "p05": 0.9385484976484139,
+            "median": 0.9968543134790244,
+            "p95": 1.0,
+            "maximum": 1.0
+          },
+          "far": {
+            "minimum": 0.9054119941491955,
+            "p05": 0.9389008553983801,
+            "median": 1.0,
+            "p95": 1.0,
+            "maximum": 1.0
+          },
+          "near_edge": {
+            "minimum": 0.8965197502627187,
+            "p05": 0.9346499997378366,
+            "median": 1.0,
+            "p95": 1.0,
+            "maximum": 1.0
+          }
+        },
+        "grid": {
+          "unique_by_station": [
+            10,
+            65,
+            85,
+            107,
+            109,
+            120,
+            101,
+            95,
+            97
+          ],
+          "guaranteed_samples": 380163,
+          "unresolved_by_z_mm": {
+            "0.6": 391,
+            "15.0": 927,
+            "30.0": 2313
+          },
+          "levels": [
+            0.6,
+            15.0,
+            30.0
+          ]
+        }
+      },
+      "cases": [
+        {
+          "id": "clearance_scan-000000",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9885958039522939,
+          "best_station": 6,
+          "maximum_pixels": 22712,
+          "drift_mm": 5.178937680301679,
+          "prior_error_deg": 0.7073070696898405
+        },
+        {
+          "id": "clearance_scan-000001",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 28130,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000002",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 24817,
+          "drift_mm": 15.642720714442198,
+          "prior_error_deg": 0.6161206291755852
+        },
+        {
+          "id": "clearance_scan-000003",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 31427,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000004",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 13672,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000005",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 17651,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000006",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 8499,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000007",
+          "group": "far",
+          "edge": null,
+          "best": 0.9377301640441915,
+          "best_station": 8,
+          "maximum_pixels": 5602,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000008",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 23527,
+          "drift_mm": 14.388719262860185,
+          "prior_error_deg": 0.6947941631303771
+        },
+        {
+          "id": "clearance_scan-000009",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27294,
+          "drift_mm": 4.396437700312902,
+          "prior_error_deg": 0.6164757990124259
+        },
+        {
+          "id": "clearance_scan-000010",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9983471074380166,
+          "best_station": 6,
+          "maximum_pixels": 25972,
+          "drift_mm": 19.138731058459793,
+          "prior_error_deg": 0.6994045408201357
+        },
+        {
+          "id": "clearance_scan-000011",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 23924,
+          "drift_mm": 14.899341028288605,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000012",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9588704494764299,
+          "best_station": 4,
+          "maximum_pixels": 25365,
+          "drift_mm": 16.448244868770672,
+          "prior_error_deg": 0.6948078235087171
+        },
+        {
+          "id": "clearance_scan-000013",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 23097,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000014",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 8906,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000015",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 7422,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000016",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 25612,
+          "drift_mm": 0.0020035754807995925,
+          "prior_error_deg": 0.5509435490207385
+        },
+        {
+          "id": "clearance_scan-000017",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9545054064877854,
+          "best_station": 6,
+          "maximum_pixels": 23834,
+          "drift_mm": 0.002146451480400291,
+          "prior_error_deg": 0.6159327989734099
+        },
+        {
+          "id": "clearance_scan-000018",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9683608212722989,
+          "best_station": 6,
+          "maximum_pixels": 25893,
+          "drift_mm": 3.0646178880899706,
+          "prior_error_deg": 0.6164723839178409
+        },
+        {
+          "id": "clearance_scan-000019",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9793641940881205,
+          "best_station": 6,
+          "maximum_pixels": 22828,
+          "drift_mm": 3.7959504368271584,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000020",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 11461,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000021",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 30486,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000022",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 20958,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000023",
+          "group": "far",
+          "edge": null,
+          "best": 0.9992063492063492,
+          "best_station": 8,
+          "maximum_pixels": 7554,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000024",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27310,
+          "drift_mm": 5.14648007929347,
+          "prior_error_deg": 0.6169504971597417
+        },
+        {
+          "id": "clearance_scan-000025",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9637857470291619,
+          "best_station": 6,
+          "maximum_pixels": 27332,
+          "drift_mm": 12.293234623875657,
+          "prior_error_deg": 0.6947907480357921
+        },
+        {
+          "id": "clearance_scan-000026",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9898350867216378,
+          "best_station": 6,
+          "maximum_pixels": 27850,
+          "drift_mm": 11.10610425537588,
+          "prior_error_deg": 0.7069040885288097
+        },
+        {
+          "id": "clearance_scan-000027",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9589545987602613,
+          "best_station": 4,
+          "maximum_pixels": 22896,
+          "drift_mm": 8.428983029150585,
+          "prior_error_deg": 0.694804408414132
+        },
+        {
+          "id": "clearance_scan-000028",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 24021,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000029",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 22336,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000030",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 19586,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000031",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 7031,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000032",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28084,
+          "drift_mm": 29.756840845314162,
+          "prior_error_deg": 0.7071397300551752
+        },
+        {
+          "id": "clearance_scan-000033",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27601,
+          "drift_mm": 33.148789804910336,
+          "prior_error_deg": 0.6906960496283694
+        },
+        {
+          "id": "clearance_scan-000034",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 25337,
+          "drift_mm": 18.48665947453828,
+          "prior_error_deg": 0.6948078235087171
+        },
+        {
+          "id": "clearance_scan-000035",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28268,
+          "drift_mm": 28.689808122098647,
+          "prior_error_deg": 0.7073207300681804
+        },
+        {
+          "id": "clearance_scan-000036",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9900394272670678,
+          "best_station": 6,
+          "maximum_pixels": 23855,
+          "drift_mm": 4.344285401836662,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000037",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 10623,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000038",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 9348,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000039",
+          "group": "far",
+          "edge": null,
+          "best": 0.9054119941491955,
+          "best_station": 8,
+          "maximum_pixels": 5571,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000040",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26886,
+          "drift_mm": 16.938067874965334,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000041",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 22338,
+          "drift_mm": 0.0020241635444578367,
+          "prior_error_deg": 0.6159327989734099
+        },
+        {
+          "id": "clearance_scan-000042",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9604871553884712,
+          "best_station": 4,
+          "maximum_pixels": 24527,
+          "drift_mm": 6.204818359041427,
+          "prior_error_deg": 0.6947941631303771
+        },
+        {
+          "id": "clearance_scan-000043",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9644934456115982,
+          "best_station": 9,
+          "maximum_pixels": 26360,
+          "drift_mm": 33.95454450071368,
+          "prior_error_deg": 0.6947975782249621
+        },
+        {
+          "id": "clearance_scan-000044",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 13037,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000045",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 17055,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000046",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 15313,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000047",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 7450,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000048",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27085,
+          "drift_mm": 33.359520751074776,
+          "prior_error_deg": 0.6906960496283694
+        },
+        {
+          "id": "clearance_scan-000049",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27654,
+          "drift_mm": 20.42833854951855,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000050",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28387,
+          "drift_mm": 38.532252940247524,
+          "prior_error_deg": 0.6948009933195471
+        },
+        {
+          "id": "clearance_scan-000051",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9629629629629629,
+          "best_station": 9,
+          "maximum_pixels": 27245,
+          "drift_mm": 35.13971918890445,
+          "prior_error_deg": 0.6947975782249621
+        },
+        {
+          "id": "clearance_scan-000052",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 17668,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000053",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9610773526030547,
+          "best_station": 6,
+          "maximum_pixels": 23408,
+          "drift_mm": 0.16891875406518855,
+          "prior_error_deg": 0.6927553516631283
+        },
+        {
+          "id": "clearance_scan-000054",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 27386,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000055",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 6587,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000056",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9167814722418737,
+          "best_station": 6,
+          "maximum_pixels": 24622,
+          "drift_mm": 0.0020786523142426604,
+          "prior_error_deg": 0.7070031262717749
+        },
+        {
+          "id": "clearance_scan-000057",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9947020411515873,
+          "best_station": 6,
+          "maximum_pixels": 24220,
+          "drift_mm": 10.12146131065702,
+          "prior_error_deg": 0.7069075036233947
+        },
+        {
+          "id": "clearance_scan-000058",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27532,
+          "drift_mm": 18.86331412129856,
+          "prior_error_deg": 0.6948146536978871
+        },
+        {
+          "id": "clearance_scan-000059",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9583886834452303,
+          "best_station": 6,
+          "maximum_pixels": 26694,
+          "drift_mm": 21.17761593665938,
+          "prior_error_deg": 0.6994250313876458
+        },
+        {
+          "id": "clearance_scan-000060",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 25945,
+          "drift_mm": 10.205603444701453,
+          "prior_error_deg": 0.6159327989734099
+        },
+        {
+          "id": "clearance_scan-000061",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 22590,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000062",
+          "group": "field",
+          "edge": null,
+          "best": 0.9488682847013907,
+          "best_station": 6,
+          "maximum_pixels": 27836,
+          "drift_mm": 9.841123619785,
+          "prior_error_deg": 0.6173705537936975
+        },
+        {
+          "id": "clearance_scan-000063",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 7750,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000064",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.974793164772288,
+          "best_station": 4,
+          "maximum_pixels": 25214,
+          "drift_mm": 7.0938638706279145,
+          "prior_error_deg": 0.6947941631303771
+        },
+        {
+          "id": "clearance_scan-000065",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9604450479653073,
+          "best_station": 6,
+          "maximum_pixels": 24982,
+          "drift_mm": 5.162878333765075,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000066",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9955594700722963,
+          "best_station": 6,
+          "maximum_pixels": 27128,
+          "drift_mm": 20.863083343506204,
+          "prior_error_deg": 0.7073138998790105
+        },
+        {
+          "id": "clearance_scan-000067",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9967911435562151,
+          "best_station": 6,
+          "maximum_pixels": 24851,
+          "drift_mm": 14.702275171428692,
+          "prior_error_deg": 0.7046808619539705
+        },
+        {
+          "id": "clearance_scan-000068",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.934872931237449,
+          "best_station": 6,
+          "maximum_pixels": 27001,
+          "drift_mm": 0.0013453710129364565,
+          "prior_error_deg": 0.4602522972213092
+        },
+        {
+          "id": "clearance_scan-000069",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 19186,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000070",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 26621,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000071",
+          "group": "far",
+          "edge": null,
+          "best": 0.9848135593220338,
+          "best_station": 8,
+          "maximum_pixels": 7263,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000072",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27851,
+          "drift_mm": 10.368113052896145,
+          "prior_error_deg": 0.6906960496283694
+        },
+        {
+          "id": "clearance_scan-000073",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 28960,
+          "drift_mm": 8.972662535210194,
+          "prior_error_deg": 0.6159327989734099
+        },
+        {
+          "id": "clearance_scan-000074",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.969812925170068,
+          "best_station": 9,
+          "maximum_pixels": 26140,
+          "drift_mm": 39.89978953730263,
+          "prior_error_deg": 0.6948112386033021
+        },
+        {
+          "id": "clearance_scan-000075",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 22959,
+          "drift_mm": 7.295175596396597,
+          "prior_error_deg": 0.6937388989036101
+        },
+        {
+          "id": "clearance_scan-000076",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 9701,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000077",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 25724,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000078",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 14574,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000079",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 7004,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000080",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9875473741201949,
+          "best_station": 6,
+          "maximum_pixels": 25536,
+          "drift_mm": 2.672400626556465,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000081",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27663,
+          "drift_mm": 9.761459996475795,
+          "prior_error_deg": 0.5936527219008283
+        },
+        {
+          "id": "clearance_scan-000082",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 26719,
+          "drift_mm": 6.946935682265135,
+          "prior_error_deg": 0.6162982140940055
+        },
+        {
+          "id": "clearance_scan-000083",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26761,
+          "drift_mm": 35.19590379820533,
+          "prior_error_deg": 0.694804408414132
+        },
+        {
+          "id": "clearance_scan-000084",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 21532,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000085",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9441779166201792,
+          "best_station": 6,
+          "maximum_pixels": 25388,
+          "drift_mm": 0.001458714801022739,
+          "prior_error_deg": 0.6155298178123791
+        },
+        {
+          "id": "clearance_scan-000086",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 28128,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000087",
+          "group": "far",
+          "edge": null,
+          "best": 0.9464737285754425,
+          "best_station": 8,
+          "maximum_pixels": 6737,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000088",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9969174834018337,
+          "best_station": 6,
+          "maximum_pixels": 25226,
+          "drift_mm": 15.637244111855262,
+          "prior_error_deg": 0.7073104847844255
+        },
+        {
+          "id": "clearance_scan-000089",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9865343727852587,
+          "best_station": 4,
+          "maximum_pixels": 24213,
+          "drift_mm": 4.72877158806929,
+          "prior_error_deg": 0.6906960496283694
+        },
+        {
+          "id": "clearance_scan-000090",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9785619345710244,
+          "best_station": 6,
+          "maximum_pixels": 22823,
+          "drift_mm": 4.392938493112484,
+          "prior_error_deg": 0.7073070696898405
+        },
+        {
+          "id": "clearance_scan-000091",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 30824,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000092",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.8965197502627187,
+          "best_station": 2,
+          "maximum_pixels": 15316,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000093",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9612324360927713,
+          "best_station": 6,
+          "maximum_pixels": 28390,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000094",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 7435,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000095",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 7465,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000096",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.968669985775249,
+          "best_station": 6,
+          "maximum_pixels": 27239,
+          "drift_mm": 0.0015576157000261278,
+          "prior_error_deg": 0.3500471949631535
+        },
+        {
+          "id": "clearance_scan-000097",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27881,
+          "drift_mm": 26.42989533892507,
+          "prior_error_deg": 0.6947907480357921
+        },
+        {
+          "id": "clearance_scan-000098",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9949556650246305,
+          "best_station": 6,
+          "maximum_pixels": 25247,
+          "drift_mm": 31.097621241883722,
+          "prior_error_deg": 0.7046603713864605
+        },
+        {
+          "id": "clearance_scan-000099",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9467067988668555,
+          "best_station": 9,
+          "maximum_pixels": 27075,
+          "drift_mm": 36.142657180094226,
+          "prior_error_deg": 0.6948112386033021
+        },
+        {
+          "id": "clearance_scan-000100",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 25860,
+          "drift_mm": 4.009491248768082,
+          "prior_error_deg": 0.685105539792714
+        },
+        {
+          "id": "clearance_scan-000101",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9624030498225319,
+          "best_station": 4,
+          "maximum_pixels": 21963,
+          "drift_mm": 6.572925552833726,
+          "prior_error_deg": 0.6947873329412071
+        },
+        {
+          "id": "clearance_scan-000102",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 15770,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000103",
+          "group": "far",
+          "edge": null,
+          "best": 0.9696523276370065,
+          "best_station": 8,
+          "maximum_pixels": 6582,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000104",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9486558488738194,
+          "best_station": 6,
+          "maximum_pixels": 23502,
+          "drift_mm": 1.4135478312431542,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000105",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 25160,
+          "drift_mm": 13.418428960780366,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000106",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9541174712300104,
+          "best_station": 6,
+          "maximum_pixels": 25536,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000107",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9427911238596072,
+          "best_station": 6,
+          "maximum_pixels": 23665,
+          "drift_mm": 0.0016807701441004953,
+          "prior_error_deg": 0.7027240127567619
+        },
+        {
+          "id": "clearance_scan-000108",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.980122199592668,
+          "best_station": 9,
+          "maximum_pixels": 24062,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000109",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 23488,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000110",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 12279,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000111",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 6926,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000112",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.96117865394084,
+          "best_station": 6,
+          "maximum_pixels": 25378,
+          "drift_mm": 0.0024442099676863917,
+          "prior_error_deg": 0.7027274278513469
+        },
+        {
+          "id": "clearance_scan-000113",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 24130,
+          "drift_mm": 5.765662729460729,
+          "prior_error_deg": 0.6947941631303771
+        },
+        {
+          "id": "clearance_scan-000114",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 23211,
+          "drift_mm": 10.34864455068462,
+          "prior_error_deg": 0.6173159122803374
+        },
+        {
+          "id": "clearance_scan-000115",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27169,
+          "drift_mm": 16.450469654992393,
+          "prior_error_deg": 0.6947941631303771
+        },
+        {
+          "id": "clearance_scan-000116",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 30992,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000117",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 24615,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000118",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 5,
+          "maximum_pixels": 11244,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000119",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 6257,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000120",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28365,
+          "drift_mm": 31.639331741652086,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000121",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9729575163398693,
+          "best_station": 9,
+          "maximum_pixels": 27652,
+          "drift_mm": 38.678415866210045,
+          "prior_error_deg": 0.6948009933195471
+        },
+        {
+          "id": "clearance_scan-000122",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 26703,
+          "drift_mm": 9.00834771810457,
+          "prior_error_deg": 0.6159327989734099
+        },
+        {
+          "id": "clearance_scan-000123",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27254,
+          "drift_mm": 7.977252989366258,
+          "prior_error_deg": 0.6159327989734099
+        },
+        {
+          "id": "clearance_scan-000124",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 12745,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000125",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9346106588849639,
+          "best_station": 4,
+          "maximum_pixels": 24341,
+          "drift_mm": 12.626194355053077,
+          "prior_error_deg": 0.6947941631303771
+        },
+        {
+          "id": "clearance_scan-000126",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 8889,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000127",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 8410,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000128",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9483039496072114,
+          "best_station": 4,
+          "maximum_pixels": 26195,
+          "drift_mm": 20.799758066291712,
+          "prior_error_deg": 0.6948009933195471
+        },
+        {
+          "id": "clearance_scan-000129",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9378135988305479,
+          "best_station": 6,
+          "maximum_pixels": 23737,
+          "drift_mm": 5.274231217258992,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000130",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 23119,
+          "drift_mm": 0.001973789976485392,
+          "prior_error_deg": 0.6150107234354582
+        },
+        {
+          "id": "clearance_scan-000131",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9882610075087249,
+          "best_station": 6,
+          "maximum_pixels": 28034,
+          "drift_mm": 20.905937479551138,
+          "prior_error_deg": 0.7060537299771431
+        },
+        {
+          "id": "clearance_scan-000132",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 11374,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000133",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 26311,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000134",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 8291,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000135",
+          "group": "far",
+          "edge": null,
+          "best": 0.9549346552501127,
+          "best_station": 8,
+          "maximum_pixels": 6357,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000136",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 23492,
+          "drift_mm": 10.227550983701178,
+          "prior_error_deg": 0.6947941631303771
+        },
+        {
+          "id": "clearance_scan-000137",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.981595321988155,
+          "best_station": 6,
+          "maximum_pixels": 26187,
+          "drift_mm": 2.627826625040363,
+          "prior_error_deg": 0.6159396291625798
+        },
+        {
+          "id": "clearance_scan-000138",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.963199729409775,
+          "best_station": 6,
+          "maximum_pixels": 28477,
+          "drift_mm": 22.248272956950977,
+          "prior_error_deg": 0.7016141070166348
+        },
+        {
+          "id": "clearance_scan-000139",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9630589990409548,
+          "best_station": 6,
+          "maximum_pixels": 27113,
+          "drift_mm": 18.1337073210699,
+          "prior_error_deg": 0.6947975782249621
+        },
+        {
+          "id": "clearance_scan-000140",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9052174724659324,
+          "best_station": 9,
+          "maximum_pixels": 29494,
+          "drift_mm": 3.3695843683060875,
+          "prior_error_deg": 0.6139725346816162
+        },
+        {
+          "id": "clearance_scan-000141",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9699442263995043,
+          "best_station": 6,
+          "maximum_pixels": 28173,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000142",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28236,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000143",
+          "group": "far",
+          "edge": null,
+          "best": 0.9897048730267674,
+          "best_station": 3,
+          "maximum_pixels": 7210,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000144",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26611,
+          "drift_mm": 19.032557739669386,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000145",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9800945782470032,
+          "best_station": 4,
+          "maximum_pixels": 26736,
+          "drift_mm": 15.23918340507263,
+          "prior_error_deg": 0.6947975782249621
+        },
+        {
+          "id": "clearance_scan-000146",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9914386615774265,
+          "best_station": 6,
+          "maximum_pixels": 27793,
+          "drift_mm": 18.11226999921015,
+          "prior_error_deg": 0.7069040885288097
+        },
+        {
+          "id": "clearance_scan-000147",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27549,
+          "drift_mm": 12.323556113222846,
+          "prior_error_deg": 0.6947873329412071
+        },
+        {
+          "id": "clearance_scan-000148",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9880280319252482,
+          "best_station": 6,
+          "maximum_pixels": 24239,
+          "drift_mm": 13.47039327238127,
+          "prior_error_deg": 0.6947941631303771
+        },
+        {
+          "id": "clearance_scan-000149",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 13589,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000150",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 22915,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000151",
+          "group": "far",
+          "edge": null,
+          "best": 0.9398586937790798,
+          "best_station": 8,
+          "maximum_pixels": 5454,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000152",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28697,
+          "drift_mm": 23.09617044926028,
+          "prior_error_deg": 0.6947975782249621
+        },
+        {
+          "id": "clearance_scan-000153",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27216,
+          "drift_mm": 27.44148709775098,
+          "prior_error_deg": 0.7068835979612996
+        },
+        {
+          "id": "clearance_scan-000154",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27661,
+          "drift_mm": 20.44821453460653,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000155",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9855625069411025,
+          "best_station": 6,
+          "maximum_pixels": 26623,
+          "drift_mm": 14.46003564519634,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000156",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 24574,
+          "drift_mm": 14.432477890279877,
+          "prior_error_deg": 0.6162982140940055
+        },
+        {
+          "id": "clearance_scan-000157",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9886385819700934,
+          "best_station": 4,
+          "maximum_pixels": 25322,
+          "drift_mm": 6.612175887169415,
+          "prior_error_deg": 0.6947941631303771
+        },
+        {
+          "id": "clearance_scan-000158",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 10601,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000159",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 6079,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000160",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27353,
+          "drift_mm": 36.41006451299813,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000161",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.980535371409209,
+          "best_station": 6,
+          "maximum_pixels": 26044,
+          "drift_mm": 29.47443368304516,
+          "prior_error_deg": 0.6947975782249621
+        },
+        {
+          "id": "clearance_scan-000162",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9399244448539574,
+          "best_station": 6,
+          "maximum_pixels": 23160,
+          "drift_mm": 10.569492103990992,
+          "prior_error_deg": 0.7073138998790105
+        },
+        {
+          "id": "clearance_scan-000163",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9436744650182947,
+          "best_station": 6,
+          "maximum_pixels": 25533,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000164",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 22400,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000165",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9536561414110893,
+          "best_station": 6,
+          "maximum_pixels": 25249,
+          "drift_mm": 12.795913120117751,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000166",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 9551,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000167",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 7950,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000168",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.941005498821681,
+          "best_station": 6,
+          "maximum_pixels": 23958,
+          "drift_mm": 11.106893258366554,
+          "prior_error_deg": 0.7073138998790105
+        },
+        {
+          "id": "clearance_scan-000169",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.899035280186675,
+          "best_station": 6,
+          "maximum_pixels": 25814,
+          "drift_mm": 7.799099898779655,
+          "prior_error_deg": 0.615977195203015
+        },
+        {
+          "id": "clearance_scan-000170",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.985511187072716,
+          "best_station": 6,
+          "maximum_pixels": 25371,
+          "drift_mm": 7.234068450964163,
+          "prior_error_deg": 0.7063918243410587
+        },
+        {
+          "id": "clearance_scan-000171",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9849073520621637,
+          "best_station": 6,
+          "maximum_pixels": 26364,
+          "drift_mm": 15.39966042256483,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000172",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9720944103612815,
+          "best_station": 9,
+          "maximum_pixels": 27547,
+          "drift_mm": 43.41475554485091,
+          "prior_error_deg": 0.6947907480357921
+        },
+        {
+          "id": "clearance_scan-000173",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 22580,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000174",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 10699,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000175",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 9218,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000176",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.974031355756613,
+          "best_station": 6,
+          "maximum_pixels": 28206,
+          "drift_mm": 19.208368809984695,
+          "prior_error_deg": 0.7043564279683949
+        },
+        {
+          "id": "clearance_scan-000177",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9247664390945023,
+          "best_station": 6,
+          "maximum_pixels": 25765,
+          "drift_mm": 5.507800221188382,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000178",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9521119300878316,
+          "best_station": 9,
+          "maximum_pixels": 26953,
+          "drift_mm": 38.15460674573613,
+          "prior_error_deg": 0.6948112386033021
+        },
+        {
+          "id": "clearance_scan-000179",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9799076322430129,
+          "best_station": 4,
+          "maximum_pixels": 21673,
+          "drift_mm": 4.246175287419062,
+          "prior_error_deg": 0.6948009933195471
+        },
+        {
+          "id": "clearance_scan-000180",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 18518,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000181",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 23127,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000182",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 7194,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000183",
+          "group": "far",
+          "edge": null,
+          "best": 0.9847569349079923,
+          "best_station": 8,
+          "maximum_pixels": 7171,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000184",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 30560,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000185",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9239540826055451,
+          "best_station": 4,
+          "maximum_pixels": 24227,
+          "drift_mm": 11.041083114144396,
+          "prior_error_deg": 0.6948078235087171
+        },
+        {
+          "id": "clearance_scan-000186",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9985291027526791,
+          "best_station": 6,
+          "maximum_pixels": 25937,
+          "drift_mm": 17.09866283866295,
+          "prior_error_deg": 0.7067299187049744
+        },
+        {
+          "id": "clearance_scan-000187",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9546146237540897,
+          "best_station": 4,
+          "maximum_pixels": 25093,
+          "drift_mm": 4.592660502855257,
+          "prior_error_deg": 0.6948009933195471
+        },
+        {
+          "id": "clearance_scan-000188",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 11922,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000189",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 26741,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000190",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 11504,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000191",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 8050,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000192",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28369,
+          "drift_mm": 41.89306981380633,
+          "prior_error_deg": 0.6948078235087171
+        },
+        {
+          "id": "clearance_scan-000193",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9716593190827252,
+          "best_station": 6,
+          "maximum_pixels": 26228,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000194",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 28131,
+          "drift_mm": 0.001159298280085569,
+          "prior_error_deg": 0.15730608677456367
+        },
+        {
+          "id": "clearance_scan-000195",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 25738,
+          "drift_mm": 33.71346385126999,
+          "prior_error_deg": 0.6947975782249621
+        },
+        {
+          "id": "clearance_scan-000196",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 24287,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000197",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9785895682750537,
+          "best_station": 6,
+          "maximum_pixels": 25047,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000198",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 22198,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000199",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 6257,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000200",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 26894,
+          "drift_mm": 10.433244783022309,
+          "prior_error_deg": 0.6906960496283694
+        },
+        {
+          "id": "clearance_scan-000201",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 28731,
+          "drift_mm": 6.643455613845624,
+          "prior_error_deg": 0.6170358745243669
+        },
+        {
+          "id": "clearance_scan-000202",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 28735,
+          "drift_mm": 6.961898844947454,
+          "prior_error_deg": 0.6164757990124259
+        },
+        {
+          "id": "clearance_scan-000203",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9998634004189054,
+          "best_station": 4,
+          "maximum_pixels": 24138,
+          "drift_mm": 7.648428667694807,
+          "prior_error_deg": 0.6906960496283694
+        },
+        {
+          "id": "clearance_scan-000204",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.969770253929867,
+          "best_station": 9,
+          "maximum_pixels": 29640,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000205",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 12221,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000206",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 8701,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000207",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 8243,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000208",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 24979,
+          "drift_mm": 24.545607932960436,
+          "prior_error_deg": 0.7053809563438969
+        },
+        {
+          "id": "clearance_scan-000209",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 26950,
+          "drift_mm": 4.375548437413133,
+          "prior_error_deg": 0.6946302385902968
+        },
+        {
+          "id": "clearance_scan-000210",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 25886,
+          "drift_mm": 22.06354289458679,
+          "prior_error_deg": 0.7067299187049744
+        },
+        {
+          "id": "clearance_scan-000211",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27170,
+          "drift_mm": 4.636774771371526,
+          "prior_error_deg": 0.6162982140940055
+        },
+        {
+          "id": "clearance_scan-000212",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9806806650534696,
+          "best_station": 2,
+          "maximum_pixels": 25127,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000213",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 31540,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000214",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 12941,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000215",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 8108,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000216",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 29748,
+          "drift_mm": 0.0020230759615084875,
+          "prior_error_deg": 0.5509435490207385
+        },
+        {
+          "id": "clearance_scan-000217",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9667055318046379,
+          "best_station": 6,
+          "maximum_pixels": 25132,
+          "drift_mm": 13.634480277101867,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000218",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9149494731542417,
+          "best_station": 4,
+          "maximum_pixels": 25442,
+          "drift_mm": 8.358118117821679,
+          "prior_error_deg": 0.694804408414132
+        },
+        {
+          "id": "clearance_scan-000219",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28767,
+          "drift_mm": 35.239814972487494,
+          "prior_error_deg": 0.6947839178466221
+        },
+        {
+          "id": "clearance_scan-000220",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 23433,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000221",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 23042,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000222",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 14378,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000223",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 6359,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000224",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9821451509312781,
+          "best_station": 6,
+          "maximum_pixels": 22938,
+          "drift_mm": 5.955089183787588,
+          "prior_error_deg": 0.7073104847844255
+        },
+        {
+          "id": "clearance_scan-000225",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 22686,
+          "drift_mm": 16.329933321639434,
+          "prior_error_deg": 0.6947941631303771
+        },
+        {
+          "id": "clearance_scan-000226",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9648729124412031,
+          "best_station": 9,
+          "maximum_pixels": 26167,
+          "drift_mm": 33.8679766929929,
+          "prior_error_deg": 0.694804408414132
+        },
+        {
+          "id": "clearance_scan-000227",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27807,
+          "drift_mm": 0.0027121065879864917,
+          "prior_error_deg": 0.5405343407256391
+        },
+        {
+          "id": "clearance_scan-000228",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 10535,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000229",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 23293,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000230",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 15733,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000231",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 6529,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000232",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9399133097387362,
+          "best_station": 6,
+          "maximum_pixels": 23636,
+          "drift_mm": 0.0024565445179463154,
+          "prior_error_deg": 0.6159327989734099
+        },
+        {
+          "id": "clearance_scan-000233",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27290,
+          "drift_mm": 0.002256449120001013,
+          "prior_error_deg": 0.6947941631303771
+        },
+        {
+          "id": "clearance_scan-000234",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9988303637568716,
+          "best_station": 6,
+          "maximum_pixels": 25619,
+          "drift_mm": 21.203669957728067,
+          "prior_error_deg": 0.6994011257255507
+        },
+        {
+          "id": "clearance_scan-000235",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9597772510065093,
+          "best_station": 6,
+          "maximum_pixels": 25508,
+          "drift_mm": 0.002754568734713529,
+          "prior_error_deg": 0.7053775412493118
+        },
+        {
+          "id": "clearance_scan-000236",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 27377,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000237",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 14251,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000238",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 7484,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000239",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 8052,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000240",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9042253521126761,
+          "best_station": 6,
+          "maximum_pixels": 23754,
+          "drift_mm": 13.210912781145005,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000241",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9713684210526315,
+          "best_station": 6,
+          "maximum_pixels": 23070,
+          "drift_mm": 2.1891442417914466,
+          "prior_error_deg": 0.7073207300681804
+        },
+        {
+          "id": "clearance_scan-000242",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27652,
+          "drift_mm": 20.565299774741266,
+          "prior_error_deg": 0.7073173149735955
+        },
+        {
+          "id": "clearance_scan-000243",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9682912507339988,
+          "best_station": 6,
+          "maximum_pixels": 26384,
+          "drift_mm": 1.8749353426801723,
+          "prior_error_deg": 0.6159464593517499
+        },
+        {
+          "id": "clearance_scan-000244",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 23980,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000245",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 21035,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000246",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 11552,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000247",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 6382,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000248",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 24524,
+          "drift_mm": 18.12172226771839,
+          "prior_error_deg": 0.6947941631303771
+        },
+        {
+          "id": "clearance_scan-000249",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9515109939704661,
+          "best_station": 6,
+          "maximum_pixels": 26354,
+          "drift_mm": 2.7129185554261457,
+          "prior_error_deg": 0.6159327989734099
+        },
+        {
+          "id": "clearance_scan-000250",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.984069541859424,
+          "best_station": 4,
+          "maximum_pixels": 26377,
+          "drift_mm": 13.727201268406326,
+          "prior_error_deg": 0.6947941631303771
+        },
+        {
+          "id": "clearance_scan-000251",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9873512491134053,
+          "best_station": 6,
+          "maximum_pixels": 25057,
+          "drift_mm": 11.325047281889507,
+          "prior_error_deg": 0.7073104847844255
+        },
+        {
+          "id": "clearance_scan-000252",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 16898,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000253",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9329060569316935,
+          "best_station": 1,
+          "maximum_pixels": 16157,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000254",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 9985,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000255",
+          "group": "far",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 9179,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        }
+      ]
+    },
+    "shifted": {
+      "physical": "ecefff8a84edc757e1c8423479b963c21325a2876475955d0895c12fc2e1e845",
+      "rows": "dc5920c8d37ea1596657dd2cf6abe7257952cfe61ace73075ec51bd063d71abd",
+      "stats": {
+        "n": 256,
+        "unique_sequences": 2,
+        "prior_max_deg_by_station": [
+          0.0,
+          3.4150945850063755e-06,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          3.4150945850063755e-06
+        ],
+        "prior_max_deg": 3.4150945850063755e-06,
+        "command_max_deg": 2.25756729321561,
+        "max_abs_jaw_error_deg": 3.4150945850063755e-06,
+        "best_fraction": {
+          "minimum": 0.5120602243048087,
+          "p05": 0.7163673053586348,
+          "median": 1.0,
+          "p95": 1.0,
+          "maximum": 1.0
+        },
+        "complete_in_one_view": 213,
+        "below_half": 0,
+        "groups": {
+          "field": {
+            "minimum": 1.0,
+            "p05": 1.0,
+            "median": 1.0,
+            "p95": 1.0,
+            "maximum": 1.0
+          },
+          "shoulder": {
+            "minimum": 0.9854201602384945,
+            "p05": 1.0,
+            "median": 1.0,
+            "p95": 1.0,
+            "maximum": 1.0
+          },
+          "far": {
+            "minimum": 0.5120602243048087,
+            "p05": 0.5831485386143447,
+            "median": 0.7523595461540867,
+            "p95": 0.9758415131548008,
+            "maximum": 0.995013931661534
+          },
+          "near_edge": {
+            "minimum": 0.7541664862992944,
+            "p05": 0.9924343042905537,
+            "median": 1.0,
+            "p95": 1.0,
+            "maximum": 1.0
+          }
+        },
+        "grid": {
+          "unique_by_station": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "guaranteed_samples": 380163,
+          "unresolved_by_z_mm": {
+            "0.6": 2168,
+            "15.0": 3700,
+            "30.0": 6781
+          },
+          "levels": [
+            0.6,
+            15.0,
+            30.0
+          ]
+        }
+      },
+      "cases": [
+        {
+          "id": "clearance_scan-000000",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26253,
+          "drift_mm": 0.0,
+          "prior_error_deg": 3.4150945850063755e-06
+        },
+        {
+          "id": "clearance_scan-000001",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 22932,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000002",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 29143,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000003",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 25439,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000004",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 16570,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000005",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 20954,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000006",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 9182,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000007",
+          "group": "far",
+          "edge": null,
+          "best": 0.6100991884580703,
+          "best_station": 8,
+          "maximum_pixels": 3383,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000008",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 25909,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000009",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 23823,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000010",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 25990,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000011",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 25131,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000012",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 25545,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000013",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 19546,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000014",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 10445,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000015",
+          "group": "far",
+          "edge": null,
+          "best": 0.861568247821878,
+          "best_station": 3,
+          "maximum_pixels": 7120,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000016",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 24363,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000017",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26550,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000018",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27780,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000019",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 24769,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000020",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 13249,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000021",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 19613,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000022",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 18514,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000023",
+          "group": "far",
+          "edge": null,
+          "best": 0.6575927408593542,
+          "best_station": 8,
+          "maximum_pixels": 4928,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000024",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 23679,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000025",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28683,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000026",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 29043,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000027",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 25123,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000028",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 22979,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000029",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 27313,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000030",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 23289,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000031",
+          "group": "far",
+          "edge": null,
+          "best": 0.8059664076209576,
+          "best_station": 7,
+          "maximum_pixels": 4665,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000032",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 30099,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000033",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 24290,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000034",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 29524,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000035",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26448,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000036",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 25745,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000037",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 12493,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000038",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 8925,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000039",
+          "group": "far",
+          "edge": null,
+          "best": 0.5502088554720134,
+          "best_station": 8,
+          "maximum_pixels": 3293,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000040",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26813,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000041",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 25930,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000042",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9976036674307147,
+          "best_station": 4,
+          "maximum_pixels": 28725,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000043",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26644,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000044",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 14743,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000045",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 19923,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000046",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 17794,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000047",
+          "group": "far",
+          "edge": null,
+          "best": 0.8089313485892023,
+          "best_station": 7,
+          "maximum_pixels": 6006,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000048",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 24541,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000049",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27958,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000050",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 30600,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000051",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26847,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000052",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 21885,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000053",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 25831,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000054",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 17226,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000055",
+          "group": "far",
+          "edge": null,
+          "best": 0.7032177444548579,
+          "best_station": 8,
+          "maximum_pixels": 4502,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000056",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9986293993832297,
+          "best_station": 9,
+          "maximum_pixels": 28793,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000057",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 31975,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000058",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26465,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000059",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 25787,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000060",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 24540,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000061",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 27510,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000062",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 30787,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000063",
+          "group": "far",
+          "edge": null,
+          "best": 0.7491661107404937,
+          "best_station": 7,
+          "maximum_pixels": 6189,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000064",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 28212,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000065",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 31553,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000066",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 30696,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000067",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 30821,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000068",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 31127,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000069",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 22141,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000070",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 29927,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000071",
+          "group": "far",
+          "edge": null,
+          "best": 0.6352044352044353,
+          "best_station": 8,
+          "maximum_pixels": 4583,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000072",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 26999,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000073",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27316,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000074",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26306,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000075",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 26746,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000076",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 11359,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000077",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 23684,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000078",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 12517,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000079",
+          "group": "far",
+          "edge": null,
+          "best": 0.9598587866108786,
+          "best_station": 3,
+          "maximum_pixels": 7341,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000080",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27442,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000081",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27097,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000082",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 23962,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000083",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 28783,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000084",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 20521,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000085",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 28821,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000086",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 21316,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000087",
+          "group": "far",
+          "edge": null,
+          "best": 0.6146050670640835,
+          "best_station": 8,
+          "maximum_pixels": 4124,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000088",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 29292,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000089",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 26002,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000090",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 25469,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000091",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 24849,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000092",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 19595,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000093",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 30325,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000094",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 7737,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000095",
+          "group": "far",
+          "edge": null,
+          "best": 0.7631947687996263,
+          "best_station": 7,
+          "maximum_pixels": 6364,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000096",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 29711,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000097",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 29702,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000098",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27377,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000099",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26219,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000100",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 25524,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000101",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 25050,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000102",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 18432,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000103",
+          "group": "far",
+          "edge": null,
+          "best": 0.6542239685658153,
+          "best_station": 8,
+          "maximum_pixels": 4329,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000104",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26311,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000105",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 29424,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000106",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 29016,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000107",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26932,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000108",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.7541664862992944,
+          "best_station": 9,
+          "maximum_pixels": 17422,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000109",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 26811,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000110",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 8104,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000111",
+          "group": "far",
+          "edge": null,
+          "best": 0.8143743536711479,
+          "best_station": 7,
+          "maximum_pixels": 5026,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000112",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27771,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000113",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26734,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000114",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27817,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000115",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 29731,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000116",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 25093,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000117",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 22556,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000118",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 5,
+          "maximum_pixels": 11742,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000119",
+          "group": "far",
+          "edge": null,
+          "best": 0.7165932452276065,
+          "best_station": 8,
+          "maximum_pixels": 4392,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000120",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 31080,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000121",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27996,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000122",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 24178,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000123",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 26769,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000124",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 14836,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000125",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27430,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000126",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 6568,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000127",
+          "group": "far",
+          "edge": null,
+          "best": 0.8842196469186613,
+          "best_station": 3,
+          "maximum_pixels": 8164,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000128",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 26230,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000129",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26952,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000130",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27379,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000131",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27114,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000132",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 13184,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000133",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 18968,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000134",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 8932,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000135",
+          "group": "far",
+          "edge": null,
+          "best": 0.5120602243048087,
+          "best_station": 8,
+          "maximum_pixels": 3333,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000136",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 29261,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000137",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27805,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000138",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27660,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000139",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27719,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000140",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 23632,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000141",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 26323,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000142",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 25591,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000143",
+          "group": "far",
+          "edge": null,
+          "best": 0.8182035928143713,
+          "best_station": 7,
+          "maximum_pixels": 4499,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000144",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26219,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000145",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 28562,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000146",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27544,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000147",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26335,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000148",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27086,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000149",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 16196,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000150",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 26140,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000151",
+          "group": "far",
+          "edge": null,
+          "best": 0.6384924990852543,
+          "best_station": 8,
+          "maximum_pixels": 3490,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000152",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 31178,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000153",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28447,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000154",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26340,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000155",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 30729,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000156",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 28925,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000157",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27879,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000158",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 10159,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000159",
+          "group": "far",
+          "edge": null,
+          "best": 0.992336077206926,
+          "best_station": 3,
+          "maximum_pixels": 6992,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000160",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26663,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000161",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 25954,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000162",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9854201602384945,
+          "best_station": 6,
+          "maximum_pixels": 27452,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000163",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 28894,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000164",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 20230,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000165",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 25634,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000166",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 9490,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000167",
+          "group": "far",
+          "edge": null,
+          "best": 0.6741835147744946,
+          "best_station": 8,
+          "maximum_pixels": 5202,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000168",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26010,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000169",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 29977,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000170",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 31185,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000171",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 31178,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000172",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 25811,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000173",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 21824,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000174",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 5,
+          "maximum_pixels": 9251,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000175",
+          "group": "far",
+          "edge": null,
+          "best": 0.8080161054172768,
+          "best_station": 7,
+          "maximum_pixels": 6345,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000176",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28106,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000177",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 30842,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000178",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26640,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000179",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 23525,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000180",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 20876,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000181",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9986274138583869,
+          "best_station": 9,
+          "maximum_pixels": 21099,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000182",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 7033,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000183",
+          "group": "far",
+          "edge": null,
+          "best": 0.6353977352159933,
+          "best_station": 8,
+          "maximum_pixels": 4545,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000184",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 24695,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000185",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 26853,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000186",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 30277,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000187",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 29232,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000188",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 14174,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000189",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 25235,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000190",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 11238,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000191",
+          "group": "far",
+          "edge": null,
+          "best": 0.9623459607485166,
+          "best_station": 3,
+          "maximum_pixels": 8434,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000192",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 30396,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000193",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28527,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000194",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 23144,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000195",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28452,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000196",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.8627687093033628,
+          "best_station": 9,
+          "maximum_pixels": 19345,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000197",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27419,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000198",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 16651,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000199",
+          "group": "far",
+          "edge": null,
+          "best": 0.7156894857517196,
+          "best_station": 8,
+          "maximum_pixels": 4370,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000200",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 25195,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000201",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 26693,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000202",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 26675,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000203",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 24768,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000204",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 22525,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000205",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 13880,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000206",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 9895,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000207",
+          "group": "far",
+          "edge": null,
+          "best": 0.9273942093541203,
+          "best_station": 3,
+          "maximum_pixels": 8328,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000208",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26370,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000209",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 25379,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000210",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 29994,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000211",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 23834,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000212",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9998630199534267,
+          "best_station": 4,
+          "maximum_pixels": 29058,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000213",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.999943126883922,
+          "best_station": 9,
+          "maximum_pixels": 24613,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000214",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 13074,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000215",
+          "group": "far",
+          "edge": null,
+          "best": 0.623574144486692,
+          "best_station": 8,
+          "maximum_pixels": 4920,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000216",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 26364,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000217",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 30406,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000218",
+          "group": "shoulder",
+          "edge": null,
+          "best": 0.9988511184699601,
+          "best_station": 4,
+          "maximum_pixels": 29560,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000219",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 30898,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000220",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9913414026021126,
+          "best_station": 9,
+          "maximum_pixels": 21868,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000221",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 21211,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000222",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 5,
+          "maximum_pixels": 12334,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000223",
+          "group": "far",
+          "edge": null,
+          "best": 0.995013931661534,
+          "best_station": 3,
+          "maximum_pixels": 6785,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000224",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26636,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000225",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28322,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000226",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26470,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000227",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 27113,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000228",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 12349,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000229",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 21761,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000230",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 8,
+          "maximum_pixels": 11872,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000231",
+          "group": "far",
+          "edge": null,
+          "best": 0.7538774870750431,
+          "best_station": 8,
+          "maximum_pixels": 4812,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000232",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26866,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000233",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 23599,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000234",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 25574,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000235",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28202,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000236",
+          "group": "near_edge",
+          "edge": null,
+          "best": 0.9724767065611477,
+          "best_station": 9,
+          "maximum_pixels": 24945,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000237",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 1,
+          "maximum_pixels": 16364,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000238",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 8099,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000239",
+          "group": "far",
+          "edge": null,
+          "best": 0.7523871527777778,
+          "best_station": 7,
+          "maximum_pixels": 5599,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000240",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27402,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000241",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 25126,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000242",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 26088,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000243",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 28468,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000244",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 9,
+          "maximum_pixels": 23110,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000245",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 25255,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000246",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 7,
+          "maximum_pixels": 10449,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000247",
+          "group": "far",
+          "edge": null,
+          "best": 0.7523319395303957,
+          "best_station": 8,
+          "maximum_pixels": 4678,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000248",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 27542,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000249",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 29000,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000250",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 4,
+          "maximum_pixels": 28443,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000251",
+          "group": "shoulder",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 6,
+          "maximum_pixels": 29479,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000252",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 20067,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000253",
+          "group": "near_edge",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 2,
+          "maximum_pixels": 20468,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000254",
+          "group": "field",
+          "edge": null,
+          "best": 1.0,
+          "best_station": 3,
+          "maximum_pixels": 10956,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        },
+        {
+          "id": "clearance_scan-000255",
+          "group": "far",
+          "edge": null,
+          "best": 0.8094715670140794,
+          "best_station": 7,
+          "maximum_pixels": 6908,
+          "drift_mm": 0.0,
+          "prior_error_deg": 0.0
+        }
+      ]
+    }
+  }
+}

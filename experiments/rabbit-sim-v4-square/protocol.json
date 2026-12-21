@@ -1,0 +1,73 @@
+{
+  "schema": "square-v1",
+  "policy_sha256": "14e1d7f4b21e7c2a616115e965eb183faf9ba70ea47e8662b85846a2cb43d46c",
+  "settings": {
+    "checkpoint": "key4",
+    "vision": "yolo-gpu-retry-aim",
+    "graph": true,
+    "mode": "feedback",
+    "save_tracks": true,
+    "slip": false,
+    "plugin": "",
+    "engine": "cal",
+    "scale": 0.72,
+    "attempts": 2,
+    "full_scan": false,
+    "pulse": "none",
+    "effect": "clean",
+    "level": "strong",
+    "snapshots": 0,
+    "scene": null,
+    "begin": 0
+  },
+  "sources": {
+    "scripts/simv4_square_run.py": "32ff1f8f2b93465bafac93aadb13ee9093eab9b6c498106133960ec0a27903ea",
+    "scripts/simv4_square_audit.py": "15147fa78630fba85d73671e17d15aa743947b478955e421ede3f3a6b065f775",
+    "src/simv4_square.py": "b66ddd6c6f4ee1e9c6a27984b3ed2a49b25570b46e735908366c1c29620adb15",
+    "scripts/simv4_adaptive.py": "b94d355a0117abdfdcffb8ecadc85f157e7692ddfaedd68e15c56d096cb2a2e8",
+    "scripts/simv4_adaptive_audit.py": "a7372e19cebff0a8bfb9959e3ecc6b925079ca090fb9dd0a8a3055d56f43ec96",
+    "scripts/simv4_online_run.py": "652e71bc40eff5e343e7b19a3df27e5bef2d3fe03b90c621fa89a8b9c4633afb",
+    "scripts/simv4_online_audit.py": "3a20fe48ca3450ad45773182761d12fe60ce8c217bb919e9e6456051e78dd205",
+    "scripts/simv4_audit.py": "4f8a2586e1293fbe97d7b2867aca94468e4c263debf23b730d9391a2fc580948",
+    "scripts/simv4_bench_service.py": "de02aab29f8603167164adc5a81247cf95bdda13f67287cddf02af39cc328a82",
+    "scripts/simv4_physx.py": "b78f76677e47d2a9ddad151a2634d282dcc2f2cac473ce9ceecc7dc81009d0e7",
+    "scripts/simv4_six.py": "92fb19784f6b18d640812b7f8ca5ba2b8dae89dcb695b5de843755cce53e0a31",
+    "src/simv4_cases.py": "be1a12bad84903dfdfc00aeb927bbb498ba74bfd7478ff33855e3a1bc4725c88",
+    "src/simv4_score.py": "da4d47a0c78aace3bb728448fda5f26c39080f42c3613cfd0d13b8b8f93371a3",
+    "src/simv4_online.py": "3dff7eab3bc96716872f3858628f84c0593e890fa49566a6436795370432bb0d",
+    "src/simv4_aim.py": "3e659d0e3b68ed4d9860ce1d1895f83a35637b8acf4338cc4ced46990017139f",
+    "src/rabbit_placement.py": "56666c8bf46a2e95c02aa45f93be12e58308a5a40542c7ec8aec2389b7b45236",
+    "src/simv4_balance.py": "cadd5abb53680cc44a5eb0c7eb384dd03cf482d01eb70e8d590a19b9edaa3405",
+    "src/simv4_selfcal.py": "b79a395e19f558dd0293999f8acee3fd0826f0e6a20459530a78f1b2b18176c1",
+    "src/simv4_rgb6.py": "f5826e47b61f4c8ca0e0ada6b19db0d4f7478a86dd801c093eef83d5bf2a3f2c",
+    "configs/sim_workcell.json": "cfa38255b5b2e6d8c4a1008bc59a498603fd0db68f8741804f596febd17473e8",
+    "experiments/rabbit-sim-v4/hull.json": "90b5841438c0da7f2d50b783d787fdb52ecd43d307fb387706d23bcb32332114",
+    "experiments/rabbit-sim-v4/selection-primary.json": "f6d13fbf6b5428c0db1ee226eaefcaf0f06655d0f8308d9bd0f7375aabcdfb2c",
+    "experiments/rabbit-sim-v4/online-selection.json": "144c42104e5196e2b325a3ae9a4bc7ba775f2bbc8f13a0dc6935d83b914dd5b6",
+    "outputs/rabbit-sim-v4/graph4b/verification.json": "3ad6f0d4db7f28b3194e2b890f337c1508d8c1df576a3fbcc34afe3e2d49eff1",
+    "outputs/rabbit-sim-v4-selfcal/hand.json": "db6b889baf138dadbda557eed776b46dd93772903a1e16b659846cd2110978d0",
+    "outputs/rabbit-sim-v4-rgb6/first/weights.json": "d85a6e7c064221b2fc6c720021b570490f7e39f62ee44c696821f0fdb2c2b561"
+  },
+  "inclusion": "All starts, including resets, search misses and initial full overlaps.",
+  "primary": "Last align, bilateral lift 6 ticks, release, overlap and settled last 30 ticks, measured home.",
+  "secondary": "Entire projection in goal for those 30 ticks and measured home.",
+  "control": "Also count successful placement with retained contact up to commanded release.",
+  "grouping": "Report planned strata and measured initial geometry separately. Pilot excluded.",
+  "sets": {
+    "pilot": {
+      "first": 176000000,
+      "count": 8,
+      "sha256": "78c69c31425827304bff0093a3d958e2432208926fff0135b41df2c644d2ed77"
+    },
+    "edge": {
+      "first": 177000000,
+      "count": 256,
+      "sha256": "405c1e5e57aa1431c500f1b4cb9bd63a3e5db3b92c1796acc5acc59cadf71122"
+    },
+    "near": {
+      "first": 178000000,
+      "count": 128,
+      "sha256": "a8841c636c57c89d6c359c8f3acf0bc3e17fd9997075cceae50686e380160d06"
+    }
+  }
+}

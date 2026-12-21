@@ -1,0 +1,22 @@
+{
+  "schema": "physical-loss-supplement-1",
+  "runs": {
+    "lift": "live-final-lift",
+    "transfer": "live-final-transfer",
+    "late": "live-final-late",
+    "lower": "live-final-lower",
+    "release": "live-final-release",
+    "adaptive": "ad-final-loss"
+  },
+  "original_metric": "The original field combines both contact forces below threshold and joint position >0.65 rad. It can lag until the figure is on the mat.",
+  "revised": "Identify onset independently of finger angle by three consecutive frames without contact after an earlier bilateral grip of 6 frames. Search from first changed gripper command in the marked phase through its end. Both contacts must stay below 0.005 N. Declare an airborne fall above 20 mm only if the lowest hull vertex reaches 12 mm or below within 15 ticks after first contact loss, with at least 8 mm net descent. Count release at a lower height separately. Each sample is at a control tick, not a substep.",
+  "recovery": "Report actual second pickups separately from on-target reviews. Only count successes with return.",
+  "alternate": "This analysis is additive. Do not substitute these counts for registered success metrics.",
+  "development": "Diagnostic issue discovered on addevloss, 24 dev shots with forced opening",
+  "files": {
+    "scripts/simv4_contact_loss.py": "69f6ce6e5b5b42d2085a4cdd6fc7c903aa7e9a70476c500d2d5d5ee3d9b624f9",
+    "scripts/simv4_online_run.py": "652e71bc40eff5e343e7b19a3df27e5bef2d3fe03b90c621fa89a8b9c4633afb",
+    "src/simv4_cases.py": "be1a12bad84903dfdfc00aeb927bbb498ba74bfd7478ff33855e3a1bc4725c88",
+    "experiments/rabbit-sim-v4/hull.json": "90b5841438c0da7f2d50b783d787fdb52ecd43d307fb387706d23bcb32332114"
+  }
+}

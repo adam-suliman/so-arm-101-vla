@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "detector": {
+    "initial_weights": "yolo26s.pt",
+    "trained_weights": "models/rabbit-yolo26s-nms-v1/best.pt",
+    "inference_profile": "models/rabbit-yolo26s-nms-v1/inference.json",
+    "class_name": "flora_rabbit",
+    "imgsz": 640
+  },
+  "gate": {
+    "image_size": [640, 480],
+    "roi_xyxy": [224, 168, 416, 312],
+    "min_confidence": 0.70,
+    "border_px": 8,
+    "area_fraction": [0.015, 0.42],
+    "min_frames": 3,
+    "max_drift_px": 16,
+    "max_gap_ms": 85,
+    "max_age_ms": 100,
+    "max_state_skew_ms": 33,
+    "max_station_frames": 8,
+    "station_timeout_ms": 1000,
+    "timeout_ms": 60000
+  },
+  "scan": {
+    "mat_reference": "configs/sim_workcell.json",
+    "overlap": 0.25,
+    "measured_roi_footprint_mm": null,
+    "validated_poses": null
+  },
+  "policy": {
+    "checkpoint": "models/real-baseline-step-007500/pretrained_model",
+    "camera": "observation.images.wrist",
+    "camera_alias": "observation.images.camera2",
+    "actions_per_replan": 10,
+    "control_hz": 30
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "experiment_id": "2026-11-16-flora-rabbit-functional",
+  "date": "2026-11-16",
+  "controller": "scripted_usd_ik_with_simulator_object_state",
+  "command": ".\\scripts\\isaac_local.ps1 -Mode record -Episodes 20",
+  "seed": 42,
+  "attempts": 20,
+  "successes": 20,
+  "success_rate": 1,
+  "num_frames": 5260,
+  "joint_check": {
+    "joints": [
+      {
+        "joint": "shoulder_pan",
+        "command_delta_deg": 8.0,
+        "measured_delta_deg": 7.9999632257622775,
+        "passed": true
+      },
+      {
+        "joint": "shoulder_lift",
+        "command_delta_deg": 8.0,
+        "measured_delta_deg": 8.15384397266808,
+        "passed": true
+      },
+      {
+        "joint": "elbow_flex",
+        "command_delta_deg": 8.0,
+        "measured_delta_deg": 7.975866318370472,
+        "passed": true
+      },
+      {
+        "joint": "wrist_flex",
+        "command_delta_deg": 8.0,
+        "measured_delta_deg": 7.99373323946558,
+        "passed": true
+      },
+      {
+        "joint": "wrist_roll",
+        "command_delta_deg": 8.0,
+        "measured_delta_deg": 8.000632584300938,
+        "passed": true
+      },
+      {
+        "joint": "gripper",
+        "command_delta_deg": 25.783100780887047,
+        "measured_delta_deg": 25.783494541292697,
+        "passed": true
+      }
+    ],
+    "usd_fk_position_error_m": 2.1965644755675963E-07,
+    "passed": true
+  },
+  "versions": {
+    "python": "3.11.13",
+    "isaaclab": "2.3.0",
+    "leisaac": "0.4.0",
+    "torch": "2.7.0+cu128",
+    "h5py": "3.15.1",
+    "numpy": "1.26.0",
+    "gymnasium": "1.2.0"
+  },
+  "isaac_sim": "5.1.0",
+  "leisaac_commit": "24d3bcd3f1e4585740fc79921782c41617237812",
+  "graphics_api": "d3d12",
+  "rendering_mode": "performance",
+  "configuration": "configs/sim_workcell.json",
+  "raw_results": "outputs/sim/leisaac-task-yycui6ni/validation.json",
+  "dataset": "datasets/flora-rabbit-sim-v1",
+  "dataset_readback_passed": true,
+  "splits": {
+    "train": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "validation": [
+      16,
+      17
+    ],
+    "test": [
+      18,
+      19
+    ]
+  },
+  "normalization_statistics_episodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "video": "outputs/sim/leisaac-task-56tv8fez/episode_0000/preview.mp4",
+  "object_pose_writes": "reset_only",
+  "initial_pose_randomization": {
+    "yaw_rad": 0.12,
+    "xy_m": 0.008
+  },
+  "criteria": {
+    "angular_speed_below_rad_s": 0.5,
+    "entire_collision_hull_inside_goal": true,
+    "table_height_tolerance_m": 0.008,
+    "linear_speed_below_m_s": 0.025
+  },
+  "physical_alignment_validated": false,
+  "limitations": [
+    "Scripted privileged controller; SmolVLA was not trained or evaluated.",
+    "Small initial-pose variation with one object and one instruction.",
+    "Rabbit settles onto its side; upright picking was not tested.",
+    "Object height 0.07 m and mass 0.02 kg are assumed.",
+    "Real joint signs/zeros and camera extrinsics await measurements."
+  ],
+  "source_sha256": {
+    "scripts/so101_sim_task.py": "5708389a060b3917bae7bb2f3e81c58a105a51f5ded9d73fbcab3eeea60db75d",
+    "scripts/so101_kinematics.py": "18ba9b2a321b60acfa5fe90120559bf3222fcde3868ad2beab0311ff49e3dcda",
+    "scripts/build_leisaac_scene.py": "f1e6b8e28ca6230430b569ccd054227b9483c0c7a0504ed92cf89fa25d0e3003",
+    "scripts/export_sim_lerobot.py": "83321f6aef0c0ef502ccc8daf41e70e54d50b73d9ae2b349c7240742e61f8b1b",
+    "configs/sim_workcell.json": "f343e71f3acbc63ec511832ade715385fd1c37eb57a270a062801e9276db3077",
+    "configs/flora_rabbit_asset.json": "1c988d41e57609d2b51d14427f3aa6f07233efb66c0562dfd7245b48ba7bbcbd"
+  }
+}
